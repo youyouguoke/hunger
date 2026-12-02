@@ -12,6 +12,7 @@ import { PageViewTracker } from "@/components/site/PageViewTracker";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { LedgerQuery, type LedgerDataset, type LedgerRow } from "./LedgerQuery";
 import type { NativeRouteProps } from "./registry";
+import { renderCopy } from "@/components/site/CopyText";
 
 type Cta = { label: string; href: string; primary?: boolean };
 type Media = { src: string; alt: string; credit?: string; sourceUrl?: string };
@@ -86,24 +87,6 @@ const rowMedia: Record<string, { src: string; alt: string }> = {
   },
 };
 
-export function inlineLinks(text: string): ReactNode {
-  const parts: ReactNode[] = [];
-  const pattern = /\[([^\]]+)\]\(([^)]+)\)/g;
-  let last = 0;
-  let match: RegExpExecArray | null;
-  while ((match = pattern.exec(text)) !== null) {
-    if (match.index > last) parts.push(text.slice(last, match.index));
-    parts.push(
-      <a key={`${match[2]}-${match.index}`} href={match[2]}>
-        {match[1]}
-      </a>,
-    );
-    last = match.index + match[0].length;
-  }
-  if (last < text.length) parts.push(text.slice(last));
-  return parts;
-}
-
 export function HomePage({ route, content, config }: NativeRouteProps) {
   const home = content as unknown as HomeContent;
   const strings = uiStringsFor(config.language);
@@ -122,7 +105,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
       <div className="container hero-inner">
         <div className="hero-copy">
           <h1>{home.h1}</h1>
-          <p className="lede">{inlineLinks(home.heroText)}</p>
+          <p className="lede">{renderCopy(home.heroText)}</p>
           <div className="cta-row">
             {home.ctas.map((cta) => (
               <a key={cta.href} className={cta.primary ? "btn btn-primary" : "btn btn-secondary"} href={cta.href}>
@@ -182,7 +165,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           {home.faq.map((item) => (
             <div className="faq-item" key={item.question}>
               <h3>{item.question}</h3>
-              <p>{inlineLinks(item.answer)}</p>
+              <p>{renderCopy(item.answer)}</p>
             </div>
           ))}
         </div>
@@ -195,7 +178,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
       <div className="container closing-inner">
         <div className="closing-copy">
           <h2 id="heading-closing">{closing.title}</h2>
-          <p>{closing.body}</p>
+          <p>{renderCopy(closing.body)}</p>
         </div>
         <a className="btn btn-invert" href="#live-data">
           {home.ctas[0]?.label ?? "See the verified facts"}
@@ -209,10 +192,10 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
     switch (section.id) {
       case "live-data":
         return (
-          <section className="section facts" id="facts" key={section.id} aria-labelledby="heading-live-data">
+          <section className="section facts" id="live-data" key={section.id} aria-labelledby="heading-live-data">
             <div className="container">
               <h2 id="heading-live-data">{section.title}</h2>
-              {section.body ? <p className="section-lede">{section.body}</p> : null}
+              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
               <LedgerQuery
                 dataset={{
                   columns: section.table?.columns ?? [],
@@ -223,7 +206,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                 strings={strings.ledger}
               />
               {section.table?.tableFootnote ? (
-                <p className="toolfoot">{inlineLinks(section.table.tableFootnote)}</p>
+                <p className="toolfoot">{renderCopy(section.table.tableFootnote)}</p>
               ) : null}
             </div>
           </section>
@@ -234,12 +217,12 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
             <section className="section" id="quick" aria-labelledby="heading-quick">
               <div className="container">
                 <h2 id="heading-quick">{section.title}</h2>
-                {section.body ? <p className="section-lede">{section.body}</p> : null}
+                {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
                 <div className="quick-grid">
                   {(section.items ?? []).map((item) => (
                     <div className="quick-card" key={item.title}>
                       <h3>{item.title}</h3>
-                      <p>{item.body}</p>
+                      <p>{renderCopy(item.body)}</p>
                       {item.image ? (
                         <img
                           className="quick-thumb"
@@ -263,12 +246,12 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           <section className="section" id="coverage" key={section.id} aria-labelledby="heading-coverage">
             <div className="container">
               <h2 id="heading-coverage">{section.title}</h2>
-              {section.body ? <p className="section-lede">{section.body}</p> : null}
+              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
               <div className="cover-grid">
                 {(section.items ?? []).map((item) => (
                   <div className="cover-tile" key={item.title}>
                     <h3>{item.title}</h3>
-                    <p>{item.body}</p>
+                    <p>{renderCopy(item.body)}</p>
                   </div>
                 ))}
               </div>
@@ -278,13 +261,13 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
       case "how-we-verify": {
         const tips = flow[index + 1]?.id === "beginner-tips" ? flow[index + 1] : null;
         return (
-          <section className="section" id="tips" key={section.id} aria-labelledby="heading-tips">
+          <section className="section" key={section.id} aria-labelledby="heading-tips">
             <div className="container tips-row">
-              <div className="tips-col">
+              <div className="tips-col" id="beginner-tips">
                 {tips ? (
                   <>
                     <h2 id="heading-tips">{tips.title}</h2>
-                    {tips.body ? <p className="section-lede">{tips.body}</p> : null}
+                    {tips.body ? <p className="section-lede">{renderCopy(tips.body)}</p> : null}
                     <div className="steps">
                       {(tips.steps ?? []).map((step, stepIndex) => (
                         <div className="step" key={step.title}>
@@ -293,7 +276,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                           </span>
                           <div className="step-body">
                             <h3>{step.title}</h3>
-                            <p>{step.body}</p>
+                            <p>{renderCopy(step.body)}</p>
                             {step.image ? (
                               <figure className="step-fig">
                                 <img src={step.image.src} alt={step.image.alt} width={320} height={180} loading="lazy" />
@@ -315,13 +298,13 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                   </>
                 ) : null}
               </div>
-              <aside className="verify-col" aria-labelledby="heading-verify">
+              <aside className="verify-col" id="how-we-verify" aria-labelledby="heading-verify">
                 <h2 id="heading-verify">{section.title}</h2>
                 <ul className="verify-list">
                   {(section.items ?? []).map((item) => (
                     <li key={item.title}>
                       <h3>{item.title}</h3>
-                      <p>{item.body}</p>
+                      <p>{renderCopy(item.body)}</p>
                     </li>
                   ))}
                 </ul>
@@ -335,10 +318,10 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
         // Studio ever moves it away from that neighbour.
         if (previous?.id === "how-we-verify") return null;
         return (
-          <section className="section" id="tips" key={section.id} aria-labelledby="heading-tips">
+          <section className="section" key={section.id} aria-labelledby="heading-tips">
             <div className="container">
               <h2 id="heading-tips">{section.title}</h2>
-              {section.body ? <p className="section-lede">{section.body}</p> : null}
+              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
               <div className="steps">
                 {(section.steps ?? []).map((step, stepIndex) => (
                   <div className="step" key={step.title}>
@@ -347,7 +330,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                     </span>
                     <div className="step-body">
                       <h3>{step.title}</h3>
-                      <p>{step.body}</p>
+                      <p>{renderCopy(step.body)}</p>
                     </div>
                   </div>
                 ))}
@@ -360,7 +343,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           <section className="section" id={section.id} key={section.id} aria-labelledby={`heading-${section.id}`}>
             <div className="container">
               <h2 id={`heading-${section.id}`}>{section.title}</h2>
-              {section.body ? <p className="section-lede">{section.body}</p> : null}
+              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
             </div>
           </section>
         );

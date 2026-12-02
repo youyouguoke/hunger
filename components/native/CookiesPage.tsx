@@ -4,7 +4,7 @@
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { PageViewTracker } from "@/components/site/PageViewTracker";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { inlineLinks } from "./HomePage";
+import { renderCopy } from "@/components/site/CopyText";
 import type { NativeRouteProps } from "./registry";
 
 type LegalSection = {
@@ -40,15 +40,15 @@ export function CookiesPage({ route, content, config }: NativeRouteProps) {
             {updated ? (
               <p className="doc-meta">{strings.doc.updatedTemplate.replace("{date}", docDate(updated))}</p>
             ) : null}
-            <p className="doc-lede">{inlineLinks(doc.heroText)}</p>
+            <p className="doc-lede">{renderCopy(doc.heroText)}</p>
             {doc.sections.map((section) => (
-              <section key={section.id} className="doc-section" aria-labelledby={`doc-${section.id}`}>
+              <section key={section.id} id={section.id} className="doc-section" aria-labelledby={`doc-${section.id}`}>
                 <h2 id={`doc-${section.id}`}>{section.title}</h2>
-                <p>{inlineLinks(section.body)}</p>
+                <p>{renderCopy(section.body)}</p>
                 {(section.items ?? []).map((item) => (
                   <div className="doc-item" key={item.title}>
                     <h3>{item.title}</h3>
-                    <p>{inlineLinks(item.body)}</p>
+                    <p>{renderCopy(item.body)}</p>
                   </div>
                 ))}
               </section>

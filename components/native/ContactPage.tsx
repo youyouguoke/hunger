@@ -7,7 +7,7 @@ import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { PageViewTracker } from "@/components/site/PageViewTracker";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { ContactForm } from "./ContactForm";
-import { inlineLinks } from "./HomePage";
+import { renderCopy } from "@/components/site/CopyText";
 import type { NativeRouteProps } from "./registry";
 
 type Media = { src: string; alt: string };
@@ -41,20 +41,20 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
         <div className="container">
           <div className="page-head">
             <h1>{doc.h1}</h1>
-            <p className="lede">{inlineLinks(doc.heroText)}</p>
+            <p className="lede">{renderCopy(doc.heroText)}</p>
           </div>
 
           <div className="contact-grid">
             <div className="form-col">
               <ContactForm strings={strings.contact} />
             </div>
-            <aside className="aside-col" aria-labelledby="heading-write">
+            <aside className="aside-col" id="what-to-write" aria-labelledby="heading-write">
               <h2 id="heading-write">{whatToWrite?.title}</h2>
               <ul className="aside-list">
                 {(whatToWrite?.items ?? []).map((item) => (
                   <li key={item.title}>
                     <h3>{item.title}</h3>
-                    <p>{item.body}</p>
+                    <p>{renderCopy(item.body)}</p>
                   </li>
                 ))}
               </ul>
@@ -65,14 +65,14 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
           </div>
 
           {cannotHelp ? (
-            <section className="section" id="cannot-help" aria-labelledby="heading-cannot">
+            <section className="section" id="what-we-cannot-help" aria-labelledby="heading-cannot">
               <div className="container-narrow">
                 <h2 id="heading-cannot">{cannotHelp.title}</h2>
                 <ul className="quiet-list">
                   {(cannotHelp.items ?? []).map((item) => (
                     <li key={item.title}>
                       <h3>{item.title}</h3>
-                      <p>{item.body}</p>
+                      <p>{renderCopy(item.body)}</p>
                     </li>
                   ))}
                 </ul>

@@ -177,11 +177,15 @@ table.ledger{font-variant-numeric:tabular-nums}
 /* The comp's mobile rules: the ledger re-renders as labelled row cards under
    900px; on phones the hero art steps aside so the ledger starts in the
    upper half of the first screen (recorded design decision, 2026-12-02). */
+.field input,.field select,.field textarea{max-width:100%;min-width:0}
+.contact-grid{min-width:0}
+
 @media (max-width:900px){
   .hero-inner{grid-template-columns:1fr;gap:var(--space-5);padding-block:var(--space-5) 0}
   .plate{max-width:420px}
   .tips-row{grid-template-columns:1fr;gap:var(--space-6)}
-  .contact-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:minmax(0,1fr)}
+  .contact-grid>*,.form-card,.field{min-width:0}
   .quick-grid,.cover-grid,.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ledger th{display:none}
   .ledger tr{display:block;border-bottom:1px solid var(--line);padding-block:10px}
@@ -192,12 +196,32 @@ table.ledger{font-variant-numeric:tabular-nums}
 @media (max-width:760px){
   .bgimg,.plate{display:none}
   .quick-grid,.cover-grid,.gallery-grid{grid-template-columns:1fr}
-  .search-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:var(--space-2)}
+  /* Phones: the hero art steps aside (recorded design decision) and the
+     search field + both buttons share one row, so the ledger's first
+     control lands inside the first screen. */
+  .search-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:var(--space-2)}
   .search-label{grid-column:1/-1}
   .search-input{grid-column:1}
-  .clear-btn{grid-column:2}
+  .search-row .btn-primary{grid-column:2;white-space:nowrap;padding-inline:var(--space-3)}
+  .clear-btn{grid-column:3;white-space:nowrap}
   .closing-inner{flex-direction:column;align-items:flex-start}
   .btn-wide{width:100%}
-  .hero-copy h1{font-size:2.1rem}
+  .hero-copy h1{font-size:1.45rem;margin-bottom:var(--space-2)}
+  .site-inner{min-height:52px}
+  .hero-inner{padding-block:var(--space-3) 0;gap:var(--space-2)}
+  .lede{font-size:.95rem;line-height:1.5;margin-bottom:var(--space-2)}
+  .cta-row{gap:var(--space-2)}
+  .cta-row .btn{min-height:40px;padding:var(--space-2) var(--space-3);font-size:.95rem}
+  .section{padding-block:var(--space-4) var(--space-5)}
+  .section h2{margin-bottom:var(--space-2)}
+  .section-lede{margin-bottom:var(--space-3)}
+  .toolcard{padding:14px}
+  .toolhead{margin-bottom:10px}
+}
+@media (max-width:380px){
+  .search-row{grid-template-columns:minmax(0,1fr) auto}
+  .search-input{grid-row:2;grid-column:1}
+  .clear-btn{grid-row:2;grid-column:2}
+  .search-row .btn-primary{grid-row:3;grid-column:1/-1;width:100%}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}`;
