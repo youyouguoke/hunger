@@ -91,7 +91,7 @@ export function SectionBlock({ section }: { section: PageSection }) {
           {section.steps.map((step) => (
             <li key={step.title}>
               <h3>{step.title}</h3>
-              <p>{step.body}</p>
+              <p>{renderCopy(step.body)}</p>
             </li>
           ))}
         </ol>
@@ -101,7 +101,7 @@ export function SectionBlock({ section }: { section: PageSection }) {
           {section.items.map((item) => (
             <li key={item.title}>
               <h3>{item.title}</h3>
-              <p>{item.body}</p>
+              <p>{renderCopy(item.body)}</p>
             </li>
           ))}
         </ul>
@@ -129,19 +129,26 @@ export function FaqList({ faq }: { faq?: NonNullable<PageContent["faq"]> }) {
       {faq.map((entry) => (
         <div className="faq-entry" key={entry.question}>
           <dt>{entry.question}</dt>
-          <dd>{entry.answer}</dd>
+          <dd>{renderCopy(entry.answer)}</dd>
         </div>
       ))}
     </dl>
   );
 }
 
-export function JsonLd({ schema }: { schema?: Record<string, unknown> | Record<string, unknown>[] }) {
-  if (!schema) return null;
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-    />
-  );
+function renderCopy(value: string) {
+  const text = String(value ?? "");
+  const chunks = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g);
+  return chunks.map((chunk, index) => {
+    const bold = /^\*\*([^*]+)\*\*$/.exec(chunk);
+    if (bold) return <strong key={index}>{bold[1]}</strong>;
+    const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(chunk);
+    if (!link) return chunk;
+    const label = link[1];
+    const href = link[2];
+    if (href.startsWith("https://")) {
+      return <a key={index} href={href} data-prose-link="" rel="nofollow noopener" target="_blank">{label}</a>;
+    }
+    return <a key={index} href={href} data-prose-link="">{label}</a>;
+  });
 }
