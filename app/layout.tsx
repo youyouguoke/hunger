@@ -6,6 +6,8 @@
 import "./globals.css";
 import { analyticsTags } from "@/lib/analytics";
 import { AnalyticsTags } from "@/components/site/AnalyticsTags";
+import { siteConfig } from "@/lib/site-config";
+import { AdChrome, readAdsConfig } from "@/components/site/AdSlots";
 
 export const metadata = {
   title: "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
@@ -18,6 +20,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <>
       <AnalyticsTags tags={analyticsTags()} />
       {children}
+      {/* Ad chrome (P26): the popunder/social-bar mounts and the consent
+          prompt on every page. Renders nothing until the owner's ad network
+          is connected in Studio (siteConfig.ads) — the recorded decision is
+          scripts silent, site unchanged, until that key arrives. */}
+      <AdChrome ads={readAdsConfig(siteConfig)} />
     </>
   );
 }

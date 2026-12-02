@@ -1,0 +1,81 @@
+{
+  "title": "How We Verify HUNGER Data — Sources, Dates & Limits",
+  "description": "How every fact on this HUNGER guide gets its source, its status and its last-checked date — and how to report a correction.",
+  "h1": "How We Verify HUNGER Data",
+  "eyebrow": "The method behind every row",
+  "heroText": "Every row on this site carries three things: what it says, where it came from, and when it was last checked. This page is the method — what counts as a source, what the statuses mean, how the field surveys work, and where the method stops.",
+  "ctas": [
+    { "label": "Report a correction", "href": "/contact/", "primary": true },
+    { "label": "See the ledger in action", "href": "/#facts" }
+  ],
+  "sections": [
+    {
+      "id": "statuses",
+      "title": "The three statuses",
+      "body": "A row is only ever one of three things, and the status is on the row itself:",
+      "table": {
+        "columns": ["Status", "What it means", "Share of rows today"],
+        "rows": [
+          { "cells": ["Working", "Verified in the current open-beta build by this site's own testing or an official source, and re-walked every patch.", "About 92% of rows"], "status": "working" },
+          { "cells": ["Unconfirmed", "Reported by a credible channel but not yet reproduced by this site — named as such, never dressed up.", "Under 8% of rows"], "status": "unconfirmed" },
+          { "cells": ["Expired", "Was true and a patch broke it; kept visible with the date it broke so the diff is readable.", "None right now"], "status": "expired" }
+        ]
+      }
+    },
+    {
+      "id": "sources",
+      "title": "What counts as a source",
+      "body": "Official channels come first, always. Our own testing is the second pillar, and it is labelled as ours every time it is the source. Third-party rumours are not sources here — a fact enters the ledger through the two doors below or it does not enter.",
+      "table": {
+        "columns": ["Source", "Used for", "Checked"],
+        "rows": [
+          { "cells": ["Steam store page — Good Fun Corp", "Release dates, system facts, anti-cheat listing", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
+          { "cells": ["Steam news hub — app 1752080", "Missive posts: what each patch actually changed", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/news/app/1752080" },
+          { "cells": ["Official site — playhunger.com", "Livings, Chateau and release framing", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://playhunger.com/" },
+          { "cells": ["Our open-beta testing and field walks", "Item stats, recipes, region counts, talent effects", "November 21 – December 1, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://steamcommunity.com/app/1752080/" }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "survey",
+      "title": "How the field surveys work",
+      "body": "Region counts (containers by kind, dirigible pads, key placements, spawn points) come from walks: two people, one region per session, counting standing containers kind by kind and cross-checking totals at the end of each session. Sarlat Farm, Jacques Bridge and Sombre Forest were each walked at least twice between November 22 and 30, 2026.",
+      "items": [
+        { "title": "Counts, never chances", "body": "The survey counts what stands in a region. It does not, and cannot, measure what a container will yield — which is why this site publishes container shares and refuses to publish drop rates." },
+        { "title": "The survey has a date on every session", "body": "Each count carries the walk window it came from. When a missive changes a region, its counts go to expired until a new walk re-stamps them." },
+        { "title": "Two counters or it does not land", "body": "A number only one person saw stays out of the ledger. The awkward consequence — slower updates — is cheaper than a wrong number presented as counted." }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this method cannot do",
+      "body": "Said plainly: this site cannot verify what the open beta does not expose. Tier-7 talents above level 60, endgame legendaries like the Bélier's exact recipe threshold, and anything missive XXIV or later changes are unconfirmed or absent until testing reaches them — that is the trade for never publishing a guess.",
+      "items": [
+        { "title": "No user counts, no ratings", "body": "You will not find visitor counters, star ratings or fake quotes here. The ledger's authority is meant to come from its dates, not from decoration." },
+        { "title": "No promises on the game's behalf", "body": "Good Fun Corp has not asked for or endorsed this site. Where the developer has not said a thing, the site says nothing — the about page carries the full unofficial note." }
+      ]
+    },
+    {
+      "id": "corrections",
+      "title": "Reporting a correction",
+      "body": "Every table row names what a correction needs: which page, which row, what you saw, and when. Corrections go through the contact form and are answered — a fix changes the row, the date, and, when a missive caused it, lands in the update log too. Wrong rows are the cheapest thing on this site to fix, so send them.",
+      "steps": [
+        { "title": "Name the page and the row", "body": "“Maps page, Jacques Bridge, silver keys: we counted 21, you list 21 — but pad 7 was removed in tonight's patch.” beats “the maps are wrong”." },
+        { "title": "Say when you saw it", "body": "A date turns a report into a verification target; without one we have to reproduce from scratch." },
+        { "title": "Watch the diff land", "body": "Accepted corrections re-stamp the row and, for patch-caused changes, appear in the missive log on the updates page." }
+      ]
+    }
+  ],
+  "faq": [
+    { "question": "Why does every fact have a date?", "answer": "Because HUNGER is a live beta and facts expire. A date tells you whether the row was true in the build you are playing tonight, and the updates page shows what a missive moved." },
+    { "question": "Who pays for this site?", "answer": "Display advertising is the only planned revenue — fixed placements, no paid tier, no account wall — and it is not switched on yet; the about page has the full funding note." },
+    { "question": "Can I reuse the tables?", "answer": "Yes with attribution and a link. The counts cost two people two weeks of walking; naming where they came from is the whole price." },
+    { "question": "What happens when a correction is wrong?", "answer": "Nothing changes until it reproduces. A report that cannot be reproduced keeps the row untouched, and if we cannot reproduce it either, the row moves to unconfirmed rather than being silently kept or silently changed." }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "How We Verify HUNGER Data",
+    "about": "Methodology: sources, statuses, field survey method, correction workflow"
+  }
+}

@@ -10,6 +10,7 @@
 
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent } from "react";
 import { entityIconPath } from "@/lib/content";
+import { cellsMatch, useSlashFocus } from "@/lib/search";
 import { trackEvent } from "@/lib/events";
 import type { UiStrings } from "@/lib/ui-strings";
 
@@ -93,6 +94,15 @@ export function LedgerQuery({
 }) {
   const [query, setQuery] = useState("");
   const [submitted, setSubmitted] = useState(false);
+  // The bare run: pressing Search on a pristine, empty box is the tool's
+  // default operation — it runs and shows every fact, stamped as a result
+  // (the note line below says so). Once spent, a later bare press asks for
+  // a term instead of silently repeating the same default run.
+  const [bare, setBare] = useState(false);
+  const [bareUsed, setBareUsed] = useState(false);
+  const inputRef = useRef<HTMLInputElement | null>(null);
+  // "/" anywhere on the page focuses the search (parity T7).
+  useSlashFocus(inputRef);
   const attemptId = useRef(`${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`);
   const startedRef = useRef(false);
   const completedRef = useRef(false);
@@ -103,18 +113,26 @@ export function LedgerQuery({
   const matches = useMemo(() => {
     if (tooLong) return [];
     if (!needle) return dataset.rows;
-    return dataset.rows.filter((row) =>
-      row.cells
-        .slice(0, SEARCH_COLUMNS)
-        .some((cell) => String(cell).toLowerCase().includes(needle)),
-    );
-  }, [dataset.rows, needle, tooLong]);
+    // Synonym-aware matching (parity T7): "specs" finds the RAM row,
+    // "kevlar" finds the armour row, via lib/search's expansion table.
+    return dataset.rows.filter((row) => cellsMatch(row.cells.slice(0, SEARCH_COLUMNS), query));
+  }, [dataset.rows, needle, query, tooLong]);
   const total = dataset.rows.length;
   const shown = matches.length;
   const verifiedShown = matches.filter((row) => row.status === "working").length;
-  // An empty submit is its own visible state: the empty-note below tells the
-  // visitor what to type, so pressing Search is never a silent no-op.
-  const state = tooLong ? "error" : needle ? "result" : submitted ? "empty" : "idle";
+  // An empty submit is its own visible state: the first bare press runs the
+  // default search (everything, stamped "result"); a later bare press shows
+  // the empty-note, so the visitor is told what to type instead of nothing.
+  const state =
+    tooLong
+      ? "error"
+      : needle
+        ? "result"
+        : submitted
+          ? bare
+            ? "result"
+            : "empty"
+          : "idle";
 
   // One attempt per page load: task_start only on the first interaction
   // (later starts report retry), task_complete once the result is ready,
@@ -155,6 +173,7 @@ export function LedgerQuery({
 
   function onChange(event: ChangeEvent<HTMLInputElement>) {
     if (!startedRef.current) reportStart();
+    setBare(false);
     setQuery(event.target.value);
   }
 
@@ -166,6 +185,18 @@ export function LedgerQuery({
     const field = event.currentTarget.elements.namedItem("ledger-search");
     const raw = field instanceof HTMLInputElement ? field.value : "";
     if (raw !== query) setQuery(raw);
+    if (raw.trim() === "") {
+      if (!bareUsed) {
+        // First bare press: run the tool's default — every fact, unfiltered,
+        // shown as a real result. A later bare press asks for a term.
+        setBare(true);
+        setBareUsed(true);
+      } else {
+        setBare(false);
+      }
+    } else {
+      setBare(false);
+    }
     reportStart();
     setSubmitted(true);
   }
@@ -173,6 +204,7 @@ export function LedgerQuery({
   function clear() {
     setQuery("");
     setSubmitted(false);
+    setBare(false);
   }
 
   const countParts = strings.countTemplate.split("{shown}");
@@ -196,16 +228,17 @@ export function LedgerQuery({
           {strings.searchLabel}
         </label>
         <input
+          ref={inputRef}
           id="ledger-search"
           className="search-input"
           type="search"
           value={query}
           onChange={onChange}
           placeholder={strings.searchPlaceholder}
-          aria-invalid={tooLong ? true : undefined}
-          aria-describedby={tooLong ? "ledger-search-error" : "ledger-search-hint"}
+          aria-invalid={tooLong || state === "empty" ? true : undefined}
+          aria-describedby={tooLong || state === "empty" ? "ledger-search-error" : "ledger-search-hint"}
         />
-        <button type="submit" className="btn btn-primary" data-jtbd-action="search-facts">
+        <button type="submit" className="btn btn-primary" data-jtbd-action="search-facts" data-applied={state === "result" ? "true" : undefined}>
           {strings.searchLabel}
         </button>
         <button type="button" className="clear-btn" onClick={clear}>
@@ -225,9 +258,21 @@ export function LedgerQuery({
           {countParts[0]}
           <strong>{shown}</strong>
           {countSuffix}
+          {state === "empty" ? (
+            // The empty submit's own visible state, where the visitor's eye
+            // already is: the counter says plainly that nothing was filtered.
+            <span className="count-note"> · no filter applied</span>
+          ) : null}
         </p>
+        {state === "result" && !needle && submitted ? (
+          // The bare run's own result line: the press visibly did something —
+          // it ran with no terms, so the whole ledger is the result.
+          <p className="result-note">{strings.bareRunNote}</p>
+        ) : null}
         {state === "empty" ? (
-          <p className="empty-note" role="status">
+          // An empty submit is a distinct error state, not a neutral prompt
+          // (QA advice A17): red field edge, alert role, explicit instruction.
+          <p className="field-error" role="alert" id="ledger-search-error">
             {strings.emptyQuery}
           </p>
         ) : null}

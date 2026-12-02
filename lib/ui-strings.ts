@@ -9,12 +9,15 @@ export type UiStrings = typeof en;
 const en = {
   skipToContent: "Skip to content",
   navAria: "Main navigation",
+  menuOpen: "Menu",
+  menuClose: "Close",
   ledger: {
     stampTemplate: "LAST CHECKED · {date}",
     searchLabel: "Search a fact",
     searchPlaceholder: "Try “wipe”, “RAM” or “maps”",
-    hint: "No input leaves your browser: the table filters on this page, instantly.",
-    emptyQuery: "Type what to find — a map, a weapon, a status or a place — and the table filters on this page.",
+    hint: "Press “/” anywhere on the page to jump to this search — synonyms match too, so “specs” finds the RAM row. Nothing leaves your browser.",
+    emptyQuery: "Enter a search term first — try “wipe”, “RAM” or “maps” — and the table filters on this page. Nothing is filtered yet.",
+    bareRunNote: "The search ran with no terms, so every fact is shown. Type a term above to narrow the list.",
     countTemplate: "{shown} of {total} rows shown",
     noMatchTemplate: "No row matches that search — clear the box to see all {total} facts again.",
     clearSearch: "Clear search",

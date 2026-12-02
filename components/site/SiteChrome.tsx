@@ -10,6 +10,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { NavToggle } from "./NavToggle";
 import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
@@ -33,6 +34,7 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
           ) : null}
           <span className="wordmark">HUNGER GUIDE</span>
         </Link>
+        <NavToggle language={config.language}>
         <nav className="main" aria-label={strings.navAria}>
           {config.nav.map((item) => (
             <Link
@@ -44,6 +46,7 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
             </Link>
           ))}
         </nav>
+        </NavToggle>
       </div>
     </header>
   );
