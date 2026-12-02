@@ -1,0 +1,63 @@
+{
+  "contract": "shipsite.backend-manifest.v1",
+  "backendMode": "WORKER_REQUIRED",
+  "tables": [
+    {
+      "name": "shipsite_contact_messages",
+      "createSql": "CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id TEXT PRIMARY KEY, path TEXT, payload TEXT, name TEXT, email TEXT NOT NULL, topic TEXT NOT NULL, message TEXT NOT NULL, ip_hash TEXT, created_at TEXT NOT NULL)"
+    },
+    {
+      "name": "shipsite_facts",
+      "createSql": "CREATE TABLE IF NOT EXISTS shipsite_facts (slug TEXT PRIMARY KEY, title TEXT NOT NULL, body TEXT NOT NULL, status TEXT NOT NULL CHECK (status IN ('verified', 'unconfirmed')), updated_at TEXT NOT NULL)"
+    },
+    {
+      "name": "shipsite_events",
+      "createSql": "CREATE TABLE IF NOT EXISTS shipsite_events (id TEXT PRIMARY KEY, name TEXT NOT NULL, path TEXT, props TEXT, occurred_at TEXT NOT NULL, sid TEXT)"
+    }
+  ],
+  "routes": [
+    {
+      "path": "/api/health",
+      "method": "GET",
+      "implementation": "handler",
+      "responseKeys": ["ok"],
+      "samples": [null],
+      "note": "Liveness probe for the backend smoke; answers 200 {ok:true} JSON directly (before the visitor-redirect branch)."
+    },
+    {
+      "path": "/api/_site/contact",
+      "method": "POST",
+      "implementation": "handler",
+      "responseKeys": ["ok", "received", "error", "fields", "retry_after_seconds"],
+      "samples": [
+        {
+          "label": "valid correction is stored and acknowledged",
+          "request": {
+            "body": {
+              "name": "Smoke Probe",
+              "email": "qa@shipsite-check.example",
+              "topic": "correction",
+              "message": "Backend smoke contract sample; stored in the throwaway smoke D1 only."
+            }
+          }
+        }
+      ],
+      "note": "202 {ok, received} on success; 400 invalid_input with fields; 429 rate_limited; 503 storage_unavailable. GET redirects to /contact/."
+    },
+    {
+      "path": "/api/_site/events",
+      "method": "POST",
+      "implementation": "handler",
+      "responseKeys": ["ok", "error"],
+      "samples": [
+        {
+          "label": "page_view event is accepted",
+          "request": {
+            "body": { "name": "page_view", "path": "/", "props": { "source": "smoke" } }
+          }
+        }
+      ],
+      "note": "202 {ok:true} on success; 400 invalid_input or worker_only_event; 503 storage_unavailable. GET redirects to /."
+    }
+  ]
+}

@@ -226,6 +226,14 @@ async function handleEvent(request, env) {
 // raw JSON or an error dump: GET on the contact route redirects to the
 // contact page, GET on the events route to the guide home.
 async function handleApiRoute(request, env, pathname) {
+  // /api/health is the backend smoke's liveness probe: JSON 200, answered
+  // before the visitor-redirect branch below so GET still gets JSON.
+  if (pathname === "/api/health") {
+    if (request.method !== "GET" && request.method !== "HEAD") {
+      return apiJson({ error: "method_not_allowed" }, 405, { Allow: "GET, HEAD" });
+    }
+    return apiJson({ ok: true }, 200);
+  }
   if (request.method === "GET" || request.method === "HEAD") {
     const target = pathname === "/api/_site/contact" ? "/contact/" : "/";
     return new Response(null, {
@@ -248,7 +256,7 @@ export default {
     // POST /api/_site/contact and the event pipeline's POST /api/_site/events,
     // answered before the asset layer so they never fall through to 404.html.
     const requestPath = new URL(request.url).pathname;
-    if (requestPath === "/api/_site/contact" || requestPath === "/api/_site/events") {
+    if (requestPath === "/api/_site/contact" || requestPath === "/api/_site/events" || requestPath === "/api/health") {
       const apiResponse = await handleApiRoute(request, env, requestPath);
       const apiHeaders = new Headers(apiResponse.headers);
       const apiPreview = env.SHIPSITE_ENVIRONMENT === "preview";
