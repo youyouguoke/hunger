@@ -214,7 +214,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
       case "quick-answer":
         return (
           <Fragment key={section.id}>
-            <section className="section" id="quick" aria-labelledby="heading-quick">
+            <section className="section" id="quick-answer" aria-labelledby="heading-quick">
               <div className="container">
                 <h2 id="heading-quick">{section.title}</h2>
                 {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}

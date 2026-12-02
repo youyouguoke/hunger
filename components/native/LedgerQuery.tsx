@@ -112,7 +112,9 @@ export function LedgerQuery({
   const total = dataset.rows.length;
   const shown = matches.length;
   const verifiedShown = matches.filter((row) => row.status === "working").length;
-  const state = tooLong ? "error" : needle || submitted ? "result" : "idle";
+  // An empty submit is its own visible state: the empty-note below tells the
+  // visitor what to type, so pressing Search is never a silent no-op.
+  const state = tooLong ? "error" : needle ? "result" : submitted ? "empty" : "idle";
 
   // One attempt per page load: task_start only on the first interaction
   // (later starts report retry), task_complete once the result is ready,
@@ -158,12 +160,19 @@ export function LedgerQuery({
 
   function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    // The field's live value wins at submit: a browser autofill (or any fill
+    // that bypasses React's onChange) still drives the filter, and an empty
+    // box shows the empty-note instead of silently doing nothing.
+    const field = event.currentTarget.elements.namedItem("ledger-search");
+    const raw = field instanceof HTMLInputElement ? field.value : "";
+    if (raw !== query) setQuery(raw);
     reportStart();
     setSubmitted(true);
   }
 
   function clear() {
     setQuery("");
+    setSubmitted(false);
   }
 
   const countParts = strings.countTemplate.split("{shown}");
@@ -217,6 +226,11 @@ export function LedgerQuery({
           <strong>{shown}</strong>
           {countSuffix}
         </p>
+        {state === "empty" ? (
+          <p className="empty-note" role="status">
+            {strings.emptyQuery}
+          </p>
+        ) : null}
         <div
           role="region"
           aria-label={strings.caption}

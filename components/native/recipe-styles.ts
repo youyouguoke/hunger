@@ -71,11 +71,12 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
 .search-label{font-weight:600}
 .search-input{flex:1 1 260px;min-width:0;background:var(--surface-raised);margin:0}
 .search-input[aria-invalid='true']{border-color:var(--bad)}
-.clear-btn{background:transparent;color:var(--text-quiet);border:1px solid var(--edge);border-radius:var(--radius);min-height:44px;padding:0 var(--space-4);font:inherit;font-weight:600;cursor:pointer}
+.clear-btn{background:transparent;color:var(--text-quiet);border:1px solid var(--edge);border-radius:var(--radius);min-height:44px;padding:var(--space-3) var(--space-4);font:inherit;font-weight:600;cursor:pointer}
 .clear-btn:hover{color:var(--text);background:var(--surface-raised);border-color:var(--secondary)}
 .clear-btn:active{background:#2e2a22}
 .hint{color:var(--text-quiet);font-size:.85rem;margin:6px 0 14px}
 .field-error{color:var(--bad);font-size:.85rem;margin:6px 0 0}
+.empty-note{margin:8px 0 0;padding:10px 14px;font-size:.9rem;color:var(--text);background:var(--surface-raised);border:1px solid var(--edge);border-radius:var(--radius)}
 .toolfoot{color:var(--text-quiet);font-size:.85rem;margin:14px 0 0}
 table.ledger{font-variant-numeric:tabular-nums}
 .ledger th{text-align:left;font-weight:600;color:var(--text-quiet);font-size:.85rem;padding:10px 14px;border-bottom:1px solid var(--line)}

@@ -12,8 +12,9 @@ const en = {
   ledger: {
     stampTemplate: "LAST CHECKED · {date}",
     searchLabel: "Search a fact",
-    searchPlaceholder: "Try “wipe”, “RAM” or “parties”",
+    searchPlaceholder: "Try “wipe”, “RAM” or “maps”",
     hint: "No input leaves your browser: the table filters on this page, instantly.",
+    emptyQuery: "Type what to find — a map, a weapon, a status or a place — and the table filters on this page.",
     countTemplate: "{shown} of {total} rows shown",
     noMatchTemplate: "No row matches that search — clear the box to see all {total} facts again.",
     clearSearch: "Clear search",
