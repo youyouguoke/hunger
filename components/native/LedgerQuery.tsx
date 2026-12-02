@@ -10,6 +10,7 @@
 
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent } from "react";
 import { entityIconPath } from "@/lib/content";
+import { cellsMatch, useSlashFocus } from "@/lib/search";
 import { trackEvent } from "@/lib/events";
 import type { UiStrings } from "@/lib/ui-strings";
 
@@ -93,6 +94,9 @@ export function LedgerQuery({
 }) {
   const [query, setQuery] = useState("");
   const [submitted, setSubmitted] = useState(false);
+  const inputRef = useRef<HTMLInputElement | null>(null);
+  // "/" anywhere on the page focuses the search (parity T7).
+  useSlashFocus(inputRef);
   const attemptId = useRef(`${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`);
   const startedRef = useRef(false);
   const completedRef = useRef(false);
@@ -103,12 +107,10 @@ export function LedgerQuery({
   const matches = useMemo(() => {
     if (tooLong) return [];
     if (!needle) return dataset.rows;
-    return dataset.rows.filter((row) =>
-      row.cells
-        .slice(0, SEARCH_COLUMNS)
-        .some((cell) => String(cell).toLowerCase().includes(needle)),
-    );
-  }, [dataset.rows, needle, tooLong]);
+    // Synonym-aware matching (parity T7): "specs" finds the RAM row,
+    // "kevlar" finds the armour row, via lib/search's expansion table.
+    return dataset.rows.filter((row) => cellsMatch(row.cells.slice(0, SEARCH_COLUMNS), query));
+  }, [dataset.rows, needle, query, tooLong]);
   const total = dataset.rows.length;
   const shown = matches.length;
   const verifiedShown = matches.filter((row) => row.status === "working").length;
@@ -196,14 +198,15 @@ export function LedgerQuery({
           {strings.searchLabel}
         </label>
         <input
+          ref={inputRef}
           id="ledger-search"
           className="search-input"
           type="search"
           value={query}
           onChange={onChange}
           placeholder={strings.searchPlaceholder}
-          aria-invalid={tooLong ? true : undefined}
-          aria-describedby={tooLong ? "ledger-search-error" : "ledger-search-hint"}
+          aria-invalid={tooLong || state === "empty" ? true : undefined}
+          aria-describedby={tooLong || state === "empty" ? "ledger-search-error" : "ledger-search-hint"}
         />
         <button type="submit" className="btn btn-primary" data-jtbd-action="search-facts">
           {strings.searchLabel}
@@ -227,7 +230,9 @@ export function LedgerQuery({
           {countSuffix}
         </p>
         {state === "empty" ? (
-          <p className="empty-note" role="status">
+          // An empty submit is a distinct error state, not a neutral prompt
+          // (QA advice A17): red field edge, alert role, explicit instruction.
+          <p className="field-error" role="alert" id="ledger-search-error">
             {strings.emptyQuery}
           </p>
         ) : null}

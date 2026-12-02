@@ -45,6 +45,97 @@
       "lastModified": "2026-12-02"
     },
     {
+      "path": "/beginners-guide/",
+      "contentKey": "beginners-guide",
+      "title": "HUNGER Beginner's Guide — Start, Loot & Extract",
+      "description": "From first login to first extraction in five steps: what to bring, how dirigibles work, and fair play in HUNGER's open beta — all checked and dated.",
+      "index": true,
+      "canonical": "/beginners-guide/",
+      "navLabel": "Beginner's Guide",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-02"
+    },
+    {
+      "path": "/items/",
+      "contentKey": "items",
+      "title": "HUNGER Items & Weapons List — Stats, Recipes, Sources",
+      "description": "Every HUNGER weapon and item we have verified: stats, crafting recipes, where each drops, and a worth-carrying verdict — dated and sourced.",
+      "index": true,
+      "canonical": "/items/",
+      "navLabel": "Items",
+      "routeArchetype": "tool",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-02"
+    },
+    {
+      "path": "/updates/",
+      "contentKey": "updates",
+      "title": "HUNGER Updates & Patch Notes — What Changed, Last Checked",
+      "description": "What changed in HUNGER's latest missive, what we re-verified afterwards, and the live Easy Anti-Cheat status — the update log with dates on every row.",
+      "index": true,
+      "canonical": "/updates/",
+      "navLabel": "Updates",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-02"
+    },
+    {
+      "path": "/maps/",
+      "contentKey": "maps",
+      "title": "HUNGER Maps Guide — Loot, Keys & Extraction Points",
+      "description": "Where to extract, which containers hold what, and how many keys each HUNGER map carries — per-region counts with a last-checked date on every number.",
+      "index": true,
+      "canonical": "/maps/",
+      "navLabel": "Maps",
+      "routeArchetype": "tool",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-02"
+    },
+    {
+      "path": "/talents/",
+      "contentKey": "talents",
+      "title": "HUNGER Talents List — Effects & Requirements (Unofficial)",
+      "description": "All 105 HUNGER talent nodes with what each one changes, tier gates and beta verification status — plus the crafting talents worth taking first.",
+      "index": true,
+      "canonical": "/talents/",
+      "navLabel": "Talents",
+      "routeArchetype": "tool",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-02"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "title": "How We Verify HUNGER Data — Sources, Dates & Limits",
+      "description": "How every fact on this HUNGER guide gets its source, its status and its last-checked date — and how to report a correction.",
+      "index": true,
+      "canonical": "/methodology/",
+      "navLabel": "Methodology",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-02"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About This Unofficial HUNGER Guide",
+      "description": "Who writes this unofficial HUNGER guide, how it is funded, and what it will never do — no accounts required, no paid tier.",
+      "index": true,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "lastModified": "2026-12-02"
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact the HUNGER Guide — Report a Correction",
@@ -159,12 +250,24 @@
   ],
   "nav": [
     {
-      "label": "Guide",
-      "href": "/"
+      "label": "Items",
+      "href": "/items/"
     },
     {
-      "label": "Contact",
-      "href": "/contact/"
+      "label": "Beginner's Guide",
+      "href": "/beginners-guide/"
+    },
+    {
+      "label": "Updates",
+      "href": "/updates/"
+    },
+    {
+      "label": "Maps",
+      "href": "/maps/"
+    },
+    {
+      "label": "Talents",
+      "href": "/talents/"
     }
   ],
   "navGroups": [],
@@ -551,7 +654,7 @@
     {
       "id": "query-launch-facts",
       "title": "Search the verified facts",
-      "summary": "Instantly search and filter the home page's verified launch-fact ledger by fact or value, with a live match count, per-row status and evidence links.",
+      "summary": "Visitor types into the launch-fact ledger; rows filter live with a spoken row count, a '/' key focuses the field, common synonyms match (specs finds the system rows), and the empty and error states are distinct.",
       "operation": "dataset-query",
       "params": {
         "source": "live-data",
@@ -1050,7 +1153,7 @@
       "fallbackQuery": null
     }
   ],
-  "recipeCss": ":root{--background:#14120f;--surface:#1e1b16;--surface-raised:#26221b;--text:#e8e0d0;--text-quiet:#b3aa98;--accent:#c3372e;--accent-ink:#f5eee0;--secondary:#b98a44;--edge:#3a3428;--radius:6px;--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:72px;--container:1200px;--measure:72ch;font-family:'Public Sans',system-ui,sans-serif}html{background:var(--background);color:var(--text);font-size:17px;line-height:1.6}body{margin:0}h1,h2,h3{font-family:'Cinzel',serif;font-weight:700;letter-spacing:.01em;line-height:1.15;text-wrap:balance}p,li,figcaption{text-wrap:pretty}a{color:var(--secondary);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--text)}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px}input,select,textarea{background:var(--surface);color:var(--text);border:1px solid var(--edge);border-radius:var(--radius);padding:var(--space-3) var(--space-4);font:inherit;min-height:44px}input:focus,select:focus,textarea:focus{border-color:var(--secondary)}::placeholder{color:var(--text-quiet)}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:var(--space-3) var(--space-5);border-radius:var(--radius);font-weight:600;border:1px solid transparent;cursor:pointer}.btn-primary{background:var(--accent);color:var(--accent-ink)}.btn-primary:hover{background:#a92d25}.btn-primary:active{background:#96271f}.btn-primary[aria-disabled='true']{background:var(--surface-raised);color:var(--text-quiet);cursor:not-allowed}.btn-secondary{background:transparent;color:var(--text);border-color:var(--edge)}.btn-secondary:hover{border-color:var(--secondary)}.btn:disabled{opacity:.5;cursor:not-allowed}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th{text-align:left;font-weight:600;color:var(--text-quiet)}td,th{padding:var(--space-3) var(--space-4);border-bottom:1px solid var(--edge)}.stamp{display:inline-block;font-family:'Cinzel',serif;color:var(--secondary);border:1.5px solid var(--secondary);border-radius:2px;padding:2px 10px;font-size:.8rem}.status-ok{color:#8fae7c}.status-pending{color:var(--secondary)}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}@media (max-width:900px){html{font-size:16px}.row{display:block}}",
+  "recipeCss": ":root{--background:#14120f;--surface:#1e1b16;--surface-raised:#26221b;--text:#e8e0d0;--text-quiet:#b3aa98;--accent:#c3372e;--accent-ink:#f5eee0;--secondary:#b98a44;--edge:#7e715a;--line:#3a3428;--bad:#e27f6d;--ok:#8fae7c;--band:#1a1712;--ink-deep:#100e0b;--closing-bg:#221310;--radius:6px;--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:72px;--container:1200px;--measure:72ch;font-family:'Public Sans',system-ui,sans-serif}html{background:var(--background);color:var(--text);font-size:17px;line-height:1.6}body{margin:0}h1,h2,h3{font-family:'Cinzel',serif;font-weight:700;letter-spacing:.01em;line-height:1.15;text-wrap:balance}p,li,figcaption{text-wrap:pretty}a{color:var(--secondary);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--text)}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px}input,select,textarea{background:var(--surface);color:var(--text);border:1px solid var(--edge);border-radius:var(--radius);padding:var(--space-3) var(--space-4);font:inherit;min-height:44px}input:focus,select:focus,textarea:focus{border-color:var(--secondary)}::placeholder{color:var(--text-quiet)}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:var(--space-3) var(--space-5);border-radius:var(--radius);font-weight:600;border:1px solid transparent;cursor:pointer}.btn-primary{background:var(--accent);color:var(--accent-ink)}.btn-primary:hover{background:#a92d25}.btn-primary:active{background:#96271f}.btn-primary[aria-disabled='true']{background:var(--surface-raised);color:var(--text-quiet);cursor:not-allowed}.btn-secondary{background:transparent;color:var(--text);border-color:var(--edge)}.btn-secondary:hover{border-color:var(--secondary)}.btn:disabled{opacity:.5;cursor:not-allowed}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th{text-align:left;font-weight:600;color:var(--text-quiet)}td,th{padding:var(--space-3) var(--space-4);border-bottom:1px solid var(--edge)}.stamp{display:inline-block;font-family:'Cinzel',serif;color:var(--secondary);border:1.5px solid var(--secondary);border-radius:2px;padding:2px 10px;font-size:.8rem}.status-ok{color:#8fae7c}.status-pending{color:var(--secondary)}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}@media (max-width:900px){html{font-size:16px}.row{display:block}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
     "executableCapabilityIds": [
@@ -1060,10 +1163,6 @@
     "billingE2E": false,
     "backendMode": "WORKER_REQUIRED"
   },
-  "fontLinks": [
-    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
-    "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap"
-  ],
   "ogImage": "/images/hunger-steam-capsule.jpg",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
@@ -1075,18 +1174,38 @@
           "href": "/"
         },
         {
-          "label": "How we verify",
-          "href": "/"
+          "label": "Items & weapons",
+          "href": "/items/"
         },
         {
-          "label": "Beginner tips",
-          "href": "/"
+          "label": "Maps",
+          "href": "/maps/"
+        },
+        {
+          "label": "Talents",
+          "href": "/talents/"
+        },
+        {
+          "label": "Updates",
+          "href": "/updates/"
+        },
+        {
+          "label": "Beginner's guide",
+          "href": "/beginners-guide/"
+        },
+        {
+          "label": "How we verify",
+          "href": "/methodology/"
         }
       ]
     },
     {
       "title": "Site",
       "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
         {
           "label": "Contact",
           "href": "/contact/"

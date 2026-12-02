@@ -192,6 +192,19 @@ export type SiteConfig = {
     backendMode?: "STATIC_ONLY" | "WORKER_REQUIRED";
   };
   fontLinks?: string[];
+  /** Ad-network monetization slots (P26). The owner's ad network fills these
+   *  from Studio; while no publisher id is connected every slot stays silent
+   *  and the site works exactly as if it did not exist. */
+  ads?: {
+    /** The network's popunder loader, injected before </head>. */
+    popunderUrl?: string;
+    /** The network's social-bar loader, injected above </body>. */
+    socialBarUrl?: string;
+    /** The native-banner loader for in-body widgets. */
+    nativeZoneUrl?: string;
+    /** Exact ads.txt lines served at /ads.txt. */
+    adsTxt?: string;
+  };
   ogImage?: string | null;
   brandLogo?: string | null;
   assetPlan?: AssetPlanEntry[];

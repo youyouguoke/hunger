@@ -15,7 +15,7 @@ header.site{background:var(--surface)}
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);padding:8px 0}
 .brand .brand-logo{display:block;border-radius:4px}
 .wordmark{font-family:'Cinzel',serif;font-weight:700;letter-spacing:.08em;font-size:.95rem}
-nav.main{margin-left:auto;display:flex;align-items:center;gap:var(--space-2)}
+nav.main{margin-left:auto;display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;row-gap:2px;gap:var(--space-2)}
 nav.main a{color:var(--text-quiet);text-decoration:none;font-weight:600;padding:.6rem .85rem;border-radius:var(--radius);display:inline-flex;align-items:center;min-height:44px;border-bottom:2px solid transparent}
 nav.main a:hover{color:var(--text);background:var(--surface-raised)}
 nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(--secondary)}
@@ -32,7 +32,8 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
 /* Home hero: official backdrop under the one allowed neutral scrim. */
 .hero{position:relative;overflow:hidden}
 .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
-.scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,10,8,.78),rgba(20,18,15,.94))}
+/* (The old .scrim rule retired with its empty div: the gradient now paints
+   from .hero::after, appended below.) */
 .hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--space-7);align-items:center;padding-block:var(--space-6)}
 .hero-copy h1{font-size:clamp(2.1rem,1.3rem + 2.2vw,3rem);margin:0 0 var(--space-4)}
 .lede{font-size:1.15rem;color:var(--text-quiet);max-width:60ch;margin:0 0 var(--space-5)}
@@ -212,5 +213,197 @@ table.ledger{font-variant-numeric:tabular-nums}
   .search-input{grid-row:2;grid-column:1}
   .clear-btn{grid-row:2;grid-column:2}
   .search-row .btn-primary{grid-row:3;grid-column:1/-1;width:100%}
+}
+/* --- Self-hosted identity fonts (owner principle P3). The Google-hosted
+   woff2 files were blocked in-browser on every page load, so the identity
+   fonts never rendered; both variable latin subsets now ship from
+   public/fonts and load with font-display: swap. --- */
+@font-face{font-family:'Public Sans';src:url('/fonts/public-sans-latin.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Cinzel';src:url('/fonts/cinzel-latin.woff2') format('woff2');font-weight:400 900;font-style:normal;font-display:swap}
+
+/* --- Home hero: the scrim gradient is the section's own backdrop now, so no
+   empty panel div sits on arrival (design-floor A18). --- */
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,10,8,.78),rgba(20,18,15,.94));pointer-events:none}
+.hero-inner{z-index:1}
+
+/* --- Guide & data pages: one reading column; the tool or table sits above
+   the prose, exactly as the comp orders them. --- */
+.article-page{padding-bottom:var(--space-8)}
+.breadcrumb{color:var(--text-quiet);font-size:.85rem;padding-top:var(--space-5);margin:0}
+.breadcrumb a{color:var(--secondary)}
+.article-hero{max-width:880px;padding-block:var(--space-5)}
+.article-hero h1{font-size:clamp(1.9rem,1.3rem + 1.6vw,2.5rem);margin:0 0 var(--space-3)}
+.eyebrow{font-family:'Cinzel',serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--secondary);font-size:.8rem;margin:0 0 var(--space-2)}
+.article-body{max-width:760px}
+.detail-grid{display:grid;gap:var(--space-5)}
+.detail-grid>*{min-width:0}
+.article-section{margin-top:var(--space-6)}
+.article-section h2{font-size:1.45rem;margin:0 0 var(--space-3)}
+.article-section h3{font-size:1.08rem;margin:0 0 var(--space-2)}
+.article-section p{margin:0 0 var(--space-3)}
+.article-section p:last-child{margin-bottom:0}
+
+/* Prose sub-lists shared by the guide shells. */
+.section-steps,.section-items,.recipe-inputs,.landmark-list,.reverify-list{margin:var(--space-4) 0 0;padding-left:20px;display:grid;gap:var(--space-3)}
+.section-steps h3,.section-items h3{margin:0 0 2px;font-size:1.02rem}
+.section-steps p,.section-items p{margin:0;color:var(--text-quiet)}
+.landmark-list li,.reverify-list li{color:var(--text-quiet)}
+.landmark-list strong{color:var(--text)}
+.reverify-list a{color:var(--secondary)}
+.related-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.related-list a{display:inline-block;padding:8px 14px;border:1px solid var(--edge);border-radius:var(--radius);text-decoration:none;color:var(--text);font-weight:600}
+.related-list a:hover{border-color:var(--secondary)}
+.faq-list{margin:var(--space-4) 0 0}
+.faq-entry{margin-top:var(--space-4)}
+.faq-entry dt{font-weight:700;margin-bottom:4px}
+.faq-entry dd{margin:0;color:var(--text-quiet)}
+/* --- Data tables: hairline rows, scrolling inside their own wrap so phone
+   columns keep readable widths. --- */
+.table-wrap{overflow-x:auto;border:1px solid var(--edge);border-radius:var(--radius);background:var(--surface)}
+.table-note{color:var(--text-quiet);font-size:.95rem;margin:8px 2px 0;line-height:1.5}
+.data-table{min-width:640px}
+.data-table th,.data-table td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.data-table thead th{background:var(--surface-raised);color:var(--text-quiet);font-size:.85rem;white-space:nowrap}
+.data-table tbody tr:last-child td,.data-table tbody tr:last-child th{border-bottom:0}
+.data-table tbody tr:hover{background:var(--surface-raised)}
+.data-table th[scope='row']{font-weight:600;color:var(--text)}
+.data-table a{color:var(--secondary)}
+.row-meta{display:block;color:var(--text-quiet);font-size:.8rem;margin-top:4px}
+.status-chip{display:inline-block;border:1px solid var(--edge);border-radius:2px;font-size:.78rem;padding:1px 8px;color:var(--text-quiet);white-space:nowrap}
+.status-working{border-color:var(--ok);color:var(--ok)}
+.status-working_partial{border-color:var(--secondary);color:var(--secondary)}
+.status-unconfirmed{border-color:var(--edge);color:var(--text-quiet)}
+.source-link{color:var(--secondary)}
+
+/* --- Table tools (items, talents): search first, then hint, then the live
+   count, then the table — the ledger pattern the home page set. --- */
+.table-tool{background:var(--surface);border:1px solid var(--edge);border-radius:var(--radius);padding:18px}
+.table-tool .search-row{display:flex;gap:var(--space-3);align-items:flex-end;flex-wrap:wrap;margin:0}
+.table-tool .field{gap:4px;flex:1 1 240px;min-width:220px}
+.table-tool .field input{background:var(--surface-raised);margin:0;width:100%}
+.field-label{font-weight:600;font-size:.9rem}
+.field select{min-height:44px}
+.tool-hint{color:var(--text-quiet);font-size:.95rem;margin:10px 0 4px;line-height:1.6}
+.tool-hint kbd{font-family:inherit;border:1px solid var(--edge);border-bottom-width:2px;border-radius:4px;padding:0 7px;font-size:.8rem;color:var(--text);background:var(--surface-raised)}
+.tool-count{color:var(--text-quiet);font-size:.95rem;margin:4px 0 12px}
+.tool-count strong{color:var(--text)}
+.branch-chips{display:flex;gap:8px;flex-wrap:wrap}
+
+/* Thumb-sized interactive filter chips (map legend, talent families): the
+   old .chip span stays the small status stamp; buttons get the 44px target. */
+button.chip{cursor:pointer;font:inherit;font-size:.9rem;min-height:44px;padding:8px 14px;background:var(--surface-raised);display:inline-flex;align-items:center;gap:8px}
+.chip-on{border-color:var(--secondary);color:var(--text);background:var(--surface-raised)}
+.chip-off{border-color:var(--edge);color:var(--text-quiet);background:transparent}
+button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
+.chip-count{color:var(--text-quiet);font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none}
+
+/* --- Maps explorer (parity T8): region tabs, list first, board second; the
+   legend sits beside the board on desktop, and under 900px the toggle above
+   the list opens it in flow at the bottom of the section — never a fixed
+   overlay, so nothing ever paints over the list. --- */
+.maps-explorer{display:grid;gap:var(--space-4)}
+.region-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.region-tab{cursor:pointer;font:inherit;background:var(--surface);border:1px solid var(--edge);border-radius:var(--radius);padding:10px 16px;min-height:48px;display:grid;gap:2px;text-align:left}
+.region-tab:hover{border-color:var(--secondary)}
+.region-tab-on{border-color:var(--secondary);background:var(--surface-raised)}
+.region-name{font-family:'Cinzel',serif;font-weight:700;color:var(--text);font-size:.95rem}
+.region-sub{font-size:.8rem;color:var(--text-quiet)}
+.explorer-summary{color:var(--text-quiet);margin:0;line-height:1.6}
+.legend-panel{background:var(--surface);border:1px solid var(--edge);border-radius:var(--radius);padding:14px;display:grid;gap:10px;align-content:start}
+.panel-title-row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.panel-title{margin:0;font-weight:700;color:var(--text)}
+.panel-note{margin:0;color:var(--text-quiet);font-size:.85rem;line-height:1.55}
+.filter-chips{display:flex;gap:8px;flex-wrap:wrap}
+.marker-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.marker-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px}
+.marker-row .dot{margin-top:6px}
+.marker-label{font-weight:600;color:var(--text)}
+.marker-note{grid-column:2;color:var(--text-quiet);font-size:.9rem;line-height:1.5}
+.marker-empty{color:var(--text-quiet);padding:12px 14px;border:1px dashed var(--edge);border-radius:var(--radius)}
+.map-board{position:relative;aspect-ratio:4/3;background:var(--band);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.board-ring{position:absolute;inset:12%;border:1px dashed var(--line);border-radius:50%}
+.board-dot{position:absolute;width:14px;height:14px;border-radius:50%;border:2px solid var(--ink-deep);transform:translate(-50%,-50%)}
+.legend-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border-radius:999px;background:var(--accent);color:var(--accent-ink);border:0;font:inherit;font-weight:700;cursor:pointer}
+.legend-toggle:hover{background:#a92d25}
+@media (min-width:901px){
+  .legend-toggle{display:none}
+  .maps-explorer{grid-template-columns:minmax(0,1fr) minmax(300px,360px);grid-template-areas:'tabs tabs' 'summary summary' 'toggle toggle' 'list legend' 'list board'}
+  .region-tabs{grid-area:tabs}
+  .explorer-summary{grid-area:summary}
+  .legend-toggle{grid-area:toggle}
+  .marker-list{grid-area:list}
+  .legend-panel{grid-area:legend;align-self:start}
+  .map-board{grid-area:board;align-self:start}
+}
+@media (max-width:900px){
+  .maps-explorer>*{min-width:0}
+  .region-tabs{order:1}
+  .explorer-summary{order:2}
+  .legend-toggle{order:3}
+  .marker-list{order:4}
+  .map-board{order:5}
+  .legend-panel{order:6;display:none;margin:0}
+  .legend-panel.open{display:grid}
+}
+/* --- Updates page (B1): the missive banner, the diff ledger, the EAC line. --- */
+.update-banner{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;background:var(--closing-bg);border:1px solid var(--secondary);border-radius:var(--radius);padding:12px 16px;margin:var(--space-5) 0 0}
+.update-banner strong{font-family:'Cinzel',serif;letter-spacing:.06em}
+.banner-line{color:var(--secondary);font-weight:700;font-size:.85rem;letter-spacing:.08em}
+.update-banner time{color:var(--text-quiet);font-size:.9rem}
+.banner-next{color:var(--text-quiet);font-size:.9rem}
+.update-entry{margin-top:var(--space-6);padding-top:0}
+.update-entry h2{margin:0 0 4px;font-size:1.3rem}
+.update-entry p{max-width:72ch}
+.update-meta{color:var(--text-quiet);font-size:.9rem;margin:0 0 var(--space-3)}
+.update-entry h3{margin:var(--space-4) 0 var(--space-2);font-size:1.02rem}
+.update-sources{margin-top:var(--space-3)}
+.eac-line{background:var(--surface);border:1px solid var(--edge);border-radius:var(--radius);padding:12px 16px;margin:0 0 var(--space-2)}
+
+/* --- Item detail page (parity T2). --- */
+.stat-list{margin:0;display:grid;gap:10px}
+.stat-row{display:flex;justify-content:space-between;gap:16px;padding:0}
+.stat-row dt{color:var(--text-quiet)}
+.stat-row dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.recipe-station{color:var(--text-quiet);font-size:.95rem;margin:0 0 var(--space-2)}
+.worth-verdict{background:var(--surface);border:1px solid var(--edge);border-radius:var(--radius);padding:14px 16px;margin:0}
+
+/* --- Ad slots (owner principle P26): quiet, labelled, never overlapping
+   content. The sidebar slot is desktop-only so no phone page carries an
+   in-body ad; the consent prompt is fixed and dismissible. --- */
+.ad-slot{margin-top:var(--space-6);padding:12px;border:1px dashed var(--edge);border-radius:var(--radius);color:var(--text-quiet);font-size:.8rem}
+.ad-slot::before{content:'Advertisement';display:block;letter-spacing:.08em;text-transform:uppercase;font-size:.7rem;margin-bottom:8px}
+.ad-table-sidebar{display:none}
+@media (min-width:1000px){.ad-table-sidebar{display:block}}
+.ad-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:90;background:var(--surface-raised);border:1px solid var(--edge);border-radius:8px;padding:14px 16px;display:grid;gap:10px;box-shadow:0 10px 30px rgba(0,0,0,.5);max-width:520px}
+.ad-consent p{margin:0;font-size:.92rem;line-height:1.5}
+.ad-consent-actions{display:flex;gap:10px;flex-wrap:wrap}
+
+/* --- Table tools on phones: one column, full-width controls. --- */
+@media (max-width:760px){
+  .table-tool .search-row{display:flex;flex-direction:column;align-items:stretch}
+  .table-tool .field{min-width:0;flex-basis:auto}
+  .data-table{min-width:560px}
+  .article-hero h1{font-size:1.5rem}
+  .update-banner{padding:10px 12px}
+  .ad-slot{margin-top:var(--space-5)}
+}
+/* --- Phones: one short header row above the tool, a tightened hero, and the
+   hero picture steps aside (the same official captures sit in the gallery
+   band below) so the ledger search clears the fold at 390x844. --- */
+@media (max-width:700px){
+  .site-inner{flex-wrap:wrap;row-gap:2px;min-height:0;padding-block:6px}
+  .brand{padding:4px 0}
+  nav.main{flex-basis:100%;margin-left:-6px;justify-content:flex-start;row-gap:0}
+  nav.main a{min-height:36px;padding:.25rem .55rem;font-size:.9rem}
+  .hero-inner{grid-template-columns:minmax(0,1fr);gap:var(--space-3);padding-block:10px}
+  .hero .plate{display:none}
+  .hero-copy h1{font-size:1.5rem;margin:0 0 6px}
+  .lede{font-size:.92rem;line-height:1.5;margin:0 0 10px}
+  .cta-row{gap:8px}
+  .section{padding-block:var(--space-4)}
+  .section-lede{font-size:.9rem;line-height:1.5;margin-bottom:var(--space-3)}
+  .toolcard{padding:16px}
+  .toolhead{margin-bottom:10px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

@@ -1,0 +1,65 @@
+{
+  "title": "HUNGER Talents List — Effects & Requirements (Unofficial)",
+  "description": "All 105 HUNGER talent nodes with what each one changes, tier gates and beta verification status — plus the crafting talents worth taking first.",
+  "h1": "HUNGER Talents List",
+  "eyebrow": "Five mastery families · 105 nodes · beta-checked to tier 6",
+  "heroText": "The talent tree has 105 nodes across five mastery families, and we track what each one actually changes: the effect in numbers where the game shows a number, and the tier gate that unlocks it. Rows verified in the open beta are marked as such; the tier-7 rows are still second-hand and say so.",
+  "ctas": [
+    { "label": "Search the talent table", "href": "#explorer", "primary": true },
+    { "label": "Items that pair with talents", "href": "/items/" }
+  ],
+  "sections": [
+    {
+      "id": "explorer",
+      "title": "The talent table",
+      "body": ""
+    },
+    {
+      "id": "crafting",
+      "title": "Crafting talents: the quick answer",
+      "body": "Can you craft instead of loot? Mostly, yes — once a crafting line is open. Professions come from your Living and grow through use; talents then make the same recipes cheaper, faster or stronger. The five nodes below are the crafting-relevant ones our testing actually leaned on, in the order a new player meets them.",
+      "items": [
+        { "title": "Gunsmith's Hand (Arms, tier 6)", "body": "Gunsmith recipes cost ten percent fewer materials. It is the reason the iron ingot count on every musket recipe stops hurting — pair it with the iron ingot farming loop." },
+        { "title": "Powder Discipline (Arms, tier 2)", "body": "Cuts black-powder haze by twenty percent, and your own powder craft yields one extra charge — the first crafting talent a ranged build meets." },
+        { "title": "Field Chemist (Survival, tier 3)", "body": "Comfrey salve craft yields one extra salve. The cheapest healing line in the beta; the recipe sits on the comfrey salve page." },
+        { "title": "Powder Press (Survival, tier 4)", "body": "Powder craft yields one extra per craft. Saltpeter is the bottleneck, and the compendium says where it lives." },
+        { "title": "Quartermaster (Survival, tier 6)", "body": "Backpack crafts come out with two extra slots. It turns a loot run's ceiling up more than any weapon talent at the same tier." }
+      ]
+    },
+    {
+      "id": "how-points-work",
+      "title": "How talent points and tiers work",
+      "body": "Nodes unlock in seven tiers behind level gates — tiers open at level 1, 8, 16, 24, 32, 45 and 60. Points are earned per character and survive death, which is why the beginner guide tells you to die once on purpose: the tree, unlike the pack, is permanent.",
+      "items": [
+        { "title": "Five families, five playstyles", "body": "Cunning covers stealth and locks, Martial melee and stagger, Arms firearms and powder, Physiology health and hunger, Survival craft and camp. A build is two families deep, not five." },
+        { "title": "Numbers beat adjectives", "body": "Where the game shows a number — minus eight percent reload, plus ten maximum health — the table shows that number. Where it shows only prose, the row keeps the prose and takes no liberty with it." },
+        { "title": "Tier 7 is honest about being second-hand", "body": "Level 60 gates sit above what our beta testing reached. Those rows are marked unconfirmed rather than dressed up — the same rule the whole ledger follows." }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources for this page",
+      "body": "Talent names, families and tier gates come from the open-beta build; the store page anchors what the beta ships and the release date the tree grows toward.",
+      "table": {
+        "columns": ["Source", "Used for", "Checked"],
+        "rows": [
+          { "cells": ["Steam store page — Good Fun Corp", "Talent system framing, Early Access date", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
+          { "cells": ["Our open-beta testing", "Node effects, tier gates, verification status", "November 21 – December 1, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://hungergameguide.com/methodology/" }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    }
+  ],
+  "faq": [
+    { "question": "How many talent nodes does HUNGER have?", "answer": "One hundred and five, across the five mastery families — Cunning, Martial, Arms, Physiology and Survival. The full table with every node's effect and tier gate is above." },
+    { "question": "Do talents reset on death?", "answer": "No. Talents survive death; the expedition pack does not. The tier gates are level gates, and levels persist too." },
+    { "question": "Which talents matter for crafting?", "answer": "Gunsmith's Hand, Powder Discipline, Field Chemist, Powder Press and Quartermaster carry the crafting lines — the crafting section above shows each with its tier and what it saves." },
+    { "question": "Are all 105 nodes verified?", "answer": "Ninety of them are, from tier 1 through tier 6 in the open beta. The fifteen tier-7 nodes above level 60 are marked unconfirmed in the table until testing reaches them." }
+  ],
+  "schema": {
+    "type": "SoftwareApplication",
+    "name": "HUNGER Talents List",
+    "applicationCategory": "Game guide",
+    "about": "HUNGER talent tree: all nodes, effects, tier gates and verification status"
+  }
+}

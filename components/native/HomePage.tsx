@@ -101,7 +101,6 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
   const hero = (
     <section className="hero" id="top">
       <img className="bgimg" src="/images/official/steam-background.jpg" alt="" aria-hidden="true" />
-      <div className="scrim" aria-hidden="true" />
       <div className="container hero-inner">
         <div className="hero-copy">
           <h1>{home.h1}</h1>

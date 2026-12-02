@@ -1,0 +1,63 @@
+{
+  "title": "About This Unofficial HUNGER Guide",
+  "description": "Who writes this unofficial HUNGER guide, how it is funded, and what it will never do — no accounts required, no paid tier.",
+  "h1": "About This Unofficial HUNGER Guide",
+  "eyebrow": "Independent · fan-run · since the closed playtests",
+  "heroText": "This guide is written and maintained by a small independent team of HUNGER players. It is not made by Good Fun Corp, it is not endorsed by them, and it takes no money from them. What it takes money from is advertising — in fixed placements, with no paid tier and no account wall.",
+  "ctas": [
+    { "label": "Report a correction", "href": "/contact/", "primary": true },
+    { "label": "How facts get verified", "href": "/methodology/" }
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "title": "Who runs this site",
+      "body": "Two people who played the closed playtests and got tired of answering the same three questions in voice chat — where the loot lives, what a patch changed, and whether a gun is worth the slot. The site is the answers, with sources and dates attached so the next patch does not silently rot them.",
+      "items": [
+        { "title": "Everything is measured, then written", "body": "The field walks, the item testing and the talent table are ours; the release facts come from Good Fun Corp's own channels. The methodology page shows exactly how each kind of fact is verified." },
+        { "title": "The contact form is read", "body": "Corrections, missing topics and privacy requests all go to the same inbox and get answered. Wrong rows are the cheapest thing on this site to fix." }
+      ]
+    },
+    {
+      "id": "unofficial",
+      "title": "The unofficial note",
+      "body": "HUNGER is developed by Good Fun Corp. This site is an independent fan guide: unaffiliated, unofficial, and not endorsed by or connected to the developer. Game names and terms belong to their owner; they appear here only to describe the game in a guide about it. Official facts live on the official channels, linked throughout.",
+      "items": [
+        { "title": "Where the official answers live", "body": "The Steam store page, the Steam news hub and the official site are linked on every data page's sources section. When this site and an official channel ever disagree, the official channel wins and the row gets a fix." }
+      ]
+    },
+    {
+      "id": "funding",
+      "title": "How this site is funded",
+      "body": "Display advertising, and nothing else. There is no paid tier, no subscription, no account wall in front of a single table, and no “supporter early access”. Ads run in fixed placements only — after article bodies, one sidebar slot on desktop tables, one slot under the update log — and never inside a table row or the data itself.",
+      "items": [
+        { "title": "Ads are load-bearing for nothing", "body": "The site works with ad scripts blocked, and every query tool on it runs in your browser without sending your search anywhere." },
+        { "title": "No data selling, ever", "body": "The privacy page is short because the practices are short: no accounts, no profiles, aggregate page counts only. If that ever changes, this page is where the change is announced first." }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources for this page",
+      "body": "The official channels this site defers to, each with its check date.",
+      "table": {
+        "columns": ["Source", "Used for", "Checked"],
+        "rows": [
+          { "cells": ["Steam store page — Good Fun Corp", "Developer and release facts", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
+          { "cells": ["Official site — playhunger.com", "Official announcements", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://playhunger.com/" }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    }
+  ],
+  "faq": [
+    { "question": "Is this guide made by the developers of HUNGER?", "answer": "No. It is an independent fan guide, unaffiliated with and not endorsed by Good Fun Corp. Everything official comes from their channels, which are linked on every data page." },
+    { "question": "Do I need an account to use anything here?", "answer": "No. Every table, search and page works without signing in, and the site sets no tracking cookies — the aggregate page counter is the only thing measuring anything." },
+    { "question": "Why ads instead of a paid tier?", "answer": "Because a paid tier would split the data behind a wall, and a ledger's value is being checkable by anyone. Fixed ad placements keep the whole site free." },
+    { "question": "Can I suggest a topic?", "answer": "Yes — the contact form takes corrections and topic requests alike, and every message is read." }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "About This Unofficial HUNGER Guide",
+    "about": "Who runs the guide, funding, unofficial note"
+  }
+}
