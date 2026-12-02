@@ -22,7 +22,8 @@ export function ItemsPage({ content, config }: NativeRouteProps) {
               </div>
             ) : null}
           </header>
-          <section className="article-section" aria-label="Item compendium">
+          <section className="article-section" id="compendium">
+            <h2>Browse the full compendium</h2>
             <ItemsSearch />
           </section>
           <div className="article-body">

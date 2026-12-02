@@ -9,6 +9,8 @@ export type UiStrings = typeof en;
 const en = {
   skipToContent: "Skip to content",
   navAria: "Main navigation",
+  menuOpen: "Menu",
+  menuClose: "Close",
   ledger: {
     stampTemplate: "LAST CHECKED · {date}",
     searchLabel: "Search a fact",

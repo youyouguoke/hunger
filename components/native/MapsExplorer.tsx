@@ -170,17 +170,38 @@ export function MapsExplorer() {
         ) : null}
       </ol>
       <div className="map-board" aria-hidden="true">
-        <span className="board-ring" />
-        {visible.map((marker, index) => {
-          const { x, y } = boardPosition(index, visible.length);
-          return (
-            <span
-              key={marker.id}
-              className="board-dot"
-              style={{ left: `${x}%`, top: `${y}%`, background: colorOf(marker.type) }}
-            />
-          );
-        })}
+        <svg className="board-svg" viewBox="0 0 400 300" role="presentation">
+          <g className="board-grid">
+            <line x1="100" y1="0" x2="100" y2="300" />
+            <line x1="200" y1="0" x2="200" y2="300" />
+            <line x1="300" y1="0" x2="300" y2="300" />
+            <line x1="0" y1="100" x2="400" y2="100" />
+            <line x1="0" y1="200" x2="400" y2="200" />
+          </g>
+          <path
+            className="board-land"
+            d="M38 262 C84 208 118 214 168 156 C214 102 262 62 332 42 L372 64 C344 122 322 154 282 204 C238 260 176 284 112 288 Z"
+          />
+          <path className="board-trail board-trail-a" d="M64 84 C120 96 158 84 214 72 C270 60 320 74 366 62" />
+          <path className="board-trail board-trail-b" d="M330 218 C296 234 252 246 198 252 C150 257 108 268 74 278" />
+          <g className="board-compass" transform="translate(368 30)">
+            <line x1="0" y1="14" x2="0" y2="-10" />
+            <path className="board-needle" d="M0 -12 L4.5 -4 L-4.5 -4 Z" />
+            <text className="board-tick" x="0" y="28" textAnchor="middle">N</text>
+          </g>
+          <text className="board-note" x="12" y="290">Sketch — not to scale; use the list</text>
+          {visible.map((marker, index) => {
+            const { x, y } = boardPosition(index, visible.length);
+            const cx = Math.round((x / 100) * 400);
+            const cy = Math.round((y / 100) * 300);
+            return (
+              <g key={marker.id}>
+                <circle className="board-pin" cx={cx} cy={cy} r="7" style={{ fill: colorOf(marker.type) }} />
+                <circle className="board-pin-core" cx={cx} cy={cy} r="2" />
+              </g>
+            );
+          })}
+        </svg>
       </div>
     </div>
   );

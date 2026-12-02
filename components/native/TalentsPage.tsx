@@ -28,11 +28,12 @@ export function TalentsPage({ content, config }: NativeRouteProps) {
               </div>
             ) : null}
           </header>
-          <section className="article-section" aria-label="Talent table">
+          <section className="article-section" id="talent-table">
+            <h2>Browse every talent</h2>
             <TalentsTable />
           </section>
           <div className="article-body">
-            <section className="article-section" id="crafting">
+            <section className="article-section" id="crafting-quick">
               <h2>Crafting, answered fast</h2>
               <p>
                 Yes — the Artificer line builds traps and explosives from the start. The Fougasse charge, a dig-in blast trap, comes off the
