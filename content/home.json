@@ -380,7 +380,8 @@
         "description": "Unofficial hunger game guide: hand-verified facts, launch data and updates for the HUNGER extraction shooter.",
         "publisher": {
           "@id": "https://site.example/#org"
-        }
+        },
+        "dateModified": "2026-12-02"
       },
       {
         "@type": "Organization",

@@ -44,22 +44,22 @@ type HomeContent = {
 const galleryTiles: Array<{ src: string; alt: string; caption: string; credit?: string; creditHref?: string }> = [
   {
     src: "/images/official/steam-screenshot-1.jpg",
-    alt: "HUNGER — official in-product screenshot",
-    caption: "Official Early Access capture",
+    alt: "HUNGER screenshot: a first-person view of a camp market, an armoured knight with a flintlock beside a townsfolk trader",
+    caption: "Trading at a camp market, an armoured expeditioner watching",
     credit: "GOOD FUN CORP via Steam",
     creditHref: "https://store.steampowered.com/app/1752080/HUNGER/",
   },
   {
     src: "/images/official/steam-screenshot-2.jpg",
-    alt: "HUNGER — official in-product screenshot",
-    caption: "Official Early Access capture",
+    alt: "HUNGER screenshot: an expedition camp among pine trees, a mace held ready",
+    caption: "A pinewood expedition camp, mace at hand",
     credit: "GOOD FUN CORP via Steam",
     creditHref: "https://store.steampowered.com/app/1752080/HUNGER/",
   },
   {
     src: "/images/official/steam-screenshot-3.jpg",
-    alt: "HUNGER — official in-product screenshot",
-    caption: "Official Early Access capture",
+    alt: "HUNGER screenshot: an ornate engraved flintlock raised in a dim, tapestried interior",
+    caption: "An engraved flintlock raised in a dim hall",
     credit: "GOOD FUN CORP via Steam",
     creditHref: "https://store.steampowered.com/app/1752080/HUNGER/",
   },

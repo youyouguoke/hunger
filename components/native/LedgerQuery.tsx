@@ -59,6 +59,21 @@ function formatDate(iso: string | undefined): string {
   return `${MONTHS[Number(match[2]) - 1]} ${Number(match[3])}, ${match[1]}`;
 }
 
+// The last-checked stamp is the page's freshness marker: the date renders as a
+// real <time> element (machine-readable datetime, visible date) in the static
+// HTML, not just as plain text.
+function StampDate({ template, iso }: { template: string; iso: string | undefined }) {
+  const [prefix, suffix = ""] = template.split("{date}");
+  if (!iso) return <>{prefix}{suffix}</>;
+  return (
+    <>
+      {prefix}
+      <time dateTime={iso}>{formatDate(iso)}</time>
+      {suffix}
+    </>
+  );
+}
+
 function sourceLabel(url: string): string {
   try {
     return new URL(url).hostname.replace(/^www\./, "");
@@ -153,7 +168,6 @@ export function LedgerQuery({
 
   const countParts = strings.countTemplate.split("{shown}");
   const countSuffix = (countParts[1] ?? "").replace("{total}", String(total));
-  const stamp = strings.stampTemplate.replace("{date}", formatDate(dataset.lastCheckedAt));
 
   return (
     <section
@@ -164,7 +178,9 @@ export function LedgerQuery({
       data-task-reason={state === "error" ? "query_too_long" : undefined}
     >
       <div className="toolhead">
-        <span className="stamp">{stamp}</span>
+        <span className="stamp">
+          <StampDate template={strings.stampTemplate} iso={dataset.lastCheckedAt} />
+        </span>
       </div>
       <form className="search-row" onSubmit={onSubmit}>
         <label className="search-label" htmlFor="ledger-search">
@@ -258,7 +274,7 @@ export function LedgerQuery({
                         <span className="evid">
                           {row.observedAt ? (
                             <span className="stamp">
-                              {strings.stampTemplate.replace("{date}", formatDate(row.observedAt))}
+                              <StampDate template={strings.stampTemplate} iso={row.observedAt} />
                             </span>
                           ) : null}{" "}
                           {row.sourceUrl ? (
