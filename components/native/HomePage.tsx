@@ -1,0 +1,384 @@
+// Route "/": the guide's home. The first screen is the approved comp ported:
+// the hero with the official capsule plate, and directly below it the
+// verified-facts ledger (the dataset-query tool). Below the tool the sections
+// render by mapping content.home.json's array in order (the Studio reorders
+// them there): quick answers, then the captures strip, the coverage tiles,
+// the beginner steps beside the sticky verify column, the FAQ, and the
+// closing band whose single action returns to the ledger.
+
+import { Fragment, type ReactNode } from "react";
+import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { PageViewTracker } from "@/components/site/PageViewTracker";
+import { uiStringsFor } from "@/lib/ui-strings";
+import { LedgerQuery, type LedgerDataset, type LedgerRow } from "./LedgerQuery";
+import type { NativeRouteProps } from "./registry";
+
+type Cta = { label: string; href: string; primary?: boolean };
+type Media = { src: string; alt: string; credit?: string; sourceUrl?: string };
+type HomeSection = {
+  id: string;
+  title: string;
+  body?: string;
+  items?: Array<{ title: string; body: string; image?: Media }>;
+  steps?: Array<{ title: string; body: string; image?: Media }>;
+  table?: {
+    columns: string[];
+    rows: LedgerRow[];
+    lastCheckedAt: string;
+    pageSize?: number;
+    searchColumns?: string[];
+    statusFilter?: boolean;
+    tableFootnote?: string;
+  };
+};
+type HomeContent = {
+  h1: string;
+  heroText: string;
+  ctas: Cta[];
+  sections: HomeSection[];
+  faq: Array<{ question: string; answer: string }>;
+  hero: Media;
+};
+
+const galleryTiles: Array<{ src: string; alt: string; caption: string; credit?: string; creditHref?: string }> = [
+  {
+    src: "/images/official/steam-screenshot-1.jpg",
+    alt: "HUNGER — official in-product screenshot",
+    caption: "Official Early Access capture",
+    credit: "GOOD FUN CORP via Steam",
+    creditHref: "https://store.steampowered.com/app/1752080/HUNGER/",
+  },
+  {
+    src: "/images/official/steam-screenshot-2.jpg",
+    alt: "HUNGER — official in-product screenshot",
+    caption: "Official Early Access capture",
+    credit: "GOOD FUN CORP via Steam",
+    creditHref: "https://store.steampowered.com/app/1752080/HUNGER/",
+  },
+  {
+    src: "/images/official/steam-screenshot-3.jpg",
+    alt: "HUNGER — official in-product screenshot",
+    caption: "Official Early Access capture",
+    credit: "GOOD FUN CORP via Steam",
+    creditHref: "https://store.steampowered.com/app/1752080/HUNGER/",
+  },
+  {
+    src: "/images/gallery/period-map.png",
+    alt: "An antique engraved map of early-nineteenth-century Europe",
+    caption: "A period map of the kind the game's world is drawn from — atmosphere, not game footage.",
+  },
+  {
+    src: "/images/gallery/period-engraving.png",
+    alt: "A period engraving of early-nineteenth-century soldiers",
+    caption: "A period engraving from the era that HUNGER's Europe echoes — atmosphere, not game footage.",
+  },
+  {
+    src: "/images/gallery/period-candlelight.png",
+    alt: "A candlelit writing desk with a quill and an open ledger",
+    caption: "A candlelit writing desk with a quill and an open ledger — atmosphere, not game footage.",
+  },
+];
+
+const rowMedia: Record<string, { src: string; alt: string }> = {
+  "party-sizes": {
+    src: "/images/official/steam-screenshot-4.jpg",
+    alt: "Official HUNGER screenshot: a squad of four moving together",
+  },
+};
+
+export function inlineLinks(text: string): ReactNode {
+  const parts: ReactNode[] = [];
+  const pattern = /\[([^\]]+)\]\(([^)]+)\)/g;
+  let last = 0;
+  let match: RegExpExecArray | null;
+  while ((match = pattern.exec(text)) !== null) {
+    if (match.index > last) parts.push(text.slice(last, match.index));
+    parts.push(
+      <a key={`${match[2]}-${match.index}`} href={match[2]}>
+        {match[1]}
+      </a>,
+    );
+    last = match.index + match[0].length;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return parts;
+}
+
+export function HomePage({ route, content, config }: NativeRouteProps) {
+  const home = content as unknown as HomeContent;
+  const strings = uiStringsFor(config.language);
+  const sections = home.sections;
+  const liveData = sections.find((section) => section.id === "live-data");
+  const closing = sections.find((section) => section.id === "closing");
+  // The approved comp pins the verified-facts ledger directly under the hero
+  // (the tool is the first screen); every other section keeps the copy's
+  // array order, and the closing band stays last.
+  const flow = sections.filter((section) => section.id !== "closing" && section.id !== "live-data");
+
+  const hero = (
+    <section className="hero" id="top">
+      <img className="bgimg" src="/images/official/steam-background.jpg" alt="" aria-hidden="true" />
+      <div className="scrim" aria-hidden="true" />
+      <div className="container hero-inner">
+        <div className="hero-copy">
+          <h1>{home.h1}</h1>
+          <p className="lede">{inlineLinks(home.heroText)}</p>
+          <div className="cta-row">
+            {home.ctas.map((cta) => (
+              <a key={cta.href} className={cta.primary ? "btn btn-primary" : "btn btn-secondary"} href={cta.href}>
+                {cta.label}
+              </a>
+            ))}
+          </div>
+        </div>
+        <figure className="plate">
+          <img src={home.hero.src} alt={home.hero.alt} width={1200} height={675} />
+          <figcaption>
+            {home.hero.sourceUrl ? (
+              <a href={home.hero.sourceUrl} target="_blank" rel="noopener noreferrer">
+                {home.hero.credit}
+              </a>
+            ) : (
+              home.hero.credit
+            )}
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  );
+
+  const gallery = (
+    <section className="section gallery-band" id="gallery" aria-labelledby="heading-gallery">
+      <div className="container">
+        <h2 id="heading-gallery">{strings.galleryTitle}</h2>
+        <p className="section-lede">{strings.galleryLede}</p>
+        <div className="gallery-grid">
+          {galleryTiles.map((tile) => (
+            <figure className="tile" key={tile.src}>
+              <img src={tile.src} alt={tile.alt} width={640} height={360} loading="lazy" />
+              <figcaption>
+                {tile.caption}
+                {tile.credit ? (
+                  <>
+                    {" "}
+                    <a href={tile.creditHref} target="_blank" rel="noopener noreferrer">
+                      {tile.credit}
+                    </a>
+                  </>
+                ) : null}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+
+  const faq = (
+    <section className="section" id="faq" aria-labelledby="heading-faq">
+      <div className="container">
+        <div className="faq-col">
+          <h2 id="heading-faq">{strings.faqTitle}</h2>
+          {home.faq.map((item) => (
+            <div className="faq-item" key={item.question}>
+              <h3>{item.question}</h3>
+              <p>{inlineLinks(item.answer)}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+
+  const closingBand = closing ? (
+    <section className="closing" id="closing" aria-labelledby="heading-closing">
+      <div className="container closing-inner">
+        <div className="closing-copy">
+          <h2 id="heading-closing">{closing.title}</h2>
+          <p>{closing.body}</p>
+        </div>
+        <a className="btn btn-invert" href="#live-data">
+          {home.ctas[0]?.label ?? "See the verified facts"}
+        </a>
+      </div>
+    </section>
+  ) : null;
+
+  const renderSection = (section: HomeSection, index: number): ReactNode => {
+    const previous = flow[index - 1];
+    switch (section.id) {
+      case "live-data":
+        return (
+          <section className="section facts" id="facts" key={section.id} aria-labelledby="heading-live-data">
+            <div className="container">
+              <h2 id="heading-live-data">{section.title}</h2>
+              {section.body ? <p className="section-lede">{section.body}</p> : null}
+              <LedgerQuery
+                dataset={{
+                  columns: section.table?.columns ?? [],
+                  rows: section.table?.rows ?? [],
+                  lastCheckedAt: section.table?.lastCheckedAt ?? "",
+                }}
+                rowMedia={rowMedia}
+                strings={strings.ledger}
+              />
+              {section.table?.tableFootnote ? (
+                <p className="toolfoot">{inlineLinks(section.table.tableFootnote)}</p>
+              ) : null}
+            </div>
+          </section>
+        );
+      case "quick-answer":
+        return (
+          <Fragment key={section.id}>
+            <section className="section" id="quick" aria-labelledby="heading-quick">
+              <div className="container">
+                <h2 id="heading-quick">{section.title}</h2>
+                {section.body ? <p className="section-lede">{section.body}</p> : null}
+                <div className="quick-grid">
+                  {(section.items ?? []).map((item) => (
+                    <div className="quick-card" key={item.title}>
+                      <h3>{item.title}</h3>
+                      <p>{item.body}</p>
+                      {item.image ? (
+                        <img
+                          className="quick-thumb"
+                          src={item.image.src}
+                          alt={item.image.alt}
+                          width={160}
+                          height={90}
+                          loading="lazy"
+                        />
+                      ) : null}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
+            {gallery}
+          </Fragment>
+        );
+      case "coverage":
+        return (
+          <section className="section" id="coverage" key={section.id} aria-labelledby="heading-coverage">
+            <div className="container">
+              <h2 id="heading-coverage">{section.title}</h2>
+              {section.body ? <p className="section-lede">{section.body}</p> : null}
+              <div className="cover-grid">
+                {(section.items ?? []).map((item) => (
+                  <div className="cover-tile" key={item.title}>
+                    <h3>{item.title}</h3>
+                    <p>{item.body}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      case "how-we-verify": {
+        const tips = flow[index + 1]?.id === "beginner-tips" ? flow[index + 1] : null;
+        return (
+          <section className="section" id="tips" key={section.id} aria-labelledby="heading-tips">
+            <div className="container tips-row">
+              <div className="tips-col">
+                {tips ? (
+                  <>
+                    <h2 id="heading-tips">{tips.title}</h2>
+                    {tips.body ? <p className="section-lede">{tips.body}</p> : null}
+                    <div className="steps">
+                      {(tips.steps ?? []).map((step, stepIndex) => (
+                        <div className="step" key={step.title}>
+                          <span className="n" aria-hidden="true">
+                            {stepIndex + 1}
+                          </span>
+                          <div className="step-body">
+                            <h3>{step.title}</h3>
+                            <p>{step.body}</p>
+                            {step.image ? (
+                              <figure className="step-fig">
+                                <img src={step.image.src} alt={step.image.alt} width={320} height={180} loading="lazy" />
+                                <figcaption>
+                                  {step.image.sourceUrl ? (
+                                    <a href={step.image.sourceUrl} target="_blank" rel="noopener noreferrer">
+                                      {step.image.credit}
+                                    </a>
+                                  ) : (
+                                    step.image.credit
+                                  )}
+                                </figcaption>
+                              </figure>
+                            ) : null}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </>
+                ) : null}
+              </div>
+              <aside className="verify-col" aria-labelledby="heading-verify">
+                <h2 id="heading-verify">{section.title}</h2>
+                <ul className="verify-list">
+                  {(section.items ?? []).map((item) => (
+                    <li key={item.title}>
+                      <h3>{item.title}</h3>
+                      <p>{item.body}</p>
+                    </li>
+                  ))}
+                </ul>
+              </aside>
+            </div>
+          </section>
+        );
+      }
+      case "beginner-tips":
+        // Rendered beside how-we-verify above; a standalone render only if the
+        // Studio ever moves it away from that neighbour.
+        if (previous?.id === "how-we-verify") return null;
+        return (
+          <section className="section" id="tips" key={section.id} aria-labelledby="heading-tips">
+            <div className="container">
+              <h2 id="heading-tips">{section.title}</h2>
+              {section.body ? <p className="section-lede">{section.body}</p> : null}
+              <div className="steps">
+                {(section.steps ?? []).map((step, stepIndex) => (
+                  <div className="step" key={step.title}>
+                    <span className="n" aria-hidden="true">
+                      {stepIndex + 1}
+                    </span>
+                    <div className="step-body">
+                      <h3>{step.title}</h3>
+                      <p>{step.body}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      default:
+        return (
+          <section className="section" id={section.id} key={section.id} aria-labelledby={`heading-${section.id}`}>
+            <div className="container">
+              <h2 id={`heading-${section.id}`}>{section.title}</h2>
+              {section.body ? <p className="section-lede">{section.body}</p> : null}
+            </div>
+          </section>
+        );
+    }
+  };
+
+  return (
+    <>
+      <SiteHeader config={config} currentPath={route.path} />
+      <main id="main">
+        {hero}
+        {liveData ? renderSection(liveData, -1) : null}
+        {flow.map(renderSection)}
+        {faq}
+        {closingBand}
+      </main>
+      <SiteFooter config={config} />
+      <PageViewTracker />
+    </>
+  );
+}

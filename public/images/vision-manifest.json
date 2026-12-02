@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-02T10:06:19.844Z",
+  "assets": {
+    "/images/contact/writing-note.png": {
+      "path": "/images/contact/writing-note.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#08060a",
+        "#0b0a12",
+        "#1c1416",
+        "#130d12",
+        "#2d262f"
+      ],
+      "contentDescription": "Over-the-shoulder view of a hand holding a red pen writing Spanish notes in a squared notebook on a blue school desk, in dim directional light.",
+      "subjectTags": [
+        "writing",
+        "hand",
+        "notebook",
+        "pen",
+        "notes",
+        "desk"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 80,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-02T10:06:19.844Z",
+      "sourceEtag": "38d872150515f7e7f713b62fdeba6976"
+    },
+    "/images/gallery/period-candlelight.png": {
+      "path": "/images/gallery/period-candlelight.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#bb5a01",
+        "#3a1908",
+        "#592803",
+        "#753602",
+        "#954700"
+      ],
+      "contentDescription": "A white feather quill resting on an inkwell on a dark desk, with a warm blurred candlelight glow and brick wall in the background.",
+      "subjectTags": [
+        "candlelight",
+        "quill",
+        "inkwell",
+        "desk",
+        "vintage",
+        "warm-tones"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-02T10:06:19.844Z",
+      "sourceEtag": "a834fee2fd1e736de4c3576f4973c0c4"
+    },
+    "/images/gallery/period-engraving.png": {
+      "path": "/images/gallery/period-engraving.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#1c2713",
+        "#86734d",
+        "#141c0d",
+        "#2a3618",
+        "#0d170a"
+      ],
+      "contentDescription": "Photograph of reenactors in early-nineteenth-century military uniforms marching in a line across a grassy field, carrying muskets and a drum, trees and a canvas shelter behind.",
+      "subjectTags": [
+        "reenactment",
+        "soldiers",
+        "muskets",
+        "napoleonic",
+        "marching",
+        "field"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "gallery-media",
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-02T10:06:19.844Z",
+      "sourceEtag": "3ad0d2b5a488832c6e0b6938ea19b93e"
+    },
+    "/images/gallery/period-map.png": {
+      "path": "/images/gallery/period-map.png",
+      "width": 975,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#989997",
+        "#050202",
+        "#aaaaa6",
+        "#888888",
+        "#7a7b7a"
+      ],
+      "contentDescription": "Framed antique engraved print showing a map and views of the Bosphorus near Constantinople, with French text columns and smaller engravings, photographed at an angle.",
+      "subjectTags": [
+        "antique-print",
+        "engraving",
+        "map",
+        "bosphorus",
+        "french-text"
+      ],
+      "composition": "full-scene",
+      "textDensity": "heavy",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "decorative-texture",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "reference-only",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-02T10:06:19.844Z",
+      "sourceEtag": "8040c9509a47857f8e59764190931400"
+    },
+    "/images/hunger-steam-capsule.jpg": {
+      "path": "/images/hunger-steam-capsule.jpg",
+      "width": 460,
+      "height": 215,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#790606",
+        "#170706",
+        "#a40808",
+        "#970808",
+        "#570708"
+      ],
+      "contentDescription": "Key art showing a masked armored figure holding a sword across the frame against a red textured background, with the title 'HUNGER' in large white lettering.",
+      "subjectTags": [
+        "fantasy",
+        "mask",
+        "armor",
+        "sword",
+        "title-art",
+        "red"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-02T10:06:19.844Z",
+      "sourceEtag": "95a8860f24138ddb67c850915a83c5b3"
+    },
+    "/images/official/steam-background.jpg": {
+      "path": "/images/official/steam-background.jpg",
+      "width": 1438,
+      "height": 810,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#ca0808",
+        "#d40909",
+        "#b90808"
+      ],
+      "contentDescription": "Abstract red textured backdrop with darker streaks and blotches; no figures or objects visible.",
+      "subjectTags": [
+        "red",
+        "texture",
+        "abstract",
+        "backdrop"
+      ],
+      "composition": "texture",
+      "textDensity": "none",
+      "qualityScore": 80,
+      "suitableRoles": [
+        "atmospheric-background",
+        "decorative-texture"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-02T10:06:19.844Z",
+      "sourceEtag": "23aa29e5cef64407616c4792f6847740"
+    },
+    "/images/official/steam-screenshot-1.jpg": {
+      "path": "/images/official/steam-screenshot-1.jpg",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#281b15",
+        "#382a23",
+        "#45352d",
+        "#33241b",
+        "#2d231b"
+      ],
+      "contentDescription": "First-person game view of a medieval camp marketplace; a woman in a green bodice and red skirt stands facing an armored knight holding a pistol, with lanterns, tents, and trees around.",
+      "subjectTags": [
+        "first-person",
+        "medieval",
+        "characters",
+        "camp",
+        "knight",
+        "npc"
+      ],
+      "composition": "ui-screenshot",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "gallery-media",
+        "section-media"
+      ],
+      "usage": "reference-only",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-02T10:06:19.844Z",
+      "sourceEtag": "aeaa41696f1d1859ca2268b335dcf3ea"
+    },
+    "/images/official/steam-screenshot-2.jpg": {
+      "path": "/images/official/steam-screenshot-2.jpg",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#372a18",
+        "#59482b",
+        "#463723",
+        "#675637",
+        "#2d2413"
+      ],
+      "contentDescription": "First-person game view of hands holding a mace in a forest camp; tents, a wagon, barrels, and a robed figure are visible among tall pines.",
+      "subjectTags": [
+        "first-person",
+        "forest",
+        "camp",
+        "weapon",
+        "mace",
+        "medieval"
+      ],
+      "composition": "ui-screenshot",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "gallery-media",
+        "section-media"
+      ],
+      "usage": "reference-only",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-02T10:06:19.844Z",
+      "sourceEtag": "fabf19f007f90a313aad4cb074aaaa30"
+    },
+    "/images/official/steam-screenshot-3.jpg": {
+      "path": "/images/official/steam-screenshot-3.jpg",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#0c0502",
+        "#150a06",
+        "#1c110b",
+        "#25150e",
+        "#291a11"
+      ],
+      "contentDescription": "First-person game view inside a dark stone chapel interior; player holds an ornate flintlock pistol, a robed figure stands by an altar, bodies lie on the floor among debris.",
+      "subjectTags": [
+        "first-person",
+        "flintlock-pistol",
+        "dark-interior",
+        "horror",
+        "screenshot"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "gallery-media",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-02T10:06:19.844Z",
+      "sourceEtag": "14c98b72377b6930199cbff71803b0af"
+    },
+    "/images/official/steam-screenshot-4.jpg": {
+      "path": "/images/official/steam-screenshot-4.jpg",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#674b33",
+        "#d6cbc3",
+        "#d2bba8",
+        "#89684a",
+        "#745539"
+      ],
+      "contentDescription": "First-person game view of a camp with tents and a stone windmill; the player aims a musket at a large deformed humanoid creature approaching, another figure nearby.",
+      "subjectTags": [
+        "first-person",
+        "musket",
+        "monster",
+        "windmill",
+        "camp",
+        "screenshot"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "gallery-media",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-02T10:06:19.844Z",
+      "sourceEtag": "11f4682938227266b6b093252d229a52"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-02T10:06:19.844Z"
+  }
+}

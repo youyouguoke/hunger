@@ -1,0 +1,286 @@
+"use client";
+
+// The home page's verified-facts ledger (capability "query-launch-facts",
+// operation "dataset-query"): one search field over the fact/value columns of
+// content.home.json's live-data table, a live match count announced to screen
+// readers, per-row status chips, and each row's evidence line — the brass
+// LAST CHECKED stamp plus its official source link. Everything runs in the
+// visitor's browser: no input leaves the page, and the task events below
+// carry counts and an in-memory attempt id only, never the query text.
+
+import { useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent } from "react";
+import { entityIconPath } from "@/lib/content";
+import { trackEvent } from "@/lib/events";
+import type { UiStrings } from "@/lib/ui-strings";
+
+export type LedgerRow = {
+  cells: string[];
+  status?: "working" | "expired" | "unconfirmed";
+  recordKey?: string;
+  evidenceRefs?: string[];
+  observedAt?: string;
+  sourceUrl?: string;
+};
+
+export type LedgerDataset = {
+  columns: string[];
+  rows: LedgerRow[];
+  lastCheckedAt: string;
+};
+
+type LedgerStrings = UiStrings["ledger"];
+
+const CAPABILITY_ID = "query-launch-facts";
+const OPERATION = "dataset-query";
+const MAX_QUERY = 60;
+// The capability contract searches the Fact and Value columns (0 and 1).
+const SEARCH_COLUMNS = 2;
+
+const MONTHS = [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+];
+
+// Deterministic English date formatting: the page is statically exported, so
+// locale/timezone-dependent rendering could mismatch between server and client.
+function formatDate(iso: string | undefined): string {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso ?? ""));
+  if (!match) return String(iso ?? "");
+  return `${MONTHS[Number(match[2]) - 1]} ${Number(match[3])}, ${match[1]}`;
+}
+
+function sourceLabel(url: string): string {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return url;
+  }
+}
+
+export function LedgerQuery({
+  dataset,
+  rowMedia,
+  strings,
+}: {
+  dataset: LedgerDataset;
+  rowMedia: Record<string, { src: string; alt: string }>;
+  strings: LedgerStrings;
+}) {
+  const [query, setQuery] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+  const attemptId = useRef(`${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`);
+  const startedRef = useRef(false);
+  const completedRef = useRef(false);
+  const erroredRef = useRef(false);
+
+  const tooLong = query.length > MAX_QUERY;
+  const needle = query.trim().toLowerCase();
+  const matches = useMemo(() => {
+    if (tooLong) return [];
+    if (!needle) return dataset.rows;
+    return dataset.rows.filter((row) =>
+      row.cells
+        .slice(0, SEARCH_COLUMNS)
+        .some((cell) => String(cell).toLowerCase().includes(needle)),
+    );
+  }, [dataset.rows, needle, tooLong]);
+  const total = dataset.rows.length;
+  const shown = matches.length;
+  const verifiedShown = matches.filter((row) => row.status === "working").length;
+  const state = tooLong ? "error" : needle || submitted ? "result" : "idle";
+
+  // One attempt per page load: task_start only on the first interaction
+  // (later starts report retry), task_complete once the result is ready,
+  // task_error once with the reason. No query text is ever reported.
+  useEffect(() => {
+    if (!startedRef.current) return;
+    if (state === "result" && !completedRef.current) {
+      completedRef.current = true;
+      trackEvent("task_complete", {
+        capability: CAPABILITY_ID,
+        operation: OPERATION,
+        attempt_id: attemptId.current,
+        result_count: shown,
+        visible_verified: verifiedShown,
+      });
+    }
+    if (state === "error" && !erroredRef.current) {
+      erroredRef.current = true;
+      trackEvent("task_error", {
+        capability: CAPABILITY_ID,
+        operation: OPERATION,
+        attempt_id: attemptId.current,
+        reason: "query_too_long",
+      });
+    }
+  }, [state, shown, verifiedShown, attemptId]);
+
+  function reportStart() {
+    const retry = startedRef.current;
+    startedRef.current = true;
+    trackEvent("task_start", {
+      capability: CAPABILITY_ID,
+      operation: OPERATION,
+      attempt_id: attemptId.current,
+      retry,
+    });
+  }
+
+  function onChange(event: ChangeEvent<HTMLInputElement>) {
+    if (!startedRef.current) reportStart();
+    setQuery(event.target.value);
+  }
+
+  function onSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    reportStart();
+    setSubmitted(true);
+  }
+
+  function clear() {
+    setQuery("");
+  }
+
+  const countParts = strings.countTemplate.split("{shown}");
+  const countSuffix = (countParts[1] ?? "").replace("{total}", String(total));
+  const stamp = strings.stampTemplate.replace("{date}", formatDate(dataset.lastCheckedAt));
+
+  return (
+    <section
+      className="toolcard"
+      data-capability={CAPABILITY_ID}
+      data-operation={OPERATION}
+      data-state={state}
+      data-task-reason={state === "error" ? "query_too_long" : undefined}
+    >
+      <div className="toolhead">
+        <span className="stamp">{stamp}</span>
+      </div>
+      <form className="search-row" onSubmit={onSubmit}>
+        <label className="search-label" htmlFor="ledger-search">
+          {strings.searchLabel}
+        </label>
+        <input
+          id="ledger-search"
+          className="search-input"
+          type="search"
+          value={query}
+          onChange={onChange}
+          placeholder={strings.searchPlaceholder}
+          aria-invalid={tooLong ? true : undefined}
+          aria-describedby={tooLong ? "ledger-search-error" : "ledger-search-hint"}
+        />
+        <button type="submit" className="btn btn-primary" data-jtbd-action="search-facts">
+          {strings.searchLabel}
+        </button>
+        <button type="button" className="clear-btn" onClick={clear}>
+          {strings.clearSearch}
+        </button>
+      </form>
+      <p className="hint" id="ledger-search-hint">
+        {strings.hint}
+      </p>
+      {tooLong ? (
+        <p className="field-error" id="ledger-search-error" role="alert">
+          {strings.validation}
+        </p>
+      ) : null}
+      <div data-tool-output>
+        <p className="count" role="status" aria-live="polite">
+          {countParts[0]}
+          <strong>{shown}</strong>
+          {countSuffix}
+        </p>
+        <div
+          role="region"
+          aria-label={strings.caption}
+          tabIndex={0}
+          style={{ overflowX: "auto" }}
+        >
+          <table className="ledger">
+            <caption className="sr-only">{strings.caption}</caption>
+            <thead>
+              <tr>
+                {dataset.columns.map((column) => (
+                  <th key={column} scope="col">
+                    {column}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {matches.map((row) => {
+                const icon = entityIconPath(row.recordKey);
+                const media = row.recordKey ? rowMedia[row.recordKey] : undefined;
+                const verified = row.status === "working";
+                return (
+                  <tr key={row.recordKey ?? row.cells.join("|")}>
+                    <td className="fact">
+                      {media ? (
+                        <img
+                          className="row-thumb"
+                          src={media.src}
+                          alt={media.alt}
+                          width={72}
+                          height={72}
+                          loading="lazy"
+                        />
+                      ) : null}
+                      {icon ? (
+                        <img
+                          className="row-mark"
+                          src={icon}
+                          alt=""
+                          aria-hidden="true"
+                          width={18}
+                          height={18}
+                          loading="lazy"
+                        />
+                      ) : null}
+                      {row.cells[0] ?? ""}
+                    </td>
+                    <td className="value">{row.cells[1] ?? ""}</td>
+                    <td>
+                      <span className={verified ? "chip ok" : "chip"}>
+                        {verified ? strings.verified : row.status === "expired" ? strings.expired : strings.unconfirmed}
+                      </span>
+                      {row.observedAt || row.sourceUrl ? (
+                        <span className="evid">
+                          {row.observedAt ? (
+                            <span className="stamp">
+                              {strings.stampTemplate.replace("{date}", formatDate(row.observedAt))}
+                            </span>
+                          ) : null}{" "}
+                          {row.sourceUrl ? (
+                            <a href={row.sourceUrl} target="_blank" rel="nofollow noopener">
+                              {sourceLabel(row.sourceUrl)}
+                            </a>
+                          ) : (
+                            <span>{strings.sourceFallback}</span>
+                          )}
+                        </span>
+                      ) : null}
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        {shown === 0 && !tooLong ? (
+          <p className="no-match show">{strings.noMatchTemplate.replace("{total}", String(total))}</p>
+        ) : null}
+      </div>
+    </section>
+  );
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Contact the HUNGER Guide — Report a Correction",
+  "description": "Write to the HUNGER guide through the form: report a wrong fact, ask for a missing topic, or send a privacy request. Free, no account needed.",
+  "h1": "Contact the HUNGER guide",
+  "heroText": "Use the form below to reach the people who run this guide. It goes straight to the site's own message inbox, and every message is read.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What you can write about",
+      "body": "One subject per message helps us act on it faster.",
+      "items": [
+        {
+          "title": "A wrong or stale fact",
+          "body": "Say which page and which row, what you expected instead, and where in game you saw the difference. A fact you can disprove is the most useful message we get."
+        },
+        {
+          "title": "A missing topic or feature",
+          "body": "If a question about HUNGER has no answer here yet, name it. Topic requests shape what gets verified next."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "If you wrote to us before and want your message removed, say so in the form and we will delete it. See the privacy policy for what the site keeps."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What we cannot help with",
+      "body": "This is an unofficial reference site, so some things belong elsewhere, said once here.",
+      "items": [
+        {
+          "title": "Game bugs and crashes",
+          "body": "Technical problems with the game itself, from crashes to install failures and anti-cheat errors, go to Steam Support or the developer's own community channels."
+        },
+        {
+          "title": "Buying, prices or refunds of the game",
+          "body": "Purchases and refunds of HUNGER are handled entirely by Steam. This site sells nothing and takes no payments."
+        },
+        {
+          "title": "Account or credential questions",
+          "body": "We never ask for your game, Steam or any other account credentials, and we cannot recover or reset any account. No message here needs your password, so never send one."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact the HUNGER guide",
+    "url": "https://site.example/contact/"
+  }
+}

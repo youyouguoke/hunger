@@ -1,0 +1,16 @@
+{
+  "name": "HUNGER",
+  "short_name": "HUNGER",
+  "description": "Unofficial HUNGER game guide: item and weapon lists, maps, talents, a beginner guide and patch-note changes — every fact with a source and a last-checked date.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#14120f",
+  "theme_color": "#14120f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

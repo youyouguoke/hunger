@@ -1,0 +1,40 @@
+{
+  "title": "Terms of Use — HUNGER Guide",
+  "description": "Terms for this unofficial HUNGER fan reference: content as-is during Early Access, acceptable use, trademark attribution and liability limits.",
+  "h1": "Terms of use",
+  "heroText": "The short version: this is an unofficial fan reference, offered as-is, free of charge.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "unofficial-status",
+      "title": "Unofficial status and trademarks",
+      "body": "HUNGER is an unofficial fan site, not affiliated with or endorsed by Good Fun Corporation. HUNGER is a trademark of Good Fun Corporation Limited, used here descriptively so players can find the facts they search for. Game art shown stays the property of its owner and is credited to its source."
+    },
+    {
+      "id": "content-as-is",
+      "title": "Content is as-is and can change",
+      "body": "HUNGER is in Early Access, so values, content scope and features change with updates. Facts are published with their source and verification date, and unverified entries carry a pending label, but the site makes no guarantee that any entry is current at the moment you read it."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the site for playing and referencing the game. Do not scrape it in bulk, resell its tables, submit abusive or unlawful material through the contact form, or use automated tools that degrade the service for other readers."
+    },
+    {
+      "id": "liability",
+      "title": "Warranty and liability",
+      "body": "The site and its content come with no warranty. To the fullest extent the law allows, the site's operator is not liable for losses arising from decisions you make in game based on something you read here, including lost gear, lost progress or in-game trades."
+    },
+    {
+      "id": "changes",
+      "title": "Changes and termination",
+      "body": "These terms may be updated as the site grows; the date of the current version is what your browser shows on this page. Access can be withheld from visitors who break the acceptable-use rules."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of use",
+    "url": "https://site.example/terms/"
+  }
+}
