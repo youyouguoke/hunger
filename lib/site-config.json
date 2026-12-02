@@ -1,0 +1,1115 @@
+{
+  "title": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
+  "description": "Unofficial HUNGER game guide: item and weapon lists, maps, talents, a beginner guide and patch-note changes — every fact with a source and a last-checked date.",
+  "brandName": "HUNGER",
+  "domain": "hunger.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
+      "description": "A free unofficial hunger game guide for GOOD FUN CORP's extraction shooter: launch facts, PC requirements, maps, weapons and talents, hand-checked and dated.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Guide",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "726839adefca957dbd80af2074eedabf5f3520ef3dca6e0afa4df0745954dc36",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:174fbd9a0f3c23ba30bb04c8d482f842ad8114a730a17e55aec00dcf9bba052f",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-02"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact the HUNGER Guide — Report a Correction",
+      "description": "Write to the HUNGER guide through the form: report a wrong fact, ask for a missing topic, or send a privacy request. Free, no account needed.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "cd3c204d5bf17fc64867be1675af45910dd558459400a12abe3db008f1587134",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:b1a9c33b9bd8f48a3bac7160b01461c45227aff073f72bf4fd9495f9596718c3",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-02"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy — HUNGER Guide",
+      "description": "What this free unofficial HUNGER guide collects: aggregate page counts with no identifiers, plus messages you send through the contact form.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "72ee44d2b7a45018a018ac2e99c7eb86f3a197d11f8a64a66512b53d6fa575fb",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:91c1efb052175624698fd953be3d775fc5c59a42a2bebd0af0043cd2ad92e60c",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-02"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use — HUNGER Guide",
+      "description": "Terms for this unofficial HUNGER fan reference: content as-is during Early Access, acceptable use, trademark attribution and liability limits.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "cbf1bf36fb0e5e42c984aadab48600cc2df34b666c196f0b3322f775b818301a",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:cb35c212f6d19c9c7956f6885b0b312d86c21bece38045faceea783d8a043e8e",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-02"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy — HUNGER Guide",
+      "description": "This free HUNGER guide runs cookie-free today: no cookies, no consent banner needed. What changes if display advertising is ever switched on.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "4a14a83476979b650b4c5a9e4bfb418430a96c89e1c709fcdf24da87568ba765",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:942baa1079a424df95c8b66ce1e36828d22e7675518375d22ad7d6dd6118a796",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-02"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Guide",
+      "href": "/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#14120f",
+    "surface": "#1e1b16",
+    "text": "#e8e0d0",
+    "accent": "#c3372e",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "A ledger page: one full-width working surface (the verified-",
+    "navigationModel": "A compact header with the mark and wordmark left, grouped li",
+    "heroComposition": "Full-bleed official backdrop art under a dark neutral scrim;",
+    "radiusFamily": "One tight 6px radius on cards, inputs and buttons; the date",
+    "buttonGeometry": "Flat fills, 44px minimum height, one red primary, outlined s",
+    "surfaceTreatment": "Surfaces are fill steps of one umber family (#1e1b16, #26221",
+    "backgroundTexture": "None on most pages: the ground stays clean so the brass stam",
+    "dataDisplay": "Facts live in one ledger table: Fact, Value, Status columns,",
+    "iconLanguage": "No decorative icon set: the only marks are the H-extraction-",
+    "sectionSequence": [
+      "hero",
+      "verified-facts-ledger-live-data",
+      "official-captures-strip-gallery",
+      "coverage",
+      "how-we-verify-beside-beginner-tips",
+      "faq",
+      "closing-return-to-the-ledger"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "The stamp strip and status chips settle in with a 200ms fade",
+      "Ledger rows filter instantly with no skeleton; the match cou",
+      "Nothing else moves; looping animation is banned"
+    ],
+    "typeScale": 1.35,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#14120f",
+      "surface": "#1e1b16",
+      "text": "#e8e0d0",
+      "accent": "#c3372e",
+      "secondary": "#b98a44",
+      "gradient": {
+        "angle": 165,
+        "from": "#291613",
+        "to": "#491d18"
+      },
+      "font": "'Public Sans',system-ui,sans-serif",
+      "headingFont": "'Cinzel',serif"
+    },
+    "variantDefaults": {
+      "hero": "Dark ground, engraved display headline at the left, one fram"
+    },
+    "aestheticDirection": "plague-year ledger",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.2
+      },
+      "headingTracking": "0.01em",
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0.05,
+      "motion": {
+        "duration": 0.9,
+        "distance": 0.8,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "HUNGER",
+      "lede": "A free, unofficial guide to HUNGER: every fact hand-checked against official sources and stamped with the date we verified it."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "full-bleed official backdrop art under a dark neutral scrim,",
+          "emphasis": "lead"
+        },
+        {
+          "type": "statusStrip",
+          "variant": "a brass date-stamp strip that sits directly above the ledger",
+          "source": "live-data",
+          "label": "Last checked December 2, 2026"
+        },
+        {
+          "type": "tool",
+          "variant": "the verified-facts ledger card: one search field over a fact",
+          "source": "live-data",
+          "capability": "query-launch-facts"
+        },
+        {
+          "type": "gallery",
+          "variant": "a two-row film strip of the official Steam captures with one"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "source": "beginner-tips"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "how-we-verify"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "cards",
+              "variant": "four plain tiles with numbered section rules, no icon tiles",
+              "source": "coverage",
+              "span": 12
+            }
+          ]
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "one quiet band whose single action returns to the ledger",
+          "source": "closing",
+          "label": "See the verified facts"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-to-write"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-we-cannot-help"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "data-we-collect"
+              },
+              {
+                "type": "prose",
+                "source": "third-parties"
+              },
+              {
+                "type": "prose",
+                "source": "your-rights"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "unofficial-status"
+              },
+              {
+                "type": "prose",
+                "source": "content-as-is"
+              },
+              {
+                "type": "prose",
+                "source": "acceptable-use"
+              },
+              {
+                "type": "prose",
+                "source": "liability"
+              },
+              {
+                "type": "prose",
+                "source": "changes"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "no-cookies-today"
+              },
+              {
+                "type": "prose",
+                "source": "if-ads-deploy"
+              },
+              {
+                "type": "prose",
+                "source": "controlling-cookies"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "full-bleed official backdrop art under a dark neutral scrim,",
+            "emphasis": "lead"
+          },
+          {
+            "type": "statusStrip",
+            "variant": "a brass date-stamp strip that sits directly above the ledger",
+            "source": "live-data",
+            "label": "Last checked December 2, 2026"
+          },
+          {
+            "type": "tool",
+            "variant": "the verified-facts ledger card: one search field over a fact",
+            "source": "live-data",
+            "capability": "query-launch-facts"
+          },
+          {
+            "type": "gallery",
+            "variant": "a two-row film strip of the official Steam captures with one"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "source": "beginner-tips"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "how-we-verify"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "cards",
+                "variant": "four plain tiles with numbered section rules, no icon tiles",
+                "source": "coverage",
+                "span": 12
+              }
+            ]
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "one quiet band whose single action returns to the ledger",
+            "source": "closing",
+            "label": "See the verified facts"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "query-launch-facts",
+      "title": "Search the verified facts",
+      "summary": "Instantly search and filter the home page's verified launch-fact ledger by fact or value, with a live match count, per-row status and evidence links.",
+      "operation": "dataset-query",
+      "params": {
+        "source": "live-data",
+        "pageSize": 25,
+        "searchColumns": [
+          "0",
+          "1"
+        ],
+        "statusFilter": true
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "No input leaves the browser; nothing is stored or sent.",
+      "inputs": [
+        {
+          "id": "q",
+          "kind": "text",
+          "label": "Search a fact"
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "table",
+          "label": "Matching verified rows"
+        }
+      ],
+      "states": {
+        "idle": "The full ledger shows with its rows and the stamp strip above it",
+        "working": "Not applicable: filtering is instant, client-side",
+        "success": "Matching rows show with a live count read aloud to screen readers; the count is",
+        "error": "Not applicable: an empty match shows a quiet no-match line pointing at the facts above",
+        "empty": "A no-match line with the count 0 of 14 and the suggestion to clear the search"
+      },
+      "validation": [
+        {
+          "id": "q-length",
+          "rule": "maximum 60 characters",
+          "message": "Keep the search under 60 characters"
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 1024,
+        "notes": "Runs entirely in the visitor's browser over the rows the live-data section publishes"
+      },
+      "telemetry": [
+        "page-view"
+      ]
+    }
+  ],
+  "toolSpecs": [],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "dataset-query"
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "6f0a7dd54d836627c9d3458ae3df0ef3daf9d5dbb852c584767ac07d655eedc3",
+  "assetPlan": [
+    {
+      "path": "/images/hunger-steam-capsule.jpg",
+      "subject": "HUNGER official key art",
+      "purpose": "",
+      "alt": "HUNGER — official key art",
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg",
+      "sourcePage": "https://store.steampowered.com/app/1752080/",
+      "license": "official-product-media",
+      "attribution": "GOOD FUN CORP",
+      "kind": "factual",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set as the hero's evidence plate at the right third of the first screen, inside a thin brass-edged frame with a one-line credited caption, like a photograph pin",
+      "shape": "A landscape plate with 6px squared corners, never full-bleed"
+    },
+    {
+      "path": "/images/official/steam-background.jpg",
+      "subject": "HUNGER official store page backdrop art",
+      "purpose": "",
+      "alt": "HUNGER — official backdrop art",
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/page_bg_raw.jpg",
+      "sourcePage": "https://store.steampowered.com/app/1752080/",
+      "license": "official-product-media",
+      "attribution": "GOOD FUN CORP",
+      "kind": "factual",
+      "role": "atmospheric-background",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "The hero's only backdrop, laid full-bleed under a dark neutral umber scrim so headline and ledger text stay at AA contrast; never repeated below the hero"
+    },
+    {
+      "path": "/images/official/steam-screenshot-1.jpg",
+      "subject": "HUNGER official screenshot",
+      "purpose": "",
+      "alt": "HUNGER — official in-product screenshot",
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/8021af45a8ce33c91e62cd99b14f9544dc0f01ea/ss_8021af45a8ce33c91e62cd99b14f9544dc0f01ea.1920x1080.jpg",
+      "sourcePage": "https://store.steampowered.com/app/1752080/",
+      "license": "official-product-media",
+      "attribution": "GOOD FUN CORP",
+      "kind": "factual",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "First tile of the captures strip below the ledger, squared corners, one-line credited caption"
+    },
+    {
+      "path": "/images/official/steam-screenshot-2.jpg",
+      "subject": "HUNGER official screenshot",
+      "purpose": "",
+      "alt": "HUNGER — official in-product screenshot",
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/c403b079851e25a8983ba36b4b3dd7656e70d705/ss_c403b079851e25a8983ba36b4b3dd7656e70d705.1920x1080.jpg",
+      "sourcePage": "https://store.steampowered.com/app/1752080/",
+      "license": "official-product-media",
+      "attribution": "GOOD FUN CORP",
+      "kind": "factual",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Second tile of the captures strip, same frame and caption style"
+    },
+    {
+      "path": "/images/official/steam-screenshot-3.jpg",
+      "subject": "HUNGER official screenshot",
+      "purpose": "",
+      "alt": "HUNGER — official in-product screenshot",
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/ss_ca4756293348bcf4b83a23a48daee388214c1339.1920x1080.jpg",
+      "sourcePage": "https://store.steampowered.com/app/1752080/",
+      "license": "official-product-media",
+      "attribution": "GOOD FUN CORP",
+      "kind": "factual",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Third tile of the captures strip, same frame and caption style"
+    },
+    {
+      "path": "/images/official/steam-screenshot-4.jpg",
+      "subject": "HUNGER official screenshot",
+      "purpose": "",
+      "alt": "HUNGER — official in-product screenshot",
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/62ac00e85d78b2460ed78494e507842f49b49e95/ss_62ac00e85d78b2460ed78494e507842f49b49e95.1920x1080.jpg",
+      "sourcePage": "https://store.steampowered.com/app/1752080/",
+      "license": "official-product-media",
+      "attribution": "GOOD FUN CORP",
+      "kind": "factual",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "party-sizes",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "A small 72px squared thumbnail inside the party-sizes row of the ledger, brass-edged like the hero plate, so the row's claim about solo/duo/trio play carries a"
+    },
+    {
+      "path": "/images/gallery/period-map.png",
+      "subject": "An antique engraved map of early-nineteenth-century Europe",
+      "purpose": "",
+      "alt": "An antique engraved map of early-nineteenth-century Europe",
+      "source": "https://images.pexels.com/photos/8627842/pexels-photo-8627842.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/aged-newspaper-sheet-with-illustrations-in-picture-frame-8627842/",
+      "license": "pexels-license",
+      "attribution": "Büşra Yaman via Pexels",
+      "kind": "decorative",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Fourth tile of the captures strip, set slightly darker than the screenshots with its caption naming it as period atmosphere, not game footage",
+      "shape": "Squared tile, 6px corners",
+      "caption": "A period map of the kind the game's world is drawn from — atmosphere, not game footage."
+    },
+    {
+      "path": "/images/gallery/period-engraving.png",
+      "subject": "A period engraving of early-nineteenth-century soldiers on the march",
+      "purpose": "",
+      "alt": "A period engraving of early-nineteenth-century soldiers",
+      "source": "https://images.pexels.com/photos/9269027/pexels-photo-9269027.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/soldiers-with-rifles-wearing-historical-uniforms-marching-in-the-grass-field-9269027/",
+      "license": "pexels-license",
+      "attribution": "Mikhail Nilov via Pexels",
+      "kind": "decorative",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Fifth tile of the captures strip, captioned as period atmosphere",
+      "shape": "Squared tile, 6px corners",
+      "caption": "A period engraving from the era that HUNGER's Europe echoes — atmosphere, not game footage."
+    },
+    {
+      "path": "/images/gallery/period-candlelight.png",
+      "subject": "A candlelit writing desk with a quill and ledger",
+      "purpose": "",
+      "alt": "A candlelit writing desk with a quill and an open ledger",
+      "source": "https://images.pexels.com/photos/7978824/pexels-photo-7978824.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-a-white-quill-7978824/",
+      "license": "pexels-license",
+      "attribution": "RDNE Stock project via Pexels",
+      "kind": "decorative",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Sixth tile of the captures strip, captioned as period atmosphere; visually the site's own ledger metaphor made physical",
+      "shape": "Squared tile, 6px corners",
+      "caption": "By candlelight, a ledger waits for its next stamped entry — atmosphere, not game footage."
+    },
+    {
+      "path": "/images/contact/writing-note.png",
+      "subject": "A hand writing a note with a pen on paper",
+      "purpose": "",
+      "alt": "A hand writing a note with a pen on paper",
+      "source": "https://images.pexels.com/photos/37860169/pexels-photo-37860169.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/student-taking-notes-in-buenos-aires-classroom-37860169/",
+      "license": "pexels-license",
+      "attribution": "jessica olivella via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/contact/",
+      "sectionId": "what-to-write",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "A small offset figure beside the what-to-write items, desaturated toward the umber palette with a brass edge, so the correction report reads as a note being fil",
+      "shape": "A quarter-column portrait crop with squared corners"
+    },
+    {
+      "path": "/images/entities/dev-publisher.svg",
+      "subject": "Developer & publisher",
+      "purpose": "",
+      "alt": "Developer & publisher",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "dev-publisher",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/genre.svg",
+      "subject": "Genre",
+      "purpose": "",
+      "alt": "Genre",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "genre",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/launch-date.svg",
+      "subject": "Early Access launch",
+      "purpose": "",
+      "alt": "Early Access launch",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "launch-date",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/platform.svg",
+      "subject": "Platform",
+      "purpose": "",
+      "alt": "Platform",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "platform",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/min-ram.svg",
+      "subject": "Minimum memory",
+      "purpose": "",
+      "alt": "Minimum memory",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "min-ram",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/graphics.svg",
+      "subject": "Graphics",
+      "purpose": "",
+      "alt": "Graphics",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "graphics",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/storage.svg",
+      "subject": "Storage",
+      "purpose": "",
+      "alt": "Storage",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "storage",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/no-wipes.svg",
+      "subject": "Progress wipes",
+      "purpose": "",
+      "alt": "Progress wipes",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "no-wipes",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/level-cap.svg",
+      "subject": "Level cap",
+      "purpose": "",
+      "alt": "Level cap",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "level-cap",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/anti-cheat.svg",
+      "subject": "Anti-cheat",
+      "purpose": "",
+      "alt": "Anti-cheat",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "anti-cheat",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/mature-content.svg",
+      "subject": "Mature content",
+      "purpose": "",
+      "alt": "Mature content",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "mature-content",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/chateau.svg",
+      "subject": "Social hub",
+      "purpose": "",
+      "alt": "Social hub",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "chateau",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/content-scale.svg",
+      "subject": "Content scale",
+      "purpose": "",
+      "alt": "Content scale",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "content-scale",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#14120f;--surface:#1e1b16;--surface-raised:#26221b;--text:#e8e0d0;--text-quiet:#b3aa98;--accent:#c3372e;--accent-ink:#f5eee0;--secondary:#b98a44;--edge:#3a3428;--radius:6px;--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:72px;--container:1200px;--measure:72ch;font-family:'Public Sans',system-ui,sans-serif}html{background:var(--background);color:var(--text);font-size:17px;line-height:1.6}body{margin:0}h1,h2,h3{font-family:'Cinzel',serif;font-weight:700;letter-spacing:.01em;line-height:1.15;text-wrap:balance}p,li,figcaption{text-wrap:pretty}a{color:var(--secondary);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--text)}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px}input,select,textarea{background:var(--surface);color:var(--text);border:1px solid var(--edge);border-radius:var(--radius);padding:var(--space-3) var(--space-4);font:inherit;min-height:44px}input:focus,select:focus,textarea:focus{border-color:var(--secondary)}::placeholder{color:var(--text-quiet)}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:var(--space-3) var(--space-5);border-radius:var(--radius);font-weight:600;border:1px solid transparent;cursor:pointer}.btn-primary{background:var(--accent);color:var(--accent-ink)}.btn-primary:hover{background:#a92d25}.btn-primary:active{background:#96271f}.btn-primary[aria-disabled='true']{background:var(--surface-raised);color:var(--text-quiet);cursor:not-allowed}.btn-secondary{background:transparent;color:var(--text);border-color:var(--edge)}.btn-secondary:hover{border-color:var(--secondary)}.btn:disabled{opacity:.5;cursor:not-allowed}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th{text-align:left;font-weight:600;color:var(--text-quiet)}td,th{padding:var(--space-3) var(--space-4);border-bottom:1px solid var(--edge)}.stamp{display:inline-block;font-family:'Cinzel',serif;color:var(--secondary);border:1.5px solid var(--secondary);border-radius:2px;padding:2px 10px;font-size:.8rem}.status-ok{color:#8fae7c}.status-pending{color:var(--secondary)}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}@media (max-width:900px){html{font-size:16px}.row{display:block}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "query-launch-facts"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/hunger-steam-capsule.jpg",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Guide",
+      "links": [
+        {
+          "label": "Verified facts",
+          "href": "/"
+        },
+        {
+          "label": "How we verify",
+          "href": "/"
+        },
+        {
+          "label": "Beginner tips",
+          "href": "/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "HUNGER is an unofficial fan reference, not affiliated with or endorsed by Good Fun Corporation; the game is a trademark of Good Fun Corporation Limited. This site never asks for game or Steam credentials, and every fact shows its source and the date it was last checked."
+}

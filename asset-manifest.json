@@ -1,0 +1,29 @@
+{
+  "available": [
+    "/images/contact/writing-note.png",
+    "/images/gallery/period-candlelight.png",
+    "/images/gallery/period-engraving.png",
+    "/images/gallery/period-map.png",
+    "/images/hunger-steam-capsule.jpg",
+    "/images/official/steam-background.jpg",
+    "/images/official/steam-screenshot-1.jpg",
+    "/images/official/steam-screenshot-2.jpg",
+    "/images/official/steam-screenshot-3.jpg",
+    "/images/official/steam-screenshot-4.jpg",
+    "/images/vision-manifest.json",
+    "/images/entities/dev-publisher.svg",
+    "/images/entities/genre.svg",
+    "/images/entities/launch-date.svg",
+    "/images/entities/platform.svg",
+    "/images/entities/min-ram.svg",
+    "/images/entities/graphics.svg",
+    "/images/entities/storage.svg",
+    "/images/entities/no-wipes.svg",
+    "/images/entities/level-cap.svg",
+    "/images/entities/anti-cheat.svg",
+    "/images/entities/mature-content.svg",
+    "/images/entities/chateau.svg",
+    "/images/entities/content-scale.svg"
+  ],
+  "missing": []
+}

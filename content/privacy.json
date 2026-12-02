@@ -1,0 +1,40 @@
+{
+  "title": "Privacy Policy — HUNGER Guide",
+  "description": "What this free unofficial HUNGER guide collects: aggregate page counts with no identifiers, plus messages you send through the contact form.",
+  "h1": "Privacy policy",
+  "heroText": "This site is built to need almost nothing from you: no account, no tracking identifiers, no cookies.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "data-we-collect",
+      "title": "Data we collect",
+      "body": "Two categories, nothing else.",
+      "items": [
+        {
+          "title": "Aggregate page counts",
+          "body": "The site counts which pages are looked up most, on the server, with no device identifiers attached. We use the totals to decide which facts to verify next. Nothing about a single visit is stored."
+        },
+        {
+          "title": "Messages you send",
+          "body": "If you write through the contact form, we keep your message only as long as it takes to reply and act on it, or until you ask us to delete it."
+        }
+      ]
+    },
+    {
+      "id": "third-parties",
+      "title": "Third parties",
+      "body": "The site runs on a static host and a domain registrar. That is the whole list today. If display advertising is ever switched on, the ad network would be added here together with a cookie notice and an opt-out, and this page would say so before that code runs."
+    },
+    {
+      "id": "your-rights",
+      "title": "Your rights",
+      "body": "You can ask what a message of yours contains, or have it deleted, through the contact form. California visitors: if advertising later deploys, a sale or sharing notice and an opt-out link will appear here as required by the CCPA/CPRA."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy policy",
+    "url": "https://site.example/privacy/"
+  }
+}
