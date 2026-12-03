@@ -4,7 +4,6 @@
 // rendered head via React's stylesheet precedence, so the link lands beside
 // the site's recipe sheet.
 import "./globals.css";
-import { analyticsTags } from "@/lib/analytics";
 import { AnalyticsTags } from "@/components/site/AnalyticsTags";
 import { siteConfig } from "@/lib/site-config";
 import { AdChrome, readAdsConfig } from "@/components/site/AdSlots";
@@ -18,7 +17,7 @@ export const metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <AnalyticsTags tags={analyticsTags()} />
+      <AnalyticsTags />
       {children}
       {/* Ad chrome (P26): the popunder/social-bar mounts and the consent
           prompt on every page. Renders nothing until the owner's ad network
