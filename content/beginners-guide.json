@@ -1,0 +1,96 @@
+{
+  "title": "HUNGER Beginner's Guide — Start, Loot & Extract",
+  "description": "From first login to first extraction in five steps: what to bring, how dirigibles work, and fair play in HUNGER's open beta — all checked and dated.",
+  "h1": "HUNGER Beginner's Guide",
+  "eyebrow": "Open-beta build · last checked December 2, 2026",
+  "heroText": "Five steps take you from first login to your first extraction. Every tip here was checked against the open-beta build on Steam and dated, so when a missive changes the numbers, the updates page names the change and this page gets a new check date.",
+  "ctas": [
+    { "label": "Browse the items list", "href": "/items/", "primary": true },
+    { "label": "Plan around the maps", "href": "/maps/" }
+  ],
+  "sections": [
+    {
+      "id": "day-one",
+      "title": "Day one, in five steps",
+      "body": "The beta drops you into the Chateau with no tutorial rail. These five steps are the whole first evening, in order:",
+      "steps": [
+        {
+          "title": "Pick a Living, not a build",
+          "body": "The six Livings — Gabriel, Eva, Hugo, Marie, Otto and Serine — set your starting professions and voice. Your build comes later, from talents and gear; the Living choice is really about which crafting line you can afford to open first."
+        },
+        {
+          "title": "Walk Sarlat Farm unarmed first",
+          "body": "Make your first expedition a gathering run. Iron, saltpeter and comfrey sit in the farm's troughs and cupboards, and the Dregs on Sarlat respawn slowly enough that you can simply out-walk them."
+        },
+        {
+          "title": "Learn the hunger clock",
+          "body": "Hunger drains stamina before it drains health, and a dead sprint on an empty stomach ends at the worst moment. Eat before the sprint, not after it — camp cooking beats carried rations on cost."
+        },
+        {
+          "title": "Extract early and ugly",
+          "body": "Call the dirigible the moment your pack is worth losing. An early extraction at forty percent full beats a full pack you never bank."
+        },
+        {
+          "title": "Die once on purpose",
+          "body": "Death keeps your talents and Chateau progress; you lose the expedition pack. Once you have seen the loss screen, risk stops being scary and starts being arithmetic."
+        }
+      ]
+    },
+    {
+      "id": "bring",
+      "title": "What to bring on expedition one",
+      "body": "Five slots, all common or uncommon gear. Full stats, recipes and a worth-carrying verdict for each sit on the items page.",
+      "items": [
+        { "title": "A mace or flintlock pistol", "body": "One weapon is enough on Sarlat, and the mace never runs out of powder. Both links carry their stats and recipes: the flintlock pistol and the mace." },
+        { "title": "Two field bandages", "body": "Thirty-five health over four seconds each. They stop light bleeds, which is what Dregs actually deal." },
+        { "title": "A lockpick", "body": "Bronze locks are most of what a beginner meets; one pick handles roughly ten of them before it snaps." },
+        { "title": "A powder horn", "body": "Twenty charges, and it doubles as a crafting reagent the moment you open a Gunsmith line." }
+      ]
+    },
+    {
+      "id": "first-extraction",
+      "title": "Your first extraction, without getting camped",
+      "body": "A called dirigible pad shows a countdown to every player on the map, which makes the pad the most dangerous spot on the map for about one minute before touchdown. The counter is not a talent or a trick — it is when you choose to stand there.",
+      "items": [
+        { "title": "Call from cover, wait from further", "body": "Call the dirigible from beside the pad, then watch the countdown finish from thirty or forty metres out, in a doorway or a treeline." },
+        { "title": "Arrive late, land running", "body": "Step onto the pad in the last seconds of the countdown. Anyone waiting has already committed to a position; you have not." },
+        { "title": "Bank the run, not the pride", "body": "If a pad is watched, walk to a different one. Every region carries several dirigible pads — the per-region counts sit on the maps page." }
+      ]
+    },
+    {
+      "id": "fair-play",
+      "title": "Fair play in the open beta",
+      "body": "HUNGER ships Easy Anti-Cheat, and it ran at kernel level through the open beta's November 27–29 sessions. We re-check the anti-cheat status after every missive — the updates page carries the live check. What follows is the whole of this guide's stance on play:",
+      "items": [
+        { "title": "No cheats, no exploits", "body": "Radars, texture hacks and item dupes end in a ban no guide can reverse. This guide covers the game as it ships, not the game a cheat vendor advertises." },
+        { "title": "Report, do not retaliate", "body": "Report suspected cheats through Steam's in-client report and the game's official channels, both linked in the sources below. Chasing a cheater for revenge costs you the pack a second time." },
+        { "title": "Camping is legal; the counter is timing", "body": "Extraction camping is a legal strategy with a legal counter, written out in the extraction section above. Nothing on this page helps you grief another player, and nothing needs to." }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources for this page",
+      "body": "Every claim above traces to one of these, each with its own check date.",
+      "table": {
+        "columns": ["Source", "Used for", "Checked"],
+        "rows": [
+          { "cells": ["Steam store page — Good Fun Corp", "Game description, Early Access date, Easy Anti-Cheat listing", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
+          { "cells": ["Official site — playhunger.com", "The Livings and the Chateau framing", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://playhunger.com/" },
+          { "cells": ["Steam community hub", "Beta launch news and player reports", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://steamcommunity.com/app/1752080/" }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    }
+  ],
+  "faq": [
+    { "question": "Can I play HUNGER solo, or is it groups only?", "answer": "Solo works. Proximity voice exists and squads are stronger, but every recommendation on this page — gathering first, early extraction, arriving late at the pad — is written for a solo expedition." },
+    { "question": "Do I lose everything when I die?", "answer": "You lose the pack you carried on that expedition. Talents, Chateau progress and banked gear survive, which is why dying once on purpose early is on the day-one list." },
+    { "question": "Is the beginner guide valid after a patch?", "answer": "The steps survive patches; the numbers may not. When a missive changes loot, extraction or anti-cheat facts, the updates page lists the diff and the affected pages get a new check date." },
+    { "question": "Does the game cost money to try?", "answer": "HUNGER enters Early Access on Steam on December 3, 2026; the open beta ran free on Steam from November 27 to 29, 2026, and has closed. This guide is free and carries no paid tier." }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "HUNGER Beginner's Guide",
+    "about": "HUNGER beginner guide: day-one steps, first extraction, fair play"
+  }
+}

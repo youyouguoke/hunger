@@ -1,0 +1,63 @@
+{
+  "title": "HUNGER Items & Weapons List — Stats, Recipes, Sources",
+  "description": "Every HUNGER weapon and item we have verified: stats, crafting recipes, where each drops, and a worth-carrying verdict — dated and sourced.",
+  "h1": "HUNGER Items & Weapons List",
+  "eyebrow": "Open beta build · 25 items verified · last checked December 1, 2026",
+  "heroText": "Twenty-five items from the open-beta build, each with its stats, its crafting recipe, the containers and landmarks it comes from, and one honest verdict: bring it, or leave it. The beta ships more than forty weapons — the rest go up here as we verify them, not before.",
+  "ctas": [
+    { "label": "Search the table", "href": "#explorer", "primary": true },
+    { "label": "How we verify an item", "href": "/methodology/" }
+  ],
+  "sections": [
+    {
+      "id": "explorer",
+      "title": "The compendium",
+      "body": ""
+    },
+    {
+      "id": "verdicts",
+      "title": "How the worth-carrying verdict works",
+      "body": "One of three words per item: Bring it, Situational, or Skip it — judged for a solo expedition in the current build, not for a squad or a loadout simulator. The verdict is opinion and is written as one; the stats, recipes and container counts beside it are measurements.",
+      "items": [
+        { "title": "Bring it", "body": "Earns a slot on a normal run in this build. Not the best possible item — the one that pays for its slot." },
+        { "title": "Situational", "body": "Strong in named conditions (a region, a dungeon, a Brute plan) and dead weight outside them. The condition is always written out." },
+        { "title": "Skip it", "body": "Outclassed by something cheaper or lighter in the same slot. When a missive changes that, the item's verdict changes with a new check date." }
+      ]
+    },
+    {
+      "id": "container-share",
+      "title": "What the per-region share means",
+      "body": "Each item page lists the container kinds the item can appear in, and counts how many of those stand in each region. A flintlock pistol eligible in chests, racks and desks is eligible in 631 of Sarlat Farm's 1,782 containers — that is a share of where loot volume lives, and it is deliberately not a drop chance. Promising percentages of what an individual container will yield is the one number this site refuses to invent.",
+      "items": [
+        { "title": "Racks and chests hold hardware", "body": "Weapons cluster in racks, chests and trunks across all three regions; the counts per region sit on each weapon page." },
+        { "title": "Cupboards and desks hold medicine", "body": "Bandages, salves and tourniquets come out of buildings, not field containers." },
+        { "title": "Troughs and crates hold materials", "body": "Iron, saltpeter and ammunition stock live in the farm-side containers — the cheapest sources for a Gunsmith line." }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources for this page",
+      "body": "Item behaviour is measured in the open-beta build during its November 27–29 run; the store page is the source for what the beta ships. Recipes and stats that only exist second-hand so far are marked unconfirmed in the table instead of dressed up as verified.",
+      "table": {
+        "columns": ["Source", "Used for", "Checked"],
+        "rows": [
+          { "cells": ["Steam store page — Good Fun Corp", "Beta scope, weapon and profession framing", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
+          { "cells": ["Our open-beta testing", "All stats, recipes and container findings in the table", "November 27–29, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://hungergameguide.com/methodology/" }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    }
+  ],
+  "faq": [
+    { "question": "How many items are in HUNGER at launch?", "answer": "The Early Access launch on December 3, 2026 ships more than forty weapons alongside tools, medicine and materials. This compendium holds the twenty-five we have verified in the open beta; the rest arrive as measured, not as placeholders." },
+    { "question": "Is the flintlock pistol worth taking?", "answer": "Early on, yes — it is free damage for zero powder investment, and the full answer with its stats, recipe and per-region container counts is on its page." },
+    { "question": "Why no drop rates?", "answer": "Because a drop rate is a promise about randomness that nobody can keep honestly from a survey of standing containers. This site counts what exists and says so; the container-share section above explains the difference." },
+    { "question": "Can I craft instead of loot?", "answer": "Mostly, yes, once a Gunsmith or Artificer line is open — every recipe in the compendium lists its station, its skill level and its materials with links." }
+  ],
+  "schema": {
+    "type": "SoftwareApplication",
+    "name": "HUNGER Items & Weapons List",
+    "applicationCategory": "Game guide",
+    "about": "HUNGER item compendium: stats, recipes, where to find each item, worth-carrying verdicts"
+  }
+}

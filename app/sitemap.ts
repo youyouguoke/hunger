@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { absoluteSiteUrl, localePublicPath, normalizeRoutePath, siteConfig } from "../lib/site-config";
+import { ITEMS } from "../lib/data/items";
 
 export const dynamic = "force-static";
 
@@ -11,6 +12,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: route.path === "/" ? "weekly" : "monthly",
     priority: route.path === "/" ? 1 : 0.7,
   }));
+  // Item detail pages (/items/{slug}/) are static exports too; they enter the
+  // sitemap with their own last-checked stamp, never the build time.
+  const itemRoutes: MetadataRoute.Sitemap = ITEMS.map((item) => ({
+    url: absoluteSiteUrl(`/items/${item.slug}/`),
+    lastModified: item.observedAt,
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
   // Locale pages ship in the same sitemap under their public /{code}/ paths;
   // a site without locales contributes nothing here.
   const locales: MetadataRoute.Sitemap = (siteConfig.locales ?? []).flatMap((locale) =>
@@ -20,5 +29,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: normalizeRoutePath(route.path) === "/" ? "weekly" as const : "monthly" as const,
       priority: normalizeRoutePath(route.path) === "/" ? 0.8 : 0.6,
     })));
-  return [...primary, ...locales];
+  return [...primary, ...itemRoutes, ...locales];
 }

@@ -1,0 +1,53 @@
+{
+  "title": "HUNGER Updates & Patch Notes — What Changed, Last Checked",
+  "description": "What changed in HUNGER's latest missive, what we re-verified afterwards, and the live Easy Anti-Cheat status — the update log with dates on every row.",
+  "h1": "HUNGER Updates & Patch Notes",
+  "eyebrow": "MISSIVE XXIII · open beta ran November 27–29, 2026",
+  "heroText": "The developer ships changes as missives. When one lands, we diff what changed and stamp the new verification date on every affected row, so a returning player sees the delta at a glance instead of re-reading the whole guide. This page is that log: what the missive changed, what we re-checked, and the live anti-cheat status.",
+  "ctas": [
+    { "label": "See the current ledger", "href": "/#facts", "primary": true },
+    { "label": "How a change gets verified", "href": "/methodology/" }
+  ],
+  "sections": [
+    {
+      "id": "log",
+      "title": "Missive log and live anti-cheat status",
+      "body": ""
+    },
+    {
+      "id": "how-missives-work",
+      "title": "What a missive is, and what we do about it",
+      "body": "Good Fun Corp publishes progress as numbered missives; MISSIVE XXIII ran the open beta from November 27 to 29, 2026 — free on Steam through request access — and Early Access follows on December 3, 2026. A missive that touches loot, regions or anti-cheat re-opens facts on this site: the row changes, the check date moves, and the diff lands in the log above the same day we can verify it.",
+      "items": [
+        { "title": "Only verified diffs land here", "body": "Rumoured changes wait until they are true in the build. A row that cannot be re-verified yet keeps its old date and its unconfirmed status is stated plainly." },
+        { "title": "The ledger on the home page moves too", "body": "The home page's fact ledger is the same data with the same dates. When a missive changes a fact, both the ledger row and this log move together." },
+        { "title": "Watch the official channels", "body": "Missives land on Steam's news hub first. The links below are the channels this page watches; there is no third-party leak source in the list, on purpose." }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Channels this page watches",
+      "body": "Every update fact on this site comes from one of these, and the anti-cheat status is re-checked against them automatically after each missive.",
+      "table": {
+        "columns": ["Channel", "Used for", "Checked"],
+        "rows": [
+          { "cells": ["Steam store page — Good Fun Corp", "Anti-cheat listing, Early Access date", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
+          { "cells": ["Steam news hub — app 1752080", "Missive posts and patch contents", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/news/app/1752080" },
+          { "cells": ["Official site — playhunger.com", "Release framing and beta announcements", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://playhunger.com/" }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    }
+  ],
+  "faq": [
+    { "question": "What did the latest HUNGER update change?", "answer": "MISSIVE XXIII ran the open beta from November 27 to 29, 2026: the three regions and their dungeons were playable, and Easy Anti-Cheat went active in the build. The beta has closed; the log lists each fact that changed and the date we re-verified it." },
+    { "question": "Does Easy Anti-Cheat run in HUNGER?", "answer": "Yes — kernel level. It was active throughout the open beta's November 27–29 run and ships with Early Access on December 3. The status line above is re-checked live against the official channels, and its own check time is shown beside it." },
+    { "question": "When is the next HUNGER update?", "answer": "Early Access lands on December 3, 2026. Missive XXIV and its contents are not announced yet, so nothing about it appears in this log — announced facts only." },
+    { "question": "Do old patch notes stay here?", "answer": "Yes. Each missive keeps its entry with its diff and its verification dates, so a returning player can see what changed between their last visit and now." }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "HUNGER Updates & Patch Notes",
+    "about": "HUNGER missive log: patch changes, re-verified facts, Easy Anti-Cheat status"
+  }
+}

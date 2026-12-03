@@ -3,8 +3,24 @@ import { notFound } from "next/navigation";
 import { siteConfig, resolveRoute, normalizeRoutePath, localePublicPath, isPreviewDeployment } from "@/lib/site-config";
 import { loadPageContent } from "@/lib/content-loader";
 import { PageRenderer } from "@/components/PageRenderer";
+import { ITEMS, itemBySlug } from "@/lib/data/items";
+import type { PageContent } from "@/lib/content";
+import type { Route } from "@/lib/site-config";
 
 type Params = { path: string[] };
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+function formatDate(iso: string): string {
+  const [year, month, day] = iso.split("-").map(Number);
+  if (!year || !month || !day) return iso;
+  return `${MONTHS[month - 1]} ${day}, ${year}`;
+}
+
+function itemDetailPath(path?: string[]) {
+  if (!path || path.length !== 2 || path[0] !== "items") return undefined;
+  return itemBySlug(path[1]);
+}
 
 export async function generateStaticParams() {
   // Primary inner pages plus every locale page. The locale homepage is an
@@ -14,11 +30,24 @@ export async function generateStaticParams() {
     .map((r) => ({ path: r.path.split("/").filter(Boolean) }));
   const locales = (siteConfig.locales ?? []).flatMap((locale) =>
     locale.routes.map((r) => ({ path: localePublicPath(locale.code, r.path).split("/").filter(Boolean) })));
-  return [...primary, ...locales];
+  const items = ITEMS.map((item) => ({ path: ["items", item.slug] }));
+  return [...primary, ...items, ...locales];
 }
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { path } = await params;
+  const item = itemDetailPath(path);
+  if (item) {
+    const canonical = `/items/${item.slug}/`;
+    return {
+      title: `${item.name} — HUNGER Item Stats, Recipe & Where to Find`,
+      description: `${item.oneLiner} Stats, crafting recipe, where to find it, and a worth-carrying verdict — checked in the open-beta build on ${formatDate(item.observedAt)}.`.slice(0, 300),
+      alternates: { canonical },
+      robots: isPreviewDeployment()
+        ? { index: false, follow: false }
+        : { index: true, follow: true },
+    };
+  }
   const resolved = resolveRoute("/" + (path?.join("/") ?? ""));
   const route = resolved?.route;
   const content = route ? await loadPageContent(route.contentKey, route) : null;
@@ -37,6 +66,27 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
 
 export default async function CatchAllPage({ params }: { params: Promise<Params> }) {
   const { path } = await params;
+  const item = itemDetailPath(path);
+  if (item) {
+    const route: Route = {
+      path: `/items/${item.slug}/`,
+      contentKey: "item-detail",
+      title: `${item.name} — HUNGER Item Stats, Recipe & Where to Find`,
+      description: `${item.oneLiner} Stats, crafting recipe, where to find it, and a worth-carrying verdict — checked in the open-beta build on ${formatDate(item.observedAt)}.`.slice(0, 300),
+      index: true,
+      canonical: `/items/${item.slug}/`,
+      navLabel: item.name,
+    };
+    const content: PageContent = {
+      h1: `${item.name} — stats, recipe & where to find`,
+      title: route.title,
+      description: route.description,
+      heroText: item.oneLiner,
+      ctas: [],
+      sections: [],
+    };
+    return <PageRenderer route={route} content={content} config={siteConfig} />;
+  }
   const resolved = resolveRoute("/" + (path?.join("/") ?? ""));
   if (!resolved) return notFound();
   const content = await loadPageContent(resolved.route.contentKey, resolved.route);

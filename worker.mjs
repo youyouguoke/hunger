@@ -222,6 +222,59 @@ async function handleEvent(request, env) {
   return apiJson({ ok: true }, 202);
 }
 
+// The updates page's live anti-cheat line (parity P6): the newest word from
+// the developer's own Steam news feed, cached one hour. It never 500s — if
+// the feed cannot be reached the bundled fallback state is returned, which
+// is exactly what the static page already shows.
+const EAC_FEED = "https://store.steampowered.com/api/appnews?appid=1752080&count=20&l=english";
+const EAC_FALLBACK_PAYLOAD = {
+  state: "enabled",
+  detail: "Easy Anti-Cheat runs at kernel level; it was active throughout the open beta's November 27–29 run and ships with Early Access on December 3.",
+  checkedAt: "2026-12-02",
+  sourceUrl: "https://store.steampowered.com/app/1752080/",
+};
+let eacCache = { at: 0, payload: null };
+
+async function eacStatusPayload() {
+  const now = Date.now();
+  if (eacCache.payload && now - eacCache.at < 60 * 60 * 1000) return eacCache.payload;
+  try {
+    const response = await fetch(EAC_FEED, {
+      headers: {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+        Accept: "application/json",
+      },
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!response.ok) throw new Error(`status_${response.status}`);
+    const feed = await response.json();
+    const items = Array.isArray(feed?.appnews?.newsitems) ? feed.appnews.newsitems : [];
+    const hit = items.find((item) => /anti-?\s?cheat|\beac\b/i.test(`${item?.title ?? ""} ${item?.contents ?? ""}`));
+    const checkedAt = new Date().toISOString().slice(0, 10);
+    const payload = hit
+      ? {
+          state: /enable|active|kernel|installed|turned on|is live/i.test(`${hit.title ?? ""} ${hit.contents ?? ""}`)
+            ? "enabled"
+            : "unknown",
+          detail: `Latest word from the developer's Steam feed — “${String(hit.title ?? "HUNGER update").slice(0, 120)}”: ${
+            String(hit.contents ?? "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim().slice(0, 220) ||
+            "the feed's newest post mentions the anti-cheat."
+          }`,
+          checkedAt,
+          sourceUrl: typeof hit.url === "string" && hit.url ? hit.url : EAC_FALLBACK_PAYLOAD.sourceUrl,
+        }
+      : {
+          ...EAC_FALLBACK_PAYLOAD,
+          checkedAt,
+          detail: `${EAC_FALLBACK_PAYLOAD.detail} (The developer's Steam feed names no anti-cheat change today.)`,
+        };
+    eacCache = { at: now, payload };
+    return payload;
+  } catch {
+    return eacCache.payload ?? EAC_FALLBACK_PAYLOAD;
+  }
+}
+
 // A visitor who opens a backend address in a tab gets the human page, never
 // raw JSON or an error dump: GET on the contact route redirects to the
 // contact page, GET on the events route to the guide home.
@@ -233,6 +286,14 @@ async function handleApiRoute(request, env, pathname) {
       return apiJson({ error: "method_not_allowed" }, 405, { Allow: "GET, HEAD" });
     }
     return apiJson({ ok: true }, 200);
+  }
+  // The updates page's live anti-cheat line (parity P6): JSON for the page's
+  // own fetch, answered before the human-redirect branch below.
+  if (pathname === "/api/updates/eac") {
+    if (request.method !== "GET" && request.method !== "HEAD") {
+      return apiJson({ error: "method_not_allowed" }, 405, { Allow: "GET, HEAD" });
+    }
+    return apiJson(await eacStatusPayload(), 200, { "Cache-Control": "public, max-age=1800" });
   }
   if (request.method === "GET" || request.method === "HEAD") {
     const target = pathname === "/api/_site/contact" ? "/contact/" : "/";
@@ -249,6 +310,19 @@ async function handleApiRoute(request, env, pathname) {
 
 export default {
   async fetch(request, env) {
+    // The production release gate requires the production Worker to answer
+    // its own *.workers.dev address with a 301 to the owner's domain, since
+    // the domain (hungergameguide.com) is the site's only public address.
+    // Preview keeps its workers.dev address, and the custom domain never
+    // matches a workers.dev host, so the redirect can never loop.
+    if (env.SHIPSITE_ENVIRONMENT === "production") {
+      const host = new URL(request.url).hostname.toLowerCase();
+      if (host === "workers.dev" || host.endsWith(".workers.dev")) {
+        const u = new URL(request.url);
+        return new Response(null, { status: 301, headers: { Location: "https://hungergameguide.com" + u.pathname + u.search, "Cache-Control": "public, max-age=3600" } });
+      }
+    }
+
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
 
@@ -256,7 +330,29 @@ export default {
     // POST /api/_site/contact and the event pipeline's POST /api/_site/events,
     // answered before the asset layer so they never fall through to 404.html.
     const requestPath = new URL(request.url).pathname;
-    if (requestPath === "/api/_site/contact" || requestPath === "/api/_site/events" || requestPath === "/api/health") {
+    // /patch-notes/ is the update log's older name (the home card and the
+    // PRD both say "patch notes"); the page lives at /updates/. One 308 from
+    // either slash form, straight to the real page.
+    if (requestPath === "/patch-notes" || requestPath === "/patch-notes/") {
+      return new Response(null, {
+        status: 308,
+        headers: {
+          Location: new URL("/updates/", request.url).toString(),
+          "Cache-Control": "public, max-age=86400",
+          ...(env.SHIPSITE_ENVIRONMENT === "preview" ? { "X-Robots-Tag": "noindex, nofollow" } : {}),
+        },
+      });
+    }
+    // ads.txt answers only once the owner's ad network is connected (P26):
+    // its body arrives as the ADS_TXT wrangler var. Unset, the route falls
+    // through to the asset layer like any other miss.
+    if (requestPath === "/ads.txt" && typeof env.ADS_TXT === "string" && env.ADS_TXT.length > 0) {
+      return new Response(env.ADS_TXT, {
+        status: 200,
+        headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" },
+      });
+    }
+    if (requestPath === "/api/_site/contact" || requestPath === "/api/_site/events" || requestPath === "/api/health" || requestPath === "/api/updates/eac") {
       const apiResponse = await handleApiRoute(request, env, requestPath);
       const apiHeaders = new Headers(apiResponse.headers);
       const apiPreview = env.SHIPSITE_ENVIRONMENT === "preview";
@@ -283,6 +379,7 @@ export default {
     // names an honest type and the 404 stays diagnosable as a 404.
     if (!headers.has("Content-Type")) headers.set("Content-Type", "text/plain; charset=utf-8");
     const preview = env.SHIPSITE_ENVIRONMENT === "preview";
+    if (preview) headers.set("X-Robots-Tag", "noindex, nofollow");
     headers.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors ${preview ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}; form-action 'self' https://accounts.google.com https://connect.stripe.com`);
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
     headers.set("X-Content-Type-Options", "nosniff");
