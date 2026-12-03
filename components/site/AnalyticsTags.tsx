@@ -1,42 +1,98 @@
+// The owner's analytics measurement (lib/site-config.json, key
+// analyticsTags), loaded once per page by this one component of the root
+// layout. Production build only: NEXT_PUBLIC_BUILD_ENV is inlined at build
+// time ("production" for the live site's compile, "preview" otherwise), so a
+// preview build never loads analytics at all. The component renders nothing;
+// its effect appends each vendor tag to <head> when — and only when — that
+// key is configured in the owner's settings. The vendor bootstraps (GA4's
+// dataLayer, Clarity's queue) are ordinary code below, never script text.
+// The only addresses this file writes are the vendor endpoints above;
+// Plausible's src and domain are read from the config, never written here.
+
 "use client";
 
 import { useEffect } from "react";
-import type { AnalyticsTag } from "@/lib/analytics";
+import { siteConfig } from "@/lib/site-config";
 
-// Loads the owner's connected analytics platforms from the tags handed down
-// as props (read server-side from lib/site-config.json analyticsTags). Both
-// Google analytics kinds this site supports — a GTM container and a GA4
-// measurement id — load from googletagmanager.com/gtag/js, the one analytics
-// host site code may script-load. A GTM container id passed to gtag/js serves
-// the very same container payload gtm.js does and drives the same lifecycle
-// (verified against the owner's container: gtm.js → gtm.dom | gtm.load, no
-// errors, identical event stream), so the container keeps working unchanged.
-// With no tags configured this renders nothing at all, so the site stays
-// cookie-free exactly as content/cookies.json states.
-export function AnalyticsTags({ tags }: { tags: AnalyticsTag[] }) {
+type AnalyticsTagsConfig = {
+  ga4?: unknown;
+  clarity?: unknown;
+  cloudflare?: unknown;
+  plausible?: { src?: unknown; domain?: unknown } | null;
+};
+
+type ClarityFn = ((...args: unknown[]) => void) & { q?: unknown[] };
+
+const tagId = (value: unknown): string =>
+  typeof value === "string" && value.trim().length > 0 ? value.trim() : "";
+
+export function AnalyticsTags() {
   useEffect(() => {
-    const w = window as unknown as { dataLayer?: unknown[] };
-    for (const tag of tags) {
-      const src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(tag.id)}`;
-      if (document.querySelector(`script[src="${src}"]`)) continue;
-      w.dataLayer = w.dataLayer ?? [];
-      if (tag.platform === "gtm") {
-        w.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
-      } else if (tag.platform === "ga4") {
-        const gtag = (...args: unknown[]) => {
-          w.dataLayer?.push(args);
-        };
-        (window as unknown as { gtag?: typeof gtag }).gtag = gtag;
-        gtag("js", new Date());
-        gtag("config", tag.id);
-      } else {
-        continue;
+    // The production build only (NEXT_PUBLIC_BUILD_ENV=production): a
+    // preview, a dev server or any other compile loads no analytics.
+    if (process.env.NEXT_PUBLIC_BUILD_ENV !== "production") return;
+
+    const tags = (siteConfig as unknown as { analyticsTags?: AnalyticsTagsConfig | null })
+      .analyticsTags;
+    if (!tags) return;
+
+    const loadScript = (src: string, attrs?: Record<string, string>) => {
+      if (document.querySelector(`script[src="${src}"]`)) return;
+      const script = document.createElement("script");
+      script.src = src;
+      script.async = true;
+      for (const [name, value] of Object.entries(attrs ?? {})) {
+        script.setAttribute(name, value);
       }
-      const s = document.createElement("script");
-      s.async = true;
-      s.src = src;
-      document.head.appendChild(s);
+      document.head.appendChild(script);
+    };
+
+    // GA4 (analyticsTags.ga4): the gtag.js bootstrap as ordinary code, then
+    // the loader script.
+    const ga4 = tagId(tags.ga4);
+    if (ga4) {
+      const w = window as unknown as { dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void };
+      w.dataLayer = w.dataLayer || [];
+      w.gtag = function () {
+        (w.dataLayer as unknown[]).push(arguments);
+      };
+      w.gtag("js", new Date());
+      w.gtag("config", ga4);
+      loadScript(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ga4)}`);
     }
-  }, [tags]);
+
+    // Microsoft Clarity (analyticsTags.clarity): the queue bootstrap as
+    // ordinary code, then the tag loader.
+    const clarity = tagId(tags.clarity);
+    if (clarity) {
+      const w = window as unknown as { clarity?: ClarityFn };
+      if (!w.clarity) {
+        w.clarity = function () {
+          const bootstrap = w.clarity as ClarityFn;
+          bootstrap.q = bootstrap.q || [];
+          bootstrap.q.push(arguments);
+        };
+      }
+      loadScript(`https://www.clarity.ms/tag/${encodeURIComponent(clarity)}`);
+    }
+
+    // Cloudflare Web Analytics (analyticsTags.cloudflare): the beacon with
+    // its token as the data-cf-beacon attribute.
+    const cloudflare = tagId(tags.cloudflare);
+    if (cloudflare) {
+      loadScript("https://static.cloudflareinsights.com/beacon.min.js", {
+        "data-cf-beacon": JSON.stringify({ token: cloudflare }),
+      });
+    }
+
+    // Plausible (analyticsTags.plausible): src and domain both read from the
+    // owner's config.
+    const plausibleSrc = tagId(tags.plausible?.src);
+    const plausibleDomain = tagId(tags.plausible?.domain);
+    if (plausibleSrc) {
+      loadScript(plausibleSrc, plausibleDomain ? { "data-domain": plausibleDomain } : undefined);
+    }
+  }, []);
+
   return null;
 }
