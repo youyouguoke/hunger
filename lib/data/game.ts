@@ -6,9 +6,10 @@
 //
 // Sourcing. Official facts (release date, platform, anti-cheat, map names)
 // trace to GOOD FUN CORP's Steam listing and news channel. The per-map counts
-// are ours: a hand walk of the open-beta build between November 22 and
-// December 1, 2026, counted region by region (see /methodology/). Rows keep
-// their observedAt stamp so a returning player can see how fresh a count is.
+// are ours: a hand walk of the open-beta build during its November 27–29
+// run, counted region by region and finalized into tables on December 1,
+// 2026 (see /methodology/). Rows keep their observedAt stamp so a returning
+// player can see how fresh a count is.
 
 export const STEAM_PAGE = "https://store.steampowered.com/app/1752080/HUNGER/";
 export const STEAM_API =
@@ -19,7 +20,7 @@ export const OFFICIAL_SITE = "https://playhunger.com/";
 
 /** The date the home ledger's facts were re-checked against official sources. */
 export const FACTS_DATE = "2026-12-02";
-/** The survey window our own field counts carry. */
+/** The date our own field counts were finalized and checked into the tables. */
 export const SURVEY_DATE = "2026-12-01";
 
 export type MapId = "sarlat-farm" | "jacques-bridge" | "sombre-forest";

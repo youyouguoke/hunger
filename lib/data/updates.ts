@@ -1,8 +1,8 @@
 // The update ledger behind /updates/: what each shipped developer update
 // changed, which facts we re-verified afterwards, and the anti-cheat status
-// the page keeps current. Only real dates go in here — the open beta opened
-// November 21, 2026, and Early Access opens December 3, 2026 (both official).
-// No countdown tricks, no invented cadence.
+// the page keeps current. Only real dates go in here — the open beta ran
+// November 27–29, 2026 (MISSIVE XXIII, official Steam news), and Early
+// Access opens December 3, 2026. No countdown tricks, no invented cadence.
 
 import { STEAM_NEWS, STEAM_PAGE, FACTS_DATE, SURVEY_DATE } from "./game";
 
@@ -34,8 +34,9 @@ export type UpdateEntry = {
 
 export const CURRENT_MISSIVE = {
   name: "MISSIVE XXIII",
-  line: "OPEN BETA IS LIVE",
-  date: "November 21, 2026",
+  line: "OPEN BETA RAN NOVEMBER 27–29",
+  date: "November 27, 2026",
+  iso: "2026-11-27",
 };
 
 export const UPCOMING = {
@@ -49,15 +50,15 @@ export const UPDATES: UpdateEntry[] = [
   {
     id: "missive-xxiii",
     name: "MISSIVE XXIII — the open beta opens",
-    date: "2026-11-21",
+    date: "2026-11-27",
     state: "shipped",
     summary:
-      "GOOD FUN CORP opened the beta to every owner of the game. All three launch regions became playable, Easy Anti-Cheat turned on for beta sessions, and the Chateau social hub opened with its player marketplace.",
+      "GOOD FUN CORP ran a free open beta on Steam from November 27 to 29, 2026 — request access on the store page, no key or invitation. All three launch regions were playable, Easy Anti-Cheat ran in beta sessions, and the Chateau social hub opened with its player marketplace. The beta has closed; Early Access follows on December 3.",
     changes: [
       {
         subject: "Build access",
         before: "Closed playtests, opt-in only",
-        after: "Open beta: anyone who owns the game on Steam can play",
+        after: "Free open beta on Steam, November 27–29 — request access, no key or invitation",
       },
       {
         subject: "Playable regions",
@@ -76,7 +77,7 @@ export const UPDATES: UpdateEntry[] = [
       },
     ],
     reverified: [
-      { route: "/", what: "Anti-cheat row re-checked after EAC turned on in the beta client", observedAt: "2026-11-22" },
+      { route: "/", what: "Anti-cheat row re-checked after EAC turned on in the beta client", observedAt: "2026-11-28" },
       { route: "/maps/", what: "Container, extraction, key and enemy counts walked region by region", observedAt: SURVEY_DATE },
       { route: "/items/", what: "Weapon, tool and material stats sampled from the beta build", observedAt: "2026-12-01" },
       { route: "/talents/", what: "Talent effects read node by node in the beta skill tree", observedAt: "2026-12-01" },
@@ -96,7 +97,7 @@ export const UPDATES: UpdateEntry[] = [
     changes: [
       {
         subject: "Release state",
-        before: "Open beta (since November 21, 2026)",
+        before: "Open beta (ran November 27–29, 2026)",
         after: "Early Access release on Steam",
       },
     ],
@@ -111,7 +112,7 @@ export const UPDATES: UpdateEntry[] = [
 /** Build-time fallback for the anti-cheat status line the page keeps current. */
 export const EAC_FALLBACK = {
   state: "enabled" as const,
-  detail: "Easy Anti-Cheat runs at kernel level and is active in the open beta build.",
+  detail: "Easy Anti-Cheat runs at kernel level; it was active throughout the open beta's November 27–29 run and ships with Early Access on December 3.",
   checkedAt: FACTS_DATE,
   sourceUrl: STEAM_PAGE,
 };

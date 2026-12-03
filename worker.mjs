@@ -229,7 +229,7 @@ async function handleEvent(request, env) {
 const EAC_FEED = "https://store.steampowered.com/api/appnews?appid=1752080&count=20&l=english";
 const EAC_FALLBACK_PAYLOAD = {
   state: "enabled",
-  detail: "Easy Anti-Cheat runs at kernel level and is active in the open beta build.",
+  detail: "Easy Anti-Cheat runs at kernel level; it was active throughout the open beta's November 27–29 run and ships with Early Access on December 3.",
   checkedAt: "2026-12-02",
   sourceUrl: "https://store.steampowered.com/app/1752080/",
 };

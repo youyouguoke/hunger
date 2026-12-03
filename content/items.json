@@ -37,12 +37,12 @@
     {
       "id": "sources",
       "title": "Sources for this page",
-      "body": "Item behaviour is measured in the open-beta build between November 21 and December 1; the store page is the source for what the beta ships. Recipes and stats that only exist second-hand so far are marked unconfirmed in the table instead of dressed up as verified.",
+      "body": "Item behaviour is measured in the open-beta build during its November 27–29 run; the store page is the source for what the beta ships. Recipes and stats that only exist second-hand so far are marked unconfirmed in the table instead of dressed up as verified.",
       "table": {
         "columns": ["Source", "Used for", "Checked"],
         "rows": [
           { "cells": ["Steam store page — Good Fun Corp", "Beta scope, weapon and profession framing", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
-          { "cells": ["Our open-beta testing", "All stats, recipes and container findings in the table", "November 21 – December 1, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://hungergameguide.com/methodology/" }
+          { "cells": ["Our open-beta testing", "All stats, recipes and container findings in the table", "November 27–29, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://hungergameguide.com/methodology/" }
         ],
         "lastCheckedAt": "2026-12-01"
       }

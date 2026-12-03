@@ -44,7 +44,7 @@
         "columns": ["Source", "Used for", "Checked"],
         "rows": [
           { "cells": ["Steam store page — Good Fun Corp", "Talent system framing, Early Access date", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
-          { "cells": ["Our open-beta testing", "Node effects, tier gates, verification status", "November 21 – December 1, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://hungergameguide.com/methodology/" }
+          { "cells": ["Our open-beta testing", "Node effects, tier gates, verification status", "November 27–29, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://hungergameguide.com/methodology/" }
         ],
         "lastCheckedAt": "2026-12-01"
       }

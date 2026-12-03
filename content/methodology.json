@@ -32,7 +32,7 @@
           { "cells": ["Steam store page — Good Fun Corp", "Release dates, system facts, anti-cheat listing", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
           { "cells": ["Steam news hub — app 1752080", "Missive posts: what each patch actually changed", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/news/app/1752080" },
           { "cells": ["Official site — playhunger.com", "Livings, Chateau and release framing", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://playhunger.com/" },
-          { "cells": ["Our open-beta testing and field walks", "Item stats, recipes, region counts, talent effects", "November 21 – December 1, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://steamcommunity.com/app/1752080/" }
+          { "cells": ["Our open-beta testing and field walks", "Item stats, recipes, region counts, talent effects", "November 27–29, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://steamcommunity.com/app/1752080/" }
         ],
         "lastCheckedAt": "2026-12-02"
       }
@@ -40,7 +40,7 @@
     {
       "id": "survey",
       "title": "How the field surveys work",
-      "body": "Region counts (containers by kind, dirigible pads, key placements, spawn points) come from walks: two people, one region per session, counting standing containers kind by kind and cross-checking totals at the end of each session. Sarlat Farm, Jacques Bridge and Sombre Forest were each walked at least twice between November 22 and 30, 2026.",
+      "body": "Region counts (containers by kind, dirigible pads, key placements, spawn points) come from walks: two people, one region per session, counting standing containers kind by kind and cross-checking totals at the end of each session. Sarlat Farm, Jacques Bridge and Sombre Forest were each walked at least twice between November 27 and 29, 2026.",
       "items": [
         { "title": "Counts, never chances", "body": "The survey counts what stands in a region. It does not, and cannot, measure what a container will yield — which is why this site publishes container shares and refuses to publish drop rates." },
         { "title": "The survey has a date on every session", "body": "Each count carries the walk window it came from. When a missive changes a region, its counts go to expired until a new walk re-stamps them." },

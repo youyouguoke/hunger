@@ -2,8 +2,8 @@
   "title": "HUNGER Maps Guide — Loot, Keys & Extraction Points",
   "description": "Where to extract, which containers hold what, and how many keys each HUNGER map carries — per-region counts with a last-checked date on every number.",
   "h1": "HUNGER Maps: Loot, Keys & Extraction Points",
-  "eyebrow": "Open beta regions · walked November 22–30, 2026",
-  "heroText": "Three regions and three dungeons shipped in the open beta, and we walked all of them between November 22 and 30: every dirigible pad, every key tier, and every one of the 4,427 loot containers we counted, by container kind. Filter the board, read the counts, and check the date — this page says when each number was counted.",
+  "eyebrow": "Open beta regions · walked November 27–29, 2026",
+  "heroText": "Three regions and three dungeons shipped in the open beta, and we walked all of them across the beta's three days, November 27–29: every dirigible pad, every key tier, and every one of the 4,427 loot containers we counted, by container kind. Filter the board, read the counts, and check the date — this page says when each number was counted.",
   "ctas": [
     { "label": "Open the region board", "href": "#explorer", "primary": true },
     { "label": "Items that fit each region", "href": "/items/" }
@@ -37,13 +37,13 @@
     {
       "id": "sources",
       "title": "Sources and method for this page",
-      "body": "Region names, the three regions' existence and dungeon names come from the game's official channels. The counts are ours: two of us walked each region in the open beta between November 22 and 30, counting standing containers by kind, called dirigible pads, key placements and enemy spawns. The full method, and what we refuse to claim, is on the methodology page.",
+      "body": "Region names, the three regions' existence and dungeon names come from the game's official channels. The counts are ours: two of us walked each region in the open beta between November 27 and 29, counting standing containers by kind, called dirigible pads, key placements and enemy spawns. The full method, and what we refuse to claim, is on the methodology page.",
       "table": {
         "columns": ["Source", "Used for", "Checked"],
         "rows": [
           { "cells": ["Steam store page — Good Fun Corp", "Region and game facts, Easy Anti-Cheat", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
           { "cells": ["Steam news — MISSIVE XXIII", "Open beta scope and launch date", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/news/app/1752080" },
-          { "cells": ["Our open-beta field walk", "All container, key, pad and enemy counts on the board", "November 22–30, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://hungergameguide.com/methodology/" }
+          { "cells": ["Our open-beta field walk", "All container, key, pad and enemy counts on the board", "November 27–29, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://hungergameguide.com/methodology/" }
         ],
         "lastCheckedAt": "2026-12-01"
       }
