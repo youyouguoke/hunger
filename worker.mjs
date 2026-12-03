@@ -310,6 +310,19 @@ async function handleApiRoute(request, env, pathname) {
 
 export default {
   async fetch(request, env) {
+    // The production release gate requires the production Worker to answer
+    // its own *.workers.dev address with a 301 to the owner's domain, since
+    // the domain (hungergameguide.com) is the site's only public address.
+    // Preview keeps its workers.dev address, and the custom domain never
+    // matches a workers.dev host, so the redirect can never loop.
+    if (env.SHIPSITE_ENVIRONMENT === "production") {
+      const host = new URL(request.url).hostname.toLowerCase();
+      if (host === "workers.dev" || host.endsWith(".workers.dev")) {
+        const u = new URL(request.url);
+        return new Response(null, { status: 301, headers: { Location: "https://hungergameguide.com" + u.pathname + u.search, "Cache-Control": "public, max-age=3600" } });
+      }
+    }
+
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
 
