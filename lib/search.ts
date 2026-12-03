@@ -83,8 +83,12 @@ export function expandQuery(rawQuery: string): string[] {
 export function cellsMatch(cells: string[], rawQuery: string): boolean {
   const terms = expandQuery(rawQuery);
   if (!terms.length) return true;
-  const haystacks = cells.map((cell) => String(cell ?? "").toLowerCase());
-  return terms.some((term) => haystacks.some((cell) => cell.includes(term)));
+  // Fold diacritics on both sides so a visitor typing "belier" from the
+  // placeholder hint finds "Bélier (Brute ram)" — plain ASCII for accented names.
+  const fold = (value: string) =>
+    String(value ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const haystacks = cells.map(fold);
+  return terms.some((term) => haystacks.some((cell) => cell.includes(fold(term))));
 }
 
 /**

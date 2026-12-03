@@ -27,7 +27,7 @@
     {
       "id": "container-share",
       "title": "What the per-region share means",
-      "body": "Each item page lists the container kinds the item can appear in, and counts how many of those stand in each region. A flintlock pistol eligible in chests, racks and desks is eligible in 631 of Sarlat Farm's 1,782 containers — that is a share of where loot volume lives, and it is deliberately not a drop chance. Promising percentages of what an individual container will yield is the one number this site refuses to invent.",
+      "body": "Each item page lists the container kinds the item can appear in, and counts how many of those stand in each region. A flintlock pistol eligible in chests, racks and desks is eligible in 514 of Sarlat Farm's 1,782 containers — that is a share of where loot volume lives, and it is deliberately not a drop chance. Promising percentages of what an individual container will yield is the one number this site refuses to invent.",
       "items": [
         { "title": "Racks and chests hold hardware", "body": "Weapons cluster in racks, chests and trunks across all three regions; the counts per region sit on each weapon page." },
         { "title": "Cupboards and desks hold medicine", "body": "Bandages, salves and tourniquets come out of buildings, not field containers." },

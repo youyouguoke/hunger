@@ -47,3 +47,32 @@
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
 }
+
+/* --- /items/ compendium: one reading measure for the page's prose, sortable
+   column headers, the key-stat cell and the glance strip. Scoped to this
+   page so the other data pages keep their own measure. --- */
+.items-page .article-body{max-width:65ch;margin-inline:auto}
+.th-sort{appearance:none;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:5px;text-align:left}
+.th-sort:hover{color:var(--text)}
+.th-sort:focus-visible{outline:2px solid var(--secondary);outline-offset:2px}
+.th-sort .sort-mark{font-size:.68rem;color:var(--text-quiet)}
+.th-sort-active{color:var(--secondary)}
+.th-sort-active .sort-mark{color:var(--secondary)}
+.stat-glance{margin:0 0 14px;padding:12px 14px;background:var(--surface);border-radius:var(--radius)}
+.stat-glance-caption{margin:0 0 8px;color:var(--text-quiet);font-size:.85rem}
+.stat-glance-list{margin:0;display:flex;flex-wrap:wrap;gap:10px 28px}
+.stat-glance-item{min-width:120px}
+.stat-glance-item dt{color:var(--text-quiet);font-size:.8rem}
+.stat-glance-item dd{margin:2px 0 0;font-size:1.35rem;font-weight:700;color:var(--text);font-variant-numeric:tabular-nums}
+.items-table .key-stat .key-stat-value{display:block;max-width:16ch;font-weight:600;color:var(--text);font-variant-numeric:tabular-nums}
+.items-table .key-stat .key-stat-label{display:block;color:var(--text-quiet);font-size:.8rem}
+/* nine columns must fit the container at 1440: tighter cell padding, short
+   share headers (full wording in each header's title), shares never wrap */
+.items-page .items-table th,
+.items-page .items-table td{padding:10px 9px}
+.items-page .items-table td.region-cell{white-space:nowrap}
+@media (max-width:760px){
+  .items-table{min-width:700px}
+  .stat-glance-list{gap:8px 20px}
+  .stat-glance-item{min-width:104px}
+}

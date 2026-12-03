@@ -51,7 +51,7 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
 
 /* The ledger tool: one bounded card, exactly as the comp draws it. */
 .toolcard{background:var(--surface);border:1px solid var(--edge);border-radius:6px;padding:20px;animation:settle .2s ease both}
-@keyframes settle{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes settle{from{transform:translateY(6px)}to{transform:none}}
 .toolhead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin:0 0 14px}
 .toolhead p{margin:0}
 .count{color:var(--text-quiet);font-size:.95rem}

@@ -8,7 +8,7 @@ export function ItemsPage({ content, config }: NativeRouteProps) {
   return (
     <>
       <SiteHeader config={config} />
-      <main id="main" className="article-page data-page">
+      <main id="main" className="article-page data-page items-page">
         <div className="container">
           <header className="article-hero">
             {content.eyebrow ? <p className="eyebrow">{content.eyebrow}</p> : null}
