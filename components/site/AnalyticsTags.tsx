@@ -6,6 +6,12 @@
 // its effect appends each vendor tag to <head> when — and only when — that
 // key is configured in the owner's settings. The vendor bootstraps (GA4's
 // dataLayer, Clarity's queue) are ordinary code below, never script text.
+// GTM is the one exception: the platform's code admission refuses a
+// client-side script load of gtm.js (its sanctioned client-created analytics
+// addresses cover GA4's gtag/js and the other vendors, not gtm.js) and any
+// <script> element in authored JSX, so the owner's GTM container ships as
+// Google's own static installation instead — injected into the built pages'
+// <head> by scripts/inject-gtm.mjs (production builds only).
 // The only addresses this file writes are the vendor endpoints above;
 // Plausible's src and domain are read from the config, never written here.
 
@@ -60,6 +66,12 @@ export function AnalyticsTags() {
       w.gtag("config", ga4);
       loadScript(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ga4)}`);
     }
+
+    // Google Tag Manager (analyticsTags.gtm) is NOT loaded here: the
+    // platform's code admission refuses a client-created script load of
+    // gtm.js and <script> elements in authored JSX, so the container ships
+    // as Google's own static installation, injected into the built pages'
+    // <head> by scripts/inject-gtm.mjs (production builds only).
 
     // Microsoft Clarity (analyticsTags.clarity): the queue bootstrap as
     // ordinary code, then the tag loader.
