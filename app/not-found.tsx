@@ -1,6 +1,7 @@
 import { siteConfig } from "@/lib/site-config";
 import { recipeStyles } from "@/components/native/recipe-styles";
 import { staticAssetHref } from "@/lib/static-assets";
+import { GtmHeadTags } from "@/components/site/GtmHeadTags";
 
 // Why this file exists at all.
 //
@@ -68,6 +69,10 @@ export default function NotFound() {
   return (
     <html lang={language}>
       <head>
+        {/* The owner's GTM container (analyticsTags.gtm), the same
+            server-rendered installation every authored page carries — a 404
+            visit is a visit. Renders nothing on a preview build. */}
+        <GtmHeadTags />
         <meta charSet="utf-8" />
         <title>{`${copy.title} — ${siteConfig.brandName}`}</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />

@@ -6,7 +6,7 @@ import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { PageViewTracker } from "@/components/site/PageViewTracker";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { renderCopy } from "@/components/site/CopyText";
-import type { NativeRouteProps } from "./registry";
+import type { NativeRouteProps } from "./registry.tsx";
 
 type LegalSection = {
   id: string;
