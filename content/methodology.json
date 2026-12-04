@@ -70,7 +70,7 @@
   "faq": [
     { "question": "Why does every fact have a date?", "answer": "Because HUNGER is a live beta and facts expire. A date tells you whether the row was true in the build you are playing tonight, and the updates page shows what a missive moved." },
     { "question": "Who pays for this site?", "answer": "Display advertising is the only planned revenue — fixed placements, no paid tier, no account wall — and it is not switched on yet; the about page has the full funding note." },
-    { "question": "Can I reuse the tables?", "answer": "Yes with attribution and a link. The counts cost two people two weeks of walking; naming where they came from is the whole price." },
+    { "question": "Can I reuse the tables?", "answer": "Yes with attribution and a link. The counts cost two people three days of walking, done November 27–29, 2026; naming where they came from is the whole price." },
     { "question": "What happens when a correction is wrong?", "answer": "Nothing changes until it reproduces. A report that cannot be reproduced keeps the row untouched, and if we cannot reproduce it either, the row moves to unconfirmed rather than being silently kept or silently changed." }
   ],
   "schema": {
