@@ -25,6 +25,11 @@
       "body": "Each item page lists the container kinds it can appear in and counts how many stand in each region: a flintlock pistol eligible in chests, racks and desks is eligible in 631 of Sarlat Farm's 1,782 containers — where loot volume lives, never a drop chance. Racks and chests lean hardware, cupboards and desks lean medicine, troughs and crates lean materials; the ten-kind counts per region are on the [maps page](/maps/), and [the methodology](/methodology/) holds the no-percentages rule."
     },
     {
+      "id": "item-stats",
+      "title": "Reading the item stats",
+      "body": "Every weapon page shows the same stat rows so the numbers compare across the table. Damage is the base hit of one shot. Effective range is the distance at which the ball still lands as written — measured on our test runs, not copied from a tooltip. Reload is the full reload from empty. Rate of fire is sustained shots per minute, reloads included. All four come from the open-beta test sessions of November 27–29, 2026; a number we could only confirm second-hand stays marked unconfirmed in the table."
+    },
+    {
       "id": "sources",
       "title": "Sources for this page",
       "body": "Item behaviour is measured in the open-beta build during its November 27–29 run; the store page is the source for what the beta ships. Recipes and stats that only exist second-hand so far are marked unconfirmed in the table instead of dressed up as verified.",
@@ -41,7 +46,9 @@
   "faq": [
     { "question": "How many items are in HUNGER at launch?", "answer": "The Early Access launch on December 3, 2026 ships more than forty weapons alongside tools, medicine and materials. This compendium holds the twenty-five we have verified in the open beta; the rest arrive as measured, not as placeholders." },
     { "question": "Is the flintlock pistol worth taking?", "answer": "Early on, yes — it is free damage for zero powder investment, and the full answer with its stats, recipe and per-region container counts is on its page." },
-    { "question": "Can I craft instead of loot?", "answer": "Mostly, yes, once a Gunsmith or Artificer line is open — every recipe in the compendium lists its station, its skill level and its materials with links." }
+    { "question": "Can I craft instead of loot?", "answer": "Mostly, yes, once a Gunsmith or Artificer line is open — every recipe in the compendium lists its station, its skill level and its materials with links." },
+    { "question": "Where can I check an item's stats?", "answer": "Every item page in the table carries its full stat rows together with its crafting recipe and per-region container counts, each with the date we last measured it." },
+    { "question": "Which item stats matter most?", "answer": "Damage first, reload second, effective range third: a high-damage weapon you spend most of a fight reloading loses to a mid-damage one that is ready again quickly. Each page's worth-carrying verdict weighs all three against powder cost and carry weight." }
   ],
   "schema": {
     "type": "SoftwareApplication",
