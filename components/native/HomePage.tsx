@@ -20,7 +20,7 @@ type HomeSection = {
   id: string;
   title: string;
   body?: string;
-  items?: Array<{ title: string; body: string; image?: Media }>;
+  items?: Array<{ title: string; body: string; href?: string; image?: Media }>;
   steps?: Array<{ title: string; body: string; image?: Media }>;
   table?: {
     columns: string[];
@@ -249,7 +249,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
               <div className="cover-grid">
                 {(section.items ?? []).map((item) => (
                   <div className="cover-tile" key={item.title}>
-                    <h3>{item.title}</h3>
+                    <h3>{item.href ? <a href={item.href}>{item.title}</a> : item.title}</h3>
                     <p>{renderCopy(item.body)}</p>
                   </div>
                 ))}
@@ -307,6 +307,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                     </li>
                   ))}
                 </ul>
+                {section.body ? <p className="more-link">{renderCopy(section.body)}</p> : null}
               </aside>
             </div>
           </section>
