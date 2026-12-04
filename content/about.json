@@ -51,7 +51,7 @@
   ],
   "faq": [
     { "question": "Is this guide made by the developers of HUNGER?", "answer": "No. It is an independent fan guide, unaffiliated with and not endorsed by Good Fun Corp. Everything official comes from their channels, which are linked on every data page." },
-    { "question": "Do I need an account to use anything here?", "answer": "No. Every table, search and page works without signing in, and the site sets no tracking cookies — the aggregate page counter is the only thing measuring anything." },
+    { "question": "Do I need an account to use anything here?", "answer": "No. Every table, search and page works without signing in. Measurement stays aggregate: Google Tag Manager visit counts — the cookies it sets are listed in the cookie policy — and a server-side page counter are the only things measuring anything." },
     { "question": "Why ads instead of a paid tier?", "answer": "Because a paid tier would split the data behind a wall, and a ledger's value is being checkable by anyone. Advertising in fixed placements — once it switches on — keeps the whole site free without one." },
     { "question": "Can I suggest a topic?", "answer": "Yes — the contact form takes corrections and topic requests alike, and every message is read." }
   ],

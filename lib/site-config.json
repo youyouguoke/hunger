@@ -167,7 +167,7 @@
       "path": "/privacy/",
       "contentKey": "privacy",
       "title": "Privacy Policy — HUNGER Guide",
-      "description": "What this free unofficial HUNGER guide collects: aggregate page counts with no identifiers, plus messages you send through the contact form.",
+      "description": "What this free unofficial HUNGER guide collects: visit measurement through Google Tag Manager, aggregate page counts, plus messages you send through the contact form.",
       "index": false,
       "canonical": "/privacy/",
       "navLabel": "Privacy",
@@ -223,7 +223,7 @@
       "path": "/cookies/",
       "contentKey": "cookies",
       "title": "Cookie Policy — HUNGER Guide",
-      "description": "This free HUNGER guide runs cookie-free today: no cookies, no consent banner needed. What changes if display advertising is ever switched on.",
+      "description": "The HUNGER guide's cookie policy: Google Tag Manager (GTM-M2XKSPRW) measures visits and sets analytics cookies such as _ga — what is set, and what is never done.",
       "index": false,
       "canonical": "/cookies/",
       "navLabel": "Cookies",
@@ -1233,6 +1233,7 @@
   "footerNote": "HUNGER is an unofficial fan reference, not affiliated with or endorsed by Good Fun Corporation; the game is a trademark of Good Fun Corporation Limited. This site never asks for game or Steam credentials, and every fact shows its source and the date it was last checked.",
   "attribution": false,
   "analyticsTags": {
+    "gtm": "GTM-M2XKSPRW",
     "cloudflare": "e2bda1514b1a4dc68788dbf1c73fc089",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",

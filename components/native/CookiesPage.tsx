@@ -1,5 +1,6 @@
 // Route "/cookies/": the cookie policy. Same reading-column document shape as
-// the other policy pages; the copy states the site runs cookie-free today.
+// the other policy pages; the copy states the site measures visits through
+// Google Tag Manager and lists the cookies that measurement sets.
 
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { PageViewTracker } from "@/components/site/PageViewTracker";
