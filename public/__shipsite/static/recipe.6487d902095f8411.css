@@ -451,3 +451,22 @@ button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
   .toolhead{margin-bottom:10px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* --- Home page length (post-launch re-check): the home keeps what the
+   visitor decides with — hero, the verified ledger, and one compact row
+   each of quick answers, captures, coverage and tips — and hands depth to
+   the page whose job it is (items, talents, maps, updates, beginner's
+   guide, methodology), linked from the coverage tiles. Desktop only; the
+   phone rules above keep their own rhythm. --- */
+.more-link{margin:var(--space-4) 0 0;font-size:.9rem}
+.cover-tile h3 a{color:var(--text);text-underline-offset:3px;text-decoration-thickness:1px}
+.cover-tile h3 a:hover{color:var(--secondary)}
+@media (min-width:901px){
+  #main > section.section:not(.facts){padding-block:var(--space-5) var(--space-4)}
+  #gallery .gallery-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  #coverage .cover-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .closing{padding-block:var(--space-5) var(--space-4)}
+  .tips-row{gap:var(--space-6)}
+  .steps{gap:var(--space-4)}
+  .faq-item{margin-top:var(--space-4)}
+}

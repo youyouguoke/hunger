@@ -2,7 +2,7 @@
   "title": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
   "description": "A free unofficial hunger game guide for GOOD FUN CORP's extraction shooter: launch facts, PC requirements, maps, weapons and talents, hand-checked and dated.",
   "h1": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
-  "heroText": "HUNGER is a multiplayer first-person extraction shooter from GOOD FUN CORP, unlocking in Early Access on Steam on December 3, 2026. This site is a free unofficial hunger game guide for it: every fact below is hand-checked against the official sources and stamped with the date we last verified it. No account, no sign-up, no charge. [Report a wrong fact](/contact/) any time.",
+  "heroText": "HUNGER is a multiplayer first-person extraction shooter from GOOD FUN CORP. This free unofficial hunger game guide hand-checks every fact against official sources and stamps the date it was last verified.",
   "ctas": [
     {
       "label": "See the verified facts",
@@ -24,31 +24,19 @@
     {
       "id": "quick-answer",
       "title": "Quick answers about HUNGER",
-      "body": "New to the game or deciding whether to buy? These are the basics, straight from the official Steam page, each one checked on December 2, 2026.",
+      "body": "New to the game or deciding whether to buy? These basics come straight from the official Steam page; every number and date lives in the verified table above.",
       "items": [
         {
-          "title": "A first-person extraction shooter",
-          "body": "HUNGER is a multiplayer extraction RPG: you scavenge a decaying Europe twisted by an unknown Bacterium, run high-risk expeditions, and get out alive with what you found. Every run is a bet: lose it and the gear goes with it."
+          "title": "Scavenge a ruined Europe — and get out alive",
+          "body": "You scavenge a decaying continent twisted by an unknown Bacterium, run high-risk expeditions, and keep what you extract — lose the run and the gear goes with it."
         },
         {
-          "title": "Early Access on December 3, 2026",
-          "body": "The game unlocks on Steam in Early Access on December 3, 2026, published by GOOD FUN CORP (Good Fun Corporation Limited). The developer plans continual content and feature updates through Early Access."
+          "title": "Proximity voice, a PvPvE endgame",
+          "body": "Proximity voice chat puts other players on your frequency in every encounter, and the endgame expands into distinct PvP and PvE modes."
         },
         {
-          "title": "Windows PC only, English only",
-          "body": "The Steam listing supports Windows only, with no Mac or Linux build, and the store page is English. There is no console version listed."
-        },
-        {
-          "title": "The core loop: raid, extract, level up",
-          "body": "Progress runs from level 1 to 100 through quests, surviving Expeditions and a skill system that shifts with your choices. Loot feeds better weapons, gear, bags and armor for the next run."
-        },
-        {
-          "title": "No wipes: your progress persists",
-          "body": "Unlike many extraction shooters, HUNGER has no wipe mechanic: what you earn and unlock stays. That makes it friendlier for players who can only play a few hours a week."
-        },
-        {
-          "title": "Solo, duos, trios and the Chateau",
-          "body": "You can venture alone or in duos or trios. Between runs, the Chateau acts as a social hub where players meet, quest and trade. Proximity voice chat adds tension to every encounter, and the endgame expands into distinct PvP and PvE modes: a PvPvE mix."
+          "title": "Updates through Early Access",
+          "body": "The developer plans continual content and feature updates through Early Access."
         }
       ],
       "image": {
@@ -274,71 +262,61 @@
     {
       "id": "coverage",
       "title": "What this guide covers",
-      "body": "Once launch traffic settles, the guide's pages walk each of these in depth; the facts behind them live in the table above and get re-verified as updates land.",
+      "body": "Each of these has its own page, kept current as updates land.",
       "items": [
         {
           "title": "Weapons list & item guide",
-          "body": "Every weapon, piece of gear and crafting ingredient in the launch build, with what it does and where it fits in the raid loop, so you know what is worth carrying out."
+          "body": "Every weapon, piece of gear and crafting ingredient in the launch build, with what it does and where it fits in the raid loop.",
+          "href": "/items/"
         },
         {
           "title": "Talent list",
-          "body": "The talent tree has 100+ nodes. We track what each one actually changes, so a build choice is a decision, not a guess."
+          "body": "We track what each talent actually changes, so a build choice is a decision, not a guess.",
+          "href": "/talents/"
         },
         {
           "title": "Map guide",
-          "body": "Three maps at launch: entry points, where the valuable loot sits, and the routes that get you to an extraction alive."
+          "body": "Entry points, where the valuable loot sits, and the routes that get you to an extraction alive.",
+          "href": "/maps/"
         },
         {
           "title": "Patch notes & updates",
-          "body": "Early Access means numbers move. When GOOD FUN CORP ships an update, we diff what changed and stamp the new verification date, so a returning player sees the delta at a glance."
+          "body": "When GOOD FUN CORP ships an update, we diff what changed and stamp a fresh verification date.",
+          "href": "/updates/"
         }
       ]
     },
     {
       "id": "how-we-verify",
       "title": "How every fact is verified",
-      "body": "This guide is rebuilt around one rule: a fact you can check beats a claim you have to trust.",
+      "body": "A fact you can check beats a claim you have to trust — the full method is on [how we verify](/methodology/).",
       "items": [
         {
           "title": "Hand-checked, sourced, dated",
-          "body": "Each row is checked by hand against official sources, the Steam store data and the developer's own pages, and shows its source link and the date it was checked. Nothing is scraped blind."
-        },
-        {
-          "title": "Unclear entries stay labeled",
-          "body": "Entries the team has not yet checked by hand, like the full launch content scale while the build is still locked, keep the studio's stated wording under an Unconfirmed chip — a claim to re-check, not a number we have counted ourselves."
+          "body": "Each row is checked by hand against official sources and shows its source link and check date; entries not yet hand-checked keep the studio's wording under an Unconfirmed chip."
         },
         {
           "title": "Re-verified after updates",
-          "body": "After an official update, verified diffs are published within 24 hours as a workflow, not as a speed promise. A reader can always see how fresh a page is."
-        },
-        {
-          "title": "Runs clean and cookie-free",
-          "body": "The site keeps no account, no tracking identifiers and no cookies; it counts page views in aggregate only. See the [privacy policy](/privacy/) and the [cookie policy](/cookies/) for exactly what that means, plus the [terms of use](/terms/) for the rules around using the site."
+          "body": "After an official update, verified diffs are published within 24 hours as a workflow, not a speed promise."
         }
       ]
     },
     {
       "id": "beginner-tips",
       "title": "Beginner tips for your first expedition",
-      "body": "Drawn from the official game description and the genre's own rules, these are the habits that keep new players alive long enough to learn the maps.",
+      "body": "The habits that keep new players alive long enough to learn the maps — the full walkthrough is in the [beginner's guide](/beginners-guide/).",
       "steps": [
         {
           "title": "Extract early, extract often",
-          "body": "Your first goal is not a full bag but one successful extraction. Take what you have and leave; a small profit every run beats an empty inventory.",
-          "image": {
-            "src": "/images/hunger-steam-capsule.jpg",
-            "alt": "Official HUNGER Steam capsule art showing the game's ruined-Europe setting",
-            "credit": "Good Fun Corporation via Steam store",
-            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
-          }
+          "body": "Your first goal is one successful extraction, not a full bag — a small profit every run beats an empty inventory."
         },
         {
           "title": "Treat gear as spent money",
-          "body": "Anything you carry in can be lost. Bring gear you can afford to replace, and bank anything precious in the Chateau before you queue."
+          "body": "Bring only gear you can afford to replace, and bank anything precious in the Chateau before you queue."
         },
         {
-          "title": "Listen before you move",
-          "body": "Proximity voice chat cuts both ways: you can hear other players, and they can hear you. Stay quiet near loot others are hunting."
+          "title": "Move quiet",
+          "body": "Assume every sound you make is heard: stay quiet near loot others are hunting."
         }
       ]
     },
@@ -350,24 +328,16 @@
   ],
   "faq": [
     {
-      "question": "Is this site free to use?",
-      "answer": "Yes. Every page of this hunger game guide is free, with no account and no sign-up. You read the verified facts, take what you need back into the game, and you are never asked to register or pay for anything here."
-    },
-    {
       "question": "Where can I follow official HUNGER news?",
-      "answer": "GOOD FUN CORP posts news on its own site, [playhunger.com](https://playhunger.com/), and on its X and YouTube channels under the GOODFUNHUNGER name, with the Steam store page carrying launch announcements. This guide watches those channels, checks anything new by hand, and re-stamps the affected facts with a fresh date."
+      "answer": "GOOD FUN CORP posts on its own site, [playhunger.com](https://playhunger.com/), and on its X and YouTube channels under the GOODFUNHUNGER name, with Steam carrying launch announcements."
     },
     {
       "question": "Does HUNGER cost money?",
-      "answer": "HUNGER is a paid title on Steam. It is not free to play, and the developer has said the price will rise gradually as new content ships during Early Access. Check the official Steam page for the current price; this site itself charges nothing."
-    },
-    {
-      "question": "Is this guide official?",
-      "answer": "No. HUNGER is an independent, unofficial fan reference. It is not affiliated with or endorsed by Good Fun Corporation, and it uses no developer branding. Every fact it publishes names its official source and the date it was checked."
+      "answer": "HUNGER is a paid title on Steam — not free to play — and the developer has said the price will rise gradually as new content ships during Early Access; this site itself charges nothing."
     },
     {
       "question": "I think a fact here is wrong. What do I do?",
-      "answer": "Tell us through the [contact form](/contact/). Include the page, the fact you disagree with, what you expected, and if you can, where you saw the difference in game. Corrections are re-checked by hand and the row is re-stamped with a new date."
+      "answer": "Tell us through the [contact form](/contact/) with the page and the fact you disagree with; corrections are re-checked by hand and the row re-stamped with a new date."
     }
   ],
   "schema": {
