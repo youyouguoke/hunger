@@ -22,7 +22,7 @@ export function ItemsPage({ content, config }: NativeRouteProps) {
               </div>
             ) : null}
           </header>
-          <section className="article-section" id="compendium">
+          <section className="article-section" id="explorer">
             <h2>Browse the full compendium</h2>
             <ItemsSearch />
           </section>

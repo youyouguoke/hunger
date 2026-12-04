@@ -75,7 +75,7 @@ function Paragraphs({ body }: { body: string }) {
   return (
     <>
       {body.split("\n\n").map((p, i) => (
-        <p key={i}>{p}</p>
+        <p key={i}>{renderCopy(p)}</p>
       ))}
     </>
   );
