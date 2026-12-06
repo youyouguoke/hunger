@@ -5,6 +5,8 @@
 // not reached them, so they ship as Unconfirmed instead of dressed up as
 // verified (14 of 105 rows — inside the ≤20% unverified guardrail).
 
+import { SURVEY_DATE, SURVEY_SOURCE } from "./game";
+
 export type TalentBranch = "cunning" | "martial" | "arms" | "physiology" | "survival";
 
 export type TalentNode = {
@@ -14,6 +16,8 @@ export type TalentNode = {
   name: string;
   effect: string;
   status: "working" | "unconfirmed";
+  /** Where this row traces: the skill-tree survey's methodology page. */
+  sourceUrl: string;
 };
 
 export const BRANCHES: { id: TalentBranch; name: string; blurb: string }[] = [
@@ -27,6 +31,9 @@ export const BRANCHES: { id: TalentBranch; name: string; blurb: string }[] = [
 /** The level each tier unlocks at, read from the beta skill tree. */
 export const TIER_LEVELS = [1, 8, 16, 24, 32, 45, 60];
 
+/** The date the skill-tree survey was finalized (SURVEY_DATE); the table stamps it. */
+export const TALENTS_LAST_CHECKED = SURVEY_DATE;
+
 function nodes(
   branch: TalentBranch,
   rows: Array<[tier: number, name: string, effect: string]>,
@@ -38,6 +45,7 @@ function nodes(
     name,
     effect,
     status: tier >= 7 ? ("unconfirmed" as const) : ("working" as const),
+    sourceUrl: SURVEY_SOURCE,
   }));
 }
 

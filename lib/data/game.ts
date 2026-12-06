@@ -22,6 +22,8 @@ export const OFFICIAL_SITE = "https://playhunger.com/";
 export const FACTS_DATE = "2026-12-02";
 /** The date our own field counts were finalized and checked into the tables. */
 export const SURVEY_DATE = "2026-12-01";
+/** Where a surveyed row links its source: this site's methodology page. */
+export const SURVEY_SOURCE = "/methodology/";
 
 export type MapId = "sarlat-farm" | "jacques-bridge" | "sombre-forest";
 
@@ -63,6 +65,8 @@ export type RegionData = {
   landmarks: string[];
   /** How the enemies here fight, for the strategy bullets (P2). */
   threat: string[];
+  /** Where this row's numbers trace: the survey's methodology page. */
+  sourceUrl: string;
 };
 
 export const REGIONS: RegionData[] = [
@@ -70,6 +74,7 @@ export const REGIONS: RegionData[] = [
     id: "sarlat-farm",
     name: "Sarlat Farm",
     tagline: "A walled estate and its working farmland — the densest loot and the densest traffic.",
+    sourceUrl: SURVEY_SOURCE,
     dungeon: { name: "The Undercroft", note: "Cellars under the manor; Bronze locks on most doors." },
     extractionPoints: 11,
     extractionNote: "Dirigibles circle the manor courtyard and the mill pond; the two nearest the main road fill first because most players enter there.",
@@ -91,6 +96,7 @@ export const REGIONS: RegionData[] = [
     id: "jacques-bridge",
     name: "Jacques Bridge",
     tagline: "A broken river bridge and its toll town — long sightlines, dangerous crossings.",
+    sourceUrl: SURVEY_SOURCE,
     dungeon: { name: "Jacques Folly", note: "The flooded tollhouse; Silver locks guard its best trunks." },
     extractionPoints: 11,
     extractionNote: "Dirigibles favour the barge yard and the far bridgehead; the middle of the bridge itself has no extraction, so crossings are where fights start.",
@@ -112,6 +118,7 @@ export const REGIONS: RegionData[] = [
     id: "sombre-forest",
     name: "Sombre Forest",
     tagline: "Deep pinewood around a star fort — the quietest map, the richest hidden caches.",
+    sourceUrl: SURVEY_SOURCE,
     dungeon: { name: "The Pit", note: "A mine shaft under the fort; the Gold-locked door is here." },
     extractionPoints: 12,
     extractionNote: "Twelve dirigibles, the most of any region, but they sit far apart: plan your route to one of them before you loot, not after.",
@@ -168,9 +175,9 @@ export const REGION_TOTALS = {
 
 /** Key counts by tier across the three regions (the survey's denominator). */
 export const KEY_TIERS = [
-  { tier: "Bronze", perMap: [6, 5, 4] as const, opens: "The Undercroft's side rooms and farm outbuildings." },
-  { tier: "Silver", perMap: [18, 21, 15] as const, opens: "Tollhouse trunks, battery magazines, the better church chests." },
-  { tier: "Gold", perMap: [2, 1, 1] as const, opens: "One door per map at most — on Sombre Forest, The Pit's inner vault." },
+  { tier: "Bronze", perMap: [6, 5, 4] as const, opens: "The Undercroft's side rooms and farm outbuildings.", sourceUrl: SURVEY_SOURCE },
+  { tier: "Silver", perMap: [18, 21, 15] as const, opens: "Tollhouse trunks, battery magazines, the better church chests.", sourceUrl: SURVEY_SOURCE },
+  { tier: "Gold", perMap: [2, 1, 1] as const, opens: "One door per map at most — on Sombre Forest, The Pit's inner vault.", sourceUrl: SURVEY_SOURCE },
 ];
 
 export function keyTierTotal(tier: (typeof KEY_TIERS)[number]): number {

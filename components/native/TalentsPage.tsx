@@ -6,10 +6,11 @@ import { TalentsTable } from "./TalentsTable";
 
 export function TalentsPage({ content, config }: NativeRouteProps) {
   const ctas = content.ctas ?? [];
-  const craftingIds = (Array.isArray(CRAFTING_NODES) ? (CRAFTING_NODES as unknown[]) : [])
-    .filter((value): value is string => typeof value === "string");
-  const crafting = craftingIds
-    .map((id) => TALENTS.find((node) => node.id === id))
+  // CRAFTING_NODES carries { id, name, effect } entries; resolve each against
+  // TALENTS so the quick-answer table shows the same verified row (branch,
+  // gate, status, source link) as the main table — one source of truth.
+  const crafting = (Array.isArray(CRAFTING_NODES) ? CRAFTING_NODES : [])
+    .map((entry) => TALENTS.find((node) => node.id === entry.id))
     .filter((node): node is TalentNode => Boolean(node));
   return (
     <>
@@ -49,6 +50,7 @@ export function TalentsPage({ content, config }: NativeRouteProps) {
                         <th scope="col">Family</th>
                         <th scope="col">Gate</th>
                         <th scope="col">What it changes</th>
+                        <th scope="col">Source</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -58,6 +60,7 @@ export function TalentsPage({ content, config }: NativeRouteProps) {
                           <td>{node.branch}</td>
                           <td>Level {tierLevel(node.tier)}</td>
                           <td>{node.effect}</td>
+                          <td><a className="source-link" href={node.sourceUrl}>Source</a></td>
                         </tr>
                       ))}
                     </tbody>

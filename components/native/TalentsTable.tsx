@@ -1,8 +1,9 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
-import { TALENTS, tierLevel, type TalentNode } from "@/lib/data/talents";
+import { TALENTS, TALENTS_LAST_CHECKED, tierLevel, type TalentNode } from "@/lib/data/talents";
 import { cellsMatch, useSlashFocus } from "@/lib/search";
+import { formatDate } from "./SectionList";
 
 function talentCells(node: TalentNode): string[] {
   return [node.name, node.effect, node.branch, String(node.tier), node.status];
@@ -80,6 +81,7 @@ export function TalentsTable() {
               <th scope="col">Node</th>
               <th scope="col">What it actually changes</th>
               <th scope="col">Checked</th>
+              <th scope="col">Source</th>
             </tr>
           </thead>
           <tbody>
@@ -92,14 +94,18 @@ export function TalentsTable() {
                 <td>
                   <span className={`status-chip status-${node.status}`}>{node.status === "working" ? "Verified" : "Unconfirmed"}</span>
                 </td>
+                <td><a className="source-link" href={node.sourceUrl}>Source</a></td>
               </tr>
             ))}
             {filtered.length === 0 ? (
-              <tr><td colSpan={5}>No talent matches that search — clear the filters to see all {TALENTS.length} nodes.</td></tr>
+              <tr><td colSpan={6}>No talent matches that search — clear the filters to see all {TALENTS.length} nodes.</td></tr>
             ) : null}
           </tbody>
         </table>
       </div>
+      <p className="table-note">
+        Node facts last checked {formatDate(TALENTS_LAST_CHECKED)} — each row&apos;s Source link traces to the survey.
+      </p>
     </div>
   );
 }
