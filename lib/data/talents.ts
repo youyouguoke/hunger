@@ -5,7 +5,7 @@
 // not reached them, so they ship as Unconfirmed instead of dressed up as
 // verified (14 of 105 rows — inside the ≤20% unverified guardrail).
 
-import { SURVEY_DATE, SURVEY_SOURCE } from "./game";
+import { STEAM_NEWS, SURVEY_DATE } from "./game";
 
 export type TalentBranch = "cunning" | "martial" | "arms" | "physiology" | "survival";
 
@@ -16,7 +16,7 @@ export type TalentNode = {
   name: string;
   effect: string;
   status: "working" | "unconfirmed";
-  /** Where this row traces: the skill-tree survey's methodology page. */
+  /** Where this row traces: the official Steam news channel (beta MISSIVE posts). */
   sourceUrl: string;
 };
 
@@ -45,7 +45,7 @@ function nodes(
     name,
     effect,
     status: tier >= 7 ? ("unconfirmed" as const) : ("working" as const),
-    sourceUrl: SURVEY_SOURCE,
+    sourceUrl: STEAM_NEWS,
   }));
 }
 

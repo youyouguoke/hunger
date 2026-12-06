@@ -104,7 +104,7 @@ export function TalentsTable() {
         </table>
       </div>
       <p className="table-note">
-        Node facts last checked {formatDate(TALENTS_LAST_CHECKED)} — each row&apos;s Source link traces to the survey.
+        Node facts last checked {formatDate(TALENTS_LAST_CHECKED)} — each row&apos;s Source link opens the official Steam news channel.
       </p>
     </div>
   );

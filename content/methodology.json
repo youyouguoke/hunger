@@ -19,8 +19,7 @@
           { "cells": ["Working", "Verified in the current open-beta build by this site's own testing or an official source, and re-walked every patch.", "About 92% of rows"], "status": "working" },
           { "cells": ["Unconfirmed", "Reported by a credible channel but not yet reproduced by this site — named as such, never dressed up.", "Under 8% of rows"], "status": "unconfirmed" },
           { "cells": ["Expired", "Was true and a patch broke it; kept visible with the date it broke so the diff is readable.", "None right now"], "status": "expired" }
-        ],
-        "lastCheckedAt": "2026-12-02"
+        ]
       }
     },
     {
