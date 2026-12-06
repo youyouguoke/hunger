@@ -1,6 +1,20 @@
 {
   "contract": "shipsite.backend-manifest.v1",
   "backendMode": "WORKER_REQUIRED",
+  "secrets": [
+    {
+      "name": "ADSTERRA_POPUNDER_CODE",
+      "type": "string",
+      "optional": true,
+      "description": "The owner's Adsterra Popunder placement snippet for hungergameguide.com. worker.mjs injects it immediately before </head> on production pages only; empty until the owner provides it through the platform's secure key flow, and while empty the placement injects nothing."
+    },
+    {
+      "name": "ADSTERRA_SOCIAL_BAR_CODE",
+      "type": "string",
+      "optional": true,
+      "description": "The owner's Adsterra Social Bar placement snippet for hungergameguide.com. worker.mjs injects it immediately before </body> on production pages only; empty until the owner provides it through the platform's secure key flow, and while empty the placement injects nothing."
+    }
+  ],
   "tables": [
     {
       "name": "shipsite_contact_messages",
