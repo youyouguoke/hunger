@@ -23,7 +23,7 @@
     {
       "id": "third-parties",
       "title": "Third parties",
-      "body": "The site runs on a static host and a domain registrar, and visit measurement runs through Google Tag Manager. That is the whole list today. If display advertising is ever switched on, the ad network would be added here together with a cookie notice and an opt-out, and this page would say so before that code runs."
+      "body": "The site runs on a static host and a domain registrar, and visit measurement runs through Google Tag Manager. That is the whole list today: display advertising, planned through the ad network Adsterra, is not switched on yet. When it is switched on, Adsterra joins this list together with a cookie notice and an opt-out, and this page says so in the same update that turns advertising on — from that update on, the opt-out stops this browser's ad code server-side, before any ad script loads."
     },
     {
       "id": "your-rights",
