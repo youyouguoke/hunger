@@ -29,7 +29,7 @@
     {
       "id": "how-points-work",
       "title": "How talent points and tiers work",
-      "body": "Nodes unlock in seven tiers behind level gates — tiers open at level 1, 8, 16, 24, 32, 45 and 60. Points are earned per character and survive death, which is why the beginner guide tells you to die once on purpose: the tree, unlike the pack, is permanent.",
+      "body": "Nodes unlock in seven tiers behind level gates — tiers open at level 1, 8, 16, 24, 32, 45 and 60. Points are earned per character and survive death, which is why the beginner guide tells you to die once on purpose: the tree, unlike the pack, is permanent. Points pair with gear, not against it — the [Loadouts Guide](/loadouts/) matches a full kit to every playstyle.",
       "items": [
         { "title": "Five families, five playstyles", "body": "Cunning covers stealth and locks, Martial melee and stagger, Arms firearms and powder, Physiology health and hunger, Survival craft and camp. A build is two families deep, not five." },
         { "title": "Numbers beat adjectives", "body": "Where the game shows a number — minus eight percent reload, plus ten maximum health — the table shows that number. Where it shows only prose, the row keeps the prose and takes no liberty with it." },

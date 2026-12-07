@@ -42,8 +42,19 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
             {route.path === "/beginners-guide/" ? (
               <RelatedGuides
                 links={[
+                  { href: "/loadouts/", label: "Loadouts: kits for every playstyle" },
                   { href: "/talents/", label: "Talent list and tier gates" },
                   { href: "/maps/", label: "Maps: loot, keys and extraction points" },
+                ]}
+              />
+            ) : null}
+            {route.path === "/loadouts/" ? (
+              <RelatedGuides
+                links={[
+                  { href: "/items/", label: "Items & weapons compendium" },
+                  { href: "/talents/", label: "Talent list and tier gates" },
+                  { href: "/maps/", label: "Maps: loot, keys and extraction points" },
+                  { href: "/beginners-guide/", label: "Beginner's guide: first login to first extraction" },
                 ]}
               />
             ) : null}

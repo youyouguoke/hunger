@@ -43,7 +43,12 @@ export function MapsPage({ content, config }: NativeRouteProps) {
                 <FaqList faq={content.faq} />
               </section>
             ) : null}
-            <RelatedGuides links={[{ href: "/talents/", label: "Talent list and tier gates" }]} />
+            <RelatedGuides
+              links={[
+                { href: "/loadouts/", label: "Loadouts: kits for every playstyle" },
+                { href: "/talents/", label: "Talent list and tier gates" },
+              ]}
+            />
           </div>
         </div>
       </main>

@@ -39,7 +39,7 @@
     {
       "id": "bring",
       "title": "What to bring on expedition one",
-      "body": "Five slots, all common or uncommon gear. Full stats, recipes and a worth-carrying verdict for each sit on the items page.",
+      "body": "Five slots, all common or uncommon gear. Full stats, recipes and a worth-carrying verdict for each sit on the items page. Once you outgrow a starter kit, the [HUNGER Loadouts Guide](/loadouts/) builds a full kit for every playstyle.",
       "items": [
         { "title": "A mace or flintlock pistol", "body": "One weapon is enough on Sarlat, and the mace never runs out of powder. Both links carry their stats and recipes: the flintlock pistol and the mace." },
         { "title": "Two field bandages", "body": "Thirty-five health over four seconds each. They stop light bleeds, which is what Dregs actually deal." },

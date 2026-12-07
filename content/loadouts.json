@@ -1,0 +1,150 @@
+{
+  "title": "HUNGER Loadouts — Weapon & Talent Kits per Playstyle",
+  "description": "Ready-to-copy HUNGER loadouts for each playstyle: cheap starter kit, cautious solo extraction, aggressive push — built from measured stats with budget swaps.",
+  "h1": "HUNGER Loadouts Guide — Kits for Every Playstyle",
+  "heroText": "Three kits, one per playstyle, and every slot earns its pick with numbers measured on this site's own pages. The kits are checked and dated against the open-beta build; when a missive changes the numbers, the updates page names the diff and these kits get re-picked.",
+  "ctas": [
+    {
+      "label": "Open the items list",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Check talent values",
+      "href": "/talents/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "kits-at-a-glance",
+      "title": "The three kits at a glance",
+      "body": "Pick the row that matches how you want to play, scroll to its section for the reasoning, and copy the kit before your next expedition. The picks are names only here — the why and the numbers live in each kit's own section.",
+      "items": [
+        {
+          "title": "Cheap starter kit — for a first extraction",
+          "body": "Mace, two field bandages, lockpick, powder horn, and one talent from the stamina line. Built to cost almost nothing and lose almost nothing."
+        },
+        {
+          "title": "Cautious solo — for players who avoid fights",
+          "body": "Flintlock pistol, field bandages, cooked camp food, and talents that stretch your legs. The whole kit is about reaching a far dirigible pad alive."
+        },
+        {
+          "title": "Aggressive push — for players hunting PvP",
+          "body": "Flintlock pistol to open, the mace to close, field bandages, and stamina talents. Built around starting fights on your terms and finishing them on foot."
+        }
+      ]
+    },
+    {
+      "id": "starter-kit",
+      "title": "The cheap starter kit",
+      "body": "This is the kit for expedition one on Sarlat Farm. If the run itself is new to you, the [beginner's guide](/beginners-guide/) walks the evening step by step; this section only argues the shopping list. Every item here is common or uncommon gear, which is the whole point: a kit you can afford twice is a kit you can actually learn from.",
+      "items": [
+        {
+          "title": "Weapon: the [mace](/items/mace/)",
+          "body": "It never runs out of powder, which means your only weapon is never a spent slot. On Sarlat, where the Dregs respawn slowly enough to out-walk, one dependable melee weapon is all a first extraction needs."
+        },
+        {
+          "title": "Healing: two [field bandages](/items/field-bandage/)",
+          "body": "Thirty-five health over four seconds each, and they stop light bleeds — which is what the Dregs actually deal. Two is the floor for a run where you plan to be touched at all."
+        },
+        {
+          "title": "Utility: a [lockpick](/items/lockpick/) and a [powder horn](/items/powder-horn/)",
+          "body": "Bronze locks are most of what a beginner meets, and one pick handles roughly ten of them before it snaps. The horn carries twenty charges and doubles as a reagent the moment you open a Gunsmith line — utility now, progress later."
+        },
+        {
+          "title": "Talent: the first pick on the stamina line ([talents](/talents/))",
+          "body": "Your survival plan on a first run is walking away, and walking away is a stamina bill. Take the stamina line's opening talent before anything cleverer — its current value is listed on its page."
+        }
+      ]
+    },
+    {
+      "id": "cautious-solo",
+      "title": "The cautious solo extraction loadout",
+      "body": "This kit is for the player who never wants the fight — only the exit. Its logic is borrowed straight from the beginner's guide: extract early, bank the run, and treat every confrontation as a cost. A called dirigible pad shows a countdown to every player on the map, so the pad is the most dangerous spot for about a minute before touchdown — which means your real weapon is the legs to arrive from far away, late.",
+      "items": [
+        {
+          "title": "Weapon: the [flintlock pistol](/items/flintlock-pistol/)",
+          "body": "You carry it hoping never to fire it. A single shot toward a fight you are declining is often the entire argument, and range is the one thing that lets an argument end before it becomes a fight. Nothing else in a cautious kit does that job."
+        },
+        {
+          "title": "Healing: field bandages",
+          "body": "The same bandages as the starter kit, carried in the same spirit — for the Dregs you failed to out-walk. A cautious player meets fewer fights, so the bandages are insurance, not a plan."
+        },
+        {
+          "title": "Food: cooked camp meals",
+          "body": "Hunger drains stamina before it drains health, and a dead sprint on an empty stomach ends at the worst moment. Cook at camp before you set out: camp cooking beats carried rations on cost, and a cautious run is mostly running."
+        },
+        {
+          "title": "Talents: the stamina line ([talents](/talents/))",
+          "body": "The entire kit is arithmetic about distance — how far the next pad is, how much sprint you have left. Stamina talents raise the budget every other decision spends from. Region-by-region pad counts, so you can plan a route with backups, sit on the [maps page](/maps/)."
+        }
+      ]
+    },
+    {
+      "id": "aggressive-push",
+      "title": "The aggressive push loadout",
+      "body": "This kit is for the player who treats other expeditions as loot with legs. The difference from the cautious kit is not more firepower — it is the same two weapons arranged as an opening and a finish, and talents that serve the chase.",
+      "items": [
+        {
+          "title": "Opener: the [flintlock pistol](/items/flintlock-pistol/)",
+          "body": "The hunter chooses when the fight starts, and starting it at range is what lets you choose. The pistol is your initiative: fire first, from the distance you want, before the other pack is arranged."
+        },
+        {
+          "title": "Finisher: the [mace](/items/mace/)",
+          "body": "Fights close to melee, and the mace is already in your hands when they do. It finishes what the pistol starts without asking your powder supply for permission — which matters on the third fight of a run, not the first."
+        },
+        {
+          "title": "Healing: field bandages",
+          "body": "A pusher meets more fights, so the bandages stop being insurance and become a consumable. Pack them the way a cautious player packs lockpicks: expecting to use them all."
+        },
+        {
+          "title": "Talents: the stamina line ([talents](/talents/))",
+          "body": "Chasing and escaping are the same stat. Whether the fight goes your way or badly, the stamina line decides whether you finish it or watch it walk away — current values on each talent's page."
+        }
+      ]
+    },
+    {
+      "id": "budget-swaps",
+      "title": "Budget swaps, kit by kit",
+      "body": "Each swap below keeps the kit's logic intact while cutting its price. If a swap makes the kit worse at its own job, it is not on this list.",
+      "items": [
+        {
+          "title": "Starter kit: drop the lockpick and the powder horn",
+          "body": "The starter kit is already the floor, so its swap is subtraction. The mace and one bandage still make a legal kit for a gathering-only first run; add the utility slots back the moment you have banked anything."
+        },
+        {
+          "title": "Cautious solo: run it unarmed until you bank a pistol",
+          "body": "A cautious playstyle needs less firepower than any other, which is why this swap costs it least. A gathering-only route with no weapon works — the pistol is the first thing to buy back."
+        },
+        {
+          "title": "Aggressive push: the mace-only version",
+          "body": "Losing the pistol means losing the initiative, so play the wait: let fights close before you commit. The powder you save funds the horn back — and with it, the real kit."
+        }
+      ]
+    },
+    {
+      "id": "freshness",
+      "title": "When these picks were last verified",
+      "body": "These kits were last verified on **December 2, 2026**, against the open-beta build on Steam, ahead of HUNGER's Early Access launch on December 3, 2026. Picks can change after any patch or missive: when an official update moves a number this page depends on, the [updates page](/updates/) publishes the diff within 24 hours of the update, and the affected kits here get re-picked and a new check date. If a kit reads strangely after a patch, trust the diff page over your memory of this one."
+    },
+    {
+      "id": "unofficial",
+      "title": "An unofficial fan guide",
+      "body": "This page is an unofficial fan guide. It is not affiliated with, endorsed by, or produced with Good Fun Corp, and nothing here implies official approval. Every number on it was measured from the game's own public materials and dated — see the item and talent pages for the per-entry sources."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which Living should I pick for these kits?",
+      "answer": "Any of them. The six Livings — Gabriel, Eva, Hugo, Marie, Otto and Serine — set your starting professions and voice; the kits above work across all six, and your Living choice is really about which crafting line you open first."
+    },
+    {
+      "question": "What happens to these kits when I die?",
+      "answer": "You keep your talents and Chateau progress and lose the pack you carried — so a death costs the gear, never the picks. Re-kit from the bank and run the same loadout."
+    },
+    {
+      "question": "Do you have squad versions of these loadouts?",
+      "answer": "Not yet — this page is written for solo expeditions, like the rest of the guides. Proximity voice exists and squads are stronger, so treat these kits as the solo baseline a squad version would build from."
+    }
+  ]
+}
