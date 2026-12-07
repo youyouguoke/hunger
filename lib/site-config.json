@@ -250,6 +250,9 @@
     {
       "path": "/loadouts/",
       "contentKey": "loadouts",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
       "role": "guide",
       "title": "HUNGER Loadouts — Weapon & Talent Kits per Playstyle",
       "description": "Ready-to-copy HUNGER loadouts for each playstyle: cheap starter kit, cautious solo extraction, aggressive push — built from measured stats with budget swaps.",
@@ -1253,7 +1256,6 @@
   "attribution": false,
   "analyticsTags": {
     "cloudflare": "e2bda1514b1a4dc68788dbf1c73fc089",
-    "gtm": "GTM-M2XKSPRW",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "hungergameguide.com"
