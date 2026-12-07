@@ -80,6 +80,10 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
 .field-error{color:var(--bad);font-size:.85rem;margin:6px 0 0}
 .empty-note{margin:8px 0 0;padding:10px 14px;font-size:.9rem;color:var(--text);background:var(--surface-raised);border:1px solid var(--edge);border-radius:var(--radius)}
 .toolfoot{color:var(--text-quiet);font-size:.85rem;margin:14px 0 0}
+.result-actions{display:flex;gap:var(--space-2);margin:0 0 var(--space-3)}
+.returnpath{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--band);padding-block:var(--space-4)}
+.returnpath-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);flex-wrap:wrap}
+.returnpath-inner p{margin:0;color:var(--text)}
 table.ledger{font-variant-numeric:tabular-nums}
 .ledger th{text-align:left;font-weight:600;color:var(--text-quiet);font-size:.85rem;padding:10px 14px;border-bottom:1px solid var(--line)}
 .ledger td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}

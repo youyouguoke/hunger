@@ -12,7 +12,7 @@
       "items": [
         {
           "title": "Visit measurement",
-          "body": "To see which pages help visitors, the site measures visits through Google Tag Manager (GTM-M2XKSPRW); the analytics tags it loads set cookies on your device, such as _ga, as the cookie policy lists. Separately, the site counts which pages are looked up most on the server with no device identifiers attached. We use these totals to decide which facts to verify next. Nothing about a single visit is stored by the site itself."
+          "body": "To see which pages help visitors, the site measures visits through Google Tag Manager (GTM-M2XKSPRW); the analytics tags it loads set cookies on your device, such as _ga, as the cookie policy lists. Separately, the site counts which pages are looked up most on the server with no device identifiers attached. We use these totals to decide which facts to verify next. Nothing about a single visit is stored by the site itself. One small exception on the home page: the site keeps a marker in your browser's local storage — the date of your first visit and the title of the section you last used — so it can greet you when you return and link you back to that section. The marker holds no identifier, no account and nothing personal, it never leaves your browser, clearing the site's data in your browser removes it, and a browser that sends Do Not Track or Global Privacy Control never receives it."
         },
         {
           "title": "Messages you send",

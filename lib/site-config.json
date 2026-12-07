@@ -1233,6 +1233,7 @@
   "footerNote": "HUNGER is an unofficial fan reference, not affiliated with or endorsed by Good Fun Corporation; the game is a trademark of Good Fun Corporation Limited. This site never asks for game or Steam credentials, and every fact shows its source and the date it was last checked.",
   "attribution": false,
   "analyticsTags": {
+    "gtm": "GTM-M2XKSPRW",
     "cloudflare": "e2bda1514b1a4dc68788dbf1c73fc089",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",

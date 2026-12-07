@@ -9,6 +9,7 @@
 import { Fragment, type ReactNode } from "react";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { PageViewTracker } from "@/components/site/PageViewTracker";
+import { ReturnPath } from "@/components/site/ReturnPath";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { LedgerQuery, type LedgerDataset, type LedgerRow } from "./LedgerQuery";
 import type { NativeRouteProps } from "./registry";
@@ -203,6 +204,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                 }}
                 rowMedia={rowMedia}
                 strings={strings.ledger}
+                toolTitle={section.title}
               />
               {section.table?.tableFootnote ? (
                 <p className="toolfoot">{renderCopy(section.table.tableFootnote)}</p>
@@ -355,6 +357,10 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
       <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
         {hero}
+        <ReturnPath
+          fallbackTool={{ id: "live-data", label: liveData?.title ?? strings.ledger.searchLabel, href: "#live-data" }}
+          strings={strings.returnPath}
+        />
         {liveData ? renderSection(liveData, -1) : null}
         {flow.map(renderSection)}
         {faq}

@@ -8,7 +8,7 @@
     {
       "id": "cookies",
       "title": "Cookies",
-      "body": "This site loads Google Tag Manager (GTM-M2XKSPRW) to measure visits, and the analytics tags it runs set cookies on your device such as _ga, which stores a random identifier that tells one visit from a later one. This page lists the site's cookie-using practices and is updated before a new one is introduced. To learn which pages help visitors, the live site also counts page views and clicks in aggregate with no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "body": "This site loads Google Tag Manager (GTM-M2XKSPRW) to measure visits, and the analytics tags it runs set cookies on your device such as _ga, which stores a random identifier that tells one visit from a later one. This page lists the site's cookie-using practices and is updated before a new one is introduced. To learn which pages help visitors, the live site also counts page views and clicks in aggregate with no cookies, no visitor or session identifier; individual counts are not linked to each other or to you. One exception, described in the privacy policy too: the home page keeps a small marker in your browser's local storage — the date of your first visit and the title of the section you last used, nothing personal and never sent to any server — so it can greet a returning visitor and link back to that section. A browser that sends Do Not Track or Global Privacy Control receives no marker and is not counted, and clearing the site's data in the browser removes the marker."
     },
     {
       "id": "advertising",
