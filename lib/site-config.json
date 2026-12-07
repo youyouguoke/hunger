@@ -246,6 +246,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-02"
+    },
+    {
+      "path": "/glossary/",
+      "contentKey": "glossary",
+      "role": "directory",
+      "title": "HUNGER Glossary — Every Term in Plain Words (Unofficial)",
+      "description": "Plain-word definitions of every HUNGER term you meet in guides and patch notes — extraction, wipe, tier, reload and more. Unofficial fan guide, with check date.",
+      "index": true,
+      "navLabel": "Glossary",
+      "lastModified": "2026-12-07",
+      "canonical": "/glossary/"
     }
   ],
   "nav": [
@@ -268,6 +279,10 @@
     {
       "label": "Talents",
       "href": "/talents/"
+    },
+    {
+      "label": "Glossary",
+      "href": "/glossary/"
     }
   ],
   "navGroups": [],
@@ -1196,6 +1211,10 @@
         {
           "label": "How we verify",
           "href": "/methodology/"
+        },
+        {
+          "label": "Glossary",
+          "href": "/glossary/"
         }
       ]
     },

@@ -42,6 +42,7 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
             {route.path === "/beginners-guide/" ? (
               <RelatedGuides
                 links={[
+                  { href: "/glossary/", label: "Glossary: every term in plain words" },
                   { href: "/talents/", label: "Talent list and tier gates" },
                   { href: "/maps/", label: "Maps: loot, keys and extraction points" },
                 ]}

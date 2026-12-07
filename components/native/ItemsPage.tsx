@@ -35,7 +35,7 @@ export function ItemsPage({ content, config }: NativeRouteProps) {
                 <FaqList faq={content.faq} />
               </section>
             ) : null}
-            <RelatedGuides links={[{ href: "/talents/", label: "Talent list and tier gates" }]} />
+            <RelatedGuides links={[{ href: "/glossary/", label: "Glossary: every term in plain words" }, { href: "/talents/", label: "Talent list and tier gates" }]} />
           </div>
         </div>
       </main>
