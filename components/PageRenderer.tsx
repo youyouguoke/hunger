@@ -320,6 +320,15 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
     name: config.brandName,
     url: homeUrl,
     ...(config.brandLogo ? { logo: absoluteSiteUrl(config.brandLogo) } : {}),
+    ...(config.contactEmail
+      ? {
+          contactPoint: {
+            "@type": "ContactPoint" as const,
+            contactType: "customer support",
+            email: config.contactEmail,
+          },
+        }
+      : {}),
   } : null;
   const websiteSchema = isHome ? {
     "@context": "https://schema.org",

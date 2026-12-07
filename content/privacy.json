@@ -16,7 +16,7 @@
         },
         {
           "title": "Messages you send",
-          "body": "If you write through the contact form, we keep your message only as long as it takes to reply and act on it, or until you ask us to delete it."
+          "body": "If you write through the contact form, or by email to hello@hungergameguide.com, we keep your message only as long as it takes to reply and act on it, or until you ask us to delete it."
         }
       ]
     },
@@ -28,7 +28,7 @@
     {
       "id": "your-rights",
       "title": "Your rights",
-      "body": "You can ask what a message of yours contains, or have it deleted, through the contact form. California visitors: if advertising later deploys, a sale or sharing notice and an opt-out link will appear here as required by the CCPA/CPRA."
+      "body": "You can ask what a message of yours contains, or have it deleted, through the contact form or by email to hello@hungergameguide.com. California visitors: if advertising later deploys, a sale or sharing notice and an opt-out link will appear here as required by the CCPA/CPRA."
     }
   ],
   "schema": {
