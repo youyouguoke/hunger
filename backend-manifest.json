@@ -1,67 +1,231 @@
 {
   "contract": "shipsite.backend-manifest.v1",
   "backendMode": "WORKER_REQUIRED",
-  "secret_names": [
-    "ADSTERRA_POPUNDER_CODE",
-    "ADSTERRA_SOCIAL_BAR_CODE"
-  ],
-  "tables": [
+  "backend_mode": "WORKER_REQUIRED",
+  "implementation_status": "READY",
+  "api_routes": [
     {
-      "name": "shipsite_contact_messages",
-      "createSql": "CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id TEXT PRIMARY KEY, path TEXT, payload TEXT, name TEXT, email TEXT NOT NULL, topic TEXT NOT NULL, message TEXT NOT NULL, ip_hash TEXT, created_at TEXT NOT NULL)"
-    },
-    {
-      "name": "shipsite_facts",
-      "createSql": "CREATE TABLE IF NOT EXISTS shipsite_facts (slug TEXT PRIMARY KEY, title TEXT NOT NULL, body TEXT NOT NULL, status TEXT NOT NULL CHECK (status IN ('verified', 'unconfirmed')), updated_at TEXT NOT NULL)"
-    },
-    {
-      "name": "shipsite_events",
-      "createSql": "CREATE TABLE IF NOT EXISTS shipsite_events (id TEXT PRIMARY KEY, name TEXT NOT NULL, path TEXT, props TEXT, occurred_at TEXT NOT NULL, sid TEXT)"
-    }
-  ],
-  "routes": [
-    {
-      "path": "/api/health",
       "method": "GET",
-      "implementation": "handler",
-      "responseKeys": ["ok"],
-      "samples": [null],
-      "note": "Liveness probe for the backend smoke; answers 200 {ok:true} JSON directly (before the visitor-redirect branch)."
-    },
-    {
-      "path": "/api/_site/contact",
-      "method": "POST",
-      "implementation": "handler",
-      "responseKeys": ["ok", "received", "error", "fields", "retry_after_seconds"],
+      "path": "/api/health",
+      "auth_required": false,
+      "probe_safe": true,
+      "metered": false,
+      "response_schema": {
+        "type": "object",
+        "properties": { "ok": { "type": "boolean" } }
+      },
+      "idempotency": "idempotent (liveness probe, no storage)",
+      "side_effects": "none",
       "samples": [
         {
-          "label": "valid correction is stored and acknowledged",
+          "request": { "params": {}, "query": {}, "body": {} },
+          "response": { "ok": true }
+        }
+      ],
+      "note": "Backend smoke liveness probe: JSON 200 {ok:true}, answered before the visitor-redirect branch so GET still gets JSON."
+    },
+    {
+      "method": "POST",
+      "path": "/api/_site/contact",
+      "auth_required": false,
+      "probe_safe": false,
+      "metered": false,
+      "request_schema": {
+        "type": "object",
+        "required": ["email", "topic", "message"],
+        "properties": {
+          "name": { "type": "string", "maxLength": 100 },
+          "email": { "type": "string", "format": "email", "maxLength": 200 },
+          "topic": { "type": "string", "enum": ["correction", "question", "privacy"] },
+          "message": { "type": "string", "minLength": 1, "maxLength": 4000 }
+        }
+      },
+      "response_schema": {
+        "type": "object",
+        "properties": { "ok": { "type": "boolean" }, "received": { "type": "boolean" } }
+      },
+      "errors": {
+        "400": { "error": "invalid_input", "detail": "field-level validation messages" },
+        "429": { "error": "rate_limited", "detail": "per-visitor IP limit, Retry-After header set" },
+        "503": { "error": "storage_unavailable", "detail": "D1 unreachable" }
+      },
+      "idempotency": "none (each submission is a new row)",
+      "rate_limit": { "window": "10min", "max_per_ip": 3, "daily_max_per_ip": 20 },
+      "side_effects": "inserts one row into shipsite_contact_messages in D1 (binding DB)",
+      "samples": [
+        {
           "request": {
+            "params": {},
+            "query": {},
             "body": {
               "name": "Smoke Probe",
               "email": "qa@shipsite-check.example",
               "topic": "correction",
               "message": "Backend smoke contract sample; stored in the throwaway smoke D1 only."
             }
-          }
+          },
+          "response": { "ok": true, "received": true }
         }
       ],
-      "note": "202 {ok, received} on success; 400 invalid_input with fields; 429 rate_limited; 503 storage_unavailable. GET redirects to /contact/."
+      "note": "Platform fixed path (not a parallel route). 202 {ok, received} on success; GET redirects to /contact/."
     },
     {
-      "path": "/api/_site/events",
       "method": "POST",
-      "implementation": "handler",
-      "responseKeys": ["ok", "error"],
+      "path": "/api/_site/events",
+      "auth_required": false,
+      "probe_safe": true,
+      "metered": false,
+      "request_schema": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 64 },
+          "path": { "type": "string", "maxLength": 200 },
+          "props": { "type": "object" }
+        }
+      },
+      "response_schema": {
+        "type": "object",
+        "properties": { "ok": { "type": "boolean" } }
+      },
+      "errors": {
+        "400": { "error": "invalid_input or worker_only_event", "detail": "missing name, or a browser-sent reserved event name" },
+        "503": { "error": "storage_unavailable", "detail": "D1 unreachable" }
+      },
+      "idempotency": "none (each event is a new row)",
+      "side_effects": "inserts one row into shipsite_events in D1 (binding DB)",
       "samples": [
         {
-          "label": "page_view event is accepted",
           "request": {
+            "params": {},
+            "query": {},
             "body": { "name": "page_view", "path": "/", "props": { "source": "smoke" } }
-          }
+          },
+          "response": { "ok": true }
         }
       ],
-      "note": "202 {ok:true} on success; 400 invalid_input or worker_only_event; 503 storage_unavailable. GET redirects to /."
+      "note": "The site's own event store (owner-accounts.md); aggregate pages send no session id, so sid stays NULL. 202 {ok:true} on success; GET redirects to /. Reserved worker_only_event names sent from a browser are refused with 400."
+    },
+    {
+      "method": "GET",
+      "path": "/api/updates/eac",
+      "auth_required": false,
+      "probe_safe": true,
+      "metered": false,
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "status": { "type": "string" },
+          "checked_at": { "type": "string" },
+          "source_url": { "type": "string" }
+        }
+      },
+      "idempotency": "idempotent (cached upstream read, 30-minute cache)",
+      "side_effects": "none (read-only fetch of the public Steam news feed, cached in the isolate)",
+      "samples": [
+        {
+          "request": { "params": {}, "query": {}, "body": {} },
+          "response": { "status": "string", "checked_at": "string", "source_url": "string" }
+        }
+      ],
+      "note": "The updates page's live anti-cheat line (parity P6): JSON for the page's own fetch, answered before the human-redirect branch. Falls back to the last cached payload on upstream failure."
     }
-  ]
+  ],
+  "data_stores": [
+    {
+      "name": "shipsite_contact_messages",
+      "binding": "DB",
+      "type": "d1",
+      "columns": {
+        "id": "TEXT PRIMARY KEY (msg_ + 16 lowercase hex)",
+        "path": "TEXT",
+        "payload": "TEXT",
+        "name": "TEXT",
+        "email": "TEXT NOT NULL",
+        "topic": "TEXT NOT NULL",
+        "message": "TEXT NOT NULL",
+        "ip_hash": "TEXT",
+        "created_at": "TEXT NOT NULL"
+      },
+      "indexes": ["idx_contact_created_at (created_at)"],
+      "retention": "until replied and no longer needed, or on visitor request",
+      "readers": ["site Worker (write only)", "owner's Studio inbox"],
+      "ownership": "site owner"
+    },
+    {
+      "name": "shipsite_facts",
+      "binding": "DB",
+      "type": "d1",
+      "columns": {
+        "fact": "TEXT PRIMARY KEY",
+        "value": "TEXT NOT NULL",
+        "status": "TEXT NOT NULL CHECK (status IN ('verified','unconfirmed'))",
+        "source_url": "TEXT NOT NULL",
+        "observed_at": "TEXT NOT NULL",
+        "updated_at": "TEXT NOT NULL"
+      },
+      "indexes": [],
+      "retention": "site lifetime; snapshot rollback replaces rows",
+      "readers": ["site Worker renders pages from it"],
+      "ownership": "site owner; every fact traceable to a named source with observation date"
+    },
+    {
+      "name": "shipsite_events",
+      "binding": "DB",
+      "type": "d1",
+      "columns": {
+        "id": "TEXT PRIMARY KEY",
+        "name": "TEXT NOT NULL",
+        "path": "TEXT",
+        "props": "TEXT",
+        "occurred_at": "TEXT NOT NULL",
+        "sid": "TEXT"
+      },
+      "indexes": ["idx_events_occurred_at (occurred_at)"],
+      "retention": "site lifetime; aggregate pages store no session id (sid stays NULL)",
+      "readers": ["site Worker (write only)", "owner's analytics review"],
+      "ownership": "site owner"
+    }
+  ],
+  "migrations": [
+    {
+      "id": "0001_init",
+      "statements": [
+        "CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id TEXT PRIMARY KEY, path TEXT, payload TEXT, name TEXT, email TEXT NOT NULL, topic TEXT NOT NULL, message TEXT NOT NULL, ip_hash TEXT, created_at TEXT NOT NULL);",
+        "CREATE INDEX IF NOT EXISTS idx_contact_created_at ON shipsite_contact_messages (created_at);",
+        "CREATE TABLE IF NOT EXISTS shipsite_facts (fact TEXT PRIMARY KEY, value TEXT NOT NULL, status TEXT NOT NULL CHECK (status IN ('verified', 'unconfirmed')), source_url TEXT NOT NULL, observed_at TEXT NOT NULL, updated_at TEXT NOT NULL);"
+      ],
+      "forward_only": true
+    },
+    {
+      "id": "0002_events",
+      "statements": [
+        "CREATE TABLE IF NOT EXISTS shipsite_events (id TEXT PRIMARY KEY, name TEXT NOT NULL, path TEXT, props TEXT, occurred_at TEXT NOT NULL, sid TEXT);",
+        "CREATE INDEX IF NOT EXISTS idx_events_occurred_at ON shipsite_events (occurred_at);"
+      ],
+      "forward_only": true
+    }
+  ],
+  "secret_names": [
+    "ADSTERRA_POPUNDER_CODE",
+    "ADSTERRA_SOCIAL_BAR_CODE"
+  ],
+  "new_services": [],
+  "external_hosts": ["www.googletagmanager.com (page-loaded GTM tag, not a Worker call)", "ads.adiq-platform / Adsterra delivery hosts (page-loaded ad scripts, not Worker calls)", "api.steampowered.com (public Steam news feed read by GET /api/updates/eac, no key)"],
+  "acceptance_tests": [
+    "GET /, /updates/, /maps/, /talents/, /methodology/, /about/, /contact/, /privacy/, /terms/, /cookies/ each return 200",
+    "GET /api/health returns 200 {ok:true}",
+    "POST /api/_site/contact with a valid body returns 202 and one row appears in shipsite_contact_messages",
+    "POST /api/_site/contact beyond 3 submissions in 10 minutes from one IP returns 429 with Retry-After",
+    "POST /api/_site/contact with a missing email returns 400 with error invalid_input",
+    "POST /api/_site/events with a browser-allowed event name returns 202 {ok:true} and one row appears in shipsite_events",
+    "GET /api/updates/eac returns 200 JSON with the live anti-cheat status fields",
+    "ledger search filters rows entirely client-side with a live match count and no network request",
+    "every fact row on rendered pages shows a source link and observed date; unconfirmed rows show an Unconfirmed label"
+  ],
+  "deferred_acceptance_items": [
+    "custom domain, domain mailbox and email sender are purchased at launch (production only, not a build or preview requirement)",
+    "Adsterra Popunder and Social Bar scripts are wired production-only in fixed placements (</head> and </body>) and go live once the owner saves ADSTERRA_POPUNDER_CODE and ADSTERRA_SOCIAL_BAR_CODE; the cookie consent banner activates with them per monetization contract mon-impl-2"
+  ],
+  "blockers": []
 }
