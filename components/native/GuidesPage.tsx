@@ -45,6 +45,7 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
                   { href: "/loadouts/", label: "Loadouts: kits for every playstyle" },
                   { href: "/talents/", label: "Talent list and tier gates" },
                   { href: "/maps/", label: "Maps: loot, keys and extraction points" },
+                  { href: "/glossary/", label: "Glossary: every term in plain words" },
                 ]}
               />
             ) : null}

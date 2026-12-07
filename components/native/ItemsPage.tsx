@@ -39,6 +39,7 @@ export function ItemsPage({ content, config }: NativeRouteProps) {
               links={[
                 { href: "/loadouts/", label: "Loadouts: kits for every playstyle" },
                 { href: "/talents/", label: "Talent list and tier gates" },
+                { href: "/glossary/", label: "Glossary: every term in plain words" },
               ]}
             />
           </div>

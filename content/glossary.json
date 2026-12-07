@@ -1,0 +1,142 @@
+{
+  "title": "HUNGER Glossary — Every Term in Plain Words (Unofficial)",
+  "description": "Plain-word definitions of every HUNGER term you meet in guides and patch notes — extraction, wipe, tier, reload and more. Unofficial fan guide, with check date.",
+  "h1": "HUNGER Glossary — Every Term, in Plain Words",
+  "heroText": "Every term this site's guides use, defined in one plain sentence each, in alphabetical order. Each entry links to the page that covers the term in depth, and anything a recent missive changed is marked so you never learn a stale definition. Last checked December 2, 2026.",
+  "ctas": [
+    {
+      "label": "Browse the items list",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Read the beginner's guide",
+      "href": "/beginners-guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-use",
+      "title": "How to use this glossary",
+      "body": "Entries sit in alphabetical order, grouped by letter so you can scan or jump straight to a letter mid-session. Each entry is one plain-word definition plus a single link to the page that covers the term in depth — extraction and map terms lead to the maps page, item and weapon terms to the items list, talent terms to the talents page, core gameplay terms to the beginner's guide, and patch-note terms to the updates page. If a definition depends on numbers that changed in a recent patch, the entry says so and points at the updates entry rather than quoting numbers that may already be old."
+    },
+    {
+      "id": "a-c",
+      "title": "A–C",
+      "body": "",
+      "items": [
+        {
+          "title": "Buck and ball",
+          "body": "A muzzleloader load that fires one large ball together with a handful of buckshot, trading precision for a spread that forgives a shaky aim. The weapons that use it, and what it costs per shot, sit on the items page."
+        },
+        {
+          "title": "Chateau",
+          "body": "Your home base between expeditions, where banked gear, crafting lines and progress live. Nothing you build there leaves with you into a raid, and nothing you lose on a raid touches it. The day-one walkthrough covers it in the beginner's guide."
+        }
+      ]
+    },
+    {
+      "id": "d-e",
+      "title": "D–E",
+      "body": "",
+      "items": [
+        {
+          "title": "Dirigible",
+          "body": "The airship you call to extract. Calling one starts a countdown every player on the map can see, which makes the landing pad the most contested spot on any region. Pad locations and per-region counts are on the maps page."
+        },
+        {
+          "title": "Dregs",
+          "body": "The common enemies of the map — slow, weak alone, dangerous in a pack, and prone to dealing light bleeds. Which regions they haunt, and how fast they respawn, sits on the maps page."
+        },
+        {
+          "title": "Effective range",
+          "body": "How far a weapon still does its full damage before the numbers fall off. Beyond it you are spending powder on plink. Changed in a recent missive — the current distances per weapon are in the updates entry, and the per-weapon tables are on the items page."
+        },
+        {
+          "title": "Extraction",
+          "body": "Leaving an expedition alive with your pack, by calling a dirigible at a pad. Die first and the pack is gone; extract first and it banks. Where the pads are is on the maps page, and the whole habit of extracting early is covered in the beginner's guide."
+        }
+      ]
+    },
+    {
+      "id": "f-l",
+      "title": "F–L",
+      "body": "",
+      "items": [
+        {
+          "title": "Fougasse",
+          "body": "An improvised explosive trap buried in the ground — set it on a path and it does the ambush for you. Recipe and damage sit on the items page."
+        },
+        {
+          "title": "Living",
+          "body": "One of six playable characters, each with starting professions and a voice. The Living sets your first crafting line more than your combat style; the choice is walked through in the beginner's guide."
+        }
+      ]
+    },
+    {
+      "id": "m-p",
+      "title": "M–P",
+      "body": "",
+      "items": [
+        {
+          "title": "Missive",
+          "body": "The game's own name for an official patch note. When a missive lands, this site re-checks the affected pages and posts the diff within a day — that record lives on the updates page."
+        },
+        {
+          "title": "Powder horn",
+          "body": "A carried container of gunpowder charges that feeds your firearms, and doubles as a crafting reagent once you open a Gunsmith line. Stats and uses are on the items page."
+        }
+      ]
+    },
+    {
+      "id": "r-t",
+      "title": "R–T",
+      "body": "",
+      "items": [
+        {
+          "title": "Rarity",
+          "body": "The colour-banded quality of an item, from common upward. Rarity hints at how hard an item is to find, not whether it is worth carrying — that verdict is on the items page."
+        },
+        {
+          "title": "Reload",
+          "body": "The time and animation it takes to get a firearm ready to fire again. Changed in a recent missive — the updated timings are in the updates entry, and the per-weapon figures sit on the items page."
+        },
+        {
+          "title": "Talent",
+          "body": "A permanent character upgrade that survives death, earned through play. What survives a wipe versus what does not is spelled out on the talents page."
+        },
+        {
+          "title": "Tier",
+          "body": "The rank of an item or recipe within its rarity band — a way of saying \"better common\" or \"better uncommon\" without listing every stat. Full stat tables per tier are on the items page."
+        }
+      ]
+    },
+    {
+      "id": "u-w",
+      "title": "U–W",
+      "body": "",
+      "items": [
+        {
+          "title": "Wipe",
+          "body": "A reset, announced in a missive, that clears some or all player progress when it lands. What a wipe takes and what it spares is recorded on the updates page, and what survives ordinary death is on the talents page."
+        }
+      ]
+    },
+    {
+      "id": "checked",
+      "title": "Last checked, and where this guide stands",
+      "body": "Every definition on this page was verified against the current build and official missives on December 2, 2026, and the page gets a new check date after every patch that touches a term. HUNGER is a trademark of its developer; this is an unofficial fan guide with no affiliation, endorsement or involvement from them."
+    },
+    {
+      "id": "corrections",
+      "title": "Missing a term?",
+      "body": "Patch notes move faster than dictionaries. If a missive uses a word this glossary does not define, send it through the contact page and it will be defined and checked in the next pass."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why do some entries say \"changed in a recent missive\" instead of giving the numbers?",
+      "answer": "Because quoting a number in a glossary guarantees it goes stale. The entry links to the updates page, where the diff was checked within a day of the patch, and the deep page carries the current figures with their own check date."
+    }
+  ]
+}
