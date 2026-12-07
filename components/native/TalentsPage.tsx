@@ -3,6 +3,7 @@ import { CRAFTING_NODES, TALENTS, tierLevel, type TalentNode } from "@/lib/data/
 import type { NativeRouteProps } from "./registry";
 import { FaqList, SectionList } from "./SectionList";
 import { TalentsTable } from "./TalentsTable";
+import { RelatedGuides } from "./RelatedGuides";
 
 export function TalentsPage({ content, config }: NativeRouteProps) {
   const ctas = content.ctas ?? [];
@@ -76,6 +77,13 @@ export function TalentsPage({ content, config }: NativeRouteProps) {
                 <FaqList faq={content.faq} />
               </section>
             ) : null}
+            <RelatedGuides
+              heading="Keep reading"
+              links={[
+                { href: "/", label: "The full HUNGER guide hub" },
+                { href: "/beginners-guide/", label: "Beginner's guide: first login to first extraction" },
+              ]}
+            />
           </div>
         </div>
       </main>

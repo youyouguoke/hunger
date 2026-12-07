@@ -2,6 +2,7 @@ import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
 import { FaqList, SectionList } from "./SectionList";
 import { ItemsSearch } from "./ItemsSearch";
+import { RelatedGuides } from "./RelatedGuides";
 
 export function ItemsPage({ content, config }: NativeRouteProps) {
   const ctas = content.ctas ?? [];
@@ -34,6 +35,7 @@ export function ItemsPage({ content, config }: NativeRouteProps) {
                 <FaqList faq={content.faq} />
               </section>
             ) : null}
+            <RelatedGuides links={[{ href: "/talents/", label: "Talent list and tier gates" }]} />
           </div>
         </div>
       </main>

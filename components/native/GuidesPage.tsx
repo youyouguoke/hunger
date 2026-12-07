@@ -1,11 +1,12 @@
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
 import { FaqList, SectionList } from "./SectionList";
+import { RelatedGuides } from "./RelatedGuides";
 
 // Generic article shell for the prose-driven pages (beginner's guide,
 // methodology, about). Data-tool pages (maps, items, talents, updates) have
 // their own native components; they reuse SectionList for prose sections.
-export function GuidesPage({ content, config }: NativeRouteProps) {
+export function GuidesPage({ content, config, route }: NativeRouteProps) {
   const ctas = content.ctas ?? [];
   return (
     <>
@@ -37,6 +38,14 @@ export function GuidesPage({ content, config }: NativeRouteProps) {
                 <h2>Questions readers ask</h2>
                 <FaqList faq={content.faq} />
               </section>
+            ) : null}
+            {route.path === "/beginners-guide/" ? (
+              <RelatedGuides
+                links={[
+                  { href: "/talents/", label: "Talent list and tier gates" },
+                  { href: "/maps/", label: "Maps: loot, keys and extraction points" },
+                ]}
+              />
             ) : null}
           </div>
         </div>
