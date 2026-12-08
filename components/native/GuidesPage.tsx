@@ -44,6 +44,7 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
                 links={[
                   { href: "/loadouts/", label: "Loadouts: kits for every playstyle" },
                   { href: "/talents/", label: "Talent list and tier gates" },
+                  { href: "/professions/", label: "Professions guide: every role, pick and unlock" },
                   { href: "/maps/", label: "Maps: loot, keys and extraction points" },
                   { href: "/glossary/", label: "Glossary: every term in plain words" },
                 ]}
@@ -54,7 +55,18 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
                 links={[
                   { href: "/items/", label: "Items & weapons compendium" },
                   { href: "/talents/", label: "Talent list and tier gates" },
+                  { href: "/professions/", label: "Professions guide: every role, pick and unlock" },
                   { href: "/maps/", label: "Maps: loot, keys and extraction points" },
+                  { href: "/beginners-guide/", label: "Beginner's guide: first login to first extraction" },
+                ]}
+              />
+            ) : null}
+            {route.path === "/professions/" ? (
+              <RelatedGuides
+                links={[
+                  { href: "/talents/", label: "Talent list and tier gates" },
+                  { href: "/items/", label: "Items & weapons compendium" },
+                  { href: "/loadouts/", label: "Loadouts: kits for every playstyle" },
                   { href: "/beginners-guide/", label: "Beginner's guide: first login to first extraction" },
                 ]}
               />

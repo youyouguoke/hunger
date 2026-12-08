@@ -80,6 +80,7 @@ export function TalentsPage({ content, config }: NativeRouteProps) {
             <RelatedGuides
               heading="Keep reading"
               links={[
+                { href: "/professions/", label: "Professions guide: what professions are & how they differ from talents" },
                 { href: "/loadouts/", label: "Loadouts: kits for every playstyle" },
                 { href: "/", label: "The full HUNGER guide hub" },
                 { href: "/beginners-guide/", label: "Beginner's guide: first login to first extraction" },

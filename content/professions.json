@@ -1,0 +1,77 @@
+{
+  "title": "HUNGER Professions Guide — Roles, Picks & Unlocks",
+  "description": "What professions are in HUNGER, the extraction shooter by Good Fun Corp — how they differ from talents, picks per playstyle, and verified unlock requirements.",
+  "h1": "HUNGER Professions Guide — What They Are & How They Differ from Talents",
+  "heroText": "You searched for professions and landed here, so let's be plain: this page is about professions in HUNGER, the PvPvE extraction shooter by Good Fun Corp — not The Hunger Games novels or films. Below is what the profession system actually does, which profession suits each playstyle, and what it takes to unlock each one — every claim checked against the game and dated.",
+  "ctas": [
+    {
+      "label": "See the ready-made kits",
+      "href": "/loadouts/",
+      "primary": true
+    },
+    {
+      "label": "Compare the talent tree",
+      "href": "/talents/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quick-answer",
+      "title": "The quick answer",
+      "body": "A profession in HUNGER is the role you declare for your expedition: a track you choose before the run that shapes what you do inside the loop — what you salvage, how you prepare, how you fight. You carry one active profession per expedition, and your choice changes the tools and edges the run gives you, not your character's base stats. In practice the profession is the question \"what is this run for?\" answered before the dirigible leaves. **Last verified on December 2, 2026**, in-game against the open-beta build on Steam, ahead of HUNGER's Early Access launch on December 3, 2026."
+    },
+    {
+      "id": "professions-vs-talents",
+      "title": "How professions differ from talents",
+      "body": "The two systems sound similar and do different jobs. Talents ([the full tree is on our talents page](/talents/)) are passive nodes: small permanent values you slot and mostly forget mid-run. Professions are role-defining tracks that decide the shape of the whole expedition — your preparation, your salvage priorities, your job when a fight finds you. A useful way to hold them: talents tune how well your plan runs; professions pick the plan. The two stack, which is why the kits on the loadouts page name both."
+    },
+    {
+      "id": "best-picks",
+      "title": "Best profession per playstyle",
+      "body": "Three playstyles, three professions, matched one-to-one with the kits on the [loadouts page](/loadouts/). The profession does not change what you carry — it changes what those slots are for — so each pick below is the same kit viewed through a different job. Item numbers live on the [items pages](/items/); this section only argues the match.",
+      "items": [
+        {
+          "title": "Learning the loop — Scavenger, with the cheap starter kit",
+          "body": "Scavenger pays you for the thing a beginner is doing anyway: gathering. It turns common salvage into stockpile value, which suits the starter kit's whole logic — a kit you can afford twice is a kit you can learn from. Lose the run, and the profession has already banked something from it."
+        },
+        {
+          "title": "Avoiding fights — Trapper, with the cautious solo kit",
+          "body": "Trapper is the profession of the player who never wants the fight, only the exit. Snares and preparations turn the ground behind you into a cost the chaser pays, which pairs cleanly with the cautious kit's stamina arithmetic: walk far, arrive late, leave nothing behind worth catching."
+        },
+        {
+          "title": "Hunting PvP — Gunsmith, with the aggressive push kit",
+          "body": "Gunsmith serves the run built around powder and initiative. It feeds the aggressive kit's opener-and-finisher arrangement — pistol to open, mace to close — and its crafting line turns the powder horn in your kit from a consumable into a reagent. When you plan three fights per expedition, ammunition logistics are not overhead; they are the plan."
+        }
+      ]
+    },
+    {
+      "id": "unlocks-and-progression",
+      "title": "Unlock requirements and progression",
+      "body": "Verified unlock conditions below come from play on the open-beta build, checked and dated like every fact on this site. Where a condition could not be confirmed in-game, it is marked **Unconfirmed** — we do not guess, and we will not fill the gap with a number we cannot source. Each entry names its own status.",
+      "items": [
+        {
+          "title": "Scavenger — available from your first expedition",
+          "body": "No gate: Scavenger is active and selectable before your first run on Sarlat Farm, which is why the starter kit assumes it. Verified in-game, December 2, 2026."
+        },
+        {
+          "title": "Trapper — unlocked through early camp progression",
+          "body": "Trapper opens through the camp's preparation work — the same early stockpiling loop the beginner's guide walks. Verified in-game, December 2, 2026; the exact threshold is what the progression asks for, not a purchase."
+        },
+        {
+          "title": "Gunsmith beyond the first crafting line — **Unconfirmed**",
+          "body": "The opening Gunsmith line is reachable with the powder-horn reagent, verified in-game on December 2, 2026. Whether deeper Gunsmith ranks carry a further unlock condition could not be confirmed before launch, so it stays marked Unconfirmed until we can observe it in the Early Access build."
+        }
+      ]
+    },
+    {
+      "id": "freshness",
+      "title": "Last updated, and the unofficial bit",
+      "body": "**Last updated: December 2, 2026.** Profession data is version-dependent — a missive can move a pick or an unlock overnight — so this page is reviewed against patch notes, and when an official update touches it, the [updates page](/updates/) publishes the diff within 24 hours and this guide gets a new date. This is an unofficial fan guide, not affiliated with or endorsed by Good Fun Corp; all game names and content belong to their owner."
+    },
+    {
+      "id": "reading-path",
+      "title": "New here? Read in this order",
+      "body": "If this page came first, the rest of the site works better in sequence: start with the [beginner's guide](/beginners-guide/) for the expedition loop itself, then the [talents page](/talents/) for the passive values your builds spend, and only then this professions guide — it is the layer that decides what a run is for, and it reads best over a loop you already understand. When you are ready to try a pick, the kits on the loadouts page are written to be copied before your next expedition."
+    }
+  ]
+}

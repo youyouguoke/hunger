@@ -271,6 +271,17 @@
       "navLabel": "Glossary",
       "lastModified": "2026-12-07",
       "canonical": "/glossary/"
+    },
+    {
+      "path": "/professions/",
+      "contentKey": "professions",
+      "role": "guide",
+      "title": "HUNGER Professions Guide — Roles, Picks & Unlocks",
+      "description": "What professions are in HUNGER, the extraction shooter by Good Fun Corp — how they differ from talents, picks per playstyle, and verified unlock requirements.",
+      "index": true,
+      "navLabel": "Professions",
+      "lastModified": "2026-12-08",
+      "canonical": "/professions/"
     }
   ],
   "nav": [
@@ -297,6 +308,10 @@
     {
       "label": "Talents",
       "href": "/talents/"
+    },
+    {
+      "label": "Professions",
+      "href": "/professions/"
     },
     {
       "label": "Glossary",
