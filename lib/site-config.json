@@ -246,6 +246,31 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-02"
+    },
+    {
+      "path": "/loadouts/",
+      "contentKey": "loadouts",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "role": "guide",
+      "title": "HUNGER Loadouts — Weapon & Talent Kits per Playstyle",
+      "description": "Ready-to-copy HUNGER loadouts for each playstyle: cheap starter kit, cautious solo extraction, aggressive push — built from measured stats with budget swaps.",
+      "index": true,
+      "navLabel": "Loadouts",
+      "lastModified": "2026-12-07",
+      "canonical": "/loadouts/"
+    },
+    {
+      "path": "/glossary/",
+      "contentKey": "glossary",
+      "role": "directory",
+      "title": "HUNGER Glossary — Every Term in Plain Words (Unofficial)",
+      "description": "Plain-word definitions of every HUNGER term you meet in guides and patch notes — extraction, wipe, tier, reload and more. Unofficial fan guide, with check date.",
+      "index": true,
+      "navLabel": "Glossary",
+      "lastModified": "2026-12-07",
+      "canonical": "/glossary/"
     }
   ],
   "nav": [
@@ -258,6 +283,10 @@
       "href": "/beginners-guide/"
     },
     {
+      "label": "Loadouts",
+      "href": "/loadouts/"
+    },
+    {
       "label": "Updates",
       "href": "/updates/"
     },
@@ -268,6 +297,10 @@
     {
       "label": "Talents",
       "href": "/talents/"
+    },
+    {
+      "label": "Glossary",
+      "href": "/glossary/"
     }
   ],
   "navGroups": [],
@@ -1165,6 +1198,7 @@
   },
   "ogImage": "/images/hunger-steam-capsule.jpg",
   "brandLogo": "/brand/logo.svg",
+  "contactEmail": "hello@hungergameguide.com",
   "footerGroups": [
     {
       "title": "Guide",
@@ -1194,8 +1228,16 @@
           "href": "/beginners-guide/"
         },
         {
+          "label": "Loadouts",
+          "href": "/loadouts/"
+        },
+        {
           "label": "How we verify",
           "href": "/methodology/"
+        },
+        {
+          "label": "Glossary",
+          "href": "/glossary/"
         }
       ]
     },
@@ -1233,6 +1275,7 @@
   "footerNote": "HUNGER is an unofficial fan reference, not affiliated with or endorsed by Good Fun Corporation; the game is a trademark of Good Fun Corporation Limited. This site never asks for game or Steam credentials, and every fact shows its source and the date it was last checked.",
   "attribution": false,
   "analyticsTags": {
+    "ga4": "G-VETNLYPSSR",
     "cloudflare": "e2bda1514b1a4dc68788dbf1c73fc089",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",

@@ -62,7 +62,7 @@ export const CSP_EXTRA_SCRIPT_HOSTS = Object.freeze([
  * any owner-configured rotating-domain ad zone loader (Adsterra/Monetag)
  * found in the site config. Deterministic (sorted, deduplicated) so the
  * emitted csp.json is byte-stable across rebuilds of the same inputs.
- * @param {{ ads?: { scriptUrl?: string } | null, analyticsTags?: { plausible?: { src?: string } | null } | null } | null | undefined} siteConfig
+ * @param {{ ads?: { scriptUrl?: string, popunderUrl?: string, socialBarUrl?: string, nativeZoneUrl?: string } | null, analyticsTags?: { plausible?: { src?: string } | null } | null } | null | undefined} siteConfig
  * @returns {string[]}
  */
 export function cspScriptSrcHosts(siteConfig) {
@@ -84,10 +84,17 @@ export function cspScriptSrcHosts(siteConfig) {
       // An unparseable address simply contributes no host.
     }
   }
-  const zoneScriptUrl = siteConfig?.ads?.scriptUrl;
-  if (typeof zoneScriptUrl === "string" && zoneScriptUrl) {
+  // Owner-configured ad zone loaders (Adsterra/Monetag rotate domains). The
+  // site config carries one URL per placement — scriptUrl (legacy shape),
+  // popunderUrl (before </head>), socialBarUrl (above </body>) and
+  // nativeZoneUrl (in-body widget) — and a network may hand any of them over
+  // protocol-relative ("//host/path"). Allow every configured one so a
+  // connected network's loader is never blocked by script-src.
+  for (const key of ["scriptUrl", "popunderUrl", "socialBarUrl", "nativeZoneUrl"]) {
+    const raw = siteConfig?.ads?.[key];
+    if (typeof raw !== "string" || !raw) continue;
     try {
-      const origin = new URL(zoneScriptUrl).origin;
+      const origin = new URL(raw.startsWith("//") ? `https:${raw}` : raw).origin;
       if (origin.startsWith("https://")) hosts.add(origin);
     } catch {
       // An unparseable owner-configured URL simply contributes no host.

@@ -12,23 +12,23 @@
       "items": [
         {
           "title": "Visit measurement",
-          "body": "To see which pages help visitors, the site measures visits through Google Tag Manager (GTM-M2XKSPRW); the analytics tags it loads set cookies on your device, such as _ga, as the cookie policy lists. Separately, the site counts which pages are looked up most on the server with no device identifiers attached. We use these totals to decide which facts to verify next. Nothing about a single visit is stored by the site itself."
+          "body": "To see which pages help visitors, the site measures visits through Google Tag Manager (GTM-M2XKSPRW); the analytics tags it loads set cookies on your device, such as _ga, as the cookie policy lists. Separately, the site counts which pages are looked up most on the server with no device identifiers attached. We use these totals to decide which facts to verify next. Nothing about a single visit is stored by the site itself. One small exception on the home page: the site keeps a marker in your browser's local storage — the date of your first visit and the title of the section you last used — so it can greet you when you return and link you back to that section. The marker holds no identifier, no account and nothing personal, it never leaves your browser, clearing the site's data in your browser removes it, and a browser that sends Do Not Track or Global Privacy Control never receives it."
         },
         {
           "title": "Messages you send",
-          "body": "If you write through the contact form, we keep your message only as long as it takes to reply and act on it, or until you ask us to delete it."
+          "body": "If you write through the contact form, or by email to hello@hungergameguide.com, we keep your message only as long as it takes to reply and act on it, or until you ask us to delete it."
         }
       ]
     },
     {
       "id": "third-parties",
       "title": "Third parties",
-      "body": "The site runs on a static host and a domain registrar, and visit measurement runs through Google Tag Manager. That is the whole list today. If display advertising is ever switched on, the ad network would be added here together with a cookie notice and an opt-out, and this page would say so before that code runs."
+      "body": "The site runs on a static host and a domain registrar, and visit measurement runs through Google Tag Manager. That is the whole list today: display advertising, planned through the ad network Adsterra, is not switched on yet. When it is switched on, Adsterra joins this list together with a cookie notice and an opt-out, and this page says so in the same update that turns advertising on — from that update on, the opt-out stops this browser's ad code server-side, before any ad script loads."
     },
     {
       "id": "your-rights",
       "title": "Your rights",
-      "body": "You can ask what a message of yours contains, or have it deleted, through the contact form. California visitors: if advertising later deploys, a sale or sharing notice and an opt-out link will appear here as required by the CCPA/CPRA."
+      "body": "You can ask what a message of yours contains, or have it deleted, through the contact form or by email to hello@hungergameguide.com. California visitors: if advertising later deploys, a sale or sharing notice and an opt-out link will appear here as required by the CCPA/CPRA."
     }
   ],
   "schema": {

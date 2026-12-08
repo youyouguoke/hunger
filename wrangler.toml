@@ -20,7 +20,11 @@ binding = "CF_VERSION_METADATA"
 
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-75df91a2-f67-hunger.shipsite-preview.dev"
+# The production gate the Adsterra injection in worker.mjs checks — the same
+# NEXT_PUBLIC_BUILD_ENV=production value the analytics/GTM injection uses.
+# The preview environment below runs the preview build and never injects.
 SHIPSITE_ENVIRONMENT = "production"
+NEXT_PUBLIC_BUILD_ENV = "production"
 
 [env.preview]
 name = "shipsite-site-prj-75df91a2-f67-hunger-preview"
@@ -41,6 +45,7 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-75df91a2-f67-hunger.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+NEXT_PUBLIC_BUILD_ENV = "preview"
 
 [env.production]
 name = "shipsite-site-prj-75df91a2-f67-hunger"
@@ -59,8 +64,11 @@ enabled = true
 binding = "CF_VERSION_METADATA"
 
 [env.production.vars]
-NEXT_PUBLIC_SITE_URL = "https://prj-75df91a2-f67-hunger.shipsite-preview.dev"
+# The owner's domain is live and bound to production; it is the site's public
+# address, so the recorded var follows it (preview keeps its own below).
+NEXT_PUBLIC_SITE_URL = "https://hungergameguide.com"
 SHIPSITE_ENVIRONMENT = "production"
+NEXT_PUBLIC_BUILD_ENV = "production"
 
 # D1: one database per environment so QA test rows never reach visitor data.
 [[env.preview.d1_databases]]

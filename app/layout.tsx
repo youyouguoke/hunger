@@ -19,10 +19,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <>
       <AnalyticsTags />
       {children}
-      {/* Ad chrome (P26): the popunder/social-bar mounts and the consent
-          prompt on every page. Renders nothing until the owner's ad network
-          is connected in Studio (siteConfig.ads) — the recorded decision is
-          scripts silent, site unchanged, until that key arrives. */}
+      {/* Ad chrome (P26): the consent prompt and the siteConfig.ads mounts.
+          It renders nothing: this site's Adsterra wiring is the backend
+          secrets ADSTERRA_POPUNDER_CODE / ADSTERRA_SOCIAL_BAR_CODE, injected
+          by worker.mjs before </head> / </body> on production pages only
+          (owner requests orq_r10f0y3w11, orq_rhqsn11aav). Keeping this mount
+          silent is what stops the two paths from ever double-injecting. */}
       <AdChrome ads={readAdsConfig(siteConfig)} />
     </>
   );

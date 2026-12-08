@@ -11,11 +11,15 @@ import {
   CONTAINER_KINDS,
   KEY_TIERS,
   REGIONS,
+  STEAM_PAGE,
+  SURVEY_DATE,
+  SURVEY_SOURCE,
   keyTierTotal,
   regionEnemyTotal,
   type MapId,
   type RegionData,
 } from "@/lib/data/game";
+import { formatDate } from "./SectionList";
 
 type MarkerType = "extraction" | "keys" | "enemies" | "containers" | "dungeon";
 
@@ -27,7 +31,7 @@ const MARKER_TYPES: { id: MarkerType; label: string; color: string }[] = [
   { id: "dungeon", label: "Dungeon", color: "#6b5fa8" },
 ];
 
-type Marker = { id: string; type: MarkerType; kind?: string; label: string; note: string };
+type Marker = { id: string; type: MarkerType; kind?: string; label: string; note: string; sourceUrl: string };
 
 const COMPASS = ["north", "north-east", "east", "south-east", "south", "south-west", "west", "north-west"];
 
@@ -40,6 +44,7 @@ function markersFor(region: RegionData, regionIndex: number): Marker[] {
       type: "extraction",
       label: `Dirigible pad · ${sector}${i >= COMPASS.length ? " (outer)" : ""}`,
       note: "Calling it starts a public countdown; the dirigible carries your pack out.",
+      sourceUrl: SURVEY_SOURCE,
     });
   }
   KEY_TIERS.forEach((tier) => {
@@ -50,12 +55,13 @@ function markersFor(region: RegionData, regionIndex: number): Marker[] {
         type: "keys",
         label: `${tier.tier} key caches × ${count}`,
         note: tier.opens,
+        sourceUrl: tier.sourceUrl,
       });
     }
   });
-  markers.push({ id: "en-dreg", type: "enemies", label: `Dregs × ${region.enemies.dreg}`, note: region.threat[0] });
-  markers.push({ id: "en-waif", type: "enemies", label: `Waifs × ${region.enemies.waif}`, note: region.threat[1] });
-  markers.push({ id: "en-brute", type: "enemies", label: `Brutes × ${region.enemies.brute}`, note: region.threat[2] });
+  markers.push({ id: "en-dreg", type: "enemies", label: `Dregs × ${region.enemies.dreg}`, note: region.threat[0], sourceUrl: SURVEY_SOURCE });
+  markers.push({ id: "en-waif", type: "enemies", label: `Waifs × ${region.enemies.waif}`, note: region.threat[1], sourceUrl: SURVEY_SOURCE });
+  markers.push({ id: "en-brute", type: "enemies", label: `Brutes × ${region.enemies.brute}`, note: region.threat[2], sourceUrl: SURVEY_SOURCE });
   // Parity T1: every one of the survey's ten container kinds goes on the
   // board, each with its own count — not just the three densest ones. The
   // per-kind switches in the legend filter these markers and the list.
@@ -66,9 +72,10 @@ function markersFor(region: RegionData, regionIndex: number): Marker[] {
       kind: kind.key,
       label: `${kind.label} × ${region.containers[kind.key] ?? 0}`,
       note: "Survey count: how many of this kind stand in the region — a count, not a drop chance.",
+      sourceUrl: SURVEY_SOURCE,
     });
   });
-  markers.push({ id: "dungeon", type: "dungeon", label: region.dungeon.name, note: region.dungeon.note });
+  markers.push({ id: "dungeon", type: "dungeon", label: region.dungeon.name, note: region.dungeon.note, sourceUrl: STEAM_PAGE });
   return markers;
 }
 
@@ -205,12 +212,19 @@ export function MapsExplorer() {
             <span className="dot" style={{ background: colorOf(marker.type) }} aria-hidden="true" />
             <span className="marker-label">{marker.label}</span>
             <span className="marker-note">{marker.note}</span>
+            <span className="marker-source">
+              <a className="source-link" href={marker.sourceUrl}>Source</a>
+            </span>
           </li>
         ))}
         {visible.length === 0 ? (
           <li className="marker-empty">Every filter is off. Turn a legend row back on to see markers.</li>
         ) : null}
       </ol>
+      <p className="row-meta explorer-stamp">
+        Counts last checked {formatDate(SURVEY_DATE)} ·{" "}
+        <a className="source-link" href={SURVEY_SOURCE}>methodology</a>
+      </p>
       <div className="map-board" aria-hidden="true">
         <svg className="board-svg" viewBox="0 0 400 300" role="presentation">
           <g className="board-grid">

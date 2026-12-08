@@ -42,6 +42,11 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
           <div className="page-head">
             <h1>{doc.h1}</h1>
             <p className="lede">{renderCopy(doc.heroText)}</p>
+            {config.contactEmail ? (
+              <p className="contact-email">
+                Prefer email? <a href={`mailto:${config.contactEmail}`}>{config.contactEmail}</a>
+              </p>
+            ) : null}
           </div>
 
           <div className="contact-grid">

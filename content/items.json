@@ -12,7 +12,7 @@
     {
       "id": "verdicts",
       "title": "How the worth-carrying verdict works",
-      "body": "One of three words per item: Bring it, Situational, or Skip it — judged for a solo expedition in the current build, not for a squad or a loadout simulator. The verdict is opinion and is written as one; the stats, recipes and container counts beside it are measurements.",
+      "body": "One of three words per item: Bring it, Situational, or Skip it — judged for a solo expedition in the current build, not for a squad or a loadout simulator. The verdict is opinion and is written as one; the stats, recipes and container counts beside it are measurements. Once a verdict tells you what is worth carrying, the [HUNGER Loadouts Guide](/loadouts/) assembles those verdicts into full kits for every playstyle. Terms the verdicts lean on, such as fougasse and wipe, are each explained in plain words on the [glossary](/glossary/).",
       "items": [
         { "title": "Bring it", "body": "Earns a slot on a normal run in this build. Not the best possible item — the one that pays for its slot." },
         { "title": "Situational", "body": "Strong in named conditions (a region, a dungeon, a Brute plan) and dead weight outside them. The condition is always written out." },

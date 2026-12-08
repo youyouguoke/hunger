@@ -2,6 +2,7 @@ import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
 import { FaqList, SectionList } from "./SectionList";
 import { ItemsSearch } from "./ItemsSearch";
+import { RelatedGuides } from "./RelatedGuides";
 
 export function ItemsPage({ content, config }: NativeRouteProps) {
   const ctas = content.ctas ?? [];
@@ -34,6 +35,13 @@ export function ItemsPage({ content, config }: NativeRouteProps) {
                 <FaqList faq={content.faq} />
               </section>
             ) : null}
+            <RelatedGuides
+              links={[
+                { href: "/loadouts/", label: "Loadouts: kits for every playstyle" },
+                { href: "/talents/", label: "Talent list and tier gates" },
+                { href: "/glossary/", label: "Glossary: every term in plain words" },
+              ]}
+            />
           </div>
         </div>
       </main>

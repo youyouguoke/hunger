@@ -110,6 +110,65 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+// --- Adsterra display advertising (owner requests orq_r10f0y3w11, orq_rhqsn11aav) ---
+// The site's display advertising is Adsterra, wired for hungergameguide.com
+// through two secrets this backend contract declares:
+//   ADSTERRA_POPUNDER_CODE    the network's Popunder snippet, injected
+//                             immediately before </head>.
+//   ADSTERRA_SOCIAL_BAR_CODE  the network's Social Bar snippet, injected
+//                             immediately before </body>.
+// The snippets are the owner's own Adsterra placement codes, delivered
+// through the platform's secret flow; nothing is invented here and no
+// placeholder script ships. Until a secret exists (or while it is an empty
+// string), that placement injects nothing: every page is served exactly as
+// the build wrote it.
+// Gate: the same production gate analytics uses. The GTM postbuild injection
+// and AnalyticsTags both check NEXT_PUBLIC_BUILD_ENV=production; this Worker
+// checks the same named value — recorded per environment in wrangler.toml —
+// together with SHIPSITE_ENVIRONMENT, so the preview Worker (the preview
+// build) never injects, whatever secrets it holds. Each placement fills only
+// from its own secret, so one can be live without the other. The opt-out the
+// privacy policy promises is honored server-side: a hunger_ads_opt_out=1
+// cookie skips both placements for that browser.
+export function adsterraCode(value) {
+  return typeof value === "string" && value.trim().length > 0 ? value : undefined;
+}
+
+export function adsterraOptedOut(cookieHeader) {
+  return /(?:^|;\s*)hunger_ads_opt_out=1(?:;|$)/.test(cookieHeader ?? "");
+}
+
+export function adsterraProductionPages(env) {
+  return env.SHIPSITE_ENVIRONMENT === "production" && env.NEXT_PUBLIC_BUILD_ENV === "production";
+}
+
+// Rewrites a served page when an Adsterra placement applies; null means the
+// response passes through untouched. The body is only read on the injection
+// path, a page that already carries a snippet is left alone (the guard also
+// keeps a future build-time injection from doubling it), and redirects, the
+// 404 document and non-HTML assets never match.
+export async function adsterraRewrite(response, env, request) {
+  if (!adsterraProductionPages(env)) return null;
+  if (adsterraOptedOut(request.headers.get("Cookie"))) return null;
+  const popunder = adsterraCode(env.ADSTERRA_POPUNDER_CODE);
+  const socialBar = adsterraCode(env.ADSTERRA_SOCIAL_BAR_CODE);
+  if (!popunder && !socialBar) return null;
+  if (response.status !== 200) return null;
+  if (!(response.headers.get("Content-Type") ?? "").toLowerCase().includes("text/html")) return null;
+  const body = await response.text();
+  if (!body) return null;
+  let html = body;
+  if (popunder && !html.includes(popunder)) {
+    const at = html.lastIndexOf("</head>");
+    if (at !== -1) html = html.slice(0, at) + popunder + html.slice(at);
+  }
+  if (socialBar && !html.includes(socialBar)) {
+    const at = html.lastIndexOf("</body>");
+    if (at !== -1) html = html.slice(0, at) + socialBar + html.slice(at);
+  }
+  return html === body ? null : html;
+}
+
 // --- The site's own API (backend-contract.md, owner-accounts.md) -----------
 
 function apiJson(payload, status, extraHeaders) {
@@ -367,7 +426,15 @@ export default {
     }
 
     const response = await env.ASSETS.fetch(request);
+    const adHtml = await adsterraRewrite(response, env, request);
     const headers = new Headers(response.headers);
+    if (adHtml) {
+      // The body was rewritten: the asset response's length, encoding and
+      // etag no longer describe what is served.
+      headers.delete("Content-Length");
+      headers.delete("Content-Encoding");
+      headers.delete("ETag");
+    }
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
     // The assets layer answers a miss (404) with no Content-Type header at
@@ -404,6 +471,6 @@ export default {
       }
     }
     const status = permanentRedirectStatus(response.status);
-    return new Response(response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });
+    return new Response(adHtml ?? response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });
   },
 };

@@ -8,6 +8,9 @@ import { formatDate } from "./SectionList";
 
 const VERDICTS = ["Bring it", "Situational", "Skip it"] as const;
 
+/** Newest per-row checked date in the compendium — the table stamps it. */
+const ITEMS_LAST_CHECKED = ITEMS.reduce((max, item) => (item.observedAt > max ? item.observedAt : max), "");
+
 function searchCells(item: Item): string[] {
   return [
     item.name,
@@ -96,6 +99,7 @@ export function ItemsSearch() {
               <th scope="col">Jacques share</th>
               <th scope="col">Sombre share</th>
               <th scope="col">Checked</th>
+              <th scope="col">Source</th>
             </tr>
           </thead>
           <tbody>
@@ -112,14 +116,18 @@ export function ItemsSearch() {
                   <span className={`status-chip status-${item.status}`}>{item.status === "working" ? "Verified" : "Unconfirmed"}</span>
                   <span className="row-meta">{formatDate(item.observedAt)}</span>
                 </td>
+                <td><a className="source-link" href={item.sourceUrl} rel="noopener">Source</a></td>
               </tr>
             ))}
             {filtered.length === 0 ? (
-              <tr><td colSpan={8}>No item matches that search — clear the filters to see all {ITEMS.length} entries.</td></tr>
+              <tr><td colSpan={9}>No item matches that search — clear the filters to see all {ITEMS.length} entries.</td></tr>
             ) : null}
           </tbody>
         </table>
       </div>
+      <p className="table-note">
+        Catalogue last checked {formatDate(ITEMS_LAST_CHECKED)} — every row carries its own checked date and Source link.
+      </p>
     </div>
   );
 }

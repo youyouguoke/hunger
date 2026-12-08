@@ -2,6 +2,7 @@ import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
 import { FaqList, SectionList } from "./SectionList";
 import { MapsExplorer } from "./MapsExplorer";
+import { RelatedGuides } from "./RelatedGuides";
 
 // /maps/ — the map data page (parity T1, done-criteria D07). The explorer is
 // the page's first screen after the one-line hero; the written sections
@@ -42,6 +43,12 @@ export function MapsPage({ content, config }: NativeRouteProps) {
                 <FaqList faq={content.faq} />
               </section>
             ) : null}
+            <RelatedGuides
+              links={[
+                { href: "/loadouts/", label: "Loadouts: kits for every playstyle" },
+                { href: "/talents/", label: "Talent list and tier gates" },
+              ]}
+            />
           </div>
         </div>
       </main>

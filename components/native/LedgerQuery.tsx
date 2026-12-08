@@ -11,7 +11,7 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent } from "react";
 import { entityIconPath } from "@/lib/content";
 import { cellsMatch, useSlashFocus } from "@/lib/search";
-import { trackEvent } from "@/lib/events";
+import { rememberTool, trackEvent } from "@/lib/events";
 import type { UiStrings } from "@/lib/ui-strings";
 
 export type LedgerRow = {
@@ -87,10 +87,12 @@ export function LedgerQuery({
   dataset,
   rowMedia,
   strings,
+  toolTitle,
 }: {
   dataset: LedgerDataset;
   rowMedia: Record<string, { src: string; alt: string }>;
   strings: LedgerStrings;
+  toolTitle: string;
 }) {
   const [query, setQuery] = useState("");
   const [submitted, setSubmitted] = useState(false);
@@ -107,6 +109,8 @@ export function LedgerQuery({
   const startedRef = useRef(false);
   const completedRef = useRef(false);
   const erroredRef = useRef(false);
+  const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
+  const copyTimer = useRef<number | null>(null);
 
   const tooLong = query.length > MAX_QUERY;
   const needle = query.trim().toLowerCase();
@@ -169,6 +173,10 @@ export function LedgerQuery({
       attempt_id: attemptId.current,
       retry,
     });
+    // The return path (growth brief): remember the section this run belongs
+    // to — its public title and anchor only, never the query — so a later
+    // visit can greet the visitor and link straight back to it.
+    rememberTool({ id: "live-data", label: toolTitle, href: "#live-data" });
   }
 
   function onChange(event: ChangeEvent<HTMLInputElement>) {
@@ -205,6 +213,37 @@ export function LedgerQuery({
     setQuery("");
     setSubmitted(false);
     setBare(false);
+  }
+
+  // The result's own export step (growth funnel): copy the shown facts —
+  // value, status, date and evidence link — as plain text. The export event
+  // carries counts and the attempt id only, never the query text.
+  async function copyResults() {
+    const lines = matches.map((row) => {
+      const status =
+        row.status === "working" ? "verified working" : row.status === "expired" ? "expired" : "unconfirmed";
+      const observed = row.observedAt ? formatDate(row.observedAt) : "";
+      const source = row.sourceUrl ? `${sourceLabel(row.sourceUrl)} — ${row.sourceUrl}` : "";
+      return [row.cells[0], row.cells[1], status, observed, source].filter(Boolean).join(" — ");
+    });
+    const header = `HUNGER launch facts — ${strings.stampTemplate.replace("{date}", formatDate(dataset.lastCheckedAt))}`;
+    try {
+      if (!navigator.clipboard?.writeText) throw new Error("clipboard unavailable");
+      await navigator.clipboard.writeText([header, ...lines].join("\n"));
+      setCopyState("copied");
+      trackEvent("export", {
+        capability: CAPABILITY_ID,
+        operation: OPERATION,
+        attempt_id: attemptId.current,
+        method: "clipboard",
+        format: "text",
+        result_count: shown,
+      });
+    } catch {
+      setCopyState("failed");
+    }
+    if (copyTimer.current !== null) window.clearTimeout(copyTimer.current);
+    copyTimer.current = window.setTimeout(() => setCopyState("idle"), 4000);
   }
 
   const countParts = strings.countTemplate.split("{shown}");
@@ -275,6 +314,25 @@ export function LedgerQuery({
           <p className="field-error" role="alert" id="ledger-search-error">
             {strings.emptyQuery}
           </p>
+        ) : null}
+        {state === "result" ? (
+          // The result's own export action (P6: copy stays visible where the
+          // result is), with its state on the button label itself.
+          <div className="result-actions">
+            <button
+              type="button"
+              className="clear-btn"
+              onClick={() => void copyResults()}
+              aria-live="polite"
+              data-copy-state={copyState}
+            >
+              {copyState === "copied"
+                ? strings.copied
+                : copyState === "failed"
+                  ? strings.copyFailed
+                  : strings.copyResults}
+            </button>
+          </div>
         ) : null}
         <div
           role="region"

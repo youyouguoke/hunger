@@ -14,6 +14,7 @@ import { MapsPage } from "./MapsPage";
 import { ItemsPage } from "./ItemsPage";
 import { UpdatesPage } from "./UpdatesPage";
 import { TalentsPage } from "./TalentsPage";
+import { GlossaryPage } from "./GlossaryPage";
 import { ItemDetailPage } from "./ItemDetailPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
@@ -33,12 +34,14 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/privacy/": PrivacyPage,
   "/terms/": TermsPage,
   "/beginners-guide/": GuidesPage,
+  "/loadouts/": GuidesPage,
   "/methodology/": GuidesPage,
   "/about/": GuidesPage,
   "/items/": ItemsPage,
   "/updates/": UpdatesPage,
   "/maps/": MapsPage,
   "/talents/": TalentsPage,
+  "/glossary/": GlossaryPage,
 };
 
 // Dynamic detail routes (/items/{slug}/) are not config routes, so the
