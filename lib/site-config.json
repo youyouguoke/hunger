@@ -223,7 +223,7 @@
       "path": "/cookies/",
       "contentKey": "cookies",
       "title": "Cookie Policy — HUNGER Guide",
-      "description": "The HUNGER guide's cookie policy: Google Tag Manager (GTM-M2XKSPRW) measures visits and sets analytics cookies such as _ga — what is set, and what is never done.",
+      "description": "The HUNGER guide's cookie policy: Google Tag Manager (GTM-NS6796M5) measures visits and sets analytics cookies such as _ga — what is set, and what is never done.",
       "index": false,
       "canonical": "/cookies/",
       "navLabel": "Cookies",
@@ -1276,6 +1276,7 @@
   "attribution": false,
   "analyticsTags": {
     "ga4": "G-VETNLYPSSR",
+    "clarity": "zpmt1v3gmq",
     "cloudflare": "e2bda1514b1a4dc68788dbf1c73fc089",
     "gtm": "GTM-NS6796M5",
     "plausible": {
