@@ -5,13 +5,8 @@
 // preview build never loads analytics at all. The component renders nothing;
 // its effect appends each vendor tag to <head> when — and only when — that
 // key is configured in the owner's settings. The vendor bootstraps (GA4's
-// dataLayer, Clarity's queue) are ordinary code below, never script text.
-// GTM is the one exception: the platform's code admission refuses a
-// client-side script load of gtm.js (its sanctioned client-created analytics
-// addresses cover GA4's gtag/js and the other vendors, not gtm.js) and any
-// <script> element in authored JSX, so the owner's GTM container ships as
-// Google's own static installation instead — injected into the built pages'
-// <head> by scripts/inject-gtm.mjs (production builds only).
+// dataLayer, GTM's gtm.start event, Clarity's queue) are ordinary code below,
+// never script text.
 // The only addresses this file writes are the vendor endpoints above;
 // Plausible's src and domain are read from the config, never written here.
 
@@ -22,6 +17,7 @@ import { siteConfig } from "@/lib/site-config";
 
 type AnalyticsTagsConfig = {
   ga4?: unknown;
+  gtm?: unknown;
   clarity?: unknown;
   cloudflare?: unknown;
   plausible?: { src?: unknown; domain?: unknown } | null;
@@ -67,11 +63,15 @@ export function AnalyticsTags() {
       loadScript(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ga4)}`);
     }
 
-    // Google Tag Manager (analyticsTags.gtm) is NOT loaded here: the
-    // platform's code admission refuses a client-created script load of
-    // gtm.js and <script> elements in authored JSX, so the container ships
-    // as Google's own static installation, injected into the built pages'
-    // <head> by scripts/inject-gtm.mjs (production builds only).
+    // Google Tag Manager (analyticsTags.gtm): the gtm.start event pushed as
+    // ordinary code, then the container loader script.
+    const gtm = tagId(tags.gtm);
+    if (gtm) {
+      const w = window as unknown as { dataLayer?: unknown[] };
+      w.dataLayer = w.dataLayer || [];
+      w.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+      loadScript(`https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(gtm)}`);
+    }
 
     // Microsoft Clarity (analyticsTags.clarity): the queue bootstrap as
     // ordinary code, then the tag loader.

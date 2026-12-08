@@ -4,8 +4,9 @@
 // events are pushed into the GTM dataLayer as standard gtag event objects
 // ({ event: "task_start", ... }) so the owner's container can measure the
 // visit→use→result→export funnel. This file never loads GTM itself — the
-// container is injected at build time (scripts/inject-gtm.mjs) — so when it
-// is absent (a preview build) the dataLayer is only the queue below.
+// container is loaded by the layout's AnalyticsTags component (production
+// builds only) — so when it is absent (a preview build) the dataLayer is
+// only the queue below.
 //
 // Return visits stay cookieless: one localStorage marker holds the date of
 // the browser's first visit, and a second the last tool section it used — no

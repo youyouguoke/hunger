@@ -1277,6 +1277,7 @@
   "analyticsTags": {
     "ga4": "G-VETNLYPSSR",
     "cloudflare": "e2bda1514b1a4dc68788dbf1c73fc089",
+    "gtm": "GTM-NS6796M5",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "hungergameguide.com"

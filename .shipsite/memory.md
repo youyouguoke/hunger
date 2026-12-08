@@ -26,6 +26,7 @@ _(none yet)_
 - 2026-12-02 · Maker chose build: A committed source tree that passes build_check end to end: (1) BEFORE anything else, commit the existing complete source tree (all 5 routes, chrome, plague-yea — why: The build failed on 14 source-side findings (js admission, copy renderer, section anchors, mobile hero, contact overflow) plus an unapplied D1 migration, not on any wrong upstream decision — the plan, copy and design all passed their checks (from run_fa10cdd2-bd8)
 
 ## Open issues
+- 2026-12-07 · Owner's Cloudflare token cannot read/write bot_management or the zone's WAF custom-ruleset for hungergameguide.com (both GETs answer 403) — AI-crawler settings (ai_bots_protection, ai_training, ai_search, ai_user, ai_age (from run_23342304-cf6)
 - 2026-12-07 · Production (hungergameguide.com) serves a stale build that predates the /loadouts/ page: /loadouts/ returns the 404 page there and production's sitemap.xml has no /loadouts/ entry, while the preview serves the full route — why: Measured 2026-12: prod /loadouts/ -> 404 and sitemap missing it, preview 200 with the route in sitemap; QA run_109ac501-544-infra-qa flagged only /loadouts/' CTAs (/items/, /talents/) as "not a configured route" while the same check passes (exit 0) on the repo (from run_539e70ac-080)
 
 ## Lessons
