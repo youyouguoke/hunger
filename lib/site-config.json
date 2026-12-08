@@ -282,6 +282,17 @@
       "navLabel": "Professions",
       "lastModified": "2026-12-08",
       "canonical": "/professions/"
+    },
+    {
+      "path": "/hunger-good-funcorp/",
+      "contentKey": "hunger-good-funcorp",
+      "role": "guide",
+      "title": "HUNGER by Good Fun Corp — Game Overview & Guide",
+      "description": "What is HUNGER by Good Fun Corp? A free unofficial guide to its survival, loot and extract loop, maps, items and talents — no account needed.",
+      "index": true,
+      "navLabel": "HUNGER Overview",
+      "lastModified": "2026-12-08",
+      "canonical": "/hunger-good-funcorp/"
     }
   ],
   "nav": [
@@ -316,6 +327,10 @@
     {
       "label": "Glossary",
       "href": "/glossary/"
+    },
+    {
+      "label": "HUNGER Overview",
+      "href": "/hunger-good-funcorp/"
     }
   ],
   "navGroups": [],
@@ -1253,6 +1268,10 @@
         {
           "label": "Glossary",
           "href": "/glossary/"
+        },
+        {
+          "label": "HUNGER Overview",
+          "href": "/hunger-good-funcorp/"
         }
       ]
     },

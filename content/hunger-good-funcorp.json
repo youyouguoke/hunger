@@ -1,0 +1,108 @@
+{
+  "title": "HUNGER by Good Fun Corp — Game Overview & Guide",
+  "description": "What is HUNGER by Good Fun Corp? A free unofficial guide to its survival, loot and extract loop, maps, items and talents — no account needed.",
+  "h1": "HUNGER by Good Fun Corp: The Game, Its Mechanics and How to Play",
+  "heroText": "A multiplayer PvPvE extraction shooter in early access on Windows, and the loop at its heart is simple: drop in, survive, loot, extract. This page walks that loop step by step, sums up what the game ships with, and points you to the deeper pages on this site when you are ready for numbers. Every fact here was checked by hand and dated.",
+  "ctas": [
+    {
+      "label": "Open the items list",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Start with the beginner's guide",
+      "href": "/beginners-guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-hunger",
+      "title": "What HUNGER is, and who it is for",
+      "body": "HUNGER is a multiplayer PvPvE extraction shooter by Good Fun Corp, in early access on Windows since December 3, 2026. PvPvE means two kinds of danger share one map: other player expeditions hunting the same loot you are, and the map's own creatures, the Dregs, who mostly want to eat whichever of you is closest. If that mix is new to you, the [glossary](/glossary/) defines the terms this page and the rest of the site lean on. It suits players who like pressure with a price on it — every run risks what you carried in, and every safe extraction banks it. It suits them badly if they want a respawn-and-push shooter: there is no respawn inside an expedition, so caution is a skill, not a personality flaw."
+    },
+    {
+      "id": "core-loop",
+      "title": "The core loop, step by step",
+      "body": "One expedition runs through four beats. The order matters more than any single step, because the loop only pays out at the end: loot you never extract is loot you never owned.",
+      "items": [
+        {
+          "title": "1. Drop in",
+          "body": "You pick a map and commit a kit — weapons, healing, consumables — before the run starts. Whatever you carry in is whatever you can lose, which is why the [beginner's guide](/beginners-guide/) starts with a cheap kit and why the [loadouts page](/loadouts/) argues every slot. Choose the kit to match the plan, not the other way round."
+        },
+        {
+          "title": "2. Survive",
+          "body": "The Dregs are the constant pressure and other expeditions are the variable one. Hunger drains stamina before it drains health, so food and bandages are not luxuries — they are the fuel that lets you walk away from the fights you did not choose. Survival on a first run mostly means choosing good distances, not winning fights."
+        },
+        {
+          "title": "3. Loot",
+          "body": "Containers, crafting stations and fallen expeditions all carry items out into the map. Take what the plan needs and what you can carry — a full pack slows the legs that survival runs on, and the loot page's values only matter if you live to use them."
+        },
+        {
+          "title": "4. Extract",
+          "body": "Exits are called dirigible pads: call one and a countdown shows to every player on the map, so the last minute of a run is its most dangerous. This is why extraction, not killing, is the goal — a run with three kills and no extraction banks nothing, and a run with zero kills and a clean pad banks everything it carried out. Kill counts fade at the end of a session; a banked stash does not."
+        }
+      ]
+    },
+    {
+      "id": "at-launch",
+      "title": "What the game ships with in early access",
+      "body": "Early access means the shape of this list will move as Good Fun Corp patches the game, so treat it as a snapshot rather than a promise. The counts below are the launch state, and when an official update shifts them, the [updates page](/updates/) publishes the diff within 24 hours.",
+      "items": [
+        {
+          "title": "3 maps",
+          "body": "Three expedition maps, each with its own terrain, Dregs density and pad layout. Region-by-region routes and pad counts sit on the [maps page](/maps/), so you can plan a first run with exits in reach."
+        },
+        {
+          "title": "40+ weapons",
+          "body": "A spread across melee and powder weapons, from the starter mace upward. Measured stats for each one — damage, range, what it costs to run — live in the [items list](/items/), one page per item."
+        },
+        {
+          "title": "100+ talents",
+          "body": "The progression system: picks that stretch stamina, sharpen weapons or change how a run pays. What each talent actually does, with current values, is on the [talents page](/talents/)."
+        },
+        {
+          "title": "The Chateau social hub",
+          "body": "The between-raid space: where you bank extractions, cook, arrange the next kit and meet other players without anything at stake. Nothing in the Chateau can kill you, which is exactly why it is where the next run gets built."
+        }
+      ]
+    },
+    {
+      "id": "early-mistakes",
+      "title": "Beginner mistakes, and where to fix them",
+      "body": "Most first-week mistakes are versions of the same one: spending kit like the run is guaranteed. Each point below names the mistake once and sends you to the page that fixes it in full — this section only points, it does not re-teach.",
+      "items": [
+        {
+          "title": "Bringing your best gear on your first runs",
+          "body": "The classic: a strong kit, a bad pad call, a full loss. Run cheap until extraction is a habit, not a hope — the [beginner's guide](/beginners-guide/) builds that first kit item by item."
+        },
+        {
+          "title": "Fighting everything that moves",
+          "body": "Every fight is a bill — powder, bandages, stamina — and the loop only pays at the pad. The cautious solo kit on the [loadouts page](/loadouts/) is built entirely around declining fights profitably."
+        },
+        {
+          "title": "Spending talents on flavour before function",
+          "body": "Stamina and survival picks compound over a whole run; clever payoff picks only pay off after you survive long enough to use them. The [talents page](/talents/) ranks the early lines with current values."
+        },
+        {
+          "title": "Looting heavy and walking slow",
+          "body": "A full pack arrives late to its own extraction. Check what a slot actually weighs before committing to it — the [items list](/items/) carries the measured numbers per item."
+        }
+      ]
+    },
+    {
+      "id": "unofficial",
+      "title": "A free unofficial reference",
+      "body": "This page — and everything else on this site — is a free, unofficial fan reference. It is not affiliated with, endorsed by or connected to Good Fun Corp, and it never asks for an account, a login or a payment: no account is required to read anything here. Facts are checked by hand against the game and official sources, each entry carries its source and the date it was observed, and anything not yet checked is marked Unconfirmed rather than guessed at. The figures on this page were last verified on **December 2, 2026**, against the open-beta build ahead of early access."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does PvPvE stand for?",
+      "answer": "Player versus player versus environment: other expeditions and the map's own creatures threaten you at the same time. The [glossary](/glossary/) has the full definitions of this and the site's other shorthand."
+    },
+    {
+      "question": "Where do the site's facts come from?",
+      "answer": "From the game itself and from official channels, checked by hand and stamped with the date each entry was observed. Anything that has not been verified yet is labelled Unconfirmed instead of being filled in with a guess, and when an official update moves a number, the diff is published within 24 hours."
+    }
+  ]
+}

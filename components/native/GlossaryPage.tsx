@@ -155,6 +155,7 @@ export function GlossaryPage({ content, config }: NativeRouteProps) {
                 { href: "/maps/", label: "Maps: loot, keys and extraction points" },
                 { href: "/talents/", label: "Talents: effects and tier gates" },
                 { href: "/updates/", label: "Updates and patch notes, dated" },
+                { href: "/hunger-good-funcorp/", label: "HUNGER by Good Fun Corp: the game and how to play" },
               ]}
             />
           </div>

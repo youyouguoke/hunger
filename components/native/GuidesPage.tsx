@@ -47,6 +47,7 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
                   { href: "/professions/", label: "Professions guide: every role, pick and unlock" },
                   { href: "/maps/", label: "Maps: loot, keys and extraction points" },
                   { href: "/glossary/", label: "Glossary: every term in plain words" },
+                  { href: "/hunger-good-funcorp/", label: "HUNGER by Good Fun Corp: the game and how to play" },
                 ]}
               />
             ) : null}
