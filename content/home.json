@@ -2,22 +2,12 @@
   "title": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
   "description": "A free unofficial hunger game guide for GOOD FUN CORP's extraction shooter: launch facts, PC requirements, maps, weapons and talents, hand-checked and dated.",
   "h1": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
-  "heroText": "HUNGER is a multiplayer first-person extraction shooter from GOOD FUN CORP, unlocking in Early Access on Steam on December 3, 2026. This site is a free unofficial hunger game guide for it: every fact below is hand-checked against the official sources and stamped with the date we last verified it. No account, no sign-up, no charge. [Report a wrong fact](/contact/) any time.",
+  "heroText": "GOOD FUN CORP's multiplayer first-person extraction shooter HUNGER enters Early Access on Steam on December 3, 2026. This free unofficial hunger game guide hand-checks and dates every fact.",
   "ctas": [
     {
       "label": "See the verified facts",
       "href": "/#live-data",
       "primary": true
-    },
-    {
-      "label": "Report a correction",
-      "href": "/contact/",
-      "primary": false
-    },
-    {
-      "label": "Terms of use",
-      "href": "/terms/",
-      "primary": false
     }
   ],
   "sections": [
@@ -61,7 +51,7 @@
     {
       "id": "live-data",
       "title": "Verified launch facts",
-      "body": "One fact per row, each traced to an official source with the date it was checked.",
+      "body": "Each row names its official source and the date it was checked.",
       "table": {
         "caption": "HUNGER launch facts, checked against official sources",
         "columns": [
@@ -274,22 +264,26 @@
     {
       "id": "coverage",
       "title": "What this guide covers",
-      "body": "Once launch traffic settles, the guide's pages walk each of these in depth; the facts behind them live in the table above and get re-verified as updates land.",
+      "body": "The guide's pages walk each of these in depth; the facts behind them live in the table above and get re-verified as updates land.",
       "items": [
         {
           "title": "Weapons list & item guide",
+          "href": "/items/",
           "body": "Every weapon, piece of gear and crafting ingredient in the launch build, with what it does and where it fits in the raid loop, so you know what is worth carrying out."
         },
         {
           "title": "Talent list",
+          "href": "/talents/",
           "body": "The talent tree has 100+ nodes. We track what each one actually changes, so a build choice is a decision, not a guess."
         },
         {
           "title": "Map guide",
+          "href": "/maps/",
           "body": "Three maps at launch: entry points, where the valuable loot sits, and the routes that get you to an extraction alive."
         },
         {
           "title": "Patch notes & updates",
+          "href": "/updates/",
           "body": "Early Access means numbers move. When GOOD FUN CORP ships an update, we diff what changed and stamp the new verification date, so a returning player sees the delta at a glance."
         }
       ]
@@ -334,7 +328,13 @@
         },
         {
           "title": "Treat gear as spent money",
-          "body": "Anything you carry in can be lost. Bring gear you can afford to replace, and bank anything precious in the Chateau before you queue."
+          "body": "Anything you carry in can be lost. Bring gear you can afford to replace, and bank anything precious in the Chateau before you queue.",
+          "image": {
+            "src": "/images/official/steam-screenshot-2.jpg",
+            "alt": "HUNGER screenshot: first-person view of hands holding a mace in a forest camp",
+            "credit": "GOOD FUN CORP via Steam",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          }
         },
         {
           "title": "Listen before you move",

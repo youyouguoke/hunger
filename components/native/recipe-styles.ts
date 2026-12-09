@@ -46,7 +46,7 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
 .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
 /* (The old .scrim rule retired with its empty div: the gradient now paints
    from .hero::after, appended below.) */
-.hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--space-7);align-items:center;padding-block:var(--space-6)}
+.hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--space-7);align-items:start;padding-block:var(--space-5)}
 .hero-copy h1{font-size:clamp(2.1rem,1.3rem + 2.2vw,3rem);margin:0 0 var(--space-4)}
 .lede{font-size:1.15rem;color:var(--text-quiet);max-width:60ch;margin:0 0 var(--space-5)}
 .cta-row{display:flex;flex-wrap:wrap;gap:var(--space-3)}
@@ -58,7 +58,6 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
 .section{padding-block:var(--space-7) var(--space-6)}
 .section h2{font-size:clamp(1.45rem,1.15rem + .9vw,1.8rem);margin:0 0 var(--space-3)}
 .section-lede{color:var(--text-quiet);max-width:72ch;margin:0 0 var(--space-5)}
-.facts{padding-block:var(--space-6) var(--space-7)}
 .gallery-band{background:var(--band)}
 
 /* The ledger tool: one bounded card, exactly as the comp draws it. */
@@ -71,6 +70,7 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
 .search-row{display:flex;gap:var(--space-3);align-items:center;flex-wrap:wrap}
 .search-label{font-weight:600}
 .search-input{flex:1 1 260px;min-width:0;background:var(--surface-raised);margin:0}
+.search-row .btn-primary{min-width:180px}
 .search-input[aria-invalid='true']{border-color:var(--bad)}
 .result-note{margin:2px 0 10px;color:var(--text-quiet);font-size:.9rem;line-height:1.5}
 .clear-btn{background:transparent;color:var(--text-quiet);border:1px solid var(--edge);border-radius:var(--radius);min-height:44px;padding:var(--space-3) var(--space-4);font:inherit;font-weight:600;cursor:pointer}
@@ -134,7 +134,7 @@ table.ledger{font-variant-numeric:tabular-nums}
 .verify-list p{margin:0;color:var(--text-quiet);font-size:.95rem}
 
 /* FAQ and the closing band that returns to the ledger. */
-.faq-col{max-width:72ch}
+.faq-col{max-width:72ch;margin-inline:auto}
 .faq-item{margin-top:var(--space-5)}
 .faq-item h3{margin:0 0 var(--space-2);font-size:1.08rem}
 .faq-item p{margin:0;color:var(--text-quiet)}
@@ -481,7 +481,7 @@ button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
 .cover-tile h3 a{color:var(--text);text-underline-offset:3px;text-decoration-thickness:1px}
 .cover-tile h3 a:hover{color:var(--secondary)}
 @media (min-width:901px){
-  #main > section.section:not(.facts){padding-block:var(--space-5) var(--space-4)}
+  #main > section.section{padding-block:var(--space-5) var(--space-4)}
   #gallery .gallery-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
   #coverage .cover-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
   .closing{padding-block:var(--space-5) var(--space-4)}
