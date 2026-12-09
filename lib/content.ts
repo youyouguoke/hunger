@@ -71,6 +71,8 @@ export type PageContent = {
   eyebrow?: string;
   h1: string;
   heroText: string;
+  /** Visible freshness stamp (ISO date); pages without one show no stamp. */
+  lastCheckedAt?: string;
   ctas: PageCta[];
   sections: PageSection[];
   faq?: { question: string; answer: string }[];

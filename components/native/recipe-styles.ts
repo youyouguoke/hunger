@@ -270,6 +270,9 @@ table.ledger{font-variant-numeric:tabular-nums}
 .related-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .related-list a{display:inline-block;padding:8px 14px;border:1px solid var(--edge);border-radius:var(--radius);text-decoration:none;color:var(--text);font-weight:600}
 .related-list a:hover{border-color:var(--secondary)}
+/* One group, one width: below 480px every chip takes the full column, so no
+   short label leaves a stub beside the filled ones (390px repair). */
+@media (max-width:480px){.related-list li{flex:1 1 100%}.related-list a{display:block;text-align:center}}
 .glossary-jump{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 var(--space-4);padding:12px 14px;border:1px solid var(--edge);border-radius:var(--radius);background:var(--surface)}
 .glossary-jump a{padding:4px 10px;border:1px solid var(--edge);border-radius:var(--radius);text-decoration:none;color:var(--text);font-weight:600}
 .glossary-jump a:hover{border-color:var(--secondary)}
