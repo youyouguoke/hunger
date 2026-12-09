@@ -90,7 +90,7 @@ export function SectionBlock({ section }: { section: PageSection }) {
         <ol className="section-steps">
           {section.steps.map((step) => (
             <li key={step.title}>
-              <h3>{step.title}</h3>
+              <h3>{renderCopy(step.title)}</h3>
               <p>{renderCopy(step.body)}</p>
             </li>
           ))}
@@ -100,7 +100,7 @@ export function SectionBlock({ section }: { section: PageSection }) {
         <ul className="section-items">
           {section.items.map((item) => (
             <li key={item.title}>
-              <h3>{item.title}</h3>
+              <h3>{renderCopy(item.title)}</h3>
               <p>{renderCopy(item.body)}</p>
             </li>
           ))}

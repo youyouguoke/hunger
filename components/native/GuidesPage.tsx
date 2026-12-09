@@ -1,6 +1,6 @@
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
-import { FaqList, SectionList } from "./SectionList";
+import { FaqList, SectionList, formatDate } from "./SectionList";
 import { RelatedGuides } from "./RelatedGuides";
 
 // Generic article shell for the prose-driven pages (beginner's guide,
@@ -17,6 +17,11 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
             {content.eyebrow ? <p className="eyebrow">{content.eyebrow}</p> : null}
             <h1>{content.h1}</h1>
             {content.heroText ? <p className="lede">{renderCopy(content.heroText)}</p> : null}
+            {content.lastCheckedAt ? (
+              <p className="table-note">
+                Last checked <time dateTime={content.lastCheckedAt}>{formatDate(content.lastCheckedAt)}</time>
+              </p>
+            ) : null}
             {ctas.length > 0 ? (
               <div className="cta-row">
                 {ctas.map((cta) => (
