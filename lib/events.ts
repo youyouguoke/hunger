@@ -20,6 +20,7 @@ declare global {
   interface Window {
     __shipsiteEvents?: Array<Record<string, unknown>>;
     dataLayer?: unknown[];
+    clarity?: (...args: unknown[]) => void;
   }
 }
 
@@ -125,6 +126,12 @@ export function trackEvent(name: string, props: EventProps = {}): void {
   window.__shipsiteEvents.push(entry);
   try {
     pushDataLayer(name, { path: entry.path, ...props });
+  } catch {
+    // Reporting must never break the page.
+  }
+  try {
+    window.clarity?.("event", name);
+    window.clarity?.("set", "funnel_step", name);
   } catch {
     // Reporting must never break the page.
   }
