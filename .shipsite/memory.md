@@ -8,7 +8,7 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
-_(none yet)_
+- 2026-12-10 · 暂不接收款平台：在老板明确开口之前，不接支付平台、不再提收款或付费点相关步骤；广告代码（Adsterra）属另一件事，照旧处理 — owner's words: "先不接收款平台" — why: 老板 2026-12-10 明确说先不接收款平台，避免后续运行再催这一步 (from dijiang:turn_273548fe42bd4488b09f)
 
 ## Never do
 _(none yet)_
