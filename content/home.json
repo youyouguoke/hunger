@@ -2,7 +2,7 @@
   "title": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
   "description": "A free unofficial hunger game guide for GOOD FUN CORP's extraction shooter: launch facts, PC requirements, maps, weapons and talents, hand-checked and dated.",
   "h1": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
-  "heroText": "GOOD FUN CORP's multiplayer first-person extraction shooter HUNGER enters Early Access on Steam on December 3, 2026. This free unofficial hunger game guide hand-checks and dates every fact.",
+  "heroText": "HUNGER, GOOD FUN CORP's multiplayer extraction shooter, enters Early Access on Steam on December 3, 2026. This unofficial hunger game guide hand-checks every fact.",
   "ctas": [
     {
       "label": "See the verified facts",
@@ -51,7 +51,6 @@
     {
       "id": "live-data",
       "title": "Verified launch facts",
-      "body": "Each row names its official source and the date it was checked.",
       "table": {
         "caption": "HUNGER launch facts, checked against official sources",
         "columns": [
