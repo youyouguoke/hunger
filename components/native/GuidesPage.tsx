@@ -22,6 +22,11 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
                 Last checked <time dateTime={content.lastCheckedAt}>{formatDate(content.lastCheckedAt)}</time>
               </p>
             ) : null}
+            {route.path === "/hunger-good-funcorp/" && route.lastModified ? (
+              <p className="table-note">
+                Last updated <time dateTime={route.lastModified}>{formatDate(route.lastModified)}</time>
+              </p>
+            ) : null}
             {ctas.length > 0 ? (
               <div className="cta-row">
                 {ctas.map((cta) => (
