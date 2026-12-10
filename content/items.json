@@ -27,7 +27,7 @@
     {
       "id": "item-stats",
       "title": "Reading the item stats",
-      "body": "Every weapon page shows the same stat rows so the numbers compare across the table. Damage is the base hit of one shot. Effective range is the distance at which the ball still lands as written — measured on our test runs, not copied from a tooltip. Reload is the full reload from empty. Rate of fire is sustained shots per minute, reloads included. All four come from the open-beta test sessions of November 27–29, 2026; a number we could only confirm second-hand stays marked unconfirmed in the table."
+      "body": "Every weapon page shows the same stat rows so the numbers compare across the table. Damage is the base hit of one shot. Effective range is the distance at which the ball still lands as written — measured on our test runs, not copied from a tooltip. Reload is the full reload from empty. Rate of fire is sustained shots per minute, reloads included. All four come from the open-beta test sessions of November 27–29, 2026; a number we could only confirm second-hand stays marked unconfirmed in the table. We never use trainers or memory editors to fill in a stat: the [cheats & shortcuts page](/cheats/) explains why, and what EAC actually watches for."
     },
     {
       "id": "sources",

@@ -293,6 +293,17 @@
       "navLabel": "HUNGER Overview",
       "lastModified": "2026-12-08",
       "canonical": "/hunger-good-funcorp/"
+    },
+    {
+      "path": "/cheats/",
+      "contentKey": "cheats",
+      "role": "guide",
+      "title": "HUNGER Cheats 2026 — What Gets Banned & Legit Shortcuts",
+      "description": "What players call cheats in HUNGER, what Easy Anti-Cheat blocks during open beta, and the legit settings, builds and routes that give the same edge — dated and sourced.",
+      "index": true,
+      "navLabel": "Cheats & Shortcuts",
+      "lastModified": "2026-12-10",
+      "canonical": "/cheats/"
     }
   ],
   "nav": [
@@ -308,6 +319,7 @@
       "label": "Loadouts",
       "href": "/loadouts/"
     },
+        { "label": "Cheats & Shortcuts", "href": "/cheats/" },
     {
       "label": "Updates",
       "href": "/updates/"
@@ -1260,6 +1272,10 @@
         {
           "label": "Loadouts",
           "href": "/loadouts/"
+        },
+        {
+          "label": "Cheats & Shortcuts",
+          "href": "/cheats/"
         },
         {
           "label": "How we verify",
