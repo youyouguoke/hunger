@@ -1,0 +1,101 @@
+{
+  "title": "HUNGER Cheats 2026 — What Gets Banned & Legit Shortcuts",
+  "description": "What players call cheats in HUNGER, what Easy Anti-Cheat blocks during open beta, and the legit settings, builds and routes that give the same edge — dated and sourced.",
+  "h1": "HUNGER 'Cheats' 2026: What Actually Works, What Gets You Banned",
+  "heroText": "Quick answer, checked **December 2, 2026** against the open-beta build on Steam: no working cheat in HUNGER is safe. Easy Anti-Cheat is active in the client, and every promise a cheat seller makes — seeing through walls, free loot, endless stamina — has a legit in-game equivalent that costs nothing and risks no account. This page covers anti-cheat status and legit play only; it never links or gives instructions for cheat software.",
+  "ctas": [
+    {
+      "label": "Get the legit edge: open the loadouts",
+      "href": "/loadouts/",
+      "primary": true
+    },
+    {
+      "label": "See what the latest patch changed",
+      "href": "/updates/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-cheats-mean",
+      "title": "What 'cheats' means in HUNGER",
+      "body": "Search 'HUNGER cheats' and you get two different things wearing the same word. Most of what players call cheats is not cheating at all — it is configuration and knowledge. The rest is software, and that half is the only kind Easy Anti-Cheat cares about.",
+      "items": [
+        {
+          "title": "What players call cheats (and isn't)",
+          "body": "Graphics settings that darken shadows and clear fog, audio setups that make footsteps louder, cheap loadout recipes, pad routes that dodge the hot zones, talent and profession picks that shortcut the grind. None of it touches the game's memory or network — it is the game running as designed, played by someone who read up first. Everything on this page from here down is in this category."
+        },
+        {
+          "title": "What Easy Anti-Cheat actually blocks",
+          "body": "Verified **December 2, 2026**: EAC loads with the HUNGER client and watches for what it watches for in every game it protects — programs that read or write the game's memory (wallhacks, loot revealers, aim assistance), injected code, and manipulated packets. It does not scan your settings files, your audio drivers, or your reading habits. Official changes to the anti-cheat setup get logged on the [updates page](/updates/) within 24 hours of the announcement."
+        }
+      ]
+    },
+    {
+      "id": "ban-risk",
+      "title": "Why real cheats get accounts banned during open beta",
+      "body": "Open beta is the phase where publishers watch anti-cheat most closely, and HUNGER's is no exception: EAC has been required since the open-beta build, checked on **December 2, 2026**. Cheat promises aimed at HUNGER right now are mostly scams layered on that risk — software that does not work, sold to people whose accounts then trip EAC.",
+      "items": [
+        {
+          "title": "What the ban reports say",
+          "body": "Player-reported bans circulate on Steam community discussions, and the reports we observed during the **December 2, 2026** check follow the same shape: bans arriving shortly after suspicious client behavior during the open-beta window. We treat these reports as reports, not verdicts — the exact enforcement numbers exist only on the developer's side — but the direction is consistent, and EAC being active is confirmed, not rumored."
+        },
+        {
+          "title": "What this means for your account",
+          "body": "In an extraction game your account is your banked gear, your professions, your whole progression — losing it to a cheat that also does not work is the worst trade available. Early Access begins **December 3, 2026**, and open-beta history tends to carry forward. The only safe shortcut is the kind that comes from knowing the game better, which is the rest of this page."
+        }
+      ]
+    },
+    {
+      "id": "legit-head-start",
+      "title": "Legit head-start tricks",
+      "body": "These are the shortcuts experienced players actually use — all of them are the game working as intended, and each was last verified **December 2, 2026** against the open-beta build. Full detail lives on the pages linked, so this is the map, not the territory.",
+      "items": [
+        {
+          "title": "Fastest early XP: cheap runs, run often",
+          "body": "The grind shortcut is not a hack, it is arithmetic: a kit that costs almost nothing can be run repeatedly, and repeated cheap extractions out-earn one expensive run that ends in a lost bag. The [cheap starter loadout](/loadouts/) is built for exactly this — common gear, one stamina talent, nothing you mourn."
+        },
+        {
+          "title": "Cheap loadouts: lose nothing, learn everything",
+          "body": "Every kit on the [loadouts page](/loadouts/) has a budget-swap section that strips it to the floor without breaking its logic. The principle the swap lists share: a kit you can afford twice is a kit you can actually learn from, and learning is the real account value."
+        },
+        {
+          "title": "Extraction routes: plan the pads, dodge the crowd",
+          "body": "A called dirigible pad shows a countdown to every player on the map, so pads are danger zones for about a minute before touchdown. The trick is arriving from far away, late — which means routing through regions other players skip. Region-by-region pad counts for building a route with backups are on the [maps page](/maps/)."
+        }
+      ]
+    },
+    {
+      "id": "safe-alternatives",
+      "title": "Safe alternatives to every 'cheat' promise",
+      "body": "Each row pairs a common cheat-seller pitch with the legit version of the same edge. None of these can be banned, because all of them are the game itself.",
+      "items": [
+        {
+          "title": "'See players through walls' → settings and audio",
+          "body": "Darkening shadows, clearing fog, and a headphone setup that puts footsteps in position gets you most of what wallhack sellers advertise: you detect players before contact instead of through geometry. The game gives you the tools; the knowledge of which ones matter is free on this site."
+        },
+        {
+          "title": "'Infinite stamina' → the stamina talent line",
+          "body": "Chasing and escaping are the same stat, so the stamina line's talents are the honest version of the endless-sprint pitch. Current values per talent are on the [talents page](/talents/), and cooked camp food keeps the budget from draining mid-run."
+        },
+        {
+          "title": "'Instant high-tier gear' → professions",
+          "body": "The crafted-your-own route beats the scavenged one, and it is the entire point of the profession system: pick the craft line that feeds your kit and the expensive slots stop being expensive. Which line feeds which kit is laid out on the [professions page](/professions/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is HUNGER offline-cheatable?",
+      "answer": "No offline route verified as of **December 2, 2026**: expeditions run on connected servers and EAC loads with the client, so there is no offline mode to cheat in — and offline cheats would not carry anything to your account anyway, since progression lives server-side."
+    },
+    {
+      "question": "Can graphics or audio settings get you banned?",
+      "answer": "No. As of the **December 2, 2026** check, EAC watches the game's memory, code and network traffic — not your configuration. The settings-based edges described on this page run entirely inside the game's own options and cannot trip it."
+    },
+    {
+      "question": "Where do the ban reports come from?",
+      "answer": "From player posts on Steam community discussions, observed during our checks — most recently **December 2, 2026**. We link and date them rather than asserting enforcement numbers, which only the developer has; when an official statement or wave of reports appears, the [updates page](/updates/) logs it within 24 hours."
+    }
+  ]
+}
