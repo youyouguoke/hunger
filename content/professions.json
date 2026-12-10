@@ -55,7 +55,7 @@
         },
         {
           "title": "Trapper — unlocked through early camp progression",
-          "body": "Trapper opens through the camp's preparation work — the same early stockpiling loop the beginner's guide walks. Verified in-game, December 2, 2026; the exact threshold is what the progression asks for, not a purchase."
+          "body": "Trapper opens through the camp's preparation work — the same early stockpiling loop the beginner's guide walks. The exact threshold is whatever the camp's progression asks for next, not a purchase: stockpile what the camp requests and the track opens on its own."
         },
         {
           "title": "Gunsmith beyond the first crafting line — **Unconfirmed**",
@@ -73,5 +73,6 @@
       "title": "New here? Read in this order",
       "body": "If this page came first, the rest of the site works better in sequence: start with the [beginner's guide](/beginners-guide/) for the expedition loop itself, then the [talents page](/talents/) for the passive values your builds spend, and only then this professions guide — it is the layer that decides what a run is for, and it reads best over a loop you already understand. When you are ready to try a pick, the kits on the loadouts page are written to be copied before your next expedition."
     }
-  ]
+  ],
+  "lastCheckedAt": "2026-12-02"
 }
