@@ -101,6 +101,12 @@ export const ITEMS: Item[] = [
     title: "Charleville Musket: how it differs from the flintlock pistol",
     sections: [
       {
+        id: "when-to-switch",
+        title: "The verdict first: when to switch to this gun",
+        body:
+          "Our verdict is **Bring it**. Switch once you are landing shots past fifteen metres: the manor grounds on Sarlat Farm, the bridgehead batteries on Jacques Bridge and the Star Fort approach on Sombre Forest are where the pistol runs out of reach and the musket does not. Stay with the [flintlock pistol](/items/flintlock-pistol/) inside door-width fights, where its 6.5-second reload beats the musket's 8.2. The bayonet, at 24 melee damage, is what covers the 8.2-second reload when something closes the distance.\\n\\nThe short version of the Charleville Musket stats: 34 damage, 60 m effective range, an 8.2-second reload and a bayonet, against the pistol's 22 damage and 15 m. Every number below is from the site's own compendium, so you can [compare this gun with every other hunger game weapon](/items/) before you commit to it.",
+      },
+      {
         id: "vs-flintlock",
         title: "How it differs from the flintlock pistol",
         body:
@@ -120,17 +126,28 @@ export const ITEMS: Item[] = [
       },
       { id: "damage-reload", title: "Damage and reloading", body: "The site's own rows for the musket, straight from the compendium.", extra: "stats" },
       {
-        id: "ammo",
-        title: "Ammo and attachments",
+        id: "range",
+        title: "Effective range and how to play it",
         body:
-          "The musket is a smoothbore, so it fires what any smoothbore fires: a [Round Shot Pouch](/items/round-shot/) of twelve balls, or [Buck & Ball](/items/buck-and-ball/) when the fight will be close. One musket and one pistol share the same pouch, which is the quiet argument for carrying both. No attachment or mod system for this weapon appears in the site's data; any scope, barrel or stock upgrade you have read about is unconfirmed here.\n\nCrafting takes two [Iron Ingots](/items/iron-ingot/), one walnut stock and one linen roll at a Gunsmith bench, Gunsmith level 120. Where the world hands it to you instead, from the November survey:",
+          "The listed effective range is 60 metres, four times the flintlock pistol's 15 m. Between 15 and 60 m the musket is the only one of the two that still hits for its full 34 damage, so that band is where you fight: hold the far end of a field, a bridge or a fort approach, fire, then step behind cover for the 8.2-second reload instead of reloading in the open. Past 60 m the site's data lists no damage figure, so do not count on the ball.\\n\\nClose in, the same weapon changes job. At 8 shots a minute it cannot out-fire a pistol, and the bayonet's 24 melee damage is what keeps you alive until the next ball is seated. Load [Buck & Ball](/items/buck-and-ball/) before a corridor fight and keep the pistol for the rooms the musket cannot swing in.",
+      },
+      {
+        id: "ammo",
+        title: "Ammo consumption and attachments",
+        body:
+          "The musket is a smoothbore, so it fires what any smoothbore fires: a [Round Shot Pouch](/items/round-shot/) of twelve balls, or [Buck & Ball](/items/buck-and-ball/) when the fight will be close. One musket and one pistol share the same pouch, which is the quiet argument for carrying both.\\n\\nWhat it burns: one ball per shot, so a pouch of twelve is twelve shots. At the listed 8 shots a minute, a full pouch spent without pause lasts about a minute and a half, which is arithmetic from those two listed figures rather than a number the game publishes. Whether each shot also spends one of a [Powder Horn](/items/powder-horn/)'s twenty priming charges is not recorded in the site's data, and no consumption figure is invented here; [Saltpeter](/items/saltpeter/) is a crafting reagent, not musket ammunition. Carry a second pouch for a long loop.\\n\\nNo attachment or mod system for this weapon appears in the site's data; any scope, barrel or stock upgrade you have read about is unconfirmed here.\n\nCrafting takes two [Iron Ingots](/items/iron-ingot/), one walnut stock and one linen roll at a Gunsmith bench, Gunsmith level 120. Where the world hands it to you instead, from the November survey:",
         extra: "where",
       },
       {
-        id: "when-to-switch",
-        title: "When to switch to it",
-        body:
-          "Switch once you are landing shots past fifteen metres: the manor grounds on Sarlat Farm, the bridgehead batteries on Jacques Bridge and the Star Fort approach on Sombre Forest are where the pistol runs out of reach and the musket does not. Stay with the pistol inside door-width fights, where its reload is two seconds shorter. The bayonet, at 24 melee damage, is what covers the 8.2-second reload when something closes the distance; our verdict on the musket is **Bring it**.",
+        id: "faq",
+        title: "Charleville Musket FAQ",
+        body: "Short answers on the switch, the range and the ammunition.",
+        items: [
+          { title: "Is the Charleville Musket better than the flintlock pistol?", body: "At range, yes: 34 damage and 60 m against 22 and 15 m. In a doorway the pistol's 6.5-second reload beats the musket's 8.2, which is why the page's verdict is to carry both rather than replace one." },
+          { title: "What ammunition does it use?", body: "Round Shot, twelve balls to a pouch, or a Buck & Ball load for close fights. The same pouch feeds the flintlock pistol." },
+          { title: "What skill do I need to craft it?", body: "A Gunsmith bench at Gunsmith level 120, from two Iron Ingots, a walnut stock and a linen roll. It is also found in chests and racks, never desks." },
+          { title: "Where do I find it in the world?", body: "The manor grounds on Sarlat Farm, the bridgehead batteries on Jacques Bridge and the Star Fort on Sombre Forest, from the site's November survey." },
+        ],
       },
       { id: "sources", title: "Sources and last-checked date", body: "What this page rests on, and when it was last checked.", extra: "sources" },
     ],
@@ -337,27 +354,20 @@ export const ITEMS: Item[] = [
     sections: [
       {
         id: "what",
-        title: "What Fougasse is",
+        title: "The answer first: what fougasse is and what it's for",
         body:
-          "The hunger fougasse is a buried charge of black powder, laid by an Artificer and set off by whoever steps on its pressure plate. In HUNGER it is a Rare trap and explosive: you dig it in over twenty seconds, and it deals its damage in a three-metre blast. It is the only entry in the item compendium that is both crafted and never looted, which tells you how the game wants you to use it: planned, before the fight, in a place you already know the enemy will walk.",
+          "The hunger fougasse is a buried charge of black powder, laid by an Artificer and set off by whoever steps on its pressure plate. In HUNGER it is a Rare trap and explosive: you dig it in over twenty seconds, and it deals 85 damage in a three-metre blast. It is for ending a fight before it starts: you lay it in a lane a Brute or a patrol has to walk, then let them come. It is the only entry in the item compendium that is both crafted and never looted, which tells you how the game wants you to use it: planned, before the fight, in a place you already know the enemy will walk.\n\nOur verdict is **Situational**. It is not a thrown bomb and it does no work in open ground; where the enemy's path is predictable, nothing else in the [hunger game weapons list](/items/) does 85 damage for so little attention.",
       },
-      { id: "crafting", title: "Materials and crafting", body: "It is made at a bench, not found in a crate. The recipe from the compendium:", extra: "recipe" },
-      {
-        id: "damage",
-        title: "Damage range and fuse",
-        body:
-          "Its four listed stats, as the site measured them in the open beta. The fuse is not among them: the site has no confirmed fuse time for the fougasse, and none is invented here. The trigger the game shows is the pressure plate, so treat the blast as instant on contact and stand clear of your own plate.",
-        extra: "stats",
-      },
+      { id: "crafting", title: "Materials and where to craft it", body: "It is made at a bench, not found in a crate. The recipe from the compendium:", extra: "recipe" },
       {
         id: "when",
-        title: "When to bring it",
+        title: "When it is worth using",
         body:
           "Bring it when a Brute walks a lane you can predict: a fort approach, an alley, a doorway the patrol cannot go around. In open ground enemies walk around a buried plate, and the charge has spent a slot for nothing. Our verdict is **Situational**. The materials are the same powder and saltpeter your firearms depend on, so on a short loot loop the charge competes with your own ammunition.",
       },
       {
         id: "vs-round-shot",
-        title: "Fougasse vs round-shot",
+        title: "How to choose between it and the other explosives",
         body:
           "The two are not rivals; they are the same powder spent two ways. A [Round Shot Pouch](/items/round-shot/) is Common, looted from crates, satchels and troughs, and turns into twelve shots wherever a fight finds you. The fougasse is Rare, craft-only, and turns one [Powder Horn](/items/powder-horn/) and two [Saltpeter](/items/saltpeter/) into a single blast of 85 damage at one spot you choose in advance. Carry the pouch on every raid; carry the fougasse only when you have a lane to lay it in.",
         table: {
@@ -370,6 +380,25 @@ export const ITEMS: Item[] = [
             { cells: ["Verdict", "Situational", "Bring it"] },
           ],
         },
+      },
+      {
+        id: "damage",
+        title: "Damage range and fuse",
+        body:
+          "Its four listed stats, as the site measured them in the open beta. The fuse is not among them: the site has no confirmed fuse time for the fougasse, and none is invented here. The trigger the game shows is the pressure plate, so treat the blast as instant on contact and stand clear of your own plate.",
+        extra: "stats",
+      },
+      {
+        id: "faq",
+        title: "Fougasse FAQ",
+        body: "Short answers on what the hunger fougasse is, how it is made and when it pays for itself.",
+        items: [
+          { title: "What is a fougasse in HUNGER?", body: "A Rare trap and explosive: a buried powder charge with a pressure plate, dug in over 20 seconds, dealing 85 damage in a 3 m blast." },
+          { title: "How do I craft the fougasse?", body: "At an Artificer bench with Artificer level 80, from one Powder Horn, two Saltpeter and one Pitch. The site's data does not record where the benches stand on each map." },
+          { title: "Can I loot a fougasse?", body: "No. It is the only item in the compendium that is crafted and never found in a container." },
+          { title: "How long is the fuse?", body: "Unconfirmed: the site has no fuse time for the fougasse. The trigger listed is the pressure plate, so stand clear of your own plate." },
+          { title: "Is it worth bringing?", body: "Situational. Worth it in a lane a Brute or patrol must walk, such as a fort approach or doorway; in open ground enemies walk around it." },
+        ],
       },
       { id: "sources", title: "Sources and last-checked date", body: "What this page rests on, and when it was last checked.", extra: "sources" },
     ],

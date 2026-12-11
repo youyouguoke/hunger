@@ -73,8 +73,8 @@
     {
       "path": "/updates/",
       "contentKey": "updates",
-      "title": "HUNGER Updates & Patch Notes — What Changed, Last Checked",
-      "description": "What changed in HUNGER's latest missive, what we re-verified afterwards, and the live Easy Anti-Cheat status — the update log with dates on every row.",
+      "title": "Hunger Patch Notes: Every Update & Change | HUNGER Guide",
+      "description": "Every HUNGER patch with its date and what changed — weapons, loot, talents and maps. Updated as each patch ships, with the official notes linked.",
       "index": true,
       "canonical": "/updates/",
       "navLabel": "Updates",
