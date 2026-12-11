@@ -65,7 +65,11 @@ export function DataTable({ table }: { table: PageTable }) {
           })}
         </tbody>
       </table>
-      {table.lastCheckedAt && (table.rows ?? []).some((row) => row.sourceUrl) ? (
+      {/* A table with its own Checked column already shows the date per row: the note
+          would repeat what the columns say, so it is said once, by the table. */}
+      {table.lastCheckedAt &&
+      !table.columns.some((col) => /checked|date/i.test(col)) &&
+      (table.rows ?? []).some((row) => row.sourceUrl) ? (
         <p className="table-note">
           Every row carries its own status, checked date and source link. Table last checked {formatDate(table.lastCheckedAt)}.
         </p>

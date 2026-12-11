@@ -52,7 +52,7 @@ export function WeaponFamiliesTable() {
     {
       family: "Repeater",
       members: weapons.filter((i) => i.slug === "belier"),
-      note: "Magazine-fed; its figures are still marked unconfirmed.",
+      note: "Magazine-fed; its figures are still being confirmed.",
     },
     {
       family: "Melee weapons",
@@ -142,7 +142,7 @@ export function WeaponStatsTable() {
       </table>
       <p className="table-note">
         Every figure is the compendium's own; a dash means the site lists no value for that stat, not zero.
-        Rows marked unconfirmed come from beta endgame reports. Last checked {formatDate(latest)} against{" "}
+        Last checked {formatDate(latest)} against{" "}
         <a href={STEAM_PAGE} rel="nofollow noopener" target="_blank">
           the HUNGER Steam page
         </a>
