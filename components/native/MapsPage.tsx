@@ -3,6 +3,7 @@ import type { NativeRouteProps } from "./registry";
 import { FaqList, SectionList } from "./SectionList";
 import { MapsExplorer } from "./MapsExplorer";
 import { RelatedGuides } from "./RelatedGuides";
+import { MapsAtAGlance } from "./MapsAtAGlance";
 
 // /maps/ — the map data page (parity T1, done-criteria D07). The explorer is
 // the page's first screen after the one-line hero; the written sections
@@ -36,7 +37,7 @@ export function MapsPage({ content, config }: NativeRouteProps) {
             <MapsExplorer />
           </section>
           <div className="article-body">
-            <SectionList sections={content.sections} />
+            <SectionList sections={content.sections} after={{ "key-spots": <MapsAtAGlance /> }} />
             {content.faq?.length ? (
               <section className="article-section" id="faq">
                 <h2>Questions readers ask</h2>

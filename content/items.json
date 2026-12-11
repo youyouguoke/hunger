@@ -5,8 +5,15 @@
   "eyebrow": "Open beta build · 25 items verified · last checked December 1, 2026",
   "heroText": "Twenty-five items from the open-beta build, each with its stats, its crafting recipe, the containers and landmarks it comes from, and one honest verdict: bring it, or leave it. The beta ships more than forty weapons — the rest go up here as we verify them, not before.",
   "ctas": [
-    { "label": "Search the table", "href": "#explorer", "primary": true },
-    { "label": "How we verify an item", "href": "/methodology/" }
+    {
+      "label": "Search the table",
+      "href": "#explorer",
+      "primary": true
+    },
+    {
+      "label": "How we verify an item",
+      "href": "/methodology/"
+    }
   ],
   "sections": [
     {
@@ -14,9 +21,18 @@
       "title": "How the worth-carrying verdict works",
       "body": "One of three words per item: Bring it, Situational, or Skip it — judged for a solo expedition in the current build, not for a squad or a loadout simulator. The verdict is opinion and is written as one; the stats, recipes and container counts beside it are measurements. Once a verdict tells you what is worth carrying, the [HUNGER Loadouts Guide](/loadouts/) assembles those verdicts into full kits for every playstyle. Terms the verdicts lean on, such as fougasse and wipe, are each explained in plain words on the [glossary](/glossary/). The crafting side of the same question — what each Living's professions unlock and when the line pays for itself — is the [professions guide](/professions/)'s subject.",
       "items": [
-        { "title": "Bring it", "body": "Earns a slot on a normal run in this build. Not the best possible item — the one that pays for its slot." },
-        { "title": "Situational", "body": "Strong in named conditions (a region, a dungeon, a Brute plan) and dead weight outside them. The condition is always written out." },
-        { "title": "Skip it", "body": "Outclassed by something cheaper or lighter in the same slot. When a missive changes that, the item's verdict changes with a new check date." }
+        {
+          "title": "Bring it",
+          "body": "Earns a slot on a normal run in this build. Not the best possible item — the one that pays for its slot."
+        },
+        {
+          "title": "Situational",
+          "body": "Strong in named conditions (a region, a dungeon, a Brute plan) and dead weight outside them. The condition is always written out."
+        },
+        {
+          "title": "Skip it",
+          "body": "Outclassed by something cheaper or lighter in the same slot. When a missive changes that, the item's verdict changes with a new check date."
+        }
       ]
     },
     {
@@ -30,25 +46,92 @@
       "body": "Every weapon page shows the same stat rows so the numbers compare across the table. Damage is the base hit of one shot. Effective range is the distance at which the ball still lands as written — measured on our test runs, not copied from a tooltip. Reload is the full reload from empty. Rate of fire is sustained shots per minute, reloads included. All four come from the open-beta test sessions of November 27–29, 2026; a number we could only confirm second-hand stays marked unconfirmed in the table. We never use trainers or memory editors to fill in a stat: the [cheats & shortcuts page](/cheats/) explains why, and what EAC actually watches for."
     },
     {
+      "id": "weapon-families",
+      "title": "Weapon families at a glance",
+      "body": "The hunger game weapons on this site fall into five families, and the family tells you which stats are worth comparing: reload and rate of fire for guns, swing time for melee, blast radius for traps. Every name in the table opens that weapon's own page."
+    },
+    {
+      "id": "stat-comparison",
+      "title": "Damage, fire rate and range comparison table",
+      "body": "This is the full hunger weapon stats table, built from the same compendium the filter above searches, so a corrected number moves both at once. Rate of fire is sustained shots per minute with reloads counted; range is effective range for guns and reach for melee."
+    },
+    {
+      "id": "ammo-reloading",
+      "title": "Ammo and reloading",
+      "body": "Every firearm here is a muzzle-loader apart from the Bélier, so reloading is the stat that decides fights: the flintlock pistol reloads in 6.5 seconds, the Charleville Musket in 8.2. A [Round Shot Pouch](/items/round-shot/) holds twelve balls for any smoothbore at 0.4 kg; [Buck & Ball](/items/buck-and-ball/) loads one ball plus three pellets and pays off within six metres. A [Powder Horn](/items/powder-horn/) is both the charge and a crafting reagent, which is why it appears in nearly every gun recipe. The hunger game weapons list marks the Bélier's figures unconfirmed; its 60-round magazine and 706 shots per minute come from beta endgame reports, not our own test runs."
+    },
+    {
+      "id": "first-raid-weapons",
+      "title": "Which weapons to take into your first raid",
+      "body": "Take a [Flintlock Pistol](/items/flintlock-pistol/) and a [Mace](/items/mace/), both Common and both marked Bring it. The mace needs no powder and staggers a Dreg out of its lunge; the pistol answers a lone enemy at close range. Two round shot pouches cover a full extraction loop. Leave the [Blunderbuss](/items/blunderbuss/) and the [Charleville Musket](/items/charleville-musket/) for later raids: the first is useless past six metres, the second needs a Gunsmith at level 120. The [beginner guide](/beginners-guide/) lays out the rest of the five slots."
+    },
+    {
+      "id": "drops-vs-loot",
+      "title": "Enemy drops vs world loot",
+      "body": "The container columns on every item page are world loot: chests, racks, desks and the other seven kinds the survey counted, region by region. They are counts of containers that can hold an item, never a drop chance — the game publishes no rates. What an enemy drops when it falls is a separate question, and the site has no confirmed per-enemy drop table; which weapons Dregs, Waifs or Brutes carry is unconfirmed here.\n\nThe practical rule the data supports: hardware leans toward racks and chests, ammunition toward crates and satchels. So a weapon you want is a container kind to head for, and the where to find it rows on its own page name the spots."
+    },
+    {
+      "id": "weapon-pages",
+      "title": "Individual weapon pages",
+      "body": "Each hunger game weapon has its own page with its stats, recipe, the regions and named places it was found, and a worth-carrying verdict. Two are written as guides in their own right: the [Charleville Musket](/items/charleville-musket/) against the flintlock pistol, and the [Fougasse Charge](/items/fougasse/) against round shot. To reach any of them, filter the [item table](/items/#explorer) by weapon family, compare the stats, and open the row."
+    },
+    {
       "id": "sources",
       "title": "Sources for this page",
       "body": "Item behaviour is measured in the open-beta build during its November 27–29 run; the store page is the source for what the beta ships. Recipes and stats that only exist second-hand so far are marked unconfirmed in the table instead of dressed up as verified.",
       "table": {
-        "columns": ["Source", "Used for", "Checked"],
+        "columns": [
+          "Source",
+          "Used for",
+          "Checked"
+        ],
         "rows": [
-          { "cells": ["Steam store page — Good Fun Corp", "Beta scope, weapon and profession framing", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
-          { "cells": ["Our open-beta testing", "All stats, recipes and container findings in the table", "November 27–29, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://hungergameguide.com/methodology/" }
+          {
+            "cells": [
+              "Steam store page — Good Fun Corp",
+              "Beta scope, weapon and profession framing",
+              "December 2, 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Our open-beta testing",
+              "All stats, recipes and container findings in the table",
+              "November 27–29, 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://hungergameguide.com/methodology/"
+          }
         ],
         "lastCheckedAt": "2026-12-01"
       }
     }
   ],
   "faq": [
-    { "question": "How many items are in HUNGER at launch?", "answer": "The Early Access launch on December 3, 2026 ships more than forty weapons alongside tools, medicine and materials. This compendium holds the twenty-five we have verified in the open beta; the rest arrive as measured, not as placeholders." },
-    { "question": "Is the flintlock pistol worth taking?", "answer": "Early on, yes — it is free damage for zero powder investment, and the full answer with its stats, recipe and per-region container counts is on its page." },
-    { "question": "Can I craft instead of loot?", "answer": "Mostly, yes, once a Gunsmith or Artificer line is open — every recipe in the compendium lists its station, its skill level and its materials with links." },
-    { "question": "Where can I check an item's stats?", "answer": "Every item page in the table carries its full stat rows together with its crafting recipe and per-region container counts, each with the date we last measured it." },
-    { "question": "Which item stats matter most?", "answer": "Damage first, reload second, effective range third: a high-damage weapon you spend most of a fight reloading loses to a mid-damage one that is ready again quickly. Each page's worth-carrying verdict weighs all three against powder cost and carry weight." }
+    {
+      "question": "How many items are in HUNGER at launch?",
+      "answer": "The Early Access launch on December 3, 2026 ships more than forty weapons alongside tools, medicine and materials. This compendium holds the twenty-five we have verified in the open beta; the rest arrive as measured, not as placeholders."
+    },
+    {
+      "question": "Is the flintlock pistol worth taking?",
+      "answer": "Early on, yes — it is free damage for zero powder investment, and the full answer with its stats, recipe and per-region container counts is on its page."
+    },
+    {
+      "question": "Can I craft instead of loot?",
+      "answer": "Mostly, yes, once a Gunsmith or Artificer line is open — every recipe in the compendium lists its station, its skill level and its materials with links."
+    },
+    {
+      "question": "Where can I check an item's stats?",
+      "answer": "Every item page in the table carries its full stat rows together with its crafting recipe and per-region container counts, each with the date we last measured it."
+    },
+    {
+      "question": "Which item stats matter most?",
+      "answer": "Damage first, reload second, effective range third: a high-damage weapon you spend most of a fight reloading loses to a mid-damage one that is ready again quickly. Each page's worth-carrying verdict weighs all three against powder cost and carry weight."
+    }
   ],
   "schema": {
     "type": "SoftwareApplication",

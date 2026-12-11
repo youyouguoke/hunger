@@ -5,8 +5,15 @@
   "eyebrow": "Open beta regions · walked November 27–29, 2026",
   "heroText": "Three regions and three dungeons shipped in the open beta, and we walked all of them across the beta's three days, November 27–29: every dirigible pad, every key tier, and every one of the 4,427 loot containers we counted, by container kind. Filter the board, read the counts, and check the date — this page says when each number was counted.",
   "ctas": [
-    { "label": "Open the region board", "href": "#explorer", "primary": true },
-    { "label": "Items that fit each region", "href": "/items/" }
+    {
+      "label": "Open the region board",
+      "href": "#explorer",
+      "primary": true
+    },
+    {
+      "label": "Items that fit each region",
+      "href": "/items/"
+    }
   ],
   "sections": [
     {
@@ -19,9 +26,18 @@
       "title": "How to read these numbers",
       "body": "Container counts are counts, not drop chances. When a region lists 268 chests and trunks, that is the number of those containers our survey found standing in the region — it says where the volume of loot lives, never that a given chest will hold a given item. Key tiers are the same: the counts are the keys we confirmed placed in the region during the walk.",
       "items": [
-        { "title": "Dregs are the volume threat", "body": "They respawn in packs and hold ramps and bridges. Waifs punish noise and darkness, and Brutes are few, loud and always worth a plan — the per-region enemy counts are on the board." },
-        { "title": "Bronze keys open most of what beginners meet", "body": "Fifteen bronze keys sit across the three regions, against fifty-four silver and four gold. A lockpick covers bronze without any key at all." },
-        { "title": "Dungeons are separate layers", "body": "The Undercroft, Jacques Folly and The Pit each load as their own layer under their region. Their markers are on the board too." }
+        {
+          "title": "Dregs are the volume threat",
+          "body": "They respawn in packs and hold ramps and bridges. Waifs punish noise and darkness, and Brutes are few, loud and always worth a plan — the per-region enemy counts are on the board."
+        },
+        {
+          "title": "Bronze keys open most of what beginners meet",
+          "body": "Fifteen bronze keys sit across the three regions, against fifty-four silver and four gold. A lockpick covers bronze without any key at all."
+        },
+        {
+          "title": "Dungeons are separate layers",
+          "body": "The Undercroft, Jacques Folly and The Pit each load as their own layer under their region. Their markers are on the board too."
+        }
       ]
     },
     {
@@ -29,31 +45,113 @@
       "title": "First extraction on each region",
       "body": "Every region has more than one pad, and that fact is the whole answer to extraction camping: the pad you are watching is optional. Call from cover, watch the countdown from thirty or forty metres out, and step on late — the beginner guide walks through it step by step. What you carry should match the region you drop into; the [Loadouts Guide](/loadouts/) breaks down a kit for every playstyle.",
       "items": [
-        { "title": "Sarlat Farm — learn here", "body": "Eleven pads, slow Dreg respawn, and the Undercroft below the manor. The best first-extraction region: short runs between the manor grounds and the mill pond, and any of the meadow pads breaks a camp." },
-        { "title": "Jacques Bridge — mind the sightlines", "body": "Eleven pads along a bridge and its tollhouses. Long sightlines make pads observable from far away, so a spyglass earns its slot here; the barge yard pads are the quiet ones." },
-        { "title": "Sombre Forest — bring light", "body": "Twelve pads under canopy. The storm lantern is near-required off the main rides, and The Pit is the region's dungeon — deep, dark, and where its rarest containers sit." }
+        {
+          "title": "Sarlat Farm — learn here",
+          "body": "Eleven pads, slow Dreg respawn, and the Undercroft below the manor. The best first-extraction region: short runs between the manor grounds and the mill pond, and any of the meadow pads breaks a camp."
+        },
+        {
+          "title": "Jacques Bridge — mind the sightlines",
+          "body": "Eleven pads along a bridge and its tollhouses. Long sightlines make pads observable from far away, so a spyglass earns its slot here; the barge yard pads are the quiet ones."
+        },
+        {
+          "title": "Sombre Forest — bring light",
+          "body": "Twelve pads under canopy. The storm lantern is near-required off the main rides, and The Pit is the region's dungeon — deep, dark, and where its rarest containers sit."
+        }
       ]
+    },
+    {
+      "id": "start-with-map",
+      "title": "Do you start with a map?",
+      "body": "Yes. Every expedition in HUNGER starts with a map of the region you dropped into; the talent Scrolled Charts refers to it as \"your starting map\", and that is the site's confirmation. If you are searching for how to get maps in hunger, the short answer is that you already have one the moment you land — the open question is only whether more can be picked up, and that is unconfirmed.\n\nThe starting map is what marks the ground you can see, and nothing else. It does not list extraction points by itself; the [beginner guide](/beginners-guide/) walks through calling your first dirigible."
+    },
+    {
+      "id": "where-maps-come-from",
+      "title": "Where maps come from: world loot and crates",
+      "body": "The site's survey counted 1,782 standing containers across the three regions, sorted into ten kinds. None of the items it confirmed in those containers is a map, and no vendor in the site's data sells one. So for hunger how to get maps beyond the starting one, the honest status is unconfirmed: we have not verified a map drop, a map recipe or a map vendor in the open beta.\n\nWhat the survey does confirm is where loot of every kind concentrates: chests and racks on Sarlat Farm's manor grounds, the barge yard on Jacques Bridge, the Star Fort on Sombre Forest. If a later build adds maps as loot, those are the containers to watch, and this section will carry the check date when it does."
+    },
+    {
+      "id": "scrolled-charts",
+      "title": "The Scrolled Charts talent starts you with an extra treasure map",
+      "body": "Scrolled Charts is a tier 6 talent in the site's talent list, and its wording is exact: \"Your starting map shows one Silver chest you have not opened.\"\n\nRead that carefully, because it is narrower than the heading above suggests: the talent does not hand out a second map and does not loot one for you. It changes the map you start with, so one Silver chest is marked on it from the first second. Whether a treasure map exists as a separate item in HUNGER is unconfirmed on this site; if you have seen one, it is not in the data we verified. The full list, with every tier gate, is on the [talents page](/talents/)."
+    },
+    {
+      "id": "read-the-map",
+      "title": "How to read the map: extraction points and squad sharing",
+      "body": "The map's most important marks are the extraction points: the dirigible pads. Sarlat Farm and Jacques Bridge each have eleven, Sombre Forest twelve, counted in the November survey. A pad you call shows a countdown to every player on the region, so the mark on your map is also a mark on theirs — call from cover and step on late.\n\nOn squad sharing: each player reads their own starting map, and the site has no confirmed mechanic that copies one player's map or chest marks to a teammate. Treat anything you read about shared map markers as unconfirmed until it appears here with a date. For the hunger game maps themselves, the [map lookup table](/maps/#explorer) gives every region's pads and loot, then opens the matching region guide."
+    },
+    {
+      "id": "key-spots",
+      "title": "Key spots on every map at a glance",
+      "body": "One row per region, from the same survey as the board above. For the full count of each container kind on a region, use the [map lookup table](/maps/#explorer) and pick that region."
+    },
+    {
+      "id": "faq-teammate-map",
+      "title": "FAQ: why does my teammate have a map and I don't",
+      "body": "In a word: they may have Scrolled Charts and you do not. A teammate with that talent starts with a Silver chest marked on their map, which from over their shoulder looks like a different, richer map.\n\nIf the difference is larger than one mark — their map shows a dungeon layer or more of the region than yours — the cause is unconfirmed on this site. What is confirmed: everyone starts with a map, the talent adds one chest mark to it, and no map item was verified in world loot. Ask your teammate which talent they took before assuming the game gave them something it did not give you."
     },
     {
       "id": "sources",
       "title": "Sources and method for this page",
       "body": "Region names, the three regions' existence and dungeon names come from the game's official channels. The counts are ours: two of us walked each region in the open beta between November 27 and 29, counting standing containers by kind, called dirigible pads, key placements and enemy spawns. The full method, and what we refuse to claim, is on the methodology page.",
       "table": {
-        "columns": ["Source", "Used for", "Checked"],
+        "columns": [
+          "Source",
+          "Used for",
+          "Checked"
+        ],
         "rows": [
-          { "cells": ["Steam store page — Good Fun Corp", "Region and game facts, Easy Anti-Cheat", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
-          { "cells": ["Steam news — MISSIVE XXIII", "Open beta scope and launch date", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/news/app/1752080" },
-          { "cells": ["Our open-beta field walk", "All container, key, pad and enemy counts on the board", "November 27–29, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://hungergameguide.com/methodology/" }
+          {
+            "cells": [
+              "Steam store page — Good Fun Corp",
+              "Region and game facts, Easy Anti-Cheat",
+              "December 2, 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Steam news — MISSIVE XXIII",
+              "Open beta scope and launch date",
+              "December 2, 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": [
+              "Our open-beta field walk",
+              "All container, key, pad and enemy counts on the board",
+              "November 27–29, 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://hungergameguide.com/methodology/"
+          }
         ],
         "lastCheckedAt": "2026-12-01"
       }
     }
   ],
   "faq": [
-    { "question": "Which HUNGER map should a beginner extract on?", "answer": "Sarlat Farm. It has eleven dirigible pads, the slowest Dreg respawn of the three regions, and its containers are the ones beginner recipes actually need." },
-    { "question": "How many extraction points are in HUNGER?", "answer": "Thirty-four dirigible pads across the three open-beta regions: eleven on Sarlat Farm, eleven on Jacques Bridge and twelve on Sombre Forest. All thirty-four are counted on the board above." },
-    { "question": "Do you need keys, or do lockpicks work?", "answer": "Bronze locks open with a lockpick, which is why the pick is on the beginner list. Silver and gold locks need their keys — fifty-four silver and four gold are placed across the regions." },
-    { "question": "Will these counts change?", "answer": "They change when a missive changes the regions. The board stamps the walk dates on every number, and the updates page lists what a patch re-opens." }
+    {
+      "question": "Which HUNGER map should a beginner extract on?",
+      "answer": "Sarlat Farm. It has eleven dirigible pads, the slowest Dreg respawn of the three regions, and its containers are the ones beginner recipes actually need."
+    },
+    {
+      "question": "How many extraction points are in HUNGER?",
+      "answer": "Thirty-four dirigible pads across the three open-beta regions: eleven on Sarlat Farm, eleven on Jacques Bridge and twelve on Sombre Forest. All thirty-four are counted on the board above."
+    },
+    {
+      "question": "Do you need keys, or do lockpicks work?",
+      "answer": "Bronze locks open with a lockpick, which is why the pick is on the beginner list. Silver and gold locks need their keys — fifty-four silver and four gold are placed across the regions."
+    },
+    {
+      "question": "Will these counts change?",
+      "answer": "They change when a missive changes the regions. The board stamps the walk dates on every number, and the updates page lists what a patch re-opens."
+    }
   ],
   "schema": {
     "type": "Article",

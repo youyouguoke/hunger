@@ -3,9 +3,18 @@ import type { NativeRouteProps } from "./registry";
 import { FaqList, SectionList } from "./SectionList";
 import { ItemsSearch } from "./ItemsSearch";
 import { RelatedGuides } from "./RelatedGuides";
+import { WeaponFamiliesTable, WeaponStatsTable } from "./WeaponTables";
+
+// Sections whose tables are built from the item compendium rather than typed
+// into the copy; rendered right after that section's own text.
+const DATA_TABLES: Record<string, React.JSX.Element> = {
+  "weapon-families": <WeaponFamiliesTable />,
+  "stat-comparison": <WeaponStatsTable />,
+};
 
 export function ItemsPage({ content, config }: NativeRouteProps) {
   const ctas = content.ctas ?? [];
+  const sections = content.sections ?? [];
   return (
     <>
       <SiteHeader config={config} />
@@ -28,7 +37,7 @@ export function ItemsPage({ content, config }: NativeRouteProps) {
             <ItemsSearch />
           </section>
           <div className="article-body">
-            <SectionList sections={content.sections} />
+            <SectionList sections={sections} after={DATA_TABLES} />
             {content.faq?.length ? (
               <section className="article-section" id="faq">
                 <h2>Questions readers ask</h2>
