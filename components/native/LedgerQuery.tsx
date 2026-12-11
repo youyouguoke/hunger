@@ -280,9 +280,13 @@ export function LedgerQuery({
         <button type="submit" className="btn btn-primary" data-jtbd-action="search-facts" data-applied={state === "result" ? "true" : undefined}>
           {strings.searchLabel}
         </button>
+        {/* Clearing only has something to do once the visitor typed or ran a
+            search, so the first screen stays free of a dead control. */}
+        {query !== "" || submitted ? (
         <button type="button" className="clear-btn" onClick={clear}>
           {strings.clearSearch}
         </button>
+        ) : null}
       </form>
       <p className="hint" id="ledger-search-hint">
         {strings.hint}
