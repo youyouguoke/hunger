@@ -16,15 +16,14 @@
       "table": {
         "columns": ["Tier", "Opens at level", "Nodes in the tier", "Status in our table"],
         "rows": [
-          { "cells": ["1", "1", "15", "Open from the first expedition"], "status": "working", "observedAt": "2026-12-01" },
-          { "cells": ["2", "8", "15", "First crafting nodes (Powder Discipline, Herb Walker)"], "status": "working", "observedAt": "2026-12-01" },
-          { "cells": ["3", "16", "15", "Field Chemist and the Silver-lock Cunning nodes"], "status": "working", "observedAt": "2026-12-01" },
-          { "cells": ["4", "24", "15", "Powder Press; Second Glance and Watchman"], "status": "working", "observedAt": "2026-12-01" },
-          { "cells": ["5", "32", "15", "Grey Man, Dead Air, Hollow Ride"], "status": "working", "observedAt": "2026-12-01" },
-          { "cells": ["6", "45", "15", "Gunsmith's Hand, Quartermaster, Master Locksmith"], "status": "working", "observedAt": "2026-12-01" },
+          { "cells": ["1", "1", "15", "Open from the first expedition"], "status": "working" },
+          { "cells": ["2", "8", "15", "First crafting nodes (Powder Discipline, Herb Walker)"], "status": "working" },
+          { "cells": ["3", "16", "15", "Field Chemist and the Silver-lock Cunning nodes"], "status": "working" },
+          { "cells": ["4", "24", "15", "Powder Press; Second Glance and Watchman"], "status": "working" },
+          { "cells": ["5", "32", "15", "Grey Man, Dead Air, Hollow Ride"], "status": "working" },
+          { "cells": ["6", "45", "15", "Gunsmith's Hand, Quartermaster, Master Locksmith"], "status": "working" },
           { "cells": ["7", "60", "15", "Endgame rows: Whisper Cut, Shadow Ledger, Into the Dark"], "status": "unconfirmed" }
-        ],
-        "lastCheckedAt": "2026-12-01"
+        ]
       }
     },
     {

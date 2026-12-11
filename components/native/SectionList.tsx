@@ -39,9 +39,11 @@ export function DataTable({ table }: { table: PageTable }) {
         </thead>
         <tbody>
           {(table.rows ?? []).map((row, i) => {
-            const metaBits: string[] = [];
-            if (row.status) metaBits.push(statusLabels[row.status] ?? row.status);
-            if (row.observedAt) metaBits.push(`checked ${formatDate(row.observedAt)}`);
+            // A checked date belongs only beside the row's source link: the site's own
+    // figures that cite nothing carry their status alone.
+    const metaBits: string[] = [];
+    if (row.status) metaBits.push(statusLabels[row.status] ?? row.status);
+    if (row.sourceUrl && row.observedAt) metaBits.push(`checked ${formatDate(row.observedAt)}`);
             const last = row.cells.length - 1;
             return (
               <tr key={i}>
@@ -63,9 +65,9 @@ export function DataTable({ table }: { table: PageTable }) {
           })}
         </tbody>
       </table>
-      {table.lastCheckedAt ? (
+      {table.lastCheckedAt && (table.rows ?? []).some((row) => row.sourceUrl) ? (
         <p className="table-note">
-          Every row carries its own status and checked date. Table last checked {formatDate(table.lastCheckedAt)}.
+          Every row carries its own status, checked date and source link. Table last checked {formatDate(table.lastCheckedAt)}.
         </p>
       ) : null}
     </div>
