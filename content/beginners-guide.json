@@ -46,7 +46,7 @@
     {
       "id": "bring",
       "title": "What to bring on expedition one",
-      "body": "Five slots, all common or uncommon gear. Full stats, recipes and a worth-carrying verdict for each sit on the items page; the full [hunger game weapons list](/items/) compares every weapon's damage, rate of fire and range. Once you outgrow a starter kit, the [HUNGER Loadouts Guide](/loadouts/) builds a full kit for every playstyle. If a term on this page is new to you — fougasse, wipe, missive — the [glossary](/glossary/) gives each one in plain words.",
+      "body": "Five slots, all common or uncommon gear. Full stats, recipes and a worth-carrying verdict for each sit on the items page; the full [hunger game weapons](/items/) compares every weapon's damage, rate of fire and range. Once you outgrow a starter kit, the [HUNGER Loadouts Guide](/loadouts/) builds a full kit for every playstyle. If a term on this page is new to you — fougasse, wipe, missive — the [glossary](/glossary/) gives each one in plain words.",
       "items": [
         {
           "title": "A mace or flintlock pistol",
@@ -88,7 +88,7 @@
     {
       "id": "fair-play",
       "title": "Fair play in the open beta",
-      "body": "HUNGER ships Easy Anti-Cheat, and it ran at kernel level through the open beta's November 27–29 sessions. We re-check the anti-cheat status after every missive — the updates page carries the live check. For the full picture — what actually works, and what gets you banned — see our [cheats & shortcuts page](/cheats/). What follows is the whole of this guide's stance on play:",
+      "body": "HUNGER ships Easy Anti-Cheat, and it ran at kernel level through the open beta's November 27–29 sessions. We re-check the anti-cheat status after every missive — the updates page carries the live check. For the full picture — what actually works, and what gets you banned — see our [hunger cheats 2026](/cheats/). What follows is the whole of this guide's stance on play:",
       "items": [
         {
           "title": "No cheats, no exploits",
