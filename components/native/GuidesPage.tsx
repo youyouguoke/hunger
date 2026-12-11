@@ -16,6 +16,11 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
           <header className="article-hero">
             {content.eyebrow ? <p className="eyebrow">{content.eyebrow}</p> : null}
             <h1>{content.h1}</h1>
+            {route.path === "/hunger-good-funcorp/" && route.lastModified ? (
+              <p className="table-note">
+                Last updated <time dateTime={route.lastModified}>{formatDate(route.lastModified)}</time>
+              </p>
+            ) : null}
             {content.heroText ? <p className="lede">{renderCopy(content.heroText)}</p> : null}
             {content.lastCheckedAt ? (
               <p className="table-note">
