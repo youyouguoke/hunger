@@ -512,7 +512,65 @@ export const ITEMS: Item[] = [
     name: "Comfrey Salve",
     category: "Medical",
     rarity: "Uncommon",
-    oneLiner: "Sixty health over eight seconds and the heavy-bleed answer.",
+    oneLiner:
+      "Comfrey Salve heals 60 over eight seconds and stops heavy bleed for 0.2 kg — it is the healing item worth bringing: two carry a whole forest loop.",
+    title: "Comfrey Salve in HUNGER: healing, recipe and where to find comfrey",
+    sections: [
+      {
+        id: "what",
+        title: "What comfrey salve does, and whether it is worth carrying",
+        body:
+          "The comfrey salve is the Uncommon entry among healing items in HUNGER and the answer to heavy bleeding. If you came to learn how to heal in HUNGER past a light scrape: this is it. It restores 60 health over eight seconds, stops heavy bleed, and weighs 0.2 kg. Our verdict is **Bring it** — Waif wounds apply heavy bleed that bandages only slow.",
+        extra: "stats",
+      },
+      { id: "recipe", title: "Recipe and where the materials come from", body: "It is crafted, not bought. The recipe from the compendium:", extra: "recipe" },
+      {
+        id: "where-to-pick-comfrey",
+        title: "Where to pick comfrey",
+        body:
+          "Comfrey grows in patches you gather in the world; the Survival talent Herb Walker (tier 2, level 16) makes each patch yield one more. The compendium does not map the patch locations, so a list of exact spots is **unconfirmed**. What it does record is where the finished salve is looted: cupboards at Fern hollow in the Sombre Forest and on the orchard terraces of Sarlat Farm, and the beginner's gathering route puts comfrey in the farm's cupboards and troughs. The source of the Tallow in the recipe is **unconfirmed** in the site's data.",
+      },
+      {
+        id: "vs-bandage",
+        title: "Healing compared: salve, bandage and field bandage",
+        body:
+          "A salve is not a bigger bandage; it treats a different wound. The Field Bandage is the site's plain bandage and its field bandage in one item: cheaper, faster, and it only stops light bleed. Next to them the Tourniquet stops heavy bleed instantly but leaves you limping.",
+        table: {
+          columns: ["", "Comfrey Salve", "Field Bandage", "Tourniquet"],
+          rows: [
+            { cells: ["Rarity", "Uncommon", "Common", "unconfirmed"] },
+            { cells: ["Healing", "60 HP over 8 s", "35 HP over 4 s", "none"] },
+            { cells: ["Stops", "Heavy bleed", "Light bleed", "Heavy bleed, instantly"] },
+            { cells: ["Use time", "4 s", "3 s", "unconfirmed"] },
+            { cells: ["Weight", "0.2 kg", "0.1 kg", "unconfirmed"] },
+            { cells: ["How you get it", "Camp kitchen, Chandler level 40", "Looted: cupboards, desks, satchels", "see its page"] },
+          ],
+        },
+      },
+      {
+        id: "how-many",
+        title: "How many to bring",
+        body:
+          "Two salves carry a whole forest loop, and at 0.2 kg that costs less than one Powder Horn. Pair them with five Field Bandages for the light bleeds so the salves stay free for Waif wounds. With Field Chemist (Survival, tier 3, level 24) every craft yields one extra salve, so one craft then covers a loop on its own.",
+      },
+      {
+        id: "faq",
+        title: "Comfrey salve FAQ",
+        body: "Short answers on where saltpeter drops, the saltpeter use and its price.",
+        items: [
+          { title: "Does comfrey salve stop heavy bleeding?", body: "Yes. That is its defining effect, and the reason a Field Bandage cannot replace it." },
+          { title: "How much does comfrey salve heal?", body: "60 health over eight seconds, from a four-second use." },
+          { title: "What skill do I need to craft it?", body: "The Camp kitchen at Chandler level 40, from three Comfrey sprigs and one Tallow." },
+          { title: "Where do I find comfrey?", body: "In gathered patches in the world; exact patch locations are unconfirmed. Finished salves turn up in cupboards at Fern hollow and the orchard terraces." },
+        ],
+      },
+      {
+        id: "related",
+        title: "Related: the item list and the beginner's guide",
+        body:
+          "For every other healing item and its stats, see the full [HUNGER item list](/items/). If this is your first raid, the [beginner's guide](/beginners-guide/) walks the gathering route that fills a Camp kitchen.",
+      },
+    ],
     stats: [
       { label: "Healing", value: "60 HP over 8 s" },
       { label: "Stops", value: "Heavy bleed" },
@@ -819,7 +877,76 @@ export const ITEMS: Item[] = [
     name: "Saltpeter",
     category: "Crafting material",
     rarity: "Common",
-    oneLiner: "The powder craft's binding reagent — powder is always short, so this always matters.",
+    oneLiner:
+      "Saltpeter drops from troughs and barrels on Sarlat Farm and at the Sombre Forest charcoal camp, and it is the crafting material the powder trades spend: two go into every Fougasse Charge.",
+    title: "Saltpeter in HUNGER: where it drops and what it is for",
+    sections: [
+      {
+        id: "what",
+        title: "What saltpeter is",
+        body:
+          "Saltpeter in HUNGER — some players spell it saltpetre — is a Common crafting material and the powder craft's binding reagent. It is not ammunition and you do not fire it: you carry it to a bench, where the site's item record lists its use as powder and Fougasse crafts. Powder is always short, so this always matters.",
+        extra: "stats",
+      },
+      {
+        id: "where-to-get-saltpeter",
+        title: "Where to get saltpeter: world containers vs enemies",
+        body:
+          "If you are asking how to get saltpeter, the short answer is the world's containers, by rarity. As a Common material it is eligible in troughs and barrels, which are among the most plentiful container kinds on the farm. The site's compendium holds no enemy drop entry for saltpeter: whether Dregs, Waifs or Brutes can carry it is **unconfirmed**, so plan a container route and treat any kill loot as a bonus. These are counts of containers that can hold it, never drop chances. The named places the survey ties it to are the orchard terraces on Sarlat Farm and the charcoal camp in the Sombre Forest.",
+        extra: "where",
+      },
+      {
+        id: "saltpeter-use",
+        title: "Saltpeter use: powder and ammunition",
+        body:
+          "The saltpeter use that is confirmed in the site's recipe data is the Fougasse Charge. The powder horn itself, the item every muzzle-loader fires from, is listed as found rather than crafted: the compendium has no bench recipe that turns saltpeter into a Powder Horn, so how to get saltpeter into powder form is **unconfirmed** here. The Survival talent Powder Press (tier 4, level 32) adds one to every powder craft, which is the talent to pair with a saltpeter run.",
+        table: {
+          columns: ["Craft", "Bench and skill", "Saltpeter per craft"],
+          rows: [
+            { cells: ["[Fougasse Charge](/items/fougasse/)", "Artificer bench · Artificer level 80", "2 (plus 1 Powder Horn, 1 Pitch)"] },
+            { cells: ["Powder (any form)", "unconfirmed", "unconfirmed"] },
+          ],
+        },
+      },
+      {
+        id: "how-much-to-carry",
+        title: "How much to carry, by weapon",
+        body:
+          "Count it by what you plan to make, not by the gun in your hand. A stack holds fifteen at 0.8 kg each, so a full stack weighs 12 kg: take it only on a run with a bench at the end. No firearm's loading or ammunition recipe in the compendium names saltpeter, so for every weapon below the direct figure is zero and the rest is unconfirmed.",
+        table: {
+          columns: ["Weapon", "Saltpeter it consumes directly", "What to carry instead"],
+          rows: [
+            { cells: ["[Flintlock Pistol](/items/flintlock-pistol/)", "0 (fires from a Powder Horn)", "1 Powder Horn: 20 charges, 0.6 kg"] },
+            { cells: ["[Charleville Musket](/items/charleville-musket/)", "0", "1 Powder Horn and a Round Shot Pouch"] },
+            { cells: ["[Bélier](/items/belier/)", "0 (its recipe uses Powder Horns)", "Powder Horns"] },
+            { cells: ["Fougasse Charge (Artificer, level 80)", "2 per charge", "2 per charge planned; 15 in a stack"] },
+          ],
+        },
+      },
+      {
+        id: "price",
+        title: "Buying and selling price",
+        body:
+          "The site's item data carries no vendor price for saltpeter: neither the buy price at a camp market nor what the Chateau pays for it is recorded, so both are **unconfirmed**. What the data does say is its weight and stack: 0.8 kg each, fifteen to a stack. At 12 kg a full stack is a heavy thing to carry for a sale whose price is unknown; carry what your crafts need and leave the rest.",
+      },
+      {
+        id: "faq",
+        title: "Saltpeter FAQ",
+        body: "Short answers on the salve: the heavy-bleed stop, the Comfrey sprig source and how many to bring.",
+        items: [
+          { title: "Is saltpeter the same as saltpetre in HUNGER?", body: "Yes. Saltpetre is the British spelling; the game's item is Saltpeter. Both searches land on this page." },
+          { title: "Can I load a gun with saltpeter?", body: "No entry in the compendium loads a firearm with it directly. Guns fire Powder Horn charges; saltpeter's confirmed use is the Fougasse craft." },
+          { title: "Which container holds the most saltpeter?", body: "Troughs and barrels are the two kinds that can hold it. The table above shows each region's share." },
+          { title: "Do enemies drop saltpeter?", body: "Unconfirmed. The compendium records no enemy drop for it; loot the world's containers instead." },
+        ],
+      },
+      {
+        id: "related",
+        title: "Related: the flintlock pistol and the full item list",
+        body:
+          "Most runs that pick up saltpeter carry a [Flintlock Pistol](/items/flintlock-pistol/) as the sidearm. For every other weapon, its ammo and its recipe, see the full [HUNGER item list](/items/).",
+      },
+    ],
     stats: [
       { label: "Weight", value: "0.8 kg" },
       { label: "Used for", value: "Powder & Fougasse craft" },

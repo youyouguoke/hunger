@@ -13,6 +13,35 @@ export function TalentsPage({ content, config }: NativeRouteProps) {
   const crafting = (Array.isArray(CRAFTING_NODES) ? CRAFTING_NODES : [])
     .map((entry) => TALENTS.find((node) => node.id === entry.id))
     .filter((node): node is TalentNode => Boolean(node));
+  const craftingTable = crafting.length > 0 ? (
+    <>
+      <div className="table-wrap">
+        <table className="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Node</th>
+              <th scope="col">Family</th>
+              <th scope="col">Gate</th>
+              <th scope="col">What it changes</th>
+              <th scope="col">Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            {crafting.map((node) => (
+              <tr key={node.id}>
+                <th scope="row">{node.name}</th>
+                <td>{node.branch}</td>
+                <td>Level {tierLevel(node.tier)}</td>
+                <td>{node.effect}</td>
+                <td><a className="source-link" href={node.sourceUrl}>Source</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="table-note">These are the talent nodes that change craft yields, station costs or powder output. Everything else on the tree is in the table above.</p>
+    </>
+  ) : null;
   return (
     <>
       <SiteHeader config={config} />
@@ -31,52 +60,25 @@ export function TalentsPage({ content, config }: NativeRouteProps) {
             ) : null}
           </header>
           <section className="article-section" id="talent-table">
-            <h2>Browse every talent</h2>
+            <h2>Every talent by tier and level</h2>
+            <p>
+              The full hunger game skills list: 105 nodes, each with its unlock level and what it changes.
+              Filter by family or tier to plan the next points.
+            </p>
             <TalentsTable />
           </section>
           <div className="article-body">
-            <section className="article-section" id="crafting-quick">
-              <h2>Crafting, answered fast</h2>
-              <p>
-                Yes — the Artificer line builds traps and explosives from the start. The Fougasse charge, a dig-in blast trap, comes off the
-                Artificer bench at skill 80; the Gunsmith bench covers every firearm recipe in the compendium. Every recipe we have verified
-                sits on the <a href="/items/">items list</a>, the <a href="/items/fougasse/">Fougasse charge</a> included.
-              </p>
-              {crafting.length > 0 ? (
-                <div className="table-wrap">
-                  <table className="data-table">
-                    <thead>
-                      <tr>
-                        <th scope="col">Node</th>
-                        <th scope="col">Family</th>
-                        <th scope="col">Gate</th>
-                        <th scope="col">What it changes</th>
-                        <th scope="col">Source</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {crafting.map((node) => (
-                        <tr key={node.id}>
-                          <th scope="row">{node.name}</th>
-                          <td>{node.branch}</td>
-                          <td>Level {tierLevel(node.tier)}</td>
-                          <td>{node.effect}</td>
-                          <td><a className="source-link" href={node.sourceUrl}>Source</a></td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              ) : null}
-              <p className="table-note">These are the talent nodes that change craft yields, station costs or powder output. Everything else on the tree is in the table above.</p>
-            </section>
-            <SectionList sections={content.sections} />
+            <SectionList
+              sections={content.sections.filter((s) => s.id !== "related")}
+              after={{ crafting: craftingTable }}
+            />
             {content.faq?.length ? (
               <section className="article-section" id="faq">
-                <h2>Questions readers ask</h2>
+                <h2>Hunger talents: questions readers ask</h2>
                 <FaqList faq={content.faq} />
               </section>
             ) : null}
+            <SectionList sections={content.sections.filter((s) => s.id === "related")} />
             <RelatedGuides
               heading="Keep reading"
               links={[
