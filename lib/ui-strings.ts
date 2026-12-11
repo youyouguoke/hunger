@@ -15,7 +15,7 @@ const en = {
     stampTemplate: "LAST CHECKED · {date}",
     searchLabel: "Search a fact",
     searchPlaceholder: "Try “wipe”, “RAM” or “maps”",
-    hint: "Press “/” anywhere on the page to jump to this search — synonyms match too, so “specs” finds the RAM row. Nothing leaves your browser.",
+    hint: "Press “/” to jump here. Synonyms match (“specs” finds RAM). Nothing leaves your browser.",
     emptyQuery: "Enter a search term first — try “wipe”, “RAM” or “maps” — and the table filters on this page. Nothing is filtered yet.",
     bareRunNote: "The search ran with no terms, so every fact is shown. Type a term above to narrow the list.",
     countTemplate: "{shown} of {total} rows shown",
