@@ -69,6 +69,9 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://hungergameguide.com"
 SHIPSITE_ENVIRONMENT = "production"
 NEXT_PUBLIC_BUILD_ENV = "production"
+# SHA-256 of the owner's mail forwarding address (the address itself is the
+# production-only secret SHIPSITE_MAIL_FORWARD_TO); the Worker's email() handler forwards hello@ mail there.
+SHIPSITE_MAIL_FORWARD_SHA256 = "de643f0f59f27b587091185d457da86a176e22028f26d2e25090adff0f2ad020"
 
 # D1: one database per environment so QA test rows never reach visitor data.
 [[env.preview.d1_databases]]
