@@ -1,3 +1,4 @@
+import type React from "react";
 import type { PageContent, PageSection, PageTable } from "@/lib/content";
 
 export function formatDate(iso?: string): string {
@@ -81,7 +82,8 @@ function Paragraphs({ body }: { body: string }) {
   );
 }
 
-export function SectionBlock({ section }: { section: PageSection }) {
+/** `after`: a block built from data (a table, a stat list) shown under the section's own text. */
+export function SectionBlock({ section, after }: { section: PageSection; after?: React.ReactNode }) {
   return (
     <section className="article-section" id={section.id || undefined}>
       <h2>{section.title}</h2>
@@ -106,17 +108,25 @@ export function SectionBlock({ section }: { section: PageSection }) {
           ))}
         </ul>
       ) : null}
+      {after ?? null}
       {section.table ? <DataTable table={section.table} /> : null}
     </section>
   );
 }
 
-export function SectionList({ sections }: { sections?: PageSection[] }) {
+// `after` is keyed by section id: what to show under that section, built from data.
+export function SectionList({
+  sections,
+  after,
+}: {
+  sections?: PageSection[];
+  after?: Record<string, React.ReactNode>;
+}) {
   if (!sections?.length) return null;
   return (
     <>
       {sections.map((section) => (
-        <SectionBlock key={section.id ?? section.title} section={section} />
+        <SectionBlock key={section.id ?? section.title} section={section} after={after?.[section.id ?? ""]} />
       ))}
     </>
   );

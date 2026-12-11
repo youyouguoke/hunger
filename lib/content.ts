@@ -63,6 +63,8 @@ export type PageSection = {
   video?: PageVideo;
   table?: PageTable;
   steps?: { title: string; body: string; image?: PageImage }[];
+  /** Item pages only: a block pulled from the item's own data instead of copy. */
+  extra?: "stats" | "recipe" | "where" | "sources";
 };
 
 export type PageContent = {

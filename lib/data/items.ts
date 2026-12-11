@@ -12,6 +12,7 @@
 
 import type { MapId } from "./game";
 import { STEAM_PAGE } from "./game";
+import type { PageSection } from "../content";
 
 export type ItemCategory =
   | "Ranged weapon"
@@ -35,6 +36,10 @@ export type Item = {
   category: ItemCategory;
   rarity: ItemRarity;
   oneLiner: string;
+  /** Own h1 for pages written around one question; default is "name — stats, recipe & where to find". */
+  title?: string;
+  /** Own sections in their own order; replaces the shared stats/recipe/where layout. */
+  sections?: PageSection[];
   stats: ItemStat[];
   recipe: { station: string; skill: string; inputs: RecipeInput[] } | null;
   /** Container kinds (from CONTAINER_KINDS) that can hold this item. */
@@ -93,6 +98,42 @@ export const ITEMS: Item[] = [
     category: "Ranged weapon",
     rarity: "Uncommon",
     oneLiner: "The mid-game all-rounder: one honest ball, a bayonet for what survives it.",
+    title: "Charleville Musket: how it differs from the flintlock pistol",
+    sections: [
+      {
+        id: "vs-flintlock",
+        title: "How it differs from the flintlock pistol",
+        body:
+          "The hunger Charleville question is usually whether the musket replaces the pistol everyone starts with. It does not replace it; it out-ranges it. The Charleville Musket is an Uncommon firearm where the [flintlock pistol](/items/flintlock-pistol/) is Common, and every number that matters between them moves the same way: more damage, four times the reach, a slower load.\n\nWhere the pistol is eligible in chests, racks and desks, the musket turns up only in chests and racks, so the desk-heavy farm outbuildings stop paying for it. That is the whole difference in one line: a weapon for the fight at distance rather than the one at arm's length.",
+        table: {
+          columns: ["Stat", "Charleville Musket", "Flintlock Pistol"],
+          rows: [
+            { cells: ["Damage", "34", "22"] },
+            { cells: ["Effective range", "60 m", "15 m"] },
+            { cells: ["Reload", "8.2 s", "6.5 s"] },
+            { cells: ["Rate of fire", "8 shots/min", "30 shots/min"] },
+            { cells: ["Bayonet melee", "24", "none listed"] },
+            { cells: ["Rarity", "Uncommon", "Common"] },
+            { cells: ["Craft gate", "Gunsmith level 120", "Gunsmith level 60"] },
+          ],
+        },
+      },
+      { id: "damage-reload", title: "Damage and reloading", body: "The site's own rows for the musket, straight from the compendium.", extra: "stats" },
+      {
+        id: "ammo",
+        title: "Ammo and attachments",
+        body:
+          "The musket is a smoothbore, so it fires what any smoothbore fires: a [Round Shot Pouch](/items/round-shot/) of twelve balls, or [Buck & Ball](/items/buck-and-ball/) when the fight will be close. One musket and one pistol share the same pouch, which is the quiet argument for carrying both. No attachment or mod system for this weapon appears in the site's data; any scope, barrel or stock upgrade you have read about is unconfirmed here.\n\nCrafting takes two [Iron Ingots](/items/iron-ingot/), one walnut stock and one linen roll at a Gunsmith bench, Gunsmith level 120. Where the world hands it to you instead, from the November survey:",
+        extra: "where",
+      },
+      {
+        id: "when-to-switch",
+        title: "When to switch to it",
+        body:
+          "Switch once you are landing shots past fifteen metres: the manor grounds on Sarlat Farm, the bridgehead batteries on Jacques Bridge and the Star Fort approach on Sombre Forest are where the pistol runs out of reach and the musket does not. Stay with the pistol inside door-width fights, where its reload is two seconds shorter. The bayonet, at 24 melee damage, is what covers the 8.2-second reload when something closes the distance; our verdict on the musket is **Bring it**.",
+      },
+      { id: "sources", title: "Sources and last-checked date", body: "What this page rests on, and when it was last checked.", extra: "sources" },
+    ],
     stats: [
       { label: "Damage", value: "34" },
       { label: "Effective range", value: "60 m" },
@@ -292,6 +333,46 @@ export const ITEMS: Item[] = [
     category: "Trap & explosive",
     rarity: "Rare",
     oneLiner: "A buried powder charge — the Artificer's answer to Brute alleys and forts.",
+    title: "Fougasse in HUNGER: damage, crafting and when to bring it",
+    sections: [
+      {
+        id: "what",
+        title: "What Fougasse is",
+        body:
+          "The hunger fougasse is a buried charge of black powder, laid by an Artificer and set off by whoever steps on its pressure plate. In HUNGER it is a Rare trap and explosive: you dig it in over twenty seconds, and it deals its damage in a three-metre blast. It is the only entry in the item compendium that is both crafted and never looted, which tells you how the game wants you to use it: planned, before the fight, in a place you already know the enemy will walk.",
+      },
+      { id: "crafting", title: "Materials and crafting", body: "It is made at a bench, not found in a crate. The recipe from the compendium:", extra: "recipe" },
+      {
+        id: "damage",
+        title: "Damage range and fuse",
+        body:
+          "Its four listed stats, as the site measured them in the open beta. The fuse is not among them: the site has no confirmed fuse time for the fougasse, and none is invented here. The trigger the game shows is the pressure plate, so treat the blast as instant on contact and stand clear of your own plate.",
+        extra: "stats",
+      },
+      {
+        id: "when",
+        title: "When to bring it",
+        body:
+          "Bring it when a Brute walks a lane you can predict: a fort approach, an alley, a doorway the patrol cannot go around. In open ground enemies walk around a buried plate, and the charge has spent a slot for nothing. Our verdict is **Situational**. The materials are the same powder and saltpeter your firearms depend on, so on a short loot loop the charge competes with your own ammunition.",
+      },
+      {
+        id: "vs-round-shot",
+        title: "Fougasse vs round-shot",
+        body:
+          "The two are not rivals; they are the same powder spent two ways. A [Round Shot Pouch](/items/round-shot/) is Common, looted from crates, satchels and troughs, and turns into twelve shots wherever a fight finds you. The fougasse is Rare, craft-only, and turns one [Powder Horn](/items/powder-horn/) and two [Saltpeter](/items/saltpeter/) into a single blast of 85 damage at one spot you choose in advance. Carry the pouch on every raid; carry the fougasse only when you have a lane to lay it in.",
+        table: {
+          columns: ["", "Fougasse Charge", "Round Shot Pouch"],
+          rows: [
+            { cells: ["Category", "Trap & explosive", "Ammunition"] },
+            { cells: ["Rarity", "Rare", "Common"] },
+            { cells: ["How you get it", "Crafted at Artificer bench, level 80", "Looted: crates, satchels, troughs"] },
+            { cells: ["Damage", "85 blast, 3 m radius", "per shot of the weapon it feeds"] },
+            { cells: ["Verdict", "Situational", "Bring it"] },
+          ],
+        },
+      },
+      { id: "sources", title: "Sources and last-checked date", body: "What this page rests on, and when it was last checked.", extra: "sources" },
+    ],
     stats: [
       { label: "Blast damage", value: "85" },
       { label: "Blast radius", value: "3 m" },
