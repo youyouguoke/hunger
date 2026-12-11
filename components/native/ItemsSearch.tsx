@@ -126,7 +126,7 @@ export function ItemsSearch() {
         </table>
       </div>
       <p className="table-note">
-        Catalogue last checked {formatDate(ITEMS_LAST_CHECKED)} — every row carries its own checked date and Source link.
+        Catalogue last checked {formatDate(ITEMS_LAST_CHECKED)}; each row's Source link opens the page its figures were read on.
       </p>
     </div>
   );

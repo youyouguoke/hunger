@@ -104,7 +104,7 @@ function itemBlock(item: Item, kind: "stats" | "recipe" | "where" | "sources"): 
         </tbody>
       </table>
       <p className="table-note">
-        Item pages last checked {formatDate(item.observedAt)}. Anything the source does not state is marked unconfirmed rather than guessed.
+        Item pages last checked {formatDate(item.observedAt)}.
       </p>
     </div>
   );
