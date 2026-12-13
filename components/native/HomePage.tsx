@@ -1,6 +1,6 @@
 // Route "/": the guide's home. The first screen is the approved comp ported:
-// the hero with the official capsule plate, and directly below it the
-// verified-facts ledger (the dataset-query tool). Below the tool the sections
+// the hero with the official capsule plate, and directly below it, past nothing
+// else, the verified-facts ledger (the dataset-query tool). Below the tool the sections
 // render by mapping content.home.json's array in order (the Studio reorders
 // them there): quick answers, then the captures strip, the coverage tiles,
 // the beginner steps beside the sticky verify column, the FAQ, and the
@@ -111,6 +111,17 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
       <div className="container hero-inner">
         <div className="hero-copy">
           <h1>{home.h1}</h1>
+        </div>
+      </div>
+    </section>
+  );
+
+  // HeroTool order: the tool sits directly under the one-line headline; the
+  // lead, the calls to action and the official plate follow it, nothing cut.
+  const intro = (
+    <section className="section" id="intro" aria-label="About this guide">
+      <div className="container intro-row">
+        <div className="intro-copy">
           <p className="lede">{renderCopy(home.heroText)}</p>
           <div className="cta-row">
             {home.ctas.map((cta) => (
@@ -201,7 +212,6 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           <section className="section facts" id="live-data" key={section.id} aria-labelledby="heading-live-data">
             <div className="container">
               <h2 id="heading-live-data">{section.title}</h2>
-              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
               <LedgerQuery
                 dataset={{
                   columns: section.table?.columns ?? [],
@@ -212,6 +222,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                 strings={strings.ledger}
                 toolTitle={section.title}
               />
+              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
               {section.table?.tableFootnote ? (
                 <p className="toolfoot">{renderCopy(section.table.tableFootnote)}</p>
               ) : null}
@@ -254,19 +265,26 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
             <div className="container">
               <h2 id="heading-first-five">{section.title}</h2>
               {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
-              <ol className="steps first-five-steps">
-                {(section.items ?? []).map((item, stepIndex) => (
-                  <li className="step" key={item.title}>
-                    <span className="n" aria-hidden="true">
-                      {stepIndex + 1}
-                    </span>
-                    <div className="step-body">
-                      <h3>{item.title}</h3>
-                      <p>{renderCopy(item.body)}</p>
-                    </div>
-                  </li>
-                ))}
-              </ol>
+              <div className="table-wrap ss-scroll" tabIndex={0} role="region" aria-label={section.title}>
+                <table className="data-table scan-table first-five-steps">
+                  <thead>
+                    <tr>
+                      <th scope="col">Step</th>
+                      <th scope="col">What to do</th>
+                      <th scope="col">The detail</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {(section.items ?? []).map((item, stepIndex) => (
+                      <tr key={item.title}>
+                        <td className="step-n">{stepIndex + 1}</td>
+                        <th scope="row">{item.title}</th>
+                        <td>{renderCopy(item.body)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
             </div>
           </section>
         );
@@ -280,13 +298,23 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
             <div className="container">
               <h2 id={`heading-${section.id}`}>{section.title}</h2>
               {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
-              <div className="cover-grid">
-                {(section.items ?? []).map((item) => (
-                  <div className="cover-tile" key={item.title}>
-                    <h3>{item.href ? <a href={item.href}>{item.title}</a> : item.title}</h3>
-                    <p>{renderCopy(item.body)}</p>
-                  </div>
-                ))}
+              <div className="table-wrap ss-scroll" tabIndex={0} role="region" aria-label={section.title}>
+                <table className="data-table scan-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Page</th>
+                      <th scope="col">What it gives you</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {(section.items ?? []).map((item) => (
+                      <tr key={item.title}>
+                        <th scope="row">{item.href ? <a href={item.href}>{item.title}</a> : item.title}</th>
+                        <td>{renderCopy(item.body)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
               </div>
             </div>
           </section>
@@ -394,6 +422,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           strings={strings.returnPath}
         />
         {liveData ? renderSection(liveData, -1) : null}
+        {intro}
         {flow.slice(0, coverStart).map(renderSection)}
         {/* One anchor for the coverage band, so a link to #coverage lands on
             the first tile section. */}

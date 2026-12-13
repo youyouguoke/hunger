@@ -159,11 +159,11 @@
     {
       "id": "day-one",
       "title": "Day one, in five steps",
-      "body": "The beta drops you into the Chateau with no tutorial rail. If you have not played at all yet, [HUNGER by Good Fun Corp: the game and how to play](/hunger-good-funcorp/) explains what the game is and how its mechanics work — the five steps below make more sense after it. These five steps are the whole first evening, in order:",
+      "body": "If you have not played at all yet, [HUNGER by Good Fun Corp: the game and how to play](/hunger-good-funcorp/) explains what the game is and how its mechanics work — the five steps below make more sense after it. They are the whole first evening, in order:",
       "steps": [
         {
           "title": "Pick a Living, not a build",
-          "body": "The six Livings — Gabriel, Eva, Hugo, Marie, Otto and Serine — set your starting professions and voice. Your build comes later, from talents and gear; the Living choice is really about which crafting line you can afford to open first. The [professions guide](/professions/) compares all six and lists every unlock."
+          "body": "Your build comes later, from talents and gear; the Living choice is really about which crafting line you can afford to open first. The [professions guide](/professions/) compares all six and lists every unlock."
         },
         {
           "title": "Walk Sarlat Farm unarmed first",
@@ -186,7 +186,7 @@
     {
       "id": "bring",
       "title": "What to bring on expedition one",
-      "body": "Five slots, all common or uncommon gear. Full stats, recipes and a worth-carrying verdict for each sit on the items page; the [how to get maps in hunger](/maps/) explains the map you start with and where the extraction points are, and the [hunger game weapons](/items/) page compares every weapon's damage, rate of fire and range. Once you outgrow a starter kit, the [hunger builds](/loadouts/) page builds a full kit for every playstyle. If a term on this page is new to you — fougasse, wipe, missive — the [glossary](/glossary/) gives each one in plain words.",
+      "body": "Five slots, all common or uncommon gear.\n\nFull stats, recipes and a worth-carrying verdict for each sit on the items page; the [how to get maps in hunger](/maps/) explains the map you start with and where the extraction points are, and the [hunger game weapons](/items/) page compares every weapon's damage, rate of fire and range.\n\nOnce you outgrow a starter kit, the [hunger builds](/loadouts/) page builds a full kit for every playstyle. If a term on this page is new to you — fougasse, wipe, missive — the [glossary](/glossary/) gives each one in plain words.",
       "items": [
         {
           "title": "A mace or flintlock pistol",

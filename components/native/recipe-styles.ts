@@ -10,7 +10,7 @@
 // raised surface, 3.6:1 on the card surface, 3.9:1 on the page ground) and
 // the old tone stays as --line for real tables' row hairlines. Every other
 // token and value below is the comp's.
-export const recipeStyles: string = `:root{--background:#14120f;--surface:#1e1b16;--surface-raised:#26221b;--text:#e8e0d0;--text-quiet:#b3aa98;--accent:#c3372e;--accent-ink:#f5eee0;--secondary:#b98a44;--edge:#7e715a;--line:#3a3428;--bad:#e27f6d;--ok:#8fae7c;--band:#1a1712;--ink-deep:#100e0b;--closing-bg:#221310;--radius:6px;--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:72px;--container:1200px;--measure:72ch;font-family:'Public Sans',system-ui,sans-serif}
+export const recipeStyles: string = `:root{--background:#14120f;--surface:#1e1b16;--surface-raised:#26221b;--text:#e8e0d0;--text-quiet:#b3aa98;--accent:#c3372e;--accent-ink:#f5eee0;--secondary:#b98a44;--edge:#7e715a;--line:#3a3428;--bad:#e27f6d;--ok:#8fae7c;--band:#1a1712;--ink-deep:#100e0b;--closing-bg:#221310;--radius:6px;--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:72px;--container:1200px;--measure:720px;--measure-head:720px;--space-section:var(--space-5);font-family:'Public Sans',system-ui,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{background:var(--background);color:var(--text);font-size:17px;line-height:1.6}body{margin:0}img{max-width:100%}h1,h2,h3{font-family:'Cinzel',serif;font-weight:700;letter-spacing:.01em;line-height:1.15;text-wrap:balance}p,li,figcaption{text-wrap:pretty}a{color:var(--secondary);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--text)}:focus-visible{outline:2px solid var(--secondary);outline-offset:2px}input,select,textarea{background:var(--surface);color:var(--text);border:1px solid var(--edge);border-radius:var(--radius);padding:var(--space-3) var(--space-4);font:inherit;min-height:44px}input:focus,select:focus,textarea:focus{border-color:var(--secondary)}::placeholder{color:var(--text-quiet)}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:var(--space-3) var(--space-5);border-radius:var(--radius);font-weight:600;border:1px solid transparent;cursor:pointer}.btn-primary{background:var(--accent);color:var(--accent-ink)}.btn-primary[data-applied='true']{background:#8f231c;box-shadow:inset 0 0 0 2px var(--accent-ink)}.btn-primary:hover{background:#7d1f18}.btn-primary:active{background:#641611;transform:translateY(1px)}.btn-primary[aria-disabled='true']{background:var(--surface-raised);color:var(--text-quiet);cursor:not-allowed}.btn-secondary{background:transparent;color:var(--text);border-color:var(--edge)}.btn-secondary:hover{border-color:var(--secondary)}.btn:disabled{opacity:.5;cursor:not-allowed}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th{text-align:left;font-weight:600;color:var(--text-quiet)}td,th{padding:var(--space-3) var(--space-4);border-bottom:1px solid var(--line)}.stamp{display:inline-block;font-family:'Cinzel',serif;color:var(--secondary);border:1.5px solid var(--secondary);border-radius:2px;padding:2px 10px;font-size:.8rem}.status-ok{color:#8fae7c}.status-pending{color:var(--secondary)}
 
@@ -48,7 +48,7 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
    from .hero::after, appended below.) */
 .hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--space-7);align-items:start;padding-block:var(--space-5)}
 .hero-copy h1{font-size:clamp(2.1rem,1.3rem + 2.2vw,3rem);margin:0 0 var(--space-4)}
-.lede{font-size:1.15rem;color:var(--text-quiet);max-width:60ch;margin:0 0 var(--space-5)}
+.lede{font-size:1.15rem;color:var(--text-quiet);max-width:none;margin:0 0 var(--space-5)}
 .cta-row{display:flex;flex-wrap:wrap;gap:var(--space-3)}
 .plate{margin:0;border:1.5px solid var(--secondary);border-radius:6px;overflow:hidden;background:var(--surface)}
 .plate img{display:block;width:100%;height:auto}
@@ -219,7 +219,7 @@ table.ledger{font-variant-numeric:tabular-nums}
   .lede{font-size:.95rem;line-height:1.5;margin-bottom:var(--space-2)}
   .cta-row{gap:var(--space-2)}
   .cta-row .btn{min-height:40px;padding:var(--space-2) var(--space-3);font-size:.95rem}
-  .section{padding-block:var(--space-4) var(--space-5)}
+  .section{padding-block:var(--space-section)}
   .section h2{margin-bottom:var(--space-2)}
   .section-lede{margin-bottom:var(--space-3)}
   .toolcard{padding:14px}
@@ -472,6 +472,31 @@ button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
   .toolcard{padding:16px}
   .toolhead{margin-bottom:10px}
 }
+/* Home: the headline alone in the hero, the tool right under it; the lead,
+   CTAs and plate follow the tool. */
+.intro-row{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:var(--space-7);align-items:start}
+.intro-row .lede{margin-bottom:var(--space-4)}
+/* Reading text shares one measure; the tool, cards and tables keep theirs. */
+#main :is(h2,h3,p):not(.toolcard :is(h2,h3,p),.result-note,.hint,.quick-card :is(h3,p),.foot-note){max-width:var(--measure)}
+#main .section :is(h1,h2,h3,h4){max-width:var(--measure-head)}
+.closing-copy{max-width:var(--measure)}
+#main p.lede{max-width:none}
+/* Scan tables: a short label, the action, then the detail. */
+.scan-table th[scope='row']{color:var(--text);min-width:11rem}
+.scan-table td:first-child,.scan-table th[scope='col']:first-child{width:3.5rem;text-align:center;color:var(--secondary);font-family:'Cinzel',serif;font-weight:700}
+.scan-table td{vertical-align:top;color:var(--text-quiet)}
+@media (max-width:900px){.intro-row{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){
+  .scan-table{min-width:0}
+  .scan-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .scan-table,.scan-table tbody,.scan-table tr,.scan-table th,.scan-table td{display:block}
+  .scan-table tr{padding-block:var(--space-3);border-bottom:1px solid var(--line)}
+  .scan-table.first-five-steps td.step-n{display:inline;float:left;margin-right:var(--space-2)}
+  .scan-table tr:last-child{border-bottom:0}
+  .scan-table th,.scan-table td{border:0;padding:2px 0;min-width:0;width:auto;text-align:left;color:var(--text)}
+  .scan-table td:first-child{width:auto;font-size:.85rem}
+  .scan-table td{color:var(--text-quiet)}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 /* --- Home page length (post-launch re-check): the home keeps what the
@@ -484,10 +509,11 @@ button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
 .cover-tile h3 a{color:var(--text);text-underline-offset:3px;text-decoration-thickness:1px}
 .cover-tile h3 a:hover{color:var(--secondary)}
 @media (min-width:901px){
-  #main > section.section{padding-block:var(--space-5) var(--space-4)}
+  #main > section.section{padding-block:var(--space-section)}
   #gallery .gallery-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
-  #main > #coverage > section.section{padding-block:var(--space-5) var(--space-4)}
-  .closing{padding-block:var(--space-5) var(--space-4)}
+  #main > #coverage > section.section{padding-block:var(--space-section)}
+  .closing{padding-block:var(--space-section)}
+  .hero-inner{padding-block:var(--space-4) var(--space-section)}
   .tips-row{gap:var(--space-6)}
   .steps{gap:var(--space-4)}
   .faq-item{margin-top:var(--space-4)}
