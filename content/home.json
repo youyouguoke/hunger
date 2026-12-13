@@ -261,29 +261,119 @@
       }
     },
     {
-      "id": "coverage",
-      "title": "What this guide covers",
-      "body": "The guide's pages walk each of these in depth; the facts behind them live in the table above and get re-verified as updates land.",
+      "id": "first-five",
+      "title": "Do these five things first",
+      "body": "New to HUNGER and short on time? This is the hunger guide's short answer: five moves that take you from first login to a first extraction with your pack intact. The beginner's guide explains each one in depth.",
       "items": [
         {
-          "title": "Weapons list & item guide",
+          "title": "Check the date and your PC",
+          "body": "Early Access unlocks on December 3, 2026 on Steam, after the open beta ran November 27 to 29. Check the store page's requirements before you plan a session."
+        },
+        {
+          "title": "Take the cheap starter kit",
+          "body": "Bring a weapon, a bag and a healing item you can afford to lose. The [hunger builds](/loadouts/) page has a full kit for each playstyle."
+        },
+        {
+          "title": "Spend your first talent point",
+          "body": "A first point on the stamina line pays for itself on every later run. The [hunger talents](/talents/) list shows every node and what it changes."
+        },
+        {
+          "title": "Learn one map first",
+          "body": "There are three maps at launch. Read [how to get maps in hunger](/maps/), then run one region until you know its entry points and extraction points."
+        },
+        {
+          "title": "Leave through a pad, not a fight",
+          "body": "Call from cover, wait from further out and take the first exit that opens. A short run that ends at an extraction beats a long one that ends in a death."
+        }
+      ]
+    },
+    {
+      "id": "weapons",
+      "title": "Weapons: damage, fire rate and where each one fits",
+      "body": "The hunger weapons list compares every verified gun, melee weapon and trap in HUNGER, with reload times, rarity, recipes and the verdict on what is worth carrying.",
+      "items": [
+        {
+          "title": "Open /items for the full numbers",
           "href": "/items/",
-          "body": "Every weapon, piece of gear and crafting ingredient in the launch build, with what it does and where it fits in the raid loop, so you know what is worth carrying out."
-        },
+          "body": "Damage, fire rate, rarity and where each item drops, each row dated and sourced."
+        }
+      ]
+    },
+    {
+      "id": "talents-loadouts",
+      "title": "Talents and loadouts: a first build for new players",
+      "body": "A talent only pays off with the kit under it. Take the stamina line first, then match a cheap weapon and bag to the way you play.",
+      "items": [
         {
-          "title": "Talent list",
+          "title": "Talent list (/talents)",
           "href": "/talents/",
-          "body": "The talent tree has 100+ nodes. We track what each one actually changes, so a build choice is a decision, not a guess."
+          "body": "Every node, its tier gate and the number it moves."
         },
         {
-          "title": "Map guide",
+          "title": "Hunger builds for every playstyle (/loadouts)",
+          "href": "/loadouts/",
+          "body": "A cautious starter kit, a budget melee runner and heavier setups, each with what to bring and why."
+        }
+      ]
+    },
+    {
+      "id": "maps-guide",
+      "title": "Maps: how to get a map and where the extraction points are",
+      "body": "Each of the three launch regions has its own loot, keys and exits, and the counts on this site come from the beta build.",
+      "items": [
+        {
+          "title": "How to get maps in hunger (/maps)",
           "href": "/maps/",
-          "body": "Three maps at launch: entry points, where the valuable loot sits, and the routes that get you to an extraction alive."
+          "body": "Region by region: entry points, where containers sit, which key opens what, and every extraction point with its call and wait times."
+        }
+      ]
+    },
+    {
+      "id": "updates-log",
+      "title": "Patch notes and change log",
+      "body": "Good Fun Corp ships progress as numbered missives. When one lands, the stats, maps and talents on this site are re-checked against it.",
+      "items": [
+        {
+          "title": "Every update by date (/updates)",
+          "href": "/updates/",
+          "body": "MISSIVE XXIII opened the open beta on November 27, 2026; Early Access follows on December 3. Each entry lists what changed and when it was re-checked."
+        }
+      ]
+    },
+    {
+      "id": "guides",
+      "title": "All guides: one page for each need",
+      "body": "Think of it as a hunger wiki built from checked facts: each page answers one question and links to the page that answers the next.",
+      "items": [
+        {
+          "title": "Items and weapon stats",
+          "href": "/items/",
+          "body": "Damage, fire rate, rarity, recipes and where each item drops."
         },
         {
-          "title": "Patch notes & updates",
+          "title": "Talents",
+          "href": "/talents/",
+          "body": "Every node, its tier gate and what it changes."
+        },
+        {
+          "title": "Loadouts",
+          "href": "/loadouts/",
+          "body": "Kits for each playstyle, with what to bring and why."
+        },
+        {
+          "title": "Maps",
+          "href": "/maps/",
+          "body": "Loot, keys and extraction points for all three regions."
+        },
+        {
+          "title": "Beginner's guide",
+          "href": "/beginners-guide/",
+          "body": "First login to first extraction, step by step."
+        },
+        {
+          "title": "Updates",
           "href": "/updates/",
-          "body": "Early Access means numbers move. When GOOD FUN CORP ships an update, we diff what changed and stamp the new verification date, so a returning player sees the delta at a glance."
+          "body": "Every missive and patch, by date."
         }
       ]
     },
@@ -343,8 +433,9 @@
     },
     {
       "id": "closing",
-      "title": "Start with the facts",
-      "body": "Every value below is sourced and dated, so you can trust what you read and get back to the game."
+      "title": "Back to the guide index",
+      "body": "Every fact on this site is sourced and dated. Pick the page that answers your next question.",
+      "ctaLabel": "Back to the guide index"
     }
   ],
   "faq": [

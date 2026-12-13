@@ -19,6 +19,7 @@ type Cta = { label: string; href: string; primary?: boolean };
 type Media = { src: string; alt: string; credit?: string; sourceUrl?: string };
 type HomeSection = {
   id: string;
+  ctaLabel?: string;
   title: string;
   body?: string;
   items?: Array<{ title: string; body: string; href?: string; image?: Media }>;
@@ -177,11 +178,11 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
     <section className="closing" id="closing" aria-labelledby="heading-closing">
       <div className="container closing-inner">
         <div className="closing-copy">
-          <h2 id="heading-closing">{closing.title}</h2>
-          <p>{renderCopy(closing.body)}</p>
+          <h2 id="heading-closing">{renderCopy(closing.title)}</h2>
+          <p>{renderCopy(closing.body ?? "")}</p>
         </div>
-        <a className="btn btn-invert" href="#live-data">
-          {home.ctas[0]?.label ?? "See the verified facts"}
+        <a className="btn btn-invert" href="#guides">
+          {closing.ctaLabel ?? "Browse the guide index"}
         </a>
       </div>
     </section>
@@ -242,11 +243,37 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
             {gallery}
           </Fragment>
         );
-      case "coverage":
+      case "first-five":
         return (
-          <section className="section" id="coverage" key={section.id} aria-labelledby="heading-coverage">
+          <section className="section" id="first-five" key={section.id} aria-labelledby="heading-first-five">
             <div className="container">
-              <h2 id="heading-coverage">{section.title}</h2>
+              <h2 id="heading-first-five">{section.title}</h2>
+              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
+              <ol className="steps first-five-steps">
+                {(section.items ?? []).map((item, stepIndex) => (
+                  <li className="step" key={item.title}>
+                    <span className="n" aria-hidden="true">
+                      {stepIndex + 1}
+                    </span>
+                    <div className="step-body">
+                      <h3>{item.title}</h3>
+                      <p>{renderCopy(item.body)}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </section>
+        );
+      case "weapons":
+      case "talents-loadouts":
+      case "maps-guide":
+      case "updates-log":
+      case "guides":
+        return (
+          <section className="section" id={section.id} key={section.id} aria-labelledby={`heading-${section.id}`}>
+            <div className="container">
+              <h2 id={`heading-${section.id}`}>{section.title}</h2>
               {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
               <div className="cover-grid">
                 {(section.items ?? []).map((item) => (

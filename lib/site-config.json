@@ -60,8 +60,8 @@
     {
       "path": "/items/",
       "contentKey": "items",
-      "title": "HUNGER Items & Weapons List — Stats, Recipes, Sources",
-      "description": "Every HUNGER weapon and item we have verified: stats, crafting recipes, where each drops, and a worth-carrying verdict — dated and sourced.",
+      "title": "Hunger Items & Weapon Stats: Damage, Rarity, Where to Find",
+      "description": "Every HUNGER item and weapon with damage, fire rate, rarity and where it drops. Compare weapon stats before your next run.",
       "index": true,
       "canonical": "/items/",
       "navLabel": "Items",
@@ -319,7 +319,10 @@
       "label": "Loadouts",
       "href": "/loadouts/"
     },
-        { "label": "Cheats & Shortcuts", "href": "/cheats/" },
+    {
+      "label": "Cheats & Shortcuts",
+      "href": "/cheats/"
+    },
     {
       "label": "Updates",
       "href": "/updates/"
