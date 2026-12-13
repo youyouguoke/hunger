@@ -94,16 +94,6 @@ export function SectionBlock({ section, after }: { section: PageSection; after?:
     <section className="article-section" id={section.id || undefined}>
       <h2>{section.title}</h2>
       {section.body ? <Paragraphs body={section.body} /> : null}
-      {section.steps?.length ? (
-        <ol className="section-steps">
-          {section.steps.map((step) => (
-            <li key={step.title}>
-              <h3>{renderCopy(step.title)}</h3>
-              <p>{renderCopy(step.body)}</p>
-            </li>
-          ))}
-        </ol>
-      ) : null}
       {section.items?.length ? (
         <ul className="section-items">
           {section.items.map((item) => (
@@ -113,6 +103,16 @@ export function SectionBlock({ section, after }: { section: PageSection; after?:
             </li>
           ))}
         </ul>
+      ) : null}
+      {section.steps?.length ? (
+        <ol className="section-steps">
+          {section.steps.map((step) => (
+            <li key={step.title}>
+              <h3>{renderCopy(step.title)}</h3>
+              <p>{renderCopy(step.body)}</p>
+            </li>
+          ))}
+        </ol>
       ) : null}
       {after ?? null}
       {section.table ? <DataTable table={section.table} /> : null}

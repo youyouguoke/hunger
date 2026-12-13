@@ -186,7 +186,7 @@
     {
       "id": "bring",
       "title": "What to bring on expedition one",
-      "body": "Five slots, all common or uncommon gear.\n\nFull stats, recipes and a worth-carrying verdict for each sit on the items page; the [how to get maps in hunger](/maps/) explains the map you start with and where the extraction points are, and the [hunger game weapons](/items/) page compares every weapon's damage, rate of fire and range.\n\nOnce you outgrow a starter kit, the [hunger builds](/loadouts/) page builds a full kit for every playstyle. If a term on this page is new to you — fougasse, wipe, missive — the [glossary](/glossary/) gives each one in plain words.",
+      "body": "Five slots, all common or uncommon gear.",
       "items": [
         {
           "title": "A mace or flintlock pistol",
@@ -203,6 +203,16 @@
         {
           "title": "A powder horn",
           "body": "Twenty charges, and it doubles as a crafting reagent the moment you open a Gunsmith line."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Where each piece is explained",
+          "body": "Full stats, recipes and a worth-carrying verdict for each sit on the items page; the [how to get maps in hunger](/maps/) explains the map you start with and where the extraction points are, and the [hunger game weapons](/items/) page compares every weapon's damage, rate of fire and range."
+        },
+        {
+          "title": "When you outgrow a starter kit",
+          "body": "Once you outgrow a starter kit, the [hunger builds](/loadouts/) page builds a full kit for every playstyle. If a term on this page is new to you — fougasse, wipe, missive — the [glossary](/glossary/) gives each one in plain words."
         }
       ]
     },
