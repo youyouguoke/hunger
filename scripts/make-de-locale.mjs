@@ -17,6 +17,8 @@ const navLabel = {
   glossary: "Glossar",
   about: "Über uns",
   methodology: "Methodik",
+  cheats: "Cheats & Kurzbefehle",
+  "hunger-good-funcorp": "HUNGER Überblick",
 };
 const today = new Date().toISOString().slice(0, 10);
 const routes = [];

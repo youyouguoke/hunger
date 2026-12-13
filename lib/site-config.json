@@ -130,6 +130,28 @@
           "translates": "/professions/",
           "lastModified": "2026-12-13",
           "sourceHash": "ac3c4a55cda155f8"
+        },
+        {
+          "path": "/hunger-good-funcorp/",
+          "contentKey": "de-hunger-good-funcorp",
+          "title": "HUNGER von Good Fun Corp – Spielübersicht und Anleitung",
+          "description": "Was ist HUNGER von Good Fun Corp? Ein kostenloser inoffizieller Leitfaden zum Überleben, zur Beute- und Extraktionsschleife, zu Karten, Gegenständen und Talenten – kein Konto erforderlich.",
+          "index": true,
+          "navLabel": "HUNGER Überblick",
+          "translates": "/hunger-good-funcorp/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "cbcb82126d81ce72"
+        },
+        {
+          "path": "/cheats/",
+          "contentKey": "de-cheats",
+          "title": "HUNGER Cheats 2026 – Was gesperrt wird und was erlaubt ist",
+          "description": "Was Spieler in HUNGER als Cheats bezeichnen, was Easy Anti-Cheat während der offenen Beta blockiert und welche legitimen Einstellungen, Builds und Routen den gleichen Vorteil bieten – datiert und mit Quellen versehen.",
+          "index": true,
+          "navLabel": "Cheats & Kurzbefehle",
+          "translates": "/cheats/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "5a347841b48955d3"
         }
       ]
     }

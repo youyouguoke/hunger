@@ -1,0 +1,22 @@
+[
+  {
+    "code": "de",
+    "market": "Germany, Austria, Switzerland (German-speaking search)",
+    "source": "owner request orq_rwpcjdt1s4 「做德语版」; requested by the owner in chat, not chosen from Trends or keyword data",
+    "keywordVolumes": null,
+    "note": "No Semrush, DataForSEO, Search Console or Trends figure was measured for this market, so every volume is null and no number is claimed. German pages mirror the English primary pages one to one (primary keyword kept in its English game terms, e.g. HUNGER, Loadouts, Talents), because the owner asked for a German version of the existing site rather than for pages chosen by German demand.",
+    "pages": [
+      { "path": "/de/", "keyword": "HUNGER Spiel Guide", "volume": null },
+      { "path": "/de/items/", "keyword": "HUNGER Items", "volume": null },
+      { "path": "/de/beginners-guide/", "keyword": "HUNGER Beginner Guide", "volume": null },
+      { "path": "/de/loadouts/", "keyword": "HUNGER Loadouts", "volume": null },
+      { "path": "/de/cheats/", "keyword": "HUNGER Cheats", "volume": null },
+      { "path": "/de/updates/", "keyword": "HUNGER Update", "volume": null },
+      { "path": "/de/maps/", "keyword": "HUNGER Map", "volume": null },
+      { "path": "/de/talents/", "keyword": "HUNGER Talente", "volume": null },
+      { "path": "/de/professions/", "keyword": "HUNGER Professionen", "volume": null },
+      { "path": "/de/glossary/", "keyword": "HUNGER Glossar", "volume": null },
+      { "path": "/de/hunger-good-funcorp/", "keyword": "HUNGER Good Fun Corp", "volume": null }
+    ]
+  }
+]
