@@ -48,7 +48,7 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
    from .hero::after, appended below.) */
 .hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--space-7);align-items:start;padding-block:var(--space-5)}
 .hero-copy h1{font-size:clamp(2.1rem,1.3rem + 2.2vw,3rem);margin:0 0 var(--space-4)}
-.lede{font-size:1.15rem;color:var(--text-quiet);max-width:none;margin:0 0 var(--space-5)}
+.lede{font-size:1.15rem;color:var(--text-quiet);max-width:60ch;margin:0 0 var(--space-5)}
 .cta-row{display:flex;flex-wrap:wrap;gap:var(--space-3)}
 .plate{margin:0;border:1.5px solid var(--secondary);border-radius:6px;overflow:hidden;background:var(--surface)}
 .plate img{display:block;width:100%;height:auto}
@@ -480,7 +480,7 @@ button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
 #main :is(h2,h3,p):not(.toolcard :is(h2,h3,p),.result-note,.hint,.quick-card :is(h3,p),.foot-note){max-width:var(--measure)}
 #main .section :is(h1,h2,h3,h4){max-width:var(--measure-head)}
 .closing-copy{max-width:var(--measure)}
-#main p.lede{max-width:none}
+#intro .lede{max-width:none}
 /* Scan tables: a short label, the action, then the detail. */
 .scan-table th[scope='row']{color:var(--text);min-width:11rem}
 .scan-table td:first-child,.scan-table th[scope='col']:first-child{width:3.5rem;text-align:center;color:var(--secondary);font-family:'Cinzel',serif;font-weight:700}
