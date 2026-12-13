@@ -3,7 +3,7 @@
   "description": "From first login to first extraction in five steps: what to bring, how dirigibles work, and fair play in HUNGER's open beta — all checked and dated.",
   "h1": "HUNGER Beginner's Guide",
   "eyebrow": "Open-beta build · last checked December 2, 2026",
-  "heroText": "Five steps take you from first login to your first extraction. Every tip here was checked against the open-beta build on Steam and dated, so when a missive changes the numbers, the updates page names the change and this page gets a new check date.",
+  "heroText": "Start here: take a mace, two field bandages, one lockpick and a powder horn into Sarlat Farm, loot the troughs and cupboards along the main road, and call a dirigible before your pack is half full. That is a whole first extraction, and the rest of this hunger game beginners guide explains each step with the counts from the site's survey of November 27–29, 2026.",
   "ctas": [
     {
       "label": "Browse the items list",
@@ -16,6 +16,146 @@
     }
   ],
   "sections": [
+    {
+      "id": "first-ten-minutes",
+      "title": "First ten minutes, step by step",
+      "body": "The beta drops you into the Chateau with no tutorial rail, so here is the opening in order. Each step uses only what the site's survey of the open-beta build (November 27–29, 2026) recorded.",
+      "steps": [
+        {
+          "title": "Pick any Living (minute 0–1)",
+          "body": "The six Livings — Gabriel, Eva, Hugo, Marie, Otto and Serine — set your starting professions and voice. For a first run the choice barely matters; the [professions guide](/professions/) compares them for later."
+        },
+        {
+          "title": "Take the cheap kit (minute 1–2)",
+          "body": "Mace, two field bandages, one lockpick, one powder horn. The kit section below says what each one does."
+        },
+        {
+          "title": "Choose Sarlat Farm (minute 2–3)",
+          "body": "It is the map the site's counts know best: 1,782 containers and 11 dirigible pads. Pick it, deploy, and do not stop to read menus."
+        },
+        {
+          "title": "Loot the edges first (minute 3–6)",
+          "body": "Troughs, sacks and cupboards along the main road hold iron, [hunger saltpetre](/items/saltpeter/) and comfrey. Leave the manor and the barn for a later run: four Brutes patrol them."
+        },
+        {
+          "title": "Eat, then move (minute 6–8)",
+          "body": "Hunger drains stamina before health. Eat before you sprint across open ground, not after a Waif spots you."
+        },
+        {
+          "title": "Call the dirigible (minute 8–10)",
+          "body": "With a pack a third full, call a pad away from the main road and board. Your first extraction is banked; the next section walks it in detail."
+        }
+      ]
+    },
+    {
+      "id": "landing-to-boarding",
+      "title": "Your first extraction: from landing to boarding the dirigible",
+      "body": "Extraction, not killing, is the goal: a run with three kills and no extraction banks nothing. Here is the whole trip as a beginner should play it.",
+      "items": [
+        {
+          "title": "Landing: look at the map, not the loot",
+          "body": "Before you open a single container, pick the dirigible pad you will leave from. On Sarlat Farm, dirigibles circle the manor courtyard and the mill pond; the two nearest the main road fill first because most players enter there, so choose a quieter one."
+        },
+        {
+          "title": "Loot a loop, not a beeline",
+          "body": "Walk a small circle back toward your pad. Every step away from it is a step you must fight your way back through."
+        },
+        {
+          "title": "Call early",
+          "body": "A called pad shows a countdown to every player on the map, which makes it the most dangerous spot for about a minute before touchdown. Call when your pack is worth losing, not when it is full: an early extraction at forty percent full beats a full pack you never bank."
+        },
+        {
+          "title": "Boarding: watch the sky, not the pad",
+          "body": "Waifs drift at head height and signal a pack before they dive; break line of sight, then run for the ladder. Dregs shamble in loose packs of three to five and are easy to out-walk."
+        },
+        {
+          "title": "If you die",
+          "body": "Death keeps your talents and Chateau progress; you lose the expedition pack. The next run starts with everything you learned."
+        }
+      ]
+    },
+    {
+      "id": "cheap-kit",
+      "title": "What to bring: a cheap kit that is enough",
+      "body": "What to bring on expedition one is five slots of common or uncommon gear. A kit you can afford twice is a kit you can actually learn from. Every figure below is from the item pages, checked December 1, 2026.",
+      "items": [
+        {
+          "title": "A mace or a flintlock pistol",
+          "body": "One weapon is enough on Sarlat, and the [mace](/items/mace/) never runs out of powder. The [flintlock pistol](/items/flintlock-pistol/) is the alternative; both pages carry full stats."
+        },
+        {
+          "title": "Two bandages",
+          "body": "One [field bandage](/items/field-bandage/) restores 35 health over 4 seconds, stops light bleeding and weighs 0.1 kg. Light bleeds are what Dregs deal."
+        },
+        {
+          "title": "A lockpick",
+          "body": "Bronze locks are most of what a beginner meets; one pick handles roughly ten before it snaps."
+        },
+        {
+          "title": "A powder horn",
+          "body": "Twenty charges, and a crafting reagent once you open a Gunsmith line."
+        },
+        {
+          "title": "Food",
+          "body": "Camp cooking beats carried rations on cost. The site has no measured figure for hunger per minute; that value is being verified."
+        }
+      ]
+    },
+    {
+      "id": "sarlat-farm-walk",
+      "title": "Sarlat Farm: how to walk your first map",
+      "body": "Sarlat Farm is a walled estate and its working farmland: the densest loot and the densest traffic of the three regions. The counts here are the site's own hand walk of the open-beta build, November 27–29, 2026, finalized December 1, 2026; the [methodology](/methodology/) explains how they were made.",
+      "items": [
+        {
+          "title": "1,782 containers",
+          "body": "Barrels and jugs (456), sacks and baskets (304), chests and trunks (268), crates and boxes (168), desks and cabinets (142), cupboards and pantries (121), racks and shelves (104), carts and wheelbarrows (83), troughs and bins (76), satchels and bundles (60), plus 138 ground resources and 42 ground items."
+        },
+        {
+          "title": "11 dirigible pads",
+          "body": "They circle the manor courtyard and the mill pond. The two nearest the main road fill first."
+        },
+        {
+          "title": "128 Dregs, 96 Waifs, 4 Brutes",
+          "body": "Dregs shamble in packs of three to five and respawn slowly enough to out-walk. Waifs drift at head height before they dive. Four Brutes patrol the manor and the barn; none can follow you through the Undercroft's low doors."
+        },
+        {
+          "title": "The Undercroft",
+          "body": "Cellars under the manor with Bronze locks on most doors — that is what your lockpick is for. The full breakdown is on the [maps guide](/maps/)."
+        }
+      ]
+    },
+    {
+      "id": "five-mistakes",
+      "title": "The five mistakes new players make most",
+      "body": "Each of these costs a first extraction more often than any enemy does.",
+      "steps": [
+        {
+          "title": "Sprinting on an empty stomach",
+          "body": "Hunger drains stamina first. Eat before the sprint, not after it."
+        },
+        {
+          "title": "Looting toward the danger",
+          "body": "Walking to the manor first puts four Brutes between you and every pad. Loot a loop around your pad instead."
+        },
+        {
+          "title": "Calling the dirigible too late",
+          "body": "A full pack you never bank is worth nothing. Call at forty percent."
+        },
+        {
+          "title": "Standing on the pad during the countdown",
+          "body": "Everyone on the map can see a called pad. Wait behind cover nearby and run in at touchdown."
+        },
+        {
+          "title": "Bringing gear you cannot replace",
+          "body": "A first kit should be common or uncommon. Save the rare pieces for a run you know you can extract from."
+        }
+      ]
+    },
+    {
+      "id": "where-to-go-next",
+      "title": "Where to go next: items, talents, maps, loadouts",
+      "body": "Once your first extraction is banked, the rest of the site takes over. The [items list](/items/) gives every weapon, ammunition load and crafting reagent its stats, recipe and a worth-carrying verdict. The [talents guide](/talents/) explains the tree, tier by tier, and what each node changes on the gun you hold. The [maps guide](/maps/) counts every container kind, dirigible pad and enemy on all three regions. The [loadouts guide](/loadouts/) builds a full kit for every playstyle once you outgrow the starter kit. If a term is new — fougasse, wipe, missive — the [glossary](/glossary/) defines it."
+    },
     {
       "id": "day-one",
       "title": "Day one, in five steps",
@@ -148,6 +288,11 @@
         ],
         "lastCheckedAt": "2026-12-02"
       }
+    },
+    {
+      "id": "last-checked",
+      "title": "When this guide was last checked",
+      "body": "This beginner's guide was last checked on December 2, 2026, against the open-beta build that ran November 27–29, 2026. Map, container and item counts come from the site's survey of November 27–29, 2026, finalized December 1, 2026. Early Access unlocks on Steam on December 3, 2026; when a missive changes a number, the [updates page](/updates/) names the change and this page gets a new check date."
     }
   ],
   "faq": [
@@ -166,6 +311,18 @@
     {
       "question": "Does the game cost money to try?",
       "answer": "HUNGER enters Early Access on Steam on December 3, 2026; the open beta ran free on Steam from November 27 to 29, 2026, and has closed. This guide is free and carries no paid tier."
+    },
+    {
+      "q": "What is the first thing I should do in HUNGER?",
+      "a": "Pick any Living, take a cheap kit of common gear, and deploy into Sarlat Farm on a gathering run. Do not fight on your first expedition: loot the edges and call a dirigible early."
+    },
+    {
+      "q": "How long does a first extraction take?",
+      "a": "About ten minutes if you loot a small loop and call the dirigible when your pack is a third full. The site has no measured raid-length figure from its survey; that value is being verified."
+    },
+    {
+      "q": "Is Sarlat Farm good for beginners?",
+      "a": "Yes. Its Dregs respawn slowly enough to out-walk, and its loot sits in troughs and cupboards along the main road. Avoid the manor and the barn, where four Brutes patrol."
     }
   ],
   "schema": {
