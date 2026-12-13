@@ -433,9 +433,9 @@
     },
     {
       "id": "closing",
-      "title": "Back to the guide index",
-      "body": "Every fact on this site is sourced and dated. Pick the page that answers your next question.",
-      "ctaLabel": "Back to the guide index"
+      "title": "Search a verified HUNGER fact",
+      "body": "Every fact on this site is sourced and dated. Look up the item, map or launch fact you need right here.",
+      "ctaLabel": "Search a fact"
     }
   ],
   "faq": [
