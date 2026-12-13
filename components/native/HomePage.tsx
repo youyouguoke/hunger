@@ -119,7 +119,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
   // HeroTool order: the tool sits directly under the one-line headline; the
   // lead, the calls to action and the official plate follow it, nothing cut.
   const intro = (
-    <section className="section" id="intro" aria-label="About this guide">
+    <section className="section" id="intro" aria-label={strings.introLabel}>
       <div className="container intro-row">
         <div className="intro-copy">
           <p className="lede">{renderCopy(home.heroText)}</p>

@@ -1,0 +1,268 @@
+{
+  "title": "HUNGER Talentliste – Auswirkungen und Anforderungen (inoffiziell)",
+  "description": "Der Hunger-Talentbaum erklärt: alle 105 Knoten in einer Hunger-Game-Fähigkeitsliste mit Stufentoren, welche Talente pro Spielstil zuerst genommen werden sollen, Respec-Regeln und Beta-Verifizierungsstatus.",
+  "h1": "HUNGER Talentliste",
+  "eyebrow": "Fünf Mastery-Familien · 105 Knoten · Beta-geprüft auf Stufe 6",
+  "heroText": "Suchen Sie nach der Liste der Hungertalente? Der **Hunger-Talentbaum hat 7 Ebenen und 105 Knoten – 15 Knoten pro Ebene, 3 in jeder der fünf Meisterschaftsfamilien**. Die Stufen öffnen sich auf den Stufen 1, 8, 16, 24, 32, 45 und 60. Wir verfolgen, was sich jeweils tatsächlich ändert: die Auswirkung in Zahlen, wenn das Spiel eine Zahl anzeigt, und das Stufentor, das diese freischaltet. In der offenen Beta verifizierte Zeilen sind als solche gekennzeichnet; Die Reihen der Stufe 7 sind immer noch aus zweiter Hand, und das ist auch so.",
+  "ctas": [
+    {
+      "label": "Durchsuchen Sie die Talenttabelle",
+      "href": "#talent-table",
+      "primary": true
+    },
+    {
+      "label": "Gegenstände, die mit Talenten gepaart sind",
+      "href": "/items/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "talent-tier-gates",
+      "title": "Talentstufen-Gates: Die Stufe, auf der jede Stufe geöffnet wird",
+      "body": "Die [Talentstufen-Gates](#talent-table) sind einfache Charakterstufen. Nichts anderes – keine Quest, kein Berufsrang – steht in den uns vorliegenden Daten zwischen einer Stufe und ihrer Stufe. Jede Stufe enthält 15 Knoten: drei in List, drei in Kampfsport, drei in Waffen, drei in Physiologie und drei in Überleben.\n\nWie viele Talentpunkte ein Level verteilt, ist **unbestätigt**: Der Betabaum zeigt die Tore und Knoten, nicht die Punkte-pro-Level-Kurve, daher drucken wir keine aus.\n\n| Stufe | Öffnet auf Ebene | Knoten in der Ebene | Status in unserer Tabelle |\n| --- | --- | --- | --- |\n| 1 | 1 | 15 | Verifiziert |\n| 2 | 8 | 15 | Verifiziert |\n| 3 | 16 | 15 | Verifiziert |\n| 4 | 24 | 15 | Verifiziert |\n| 5 | 32 | 15 | Verifiziert |\n| 6 | 45 | 15 | Verifiziert |\n| 7 | 60 | 15 | Unbestätigt",
+      "table": {
+        "columns": [
+          "Stufe",
+          "Öffnet auf Ebene",
+          "Knoten in der Ebene",
+          "Status in unserer Tabelle"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "1",
+              "1",
+              "15",
+              "Geöffnet ab der ersten Expedition"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "2",
+              "8",
+              "15",
+              "Erste Handwerksknoten (Pulverdisziplin, Kräuterwanderer)"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "3",
+              "16",
+              "15",
+              "Field Chemist und die Silver-lock Cunning-Knoten"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "4",
+              "24",
+              "15",
+              "Pulverpresse; Zweiter Blick und Wächter"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "5",
+              "32",
+              "15",
+              "Grauer Mann, tote Luft, hohle Fahrt"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "6",
+              "45",
+              "15",
+              "Büchsenmacherhand, Quartiermeister, Schlossermeister"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "7",
+              "60",
+              "15",
+              "Endspielreihen: Whisper Cut, Shadow Ledger, Into the Dark"
+            ],
+            "status": "unconfirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "class-priority",
+      "title": "Welche Talente man zuerst nehmen sollte, nach Spielstil",
+      "body": "In HUNGER gibt es keine Klasse: Ihr Lebender (Gabriel, Eva, Hugo, Marie, Otto oder Serine) legt die Startberufe fest und der Baum wird geteilt. Die besten Talente im Hungerspiel sind für Sie also diejenigen, die die Art und Weise finanzieren, wie Sie bereits spielen. Dies sind die **Hungerspiele mit den besten Talenten**, die Spieler zuerst in jeder Familie öffnen sollten, in der Reihenfolge der Freischaltungen, die nur der Tabelle oben entnommen werden können.\n\nWelcher Living zu welcher Familie passt, ist **unbestätigt** – der Berufsführer listet die Handwerkslinie jedes Living auf, und es gibt kein Schreiben, das einen Living einer Talentfamilie zuordnet.",
+      "items": [
+        {
+          "title": "Fernkampf und Schwarzpulver: Waffen",
+          "body": "Level 1: Nehmen Sie die Waffenknoten der Stufe 1, damit sich die erste Muskete verhält. Stufe 8: Pulverdisziplin reduziert die Pulvertrübung um 20 % und fügt pro Pulverfahrzeug eine Ladung hinzu. Stufe 45: „Büchsenmacherhand“ sorgt dafür, dass jedes Büchsenmacherrezept 10 % weniger Material kostet. Die [Hunger-Game-Waffenliste](/items/) zeigt, was jedes Rezept isst."
+        },
+        {
+          "title": "Hinterhältiger Plünderer: Gerissen",
+          "body": "Stufe 1: Weiche Sohlen (−10 % Schrittgeräusch), Schnelle Augen (Markierungen halten 2 Sekunden länger), Leichte Finger (Schlösserknacken 15 % schneller). Level 24: Second Glance ermöglicht es, einen durchsuchten Container noch einmal zu durchsuchen. Level 45: Schlossermeister verhindert, dass Diebe an Bronzeschlössern brechen."
+        },
+        {
+          "title": "Der Sammler und Lagerbauer: Überleben",
+          "body": "Level 8: Herb Walker gibt +1 pro Beinwellpflaster. Level 16: Der Feldchemiker fügt pro Handwerk eine Salbe hinzu – siehe das Rezept für [Beinwellsalve](/items/comfrey-salve/). Level 24: Pulverpresse fügt eine pro Pulverherstellung hinzu. Level 45: Quartermaster gibt Rucksäcken zwei zusätzliche Plätze."
+        },
+        {
+          "title": "Nahkampf und Körper: Kampfsport und Physiologie",
+          "body": "Öffnen Sie die Tier-1-Knoten „Kampf“ und „Physiologie“ auf Stufe 1 und folgen Sie der Zahl, die Ihren Läufen fehlt – die Nachlade- und Gesundheitszeilen des Baums zeigen einen Wert an (−8 % Nachladung, +10 maximale Gesundheit). Die übrigen Martial-Zeilennamen und ihre genauen Werte befinden sich in der Talenttabelle; Wir bewerten nicht, was wir nicht gelesen haben."
+        }
+      ]
+    },
+    {
+      "id": "respec",
+      "title": "Regeln neu spezifizieren und zurücksetzen",
+      "body": "Zwei Regeln werden bestätigt, eine nicht.\n\n**Der Tod ist kein Zurücksetzen.** Talente überleben den Tod, ebenso wie Levels; Das Expeditionspaket ist das, was Sie verlieren. **Es ist keine Löschung geplant.** Der Entwickler hat bisher in keiner Mitteilung angekündigt, dass es keine Fortschrittslöschung geben wird, und auf der [Update-Seite](/updates/) werden alle Zurücksetzungen in dem Moment aufgezeichnet, in dem sie angekündigt werden.\n\n**Eine kostenpflichtige oder kostenlose Respec-Option ist unbestätigt.** Wir verfügen über keinen Text in einer Nachricht oder Store-Seite, in dem die Respeccierung eines ausgegebenen Punktes beschrieben wird, sodass diese Seite dies weder verspricht noch ausschließt. Planen Sie, dass die Punkte dauerhaft bleiben, bis in einem Schreiben etwas anderes gesagt wird.",
+      "items": [
+        {
+          "title": "Was überlebt einen Tod",
+          "body": "Talente, Level, Chateau Fortschritt und gespeicherte Ausrüstung. Der Rucksack, den Sie zur Expedition mitgenommen haben, ist verloren."
+        },
+        {
+          "title": "Was für ein Abwischen würde dauern",
+          "body": "Ein Wipe ist ein entwicklerseitiger Reset, der in einem Schreiben angekündigt wird. Es wird keines angekündigt. Der [Wipe-Eintrag](/glossary/#w) im Glossar erklärt den Begriff."
+        }
+      ]
+    },
+    {
+      "id": "crafting",
+      "title": "Handwerkliche Talente: die schnelle Antwort",
+      "body": "Kann man basteln statt plündern? Meistens ja – sobald eine Handwerkslinie geöffnet ist. Berufe entstehen aus Ihrem Leben und wachsen durch Nutzung; Talente machen dieselben Rezepte dann billiger, schneller oder stärker. Ein stärkeres Rezept wird nur auf der Waffe angezeigt, die Sie tragen. Überprüfen Sie daher das Ergebnis anhand der [Hungerwaffen](/items/)-Statistiken, bevor Sie einen Knoten ausgeben. Der [Berufsführer](/Berufe/) listet jede Rolle auf, mit welchem ​​Leben sie beginnt und wie weit jede Zeile freischaltet. Die folgenden fünf Knoten sind die für die Herstellung relevanten Knoten, auf denen sich unsere Tests tatsächlich stützen. Sie sind in der Reihenfolge aufgeführt, in der Sie sie freischalten: Pulverdisziplin zuerst auf Stufe 2, dann Feldchemiker auf Stufe 3, Pulverpresse auf Stufe 4 und die beiden Knoten der Stufe 6. Eine Warnung: Kein Cheat, kein Makro oder Exploit erstellt etwas schneller – und diejenigen, die das behaupten, kosten Sie das Konto, wie unsere [Cheats-Seite](/cheats/) dokumentiert.",
+      "items": [
+        {
+          "title": "Pulverdisziplin (Waffen, Stufe 2)",
+          "body": "Reduziert die Schwarzpulver-Dunst um zwanzig Prozent und Ihr eigenes Pulver-Handwerk bringt eine zusätzliche Ladung ein – das erste Handwerkstalent, das ein Fernkampf-Build trifft."
+        },
+        {
+          "title": "Feldchemiker (Überleben, Stufe 3)",
+          "body": "Das Herstellen einer Beinwellsalbe ergibt eine zusätzliche Salbe. Die günstigste Heilungslinie in der Beta; Das Rezept befindet sich auf der Seite [Beinwellsalbe](/items/Beinwellsalve/)."
+        },
+        {
+          "title": "Pulverpresse (Überleben, Stufe 4)",
+          "body": "Pulverhandwerk bringt einen zusätzlichen Ertrag pro Handwerk. Salpeter ist der Flaschenhals, und auf der [Salpeter-Seite](/items/saltpeter/) steht, wo er lebt."
+        },
+        {
+          "title": "Büchsenmacherhand (Waffen, Stufe 6)",
+          "body": "Büchsenmacherrezepte kosten zehn Prozent weniger Material. Dies ist der Grund dafür, dass die Anzahl der Eisenbarren in jedem Musketenrezept nicht mehr schadet – kombinieren Sie sie mit der Eisenbarren-Farming-Schleife."
+        },
+        {
+          "title": "Quartiermeister (Überleben, Stufe 6)",
+          "body": "Rucksack-Basteleien verfügen über zwei zusätzliche Steckplätze. Es erhöht die Obergrenze eines Beutelaufs mehr als jedes andere Waffentalent derselben Stufe."
+        }
+      ]
+    },
+    {
+      "id": "how-points-work",
+      "title": "So funktionieren Talentpunkte und -stufen",
+      "body": "Knoten werden in sieben Stufen hinter Leveltoren freigeschaltet – die Stufen öffnen sich auf den Stufen 1, 8, 16, 24, 32, 45 und 60. Punkte werden pro Charakter verdient und überleben den Tod, weshalb der Anfängerleitfaden Sie absichtlich dazu auffordert, einmal zu sterben: Der Baum ist im Gegensatz zum Rudel dauerhaft. Punkte paaren sich mit der Ausrüstung, nicht dagegen – der [Loadouts Guide](/loadouts/) passt zu jedem Spielstil ein komplettes Kit.",
+      "items": [
+        {
+          "title": "Fünf Familien, fünf Spielstile",
+          "body": "Die List umfasst Heimlichkeit und Schlösser, kriegerischen Nahkampf und Taumeln, Waffen, Schusswaffen und Pulver, Physiologie, Gesundheit und Hunger, Überlebensschiffe und Lager. Ein Build ist zwei Familien tief, nicht fünf."
+        },
+        {
+          "title": "Zahlen schlagen Adjektive",
+          "body": "Wo das Spiel eine Zahl anzeigt – minus acht Prozent Nachladung plus zehn maximale Gesundheit –, zeigt die Tabelle diese Zahl. Wo nur Prosa gezeigt wird, behält die Reihe die Prosa und nimmt sich keine Freiheiten damit."
+        },
+        {
+          "title": "Tier 7 ist ehrlich, wenn es um Gebrauchtwaren geht",
+          "body": "Tore der Stufe 60 liegen über dem, was unsere Betatests erreicht haben. Diese Zeilen werden als unbestätigt markiert und nicht als beschönigt – die gleiche Regel gilt für das gesamte Hauptbuch."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Verwandte Themen: Ausrüstung und Karten",
+      "body": "Ein Talent zahlt sich erst mit der Ausrüstung und der Route darunter aus. Die Liste der [Hunger-Game-Waffen](/items/) gibt den Schaden, die Nachladung und das Rezept jeder Waffe an; Die [Loadouts-Seite](/loadouts/) passt zu jedem Spielstil ein Kit; und der [Kartenführer](/maps/) zeigt, wo sich die Container und Extraktionspunkte jeder Region befinden, was die Cunning- und Survival-Knoten wirklich versorgen.",
+      "items": [
+        {
+          "title": "[Hunger Game Waffenliste](/items/)",
+          "body": "Jede Schuss- und Nahkampfwaffe mit Statistiken, Rezepten und Ort, an dem sie abgelegt wird – wählen Sie die Waffe aus, die Ihre Arms-Knoten bedienen."
+        },
+        {
+          "title": "[Karten und Extraktionspunkte](/maps/)",
+          "body": "Alle 1.782 Container nach Typ und Region, plus Standort des Luftschiffs."
+        },
+        {
+          "title": "[Anfängerleitfaden](/beginners-guide/)",
+          "body": "Melden Sie sich zuerst an, um die erste Extraktion durchzuführen, einschließlich des Tricks vom ersten Tag an, einmal zu sterben, damit das Rudel Ihnen keine Angst mehr macht."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Quellen für diese Seite",
+      "body": "Talentnamen, -familien und -stufen stammen aus dem Open-Beta-Build; Auf der Store-Seite sind die Inhalte der Beta und das Veröffentlichungsdatum verankert, auf das der Baum hinwächst.",
+      "table": {
+        "columns": [
+          "Quelle",
+          "Verwendet für",
+          "Geprüft"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Steam-Store-Seite – Good Fun Corp",
+              "Rahmen des Talentsystems, Datum Early Access",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Unser offener Betatest",
+              "Knoteneffekte, Tier-Gates, Verifizierungsstatus",
+              "27.–29. November 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://hungergameguide.com/methodology/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie viele Talentknoten hat HUNGER?",
+      "answer": "Einhundertfünf, verteilt auf die fünf Meisterschaftsfamilien – List, Kampfsport, Waffen, Physiologie und Überleben. Das sind 7 Ebenen mit 15 Knoten, 3 pro Familie in jeder Ebene. Die vollständige Liste der Hungerspiel-Fertigkeiten mit den Effekten und Stufentoren aller Knoten finden Sie oben."
+    },
+    {
+      "question": "Wie viele Stufen gibt es im HUNGER-Talentbaum?",
+      "answer": "Sieben. Sie öffnen sich auf den Ebenen 1, 8, 16, 24, 32, 45 und 60 mit jeweils fünfzehn Knoten."
+    },
+    {
+      "question": "Werden Talente durch den Tod zurückgesetzt?",
+      "answer": "Nein. Talente überleben den Tod; Beim Expeditionspaket ist dies nicht der Fall. Die Stufentore sind Stufentore und Stufen bleiben ebenfalls bestehen."
+    },
+    {
+      "question": "Können Sie Talente in HUNGER respektieren?",
+      "answer": "Unbestätigt. In keinem Schreiben wird eine Respec-Option beschrieben. Behandeln Sie ausgegebene Punkte daher als dauerhaft, bis eine solche angekündigt wird. Jede solche Änderung wird auf der Aktualisierungsseite protokolliert."
+    },
+    {
+      "question": "Welche Talente sind beim Basteln wichtig?",
+      "answer": "Büchsenmacherhand, Pulverdisziplin, Feldchemiker, Pulverpresse und Quartiermeister tragen die Handwerkslinien – der Handwerksabschnitt oben zeigt jede mit ihrer Stufe und was sie spart."
+    },
+    {
+      "question": "Sind alle 105 Knoten verifiziert?",
+      "answer": "Neunzig davon sind es, von Stufe 1 bis Stufe 6 in der offenen Beta. Die fünfzehn Tier-7-Knoten über Level 60 werden in der Tabelle als unbestätigt markiert, bis die Tests sie erreichen."
+    }
+  ],
+  "schema": {
+    "type": "SoftwareApplication",
+    "name": "HUNGER Talents List",
+    "applicationCategory": "Spielanleitung",
+    "about": "HUNGER Talentbaum: alle Knoten, Effekte, Stufentore und Verifizierungsstatus"
+  }
+}

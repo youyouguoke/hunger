@@ -1,0 +1,119 @@
+{
+  "title": "Über diesen inoffiziellen HUNGER-Leitfaden",
+  "description": "Wer schreibt diesen inoffiziellen HUNGER-Leitfaden, wie wird er finanziert und was wird er niemals bewirken – keine Konten erforderlich, keine kostenpflichtige Stufe.",
+  "h1": "Über diesen inoffiziellen HUNGER-Leitfaden",
+  "eyebrow": "Unabhängig · von Fans betrieben · seit den geschlossenen Spieltests",
+  "heroText": "Dieser Leitfaden wurde von zwei von uns geschrieben und gepflegt – unabhängigen HUNGER-Spielern. Es wird nicht von Good Fun Corp hergestellt, es wird von ihnen nicht unterstützt und es wird kein Geld von ihnen verlangt. Die einzigen geplanten Einnahmen sind Display-Werbung, und diese ist noch nicht aktiviert – keine kostenpflichtige Stufe und keine Kontosperre.",
+  "ctas": [
+    {
+      "label": "Melden Sie eine Korrektur",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "Wie Fakten überprüft werden",
+      "href": "/methodology/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "title": "Wer betreibt diese Seite?",
+      "body": "Zwei Leute, die die geschlossenen Spieltests gespielt haben und es satt hatten, die gleichen drei Fragen im Voice-Chat zu beantworten – wo die Beute ist, was für ein Patch sich geändert hat und ob eine Waffe den Platz wert ist. Auf der Website finden Sie die Antworten mit angehängten Quellen und Daten, damit der nächste Patch sie nicht stillschweigend verrottet.",
+      "items": [
+        {
+          "title": "Alles wird gemessen und dann geschrieben",
+          "body": "Die Feldwanderungen, die Gegenstandstests und der Talenttisch gehören uns; Die Fakten zur Veröffentlichung stammen von den eigenen Kanälen von Good Fun Corp. Auf der Seite „Methodik“ wird genau angezeigt, wie jede Art von Tatsache überprüft wird."
+        },
+        {
+          "title": "Das Kontaktformular ist gelesen",
+          "body": "Korrekturen, fehlende Themen und Datenschutzanfragen landen alle im selben Posteingang und werden beantwortet. Falsche Zeilen lassen sich auf dieser Website am günstigsten reparieren."
+        }
+      ]
+    },
+    {
+      "id": "unofficial",
+      "title": "Die inoffizielle Notiz",
+      "body": "HUNGER wurde von Good Fun Corp entwickelt. Diese Seite ist ein unabhängiger Fan-Guide: unabhängig, inoffiziell und weder vom Entwickler unterstützt noch mit ihm verbunden. Spielnamen und -begriffe gehören ihrem Besitzer; Sie erscheinen hier nur, um das Spiel in einer Anleitung darüber zu beschreiben. Offizielle Fakten live auf den offiziellen Kanälen, durchgehend verlinkt.",
+      "items": [
+        {
+          "title": "Wo die offiziellen Antworten leben",
+          "body": "Die Steam-Store-Seite, der Steam-News-Hub und die offizielle Website sind im Quellenbereich jeder Datenseite verlinkt. Wenn diese Website und ein offizieller Kanal jemals uneinig sind, gewinnt der offizielle Kanal und der Streit wird beigelegt."
+        }
+      ]
+    },
+    {
+      "id": "funding",
+      "title": "Wie diese Website finanziert wird",
+      "body": "Display-Werbung und sonst nichts – und sie ist noch nicht eingeschaltet. Es gibt keine kostenpflichtige Stufe, kein Abonnement, keine Kontowand vor einem einzelnen Tisch und keinen „Unterstützer-Early-Access“. Wenn Werbung aktiviert wird, wird sie nur an festen Platzierungen angezeigt – nach Artikelkörpern, einem Platz in der Seitenleiste auf Desktop-Tabellen, einem Platz unter dem Aktualisierungsprotokoll – und niemals innerhalb einer Tabellenzeile oder den Daten selbst.",
+      "items": [
+        {
+          "title": "Auf einem Werbeskript ist nichts tragend",
+          "body": "Die Website funktioniert mit vollständig blockierten Skripten und jedes darauf befindliche Abfragetool wird in Ihrem Browser ausgeführt, ohne dass Ihre Suche irgendwohin gesendet wird. Werbung ändert daran nichts, wenn sie eingeschaltet wird."
+        },
+        {
+          "title": "Kein Datenverkauf, niemals",
+          "body": "Die Datenschutzseite ist kurz, weil die Praktiken kurz sind: keine Konten, keine Profile, nur aggregierte Seitenzahlen. Sollte sich dies jemals ändern, wird die Änderung zuerst auf dieser Seite bekannt gegeben."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Quellen für diese Seite",
+      "body": "Die offiziellen Kanäle, auf die diese Website verweist, jeweils mit ihrem Prüfdatum.",
+      "table": {
+        "columns": [
+          "Quelle",
+          "Verwendet für",
+          "Geprüft"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Steam-Store-Seite – Good Fun Corp",
+              "Fakten zu Entwicklern und Veröffentlichungen",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Offizielle Website – playhunger.com",
+              "Offizielle Ankündigungen",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://playhunger.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wurde dieser Leitfaden von den Entwicklern von HUNGER erstellt?",
+      "answer": "Nein. Es handelt sich um einen unabhängigen Fanführer, der nicht mit Good Fun Corp verbunden ist und nicht von Good Fun Corp unterstützt wird. Alles Offizielle kommt von ihren Kanälen, die auf jeder Datenseite verlinkt sind."
+    },
+    {
+      "question": "Benötige ich ein Konto, um hier etwas nutzen zu können?",
+      "answer": "Nein. Jede Tabelle, Suche und Seite funktioniert ohne Anmeldung. Die Messung bleibt aggregiert: Die Besuchszahlen von Google Tag Manager – die von ihm gesetzten Cookies sind in der Cookie-Richtlinie aufgeführt – und ein serverseitiger Seitenzähler sind die einzigen Dinge, die etwas messen."
+    },
+    {
+      "question": "Warum Anzeigen statt einer kostenpflichtigen Stufe?",
+      "answer": "Denn eine kostenpflichtige Stufe würde die Daten hinter einer Mauer aufteilen und der Wert eines Hauptbuchs ist für jedermann überprüfbar. Werbung in festen Platzierungen hält – sobald sie eingeschaltet ist – die gesamte Website ohne solche frei."
+    },
+    {
+      "question": "Kann ich ein Thema vorschlagen?",
+      "answer": "Ja – das Kontaktformular nimmt sowohl Korrekturen als auch Themenwünsche entgegen und jede Nachricht wird gelesen."
+    }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "Über diesen inoffiziellen HUNGER-Leitfaden",
+    "about": "Wer betreibt den Leitfaden, Finanzierung, inoffizielle Notiz"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "title": "HUNGER von Good Fun Corp – Spielübersicht und Anleitung",
+  "description": "Was ist HUNGER von Good Fun Corp? Ein kostenloser inoffizieller Leitfaden zum Überleben, zur Beute- und Extraktionsschleife, zu Karten, Gegenständen und Talenten – kein Konto erforderlich.",
+  "h1": "HUNGER von Good Fun Corp: Das Spiel, seine Mechanismen und wie man es spielt",
+  "heroText": "Ein Multiplayer-PvPvE-Extraktions-Shooter im Early Access für Windows, dessen Herzstück einfach ist: vorbeikommen, überleben, plündern, extrahieren. Diese Seite durchläuft diese Schleife Schritt für Schritt, fasst zusammen, was im Spiel enthalten ist, und verweist Sie auf die tiefer liegenden Seiten dieser Website, wenn Sie für Zahlen bereit sind. Jeder Sachverhalt wurde hier von Hand überprüft und datiert.",
+  "ctas": [
+    {
+      "label": "Öffnen Sie die Artikelliste",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Beginnen Sie mit dem Anfängerleitfaden",
+      "href": "/beginners-guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-hunger",
+      "title": "Was HUNGER ist und für wen es ist",
+      "body": "HUNGER ist ein Multiplayer-PvPvE-Extraktions-Shooter von Good Fun Corp, der seit dem 3. Dezember 2026 im Early Access für Windows erhältlich ist. PvPvE bedeutet, dass sich zwei Arten von Gefahren eine Karte teilen: andere Spielerexpeditionen, die die gleiche Beute jagen wie Sie, und die eigenen Kreaturen der Karte, die Abschaum, die am liebsten diejenigen von Ihnen fressen wollen, die ihnen am nächsten sind. Wenn Ihnen diese Mischung neu ist, definiert das [Glossar](/glossar/) die Begriffe, auf die sich diese Seite und der Rest der Website stützen. Es eignet sich für Spieler, die Druck mit einem Preis mögen – jeder Lauf riskiert das, was Sie mitgenommen haben, und jede sichere Extraktion setzt es ein. Es passt ihnen schlecht, wenn sie einen Respawn-and-Push-Shooter wollen: Innerhalb einer Expedition gibt es keinen Respawn, Vorsicht ist also eine Fähigkeit und kein Persönlichkeitsfehler."
+    },
+    {
+      "id": "core-loop",
+      "title": "Die Kernschleife, Schritt für Schritt",
+      "body": "Eine Expedition dauert vier Takte. Die Reihenfolge ist wichtiger als jeder einzelne Schritt, da sich die Schleife erst am Ende auszahlt: Beute, die Sie nie extrahieren, ist Beute, die Sie nie besessen haben.",
+      "items": [
+        {
+          "title": "1. Kommen Sie vorbei",
+          "body": "Sie wählen eine Karte aus und stellen eine Ausrüstung bereit – Waffen, Heilung, Verbrauchsmaterialien – bevor der Lauf beginnt. Was auch immer Sie mit sich führen, ist alles, was Sie verlieren können. Deshalb beginnt der [Anfängerleitfaden](/beginners-guide/) mit einem günstigen Kit und die [Ausrüstungsseite](/auslastungen/) diskutiert jeden Slot. Wählen Sie das Kit so aus, dass es zum Plan passt, nicht umgekehrt."
+        },
+        {
+          "title": "2. Überleben",
+          "body": "Der Bodensatz ist der konstante Druck und andere Expeditionen sind der variable. Hunger zehrt an der Ausdauer, bevor er die Gesundheit beeinträchtigt, daher sind Nahrung und Verbandsmaterial kein Luxus – sie sind der Treibstoff, der es einem ermöglicht, den Kämpfen zu entgehen, die man sich nicht ausgesucht hat. Beim ersten Lauf zu überleben bedeutet vor allem, gute Distanzen zu wählen, nicht Kämpfe zu gewinnen."
+        },
+        {
+          "title": "3. Beute",
+          "body": "Container, Handwerksstationen und gefallene Expeditionen tragen alle Gegenstände auf die Karte. Nehmen Sie, was der Plan benötigt und was Sie tragen können – ein voller Rucksack verlangsamt die Überlebenschancen, und die Werte auf der Beuteseite sind nur dann von Bedeutung, wenn Sie leben, um sie zu nutzen."
+        },
+        {
+          "title": "4. Extrahieren",
+          "body": "Ausgänge werden Luftschiffe genannt: Rufen Sie einen an und ein Countdown wird jedem Spieler auf der Karte angezeigt, sodass die letzte Minute eines Laufs am gefährlichsten ist. Aus diesem Grund ist Extraktion und nicht Töten das Ziel – ein Lauf mit drei Kills und keiner Extraktion bringt nichts mit sich, und ein Lauf mit null Kills und einem sauberen Pad speichert alles, was er ausgeführt hat. Die Anzahl der Kills verblasst am Ende einer Sitzung. bei einem Bankvorrat ist das nicht der Fall."
+        }
+      ]
+    },
+    {
+      "id": "at-launch",
+      "title": "Lieferumfang des Spiels im Early Access",
+      "body": "Early Access bedeutet, dass sich die Form dieser Liste ändert, wenn Good Fun Corp das Spiel patcht. Betrachten Sie sie also als Momentaufnahme und nicht als Versprechen. Die folgenden Zahlen stellen den Startstatus dar, und wenn sie durch ein offizielles Update verschoben werden, veröffentlicht die [Update-Seite](/updates/) den Unterschied innerhalb von 24 Stunden.",
+      "items": [
+        {
+          "title": "3 Karten",
+          "body": "Drei Expeditionskarten, jede mit eigenem Gelände, eigener Bodensatzdichte und eigenem Pad-Layout. Regionenweise Routen und Pad-Anzahl finden Sie auf der [Kartenseite](/maps/), sodass Sie eine erste Fahrt mit Ausgängen in Reichweite planen können."
+        },
+        {
+          "title": "Über 40 Waffen",
+          "body": "Eine Auswahl an Nahkampf- und Pulverwaffen, vom Starter-Streitkolben aufwärts. Gemessene Statistiken für jeden einzelnen Gegenstand – Schaden, Reichweite, Laufkosten – leben in der [Gegenstandsliste](/items/), eine Seite pro Gegenstand."
+        },
+        {
+          "title": "Über 100 Talente",
+          "body": "Das Fortschrittssystem: Picks, die die Ausdauer erhöhen, Waffen schärfen oder die Auszahlung eines Laufs verändern. Was jedes Talent tatsächlich macht, mit aktuellen Werten, steht auf der [Talentseite](/talents/)."
+        },
+        {
+          "title": "Der soziale Hub Chateau",
+          "body": "Der Raum zwischen den Raids: Hier sammeln Sie Extraktionen, kochen, stellen die nächste Ausrüstung zusammen und treffen andere Spieler, ohne dass etwas auf dem Spiel steht. Nichts im Chateau kann Sie töten, und genau aus diesem Grund wird hier der nächste Lauf erstellt."
+        }
+      ]
+    },
+    {
+      "id": "early-mistakes",
+      "title": "Anfängerfehler und wo man sie beheben kann",
+      "body": "Die meisten Fehler in der ersten Woche sind Versionen desselben Fehlers: Das Ausgeben von Ausrüstung wie beim Laufen ist garantiert. Jeder Punkt unten benennt den Fehler einmal und leitet Sie zu der Seite weiter, die ihn vollständig behebt – dieser Abschnitt weist nur darauf hin, er lehrt nicht erneut.",
+      "items": [
+        {
+          "title": "Bringen Sie bei Ihren ersten Läufen Ihre beste Ausrüstung mit",
+          "body": "Der Klassiker: ein starkes Kit, ein schlechter Pad-Call, ein Totalverlust. Machen Sie billig, bis die Gewinnung zur Gewohnheit und nicht mehr zur Hoffnung wird – der [Anfängerleitfaden](/beginners-guide/) stellt den ersten Bausatz Stück für Stück zusammen."
+        },
+        {
+          "title": "Bekämpft alles, was sich bewegt",
+          "body": "Jeder Kampf ist eine Rechnung – Pulver, Bandagen, Ausdauer – und die Schleife zahlt sich nur am Pad aus. Das vorsichtige Solo-Kit auf der [Loadouts-Seite](/loadouts/) ist ausschließlich darauf ausgelegt, Kämpfe profitabel zu beenden."
+        },
+        {
+          "title": "Investieren Sie Ihre Talente lieber in den Geschmack als in die Funktion",
+          "body": "Ausdauer und Überlebenstipps wirken sich über einen gesamten Lauf hinweg aus; Clevere Auszahlungstipps zahlen sich erst aus, wenn Sie lange genug überlebt haben, um sie zu verwenden. Die [Talentseite](/talents/) ordnet die frühen Zeilen mit aktuellen Werten."
+        },
+        {
+          "title": "Schwer plündern und langsam gehen",
+          "body": "Eine volle Packung kommt zu spät zur eigenen Entnahme. Prüfen Sie, wie viel ein Slot tatsächlich wiegt, bevor Sie sich darauf festlegen – die [Artikelliste](/items/) enthält die gemessenen Zahlen pro Artikel."
+        }
+      ]
+    },
+    {
+      "id": "unofficial",
+      "title": "Eine kostenlose inoffizielle Referenz",
+      "body": "Diese Seite – und alles andere auf dieser Website – ist eine kostenlose, inoffizielle Fan-Referenz. Es steht in keiner Verbindung zu Good Fun Corp, wird nicht von Good Fun Corp unterstützt oder ist damit verbunden und fragt niemals nach einem Konto, einem Login oder einer Zahlung: Es ist kein Konto erforderlich, um hier etwas zu lesen. Fakten werden manuell mit dem Spiel und offiziellen Quellen abgeglichen, jeder Eintrag trägt seine Quelle und das Datum, an dem er beobachtet wurde, und alles, was noch nicht überprüft wurde, wird als „Unbestätigt“ und nicht als „Vermutung“ markiert. Die Zahlen auf dieser Seite wurden zuletzt am **2. Dezember 2026** im Vergleich zum Open-Beta-Build vor dem Early Access überprüft."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wofür steht PvPvE?",
+      "answer": "Spieler gegen Spieler gegen Umgebung: Andere Expeditionen und die karteneigenen Kreaturen bedrohen Sie gleichzeitig. Das [Glossar](/glossary/) enthält die vollständigen Definitionen dieser und der anderen Kurzschrift der Website."
+    },
+    {
+      "question": "Woher stammen die Fakten der Website?",
+      "answer": "Vom Spiel selbst und von offiziellen Kanälen, handgeprüft und mit dem Datum versehen, an dem jeder Eintrag beobachtet wurde. Alles, was noch nicht verifiziert wurde, wird als „Unbestätigt“ gekennzeichnet, anstatt mit einer Vermutung gefüllt zu werden, und wenn ein offizielles Update eine Zahl verschiebt, wird der Unterschied innerhalb von 24 Stunden veröffentlicht."
+    }
+  ]
+}

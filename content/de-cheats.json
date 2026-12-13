@@ -1,0 +1,101 @@
+{
+  "title": "HUNGER Cheats 2026 – Was gesperrt wird und legitime Verknüpfungen",
+  "description": "Was Spieler in HUNGER als Cheats bezeichnen, was Easy Anti-Cheat während der offenen Beta blockiert und welche legitimen Einstellungen, Builds und Routen den gleichen Vorteil bieten – datiert und mit Quellen versehen.",
+  "h1": "HUNGER „Cheats“ 2026: Was funktioniert tatsächlich, was führt zu einer Sperre?",
+  "heroText": "Schnelle Antwort, überprüft am **2. Dezember 2026** mit dem Open-Beta-Build auf Steam: Kein funktionierender Cheat in HUNGER ist sicher. Easy Anti-Cheat ist im Client aktiv und jedes Versprechen, das ein Cheat-Verkäufer macht – Durchsicht durch Wände, kostenlose Beute, endlose Ausdauer – hat ein echtes Äquivalent im Spiel, das nichts kostet und kein Konto riskiert. Auf dieser Seite geht es nur um den Anti-Cheat-Status und das legitime Spiel. Es werden niemals Links zu Cheat-Software bereitgestellt oder Anleitungen dazu gegeben.",
+  "ctas": [
+    {
+      "label": "Holen Sie sich den echten Vorteil: Öffnen Sie die Loadouts",
+      "href": "/loadouts/",
+      "primary": true
+    },
+    {
+      "label": "Sehen Sie, was sich durch den neuesten Patch geändert hat",
+      "href": "/updates/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-cheats-mean",
+      "title": "Was „Cheats“ in HUNGER bedeutet",
+      "body": "Suchen Sie nach „HUNGER-Cheats“ und Sie erhalten zwei verschiedene Dinge mit demselben Wort. Bei den meisten Dingen, die Spieler als Cheats bezeichnen, handelt es sich überhaupt nicht um Betrug, sondern um Konfiguration und Wissen. Der Rest ist Software, und diese Hälfte ist die einzige Art, die Easy Anti-Cheat interessiert.",
+      "items": [
+        {
+          "title": "Was Spieler als Cheats bezeichnen (und was nicht)",
+          "body": "Grafikeinstellungen, die Schatten verdunkeln und Nebel vertreiben, Audio-Setups, die Schritte lauter machen, günstige Loadout-Rezepte, Pad-Routen, die den heißen Zonen ausweichen, Talent- und Berufsauswahl, die den Alltag abkürzen. Nichts davon berührt den Speicher oder das Netzwerk des Spiels – es läuft wie geplant und wird von jemandem gespielt, der sich zuerst darüber informiert hat. Alles auf dieser Seite von hier unten ist in dieser Kategorie."
+        },
+        {
+          "title": "Was Easy Anti-Cheat tatsächlich blockiert",
+          "body": "Verifiziert **2. Dezember 2026**: EAC wird mit dem HUNGER-Client geladen und achtet darauf, worauf es in jedem Spiel, das es schützt, achtet – Programme, die den Speicher des Spiels lesen oder schreiben (Wallhacks, Loot Revealers, Zielhilfe), injizierten Code und manipulierte Pakete. Ihre Einstellungsdateien, Ihre Audiotreiber oder Ihre Lesegewohnheiten werden nicht gescannt. Offizielle Änderungen am Anti-Cheat-Setup werden innerhalb von 24 Stunden nach der Ankündigung auf der [Update-Seite](/updates/) protokolliert."
+        }
+      ]
+    },
+    {
+      "id": "ban-risk",
+      "title": "Warum echten Cheats während der offenen Beta Konten gesperrt werden",
+      "body": "Die offene Beta ist die Phase, in der Publisher den Anti-Cheat-Schutz am genauesten beobachten, und die von HUNGER bildet da keine Ausnahme: EAC ist seit dem Open Beta-Build erforderlich, überprüft am **2. Dezember 2026**. Cheat-Versprechen, die derzeit auf HUNGER abzielen, sind größtenteils Betrügereien, die auf diesem Risiko basieren – Software, die nicht funktioniert und an Leute verkauft wird, deren Konten dann EAC auslösen.",
+      "items": [
+        {
+          "title": "Was die Verbotsberichte sagen",
+          "body": "Von Spielern gemeldete Sperren kursieren in Steam-Community-Diskussionen, und die Berichte, die wir während der Überprüfung am **2. Dezember 2026** beobachtet haben, folgen der gleichen Form: Sperren erfolgen kurz nach verdächtigem Kundenverhalten während des offenen Betafensters. Wir behandeln diese Berichte als Berichte, nicht als Urteile – die genauen Durchsetzungszahlen gibt es nur auf Seiten des Entwicklers – aber die Richtung ist konsistent und die Aktivität der EAC wird bestätigt, nicht als Gerüchte."
+        },
+        {
+          "title": "Was das für Ihr Konto bedeutet",
+          "body": "In einem Extraktionsspiel ist Ihr Konto Ihre gespeicherte Ausrüstung, Ihre Berufe, Ihr gesamter Fortschritt – es durch einen Betrüger zu verlieren, der ebenfalls nicht funktioniert, ist der schlechteste Handel, den es gibt. Early Access beginnt am **3. Dezember 2026** und die Geschichte der offenen Beta geht tendenziell weiter. Die einzig sichere Abkürzung ergibt sich, wenn man das Spiel besser kennt, und das ist der Rest dieser Seite."
+        }
+      ]
+    },
+    {
+      "id": "legit-head-start",
+      "title": "Echte Vorsprungstricks",
+      "body": "Dies sind die Abkürzungen, die erfahrene Spieler tatsächlich verwenden – bei allen handelt es sich um das Spiel, das wie vorgesehen funktioniert, und jede wurde zuletzt am **2. Dezember 2026** anhand der Open-Beta-Version überprüft. Alle Einzelheiten finden Sie auf den verlinkten Seiten, daher handelt es sich hierbei um die Karte, nicht um das Gebiet.",
+      "items": [
+        {
+          "title": "Schnellste frühe XP: günstige Läufe, oft laufen",
+          "body": "Die Grind-Abkürzung ist kein Trick, sondern eine Arithmetik: Ein Kit, das fast nichts kostet, kann wiederholt ausgeführt werden, und wiederholte billige Extraktionen ergeben einen teuren Durchlauf, der in einer verlorenen Tasche endet. Das [günstige Starter-Loadout](/loadouts/) ist genau dafür konzipiert – gemeinsame Ausrüstung, ein Ausdauertalent, nichts, dem Sie hinterhertrauern."
+        },
+        {
+          "title": "Günstige Loadouts: Nichts verlieren, alles lernen",
+          "body": "Jedes Kit auf der [Loadouts-Seite](/loadouts/) verfügt über einen Budget-Swap-Bereich, der es auf den Punkt bringt, ohne seine Logik zu zerstören. Den Tauschlisten ist das Prinzip gemeinsam: Ein Kit, das Sie sich doppelt leisten können, ist ein Kit, aus dem Sie tatsächlich lernen können, und Lernen ist der wahre Wert Ihres Kontos."
+        },
+        {
+          "title": "Extraktionsrouten: Planen Sie die Pads, weichen Sie der Menschenmenge aus",
+          "body": "Ein sogenanntes Luftschiff-Pad zeigt jedem Spieler auf der Karte einen Countdown an, sodass Pads vor dem Aufsetzen etwa eine Minute lang Gefahrenzonen darstellen. Der Trick besteht darin, von weit her und zu spät anzukommen – was bedeutet, dass man sich durch Regionen bewegen muss, die andere Spieler überspringen. Auf der [Kartenseite](/maps/) finden Sie die Pad-Zählungen für die einzelnen Regionen zum Erstellen einer Route mit Backups."
+        }
+      ]
+    },
+    {
+      "id": "safe-alternatives",
+      "title": "Sichere Alternativen zu jedem „Schummel“-Versprechen",
+      "body": "Jede Reihe verbindet einen gemeinsamen Cheat-Seller-Pitch mit der echten Version desselben Vorteils. Keines davon kann verboten werden, da es sich bei allen um das Spiel selbst handelt.",
+      "items": [
+        {
+          "title": "„Spieler durch Wände sehen“ → Einstellungen und Audio",
+          "body": "Durch das Verdunkeln von Schatten, das Vertreiben von Nebel und ein Kopfhörer-Setup, das Schritte in die richtige Position bringt, erhalten Sie das meiste, was Wallhack-Verkäufer anpreisen: Sie erkennen Spieler vor dem Kontakt und nicht anhand der Geometrie. Das Spiel gibt Ihnen die Werkzeuge; Das Wissen darüber, welche davon wichtig sind, ist auf dieser Website kostenlos."
+        },
+        {
+          "title": "„Unendliche Ausdauer“ → die Ausdauer-Talentlinie",
+          "body": "Jagen und Entkommen sind die gleichen Werte, daher sind die Talente der Ausdauerlinie die ehrliche Version des Endlossprint-Pitches. Die aktuellen Werte pro Talent finden Sie auf der [Talentseite](/talents/), und gekochtes Camp-Essen verhindert, dass das Budget mittendrin erschöpft ist."
+        },
+        {
+          "title": "„Sofortige hochstufige Ausrüstung“ → Berufe",
+          "body": "Die selbst erstellte Route ist besser als die geplünderte Route, und das ist der ganze Sinn des Berufssystems: Wählen Sie die Handwerkslinie, die Ihre Ausrüstung versorgt, und die teuren Slots sind nicht mehr teuer. Welche Leitung welches Kit speist, ist auf der [Berufsseite](/Berufe/) aufgeführt."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ist HUNGER offline betrügbar?",
+      "answer": "Keine Offline-Route verifiziert (Stand **2. Dezember 2026**): Expeditionen laufen auf verbundenen Servern und EAC wird mit dem Client geladen, daher gibt es keinen Offline-Modus zum Betrügen – und Offline-Cheats würden sowieso nichts auf Ihr Konto übertragen, da der Fortschritt serverseitig erfolgt."
+    },
+    {
+      "question": "Können Grafik- oder Audioeinstellungen dazu führen, dass Sie gesperrt werden?",
+      "answer": "Nein. Ab der Überprüfung am **2. Dezember 2026** überwacht EAC den Speicher, den Code und den Netzwerkverkehr des Spiels – nicht Ihre Konfiguration. Die auf dieser Seite beschriebenen einstellungsbasierten Kanten laufen vollständig innerhalb der spieleigenen Optionen und können es nicht auslösen."
+    },
+    {
+      "question": "Woher kommen die Verbotsmeldungen?",
+      "answer": "Aus Spielerbeiträgen zu Steam-Community-Diskussionen, beobachtet bei unseren Überprüfungen – zuletzt **2. Dezember 2026**. Wir verknüpfen und datieren sie, anstatt Durchsetzungsnummern geltend zu machen, über die nur der Entwickler verfügt. Wenn eine offizielle Stellungnahme oder eine Welle von Berichten erscheint, wird diese innerhalb von 24 Stunden auf der [Aktualisierungsseite](/updates/) protokolliert."
+    }
+  ]
+}

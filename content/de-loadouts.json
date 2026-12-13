@@ -1,0 +1,151 @@
+{
+  "title": "HUNGER Loadouts – Waffen- und Talentkits pro Spielstil",
+  "description": "Kopierfertige HUNGER-Loadouts für jeden Spielstil: günstiges Starter-Kit, vorsichtige Solo-Extraktion, aggressiver Push – erstellt aus gemessenen Statistiken mit Budget-Swaps.",
+  "h1": "HUNGER Loadouts Guide – Kits für jeden Spielstil",
+  "lastCheckedAt": "2026-12-02",
+  "heroText": "Drei Kits, eines pro Spielstil, und jeder Slot erhält seine Wahl anhand der Zahlen, die auf den eigenen Seiten dieser Website gemessen werden. Die Kits werden anhand des Open-Beta-Builds überprüft und datiert; Wenn in einem Schreiben die Nummern geändert werden, benennt die Aktualisierungsseite den Unterschied und diese Bausätze werden neu ausgewählt.",
+  "ctas": [
+    {
+      "label": "Öffnen Sie die Artikelliste",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Überprüfen Sie die Talentwerte",
+      "href": "/talents/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "kits-at-a-glance",
+      "title": "Die drei Kits im Überblick",
+      "body": "Wählen Sie die Zeile aus, die Ihrer Spielweise entspricht, scrollen Sie zu deren Abschnitt mit der Begründung und kopieren Sie das Kit vor Ihrer nächsten Expedition. Bei den Picks handelt es sich hier nur um Namen – das Warum und die Zahlen finden Sie im eigenen Abschnitt jedes Kits.",
+      "items": [
+        {
+          "title": "Günstiges Starter-Set – für eine erste Extraktion",
+          "body": "Streitkolben, zwei Feldverbände, Dietrich, Pulverhorn und ein Talent aus der Ausdauerlinie. Gebaut, um fast nichts zu kosten und fast nichts zu verlieren."
+        },
+        {
+          "title": "Vorsichtiges Solo – für Spieler, die Kämpfe meiden",
+          "body": "Steinschlosspistole, Feldverbände, gekochtes Lageressen und Talente, die einem die Beine vertreten. Bei dem gesamten Bausatz geht es darum, ein weit entferntes Luftschiff lebend zu erreichen."
+        },
+        {
+          "title": "Aggressiver Vorstoß – für Spieler, die PvP jagen",
+          "body": "Steinschlosspistole zum Öffnen, Streitkolben zum Schließen, Feldverbände und Ausdauertalente. Es geht darum, Kämpfe nach Ihren eigenen Vorstellungen zu beginnen und sie zu Fuß zu beenden."
+        }
+      ]
+    },
+    {
+      "id": "starter-kit",
+      "title": "Das günstige Starter-Set",
+      "body": "Dies ist das Kit für Expedition eins auf der Farm Sarlat. Wenn der Lauf selbst für Sie neu ist, geht der [Anfängerführer](/beginners-guide/) Schritt für Schritt durch den Abend; In diesem Abschnitt geht es nur um die Einkaufsliste. Wenn es Ihr erster Lauf ist, folgen Sie Schritt für Schritt dem [Hunger Game-Anfängerleitfaden](/beginners-guide/) und halten Sie einen [Feldverband](/items/field-bandage/) für den Light Beds Dregs-Deal in der Hand. Bei jedem Gegenstand hier handelt es sich um gewöhnliche oder ungewöhnliche Ausrüstung, und das ist der springende Punkt: Ein Bausatz, den Sie sich doppelt leisten können, ist ein Bausatz, von dem Sie tatsächlich lernen können. Möchten Sie eine andere Primärdatei, bevor Sie sie kopieren? Die [Hunger-Waffen](/items/)-Liste vergleicht jede Schuss- und Nahkampfwaffe mit ihren Statistiken und jeder Munitionseintrag in der [Hunger-Waffen](/items/)-Übersicht gibt an, welche Waffe welche Ladung aufnimmt.",
+      "items": [
+        {
+          "title": "Waffe: der [Streitkolben](/items/mace/)",
+          "body": "Das Pulver geht nie aus, was bedeutet, dass Ihre einzige Waffe nie ein leerer Platz ist. Auf Sarlat, wo die Dregs langsam genug wieder auftauchen, um sie zu überholen, ist eine zuverlässige Nahkampfwaffe alles, was eine erste Extraktion braucht."
+        },
+        {
+          "title": "Heilung: zwei [Feldverbände](/items/field-bandage/)",
+          "body": "Fünfunddreißig Gesundheit über jeweils vier Sekunden, und sie stoppen leichte Blutungen – was die Dregs eigentlich tun. Zwei ist der Boden für einen Lauf, bei dem Sie überhaupt berührt werden möchten."
+        },
+        {
+          "title": "Nützlichkeit: ein [Dietrich](/items/lockpick/) und ein [Pulverhorn](/items/powder-horn/)",
+          "body": "Bronzeschlösser sind das meiste, was ein Anfänger zu Gesicht bekommt, und ein Spitzhacke meistert ungefähr zehn davon, bevor er einbricht. Das Horn trägt zwanzig Ladungen und dient gleichzeitig als Reagenz, sobald Sie eine Büchsenmacherlinie öffnen – jetzt nützlich, Fortschritt später."
+        },
+        {
+          "title": "Talent: die erste Wahl auf der Ausdauerlinie ([hunger talents](/talents/))",
+          "body": "Ihr Überlebensplan beim ersten Lauf besteht darin, wegzugehen, und weggehen ist eine Frage der Ausdauer. Nehmen Sie das Eröffnungstalent der Ausdauerlinie vor allem Clevereren – der aktuelle Wert ist auf der Seite aufgeführt."
+        }
+      ]
+    },
+    {
+      "id": "cautious-solo",
+      "title": "Das vorsichtige Solo-Extraktions-Loadout",
+      "body": "Dieses Kit ist für Spieler gedacht, die nie den Kampf wollen, sondern nur den Ausgang. Seine Logik ist direkt dem Anfängerleitfaden entlehnt: Frühzeitig extrahieren, den Lauf einsparen und jede Konfrontation als Kosten betrachten. Ein sogenanntes Luftschiff-Pad zeigt jedem Spieler auf der Karte einen Countdown an, sodass das Pad etwa eine Minute vor dem Aufsetzen der gefährlichste Ort ist – was bedeutet, dass Ihre eigentliche Waffe die Beine sind, die aus großer Entfernung und spät ankommen.",
+      "items": [
+        {
+          "title": "Waffe: die [Steinschlosspistole](/items/flintlock-pistol/)",
+          "body": "Sie tragen es in der Hoffnung, es nie abzufeuern. Ein einziger Schuss auf einen Kampf, den Sie ablehnen, ist oft der ganze Streit, und die Reichweite ist das Einzige, was einen Streit beenden lässt, bevor er zu einem Kampf wird. Nichts anderes in einem Sicherheitsset erfüllt diese Aufgabe."
+        },
+        {
+          "title": "Heilung: Feldverbände",
+          "body": "Die gleichen Bandagen wie im Starter-Set, im gleichen Geist getragen – für die Abschaum, den du nicht überwunden hast. Ein vorsichtiger Spieler erlebt weniger Kämpfe, daher sind die Verbände eine Versicherung und kein Plan."
+        },
+        {
+          "title": "Essen: gekochte Camp-Mahlzeiten",
+          "body": "Hunger zehrt an der Ausdauer, bevor er die Gesundheit raubt, und ein toter Sprint mit leerem Magen endet im schlimmsten Moment. Kochen Sie im Camp, bevor Sie aufbrechen: Camp-Kochen ist besser als mitgeführte Rationen zum Selbstkostenpreis, und ein vorsichtiger Lauf ist meistens Laufen."
+        },
+        {
+          "title": "Talente: die Ausdauerlinie ([Hungertalente](/talents/))",
+          "body": "Das gesamte Kit basiert auf der Berechnung der Distanz – wie weit das nächste Pad entfernt ist, wie viel Sprint Sie noch haben. Ausdauertalente erhöhen das Budget, aus dem jede andere Entscheidung ausgeht. Auf der [Kartenseite](/maps/) finden Sie die Pad-Zählungen für die einzelnen Regionen, damit Sie eine Route mit Backups planen können."
+        }
+      ]
+    },
+    {
+      "id": "aggressive-push",
+      "title": "Das aggressive Push-Loadout",
+      "body": "Dieses Kit ist für den Spieler gedacht, der andere Expeditionen mit Beinen als Beute behandelt. Der Unterschied zur Sicherheitsausrüstung besteht nicht in mehr Feuerkraft – es sind die gleichen zwei Waffen, die als Eröffnung und Ende angeordnet sind, und Talente, die der Jagd dienen.",
+      "items": [
+        {
+          "title": "Öffner: die [Steinschlosspistole](/items/flintlock-pistol/)",
+          "body": "Der Jäger entscheidet, wann der Kampf beginnt, und Sie haben die Wahl, ihn aus der Distanz zu beginnen. Die Pistole ist Ihre Initiative: Schießen Sie zuerst aus der gewünschten Entfernung, bevor das andere Rudel aufgestellt wird."
+        },
+        {
+          "title": "Finisher: der [Streitkolben](/items/mace/)",
+          "body": "Kämpfe im Nahkampf und der Streitkolben ist bereits in deinen Händen, wenn sie es tun. Es beendet, was die Pistole startet, ohne Ihren Pulvervorrat um Erlaubnis zu fragen – was beim dritten Kampf eines Laufs wichtig ist, nicht beim ersten."
+        },
+        {
+          "title": "Heilung: Feldverbände",
+          "body": "Ein Pusher trifft auf mehr Kämpfe, sodass die Bandagen keine Versicherung mehr sind, sondern ein Verbrauchsmaterial. Packen Sie sie so ein, wie ein vorsichtiger Spieler Dietriche packt: Erwarten Sie, sie alle zu benutzen."
+        },
+        {
+          "title": "Talente: die Ausdauerlinie ([Hungertalente](/talents/))",
+          "body": "Jagen und Flüchten sind die gleichen Werte. Ob der Kampf nach Ihren Wünschen oder schlecht verläuft, die Ausdauerlinie entscheidet darüber, ob Sie ihn beenden oder zusehen, wie er davonläuft – aktuelle Werte auf der Seite jedes Talents."
+        }
+      ]
+    },
+    {
+      "id": "budget-swaps",
+      "title": "Budget-Swaps, Kit für Kit",
+      "body": "Jeder unten aufgeführte Austausch behält die Logik des Kits bei und senkt gleichzeitig den Preis. Wenn ein Austausch das Kit an sich schlechter macht, steht es nicht auf dieser Liste.",
+      "items": [
+        {
+          "title": "Starter-Set: Dietrich und Pulverhorn fallen lassen",
+          "body": "Das Starter-Kit ist bereits der Boden, daher ist der Austausch eine Subtraktion. Der Streitkolben und ein Verband sind immer noch eine legale Ausrüstung für einen ersten Lauf, der nur zum Sammeln bestimmt ist; Fügen Sie die Versorgungssteckplätze wieder hinzu, sobald Sie etwas eingezahlt haben."
+        },
+        {
+          "title": "Vorsichtiges Solo: Führen Sie es unbewaffnet aus, bis Sie eine Pistole in der Hand haben",
+          "body": "Ein vorsichtiger Spielstil erfordert weniger Feuerkraft als jeder andere, weshalb dieser Wechsel am wenigsten kostet. Eine reine Sammelroute ohne Waffe funktioniert – die Pistole ist das erste, was man zurückkauft."
+        },
+        {
+          "title": "Aggressiver Vorstoß: die Nur-Streitkolben-Version",
+          "body": "Die Pistole zu verlieren bedeutet, die Initiative zu verlieren, also warten Sie ab: Lassen Sie die Kämpfe zu Ende gehen, bevor Sie sich verpflichten. Das gesparte Pulver finanziert das Horn zurück – und damit den echten Bausatz."
+        }
+      ]
+    },
+    {
+      "id": "freshness",
+      "title": "Wann diese Tipps zuletzt überprüft wurden",
+      "body": "Diese Kits wurden zuletzt am **2. Dezember 2026** im Vergleich zum Open-Beta-Build auf Steam überprüft, vor dem Early Access-Start von HUNGER am 3. Dezember 2026. Die Auswahl kann sich nach jedem Patch oder Schreiben ändern: Wenn ein offizielles Update eine Zahl verschiebt, von der diese Seite abhängt, veröffentlicht die [Update-Seite](/updates/) den Unterschied innerhalb von 24 Stunden nach dem Update und die betroffenen Kits hier erneut ausgewählt werden und einen neuen Schecktermin erhalten. Wenn sich ein Kit nach einem Patch seltsam liest, vertrauen Sie der Diff-Seite über Ihrer Erinnerung an dieses."
+    },
+    {
+      "id": "unofficial",
+      "title": "Ein inoffizieller Fan-Guide",
+      "body": "Diese Seite ist ein inoffizieller Fan-Guide. Es steht in keiner Verbindung zu Good Fun Corp, wird nicht von Good Fun Corp unterstützt oder von ihm produziert und nichts an dieser Stelle impliziert eine offizielle Genehmigung. Jede Zahl darauf wurde anhand der öffentlichen Materialien des Spiels gemessen und datiert – die Quellen pro Eintrag finden Sie auf den Artikel- und Talentseiten."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welches Living soll ich für diese Bausätze wählen?",
+      "answer": "Jeder von ihnen. Die sechs Lebenden – Gabriel, Eva, Hugo, Marie, Otto und Serine – legen Ihre anfänglichen Berufe und Ihre Stimme fest; Die oben genannten Kits funktionieren für alle sechs, und bei Ihrer Living-Wahl kommt es wirklich darauf an, welche Handwerkslinie Sie zuerst öffnen – der [Berufsführer](/professions/) vergleicht alle sechs Zeile für Zeile."
+    },
+    {
+      "question": "Was passiert mit diesen Kits, wenn ich sterbe?",
+      "answer": "Du behältst deine Talente und Fortschritte und verlierst den Rucksack, den du getragen hast – ein Tod kostet also die Ausrüstung, niemals die Picks. Von der Bank neu ausrüsten und das gleiche Loadout ausführen."
+    },
+    {
+      "question": "Gibt es Squad-Versionen dieser Loadouts?",
+      "answer": "Noch nicht – diese Seite ist wie die anderen Reiseführer für Solo-Expeditionen geschrieben. Es gibt eine Proximity-Stimme und die Trupps sind stärker. Behandeln Sie diese Kits daher als Solo-Grundlinie, auf der eine Trupp-Version aufbauen würde."
+    }
+  ]
+}

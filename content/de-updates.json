@@ -1,0 +1,160 @@
+{
+  "title": "Hunger-Patchnotizen: Jedes Update und jede Änderung | HUNGER-Anleitung",
+  "description": "Jeder HUNGER-Patch mit seinem Datum und den Änderungen – Waffen, Beute, Talente und Karten. Wird mit der Veröffentlichung jedes Patches aktualisiert und enthält die offiziellen Hinweise.",
+  "h1": "HUNGER Updates und Patchnotizen",
+  "eyebrow": "Neuestes Hunger-Update: MISSIVE XXIII · 27. November 2026",
+  "heroText": "Das neueste HUNGER-Update ist **MISSIVE XXIII, veröffentlicht am 27. November 2026**, das die offene Beta bis zum 29. November lief. Die drei größten Änderungen: **kostenloser Zugang zur offenen Beta auf Steam** (Zugriff anfordern, kein Schlüssel), **alle drei Startregionen spielbar** (Sarlat Farm, Jacques Bridge, Sombre Forest) und **Easy Anti-Cheat aktiv** im Build. Early Access schaltet den 3. Dezember 2026 frei. Diese Seite ist der Hunger-Patch-Verlauf: jede datierte Änderung, wen sie betrifft und was wir anschließend noch einmal überprüft haben.",
+  "ctas": [
+    {
+      "label": "Sehen Sie sich das aktuelle Hauptbuch an",
+      "href": "/#facts",
+      "primary": true
+    },
+    {
+      "label": "Wie eine Änderung überprüft wird",
+      "href": "/methodology/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "log",
+      "title": "HUNGER Aktualisierungsliste nach Datum",
+      "body": "In jedem Eintrag in den Hunger-Patchnotizen unten steht, was sich geändert hat, wen es betrifft und wann wir es erneut überprüft haben. Good Fun Corp veröffentlicht Fortschritte als nummerierte Schreiben; Ein Schreiben, das sich mit Beute, Regionen oder Anti-Cheat befasst, bringt die Fakten auf dieser Website erneut ans Licht: Die Zeile ändert sich, das Prüfdatum verschiebt sich und der Unterschied landet noch am selben Tag in diesem Protokoll, an dem wir ihn überprüfen können. Gemunkelte Änderungen warten, bis sie im Build wahr sind, und das Faktenbuch der Homepage verschiebt sich mit, da beide dieselben Daten lesen.\n\nDas Hunger-Update Early Access vom 3. Dezember 2026 ist der nächste datierte Eintrag. Was sich über den Release-Status hinaus ändert, bleibt **unbestätigt**, bis der Entwickler es veröffentlicht.",
+      "items": [
+        {
+          "title": "27. November 2026 – MISSIVE XXIII (offene Beta)",
+          "body": "Wen betrifft es: alle, die nicht an den geschlossenen Spieltests teilnehmen konnten. Build-Zugang kostenlos auf Steam eröffnet; die drei Regionen wurden spielbar; Easy Anti-Cheat lief in Beta-Sitzungen; Der Hub Chateau wurde mit seinem Marktplatz eröffnet."
+        },
+        {
+          "title": "29. November 2026 – Die offene Beta endet",
+          "body": "Wen betrifft es: Beta-Spieler. Der kostenlose Build stoppt; Die in der Beta erzielten Fortschritte werden aufgrund der uns vorliegenden Beweise nicht in Early Access übernommen – ob etwas davon übertragen wird, ist unbestätigt."
+        },
+        {
+          "title": "3. Dezember 2026 – Early Access-Start (bevorstehend)",
+          "body": "Wen betrifft es: Alle kaufen ein. Das Spiel wird im Early Access auf Steam freigeschaltet, wobei fortlaufende Inhalts- und Funktionsaktualisierungen bis Early Access geplant sind."
+        }
+      ]
+    },
+    {
+      "id": "weapon-changes",
+      "title": "Waffen- und Munitionsänderungen",
+      "body": "**Unbestätigt – bisher gibt es keine Hunger-Patchnotizen, in denen eine Waffen- oder Munitionsänderung aufgeführt ist.** MISSIVE XXIII hat geändert, wer wo spielen kann, nicht das Verhalten von Waffen. Alle Waffen- und Munitionsangaben auf dieser Website stammen aus dem Open-Beta-Build am 1. Dezember 2026 und bleiben bestehen, bis in einem Schreiben etwas anderes gesagt wird.\n\nWenn ein Balance-Pass landet, verschieben sich die Zeilen für Schaden, Nachladen und Feuerrate pro Waffe in der [Hunger Game-Waffenliste] (/items/) mit, und der Unterschied wird hier hinzugefügt. Derzeit tragen die [Steinschlosspistole](/items/flintlock-pistol/), die Charleville-Muskete und das Pulverhorn ihre Betawerte."
+    },
+    {
+      "id": "loot-changes",
+      "title": "Beute- und Wirtschaftsänderungen",
+      "body": "**Unbestätigt – bis heute gibt es keine Mitteilung, in der eine Beutetabelle oder Wirtschaftsänderung aufgeführt ist.** Die einzige Wirtschaftsfakten, die verschoben wurde, ist ein Ort, keine Zahl: Der spielergesteuerte Marktplatz von Chateau wurde mit der Beta-Version eröffnet. Am 1. Dezember 2026 wurden die Anzahl der Container (1.782 in den zehn Typen), die Seltenheit der Gegenstände und die Anteile der Container von Region zu Region erkundet, und der [Kartenführer](/maps/) und die [Gegenstandsliste](/items/) enthalten diese Werte. Speziell für Schusswaffen und Munition ist der [Hungerwaffen](/items/)-Vergleich die Seite, auf der jede Statistik und ihr Prüfdatum aufgeführt sind.\n\nWenn eine Nachricht die Drop-Raten, Artikelstatistiken oder Händlerwerte ändert, ändern sich die betroffenen Zeilen, ihre Prüfdaten verschieben sich und die Vorher-Nachher-Listen landen in diesem Abschnitt."
+    },
+    {
+      "id": "talent-changes",
+      "title": "Talent- und Fähigkeitsänderungen",
+      "body": "**Unbestätigt – bisher wird in keinem Schreiben ein Talentwechsel aufgeführt.** Der Baum umfasst 105 Knoten in 7 Ebenen und öffnet sich auf den Ebenen 1, 8, 16, 24, 32, 45 und 60, wie im Beta-Build am 1. Dezember 2026 Knoten für Knoten gelesen wird. Zeilen der Ebene 7 wurden durch Tests nicht erreicht und sind auf der [Hunger Talents-Seite] (/talents/) als unbestätigt markiert.\n\nEine Neuverteilung der Talente würde hier zunächst als Liste der Knoten angezeigt, deren Nummern verschoben wurden, mit den alten und neuen Werten nebeneinander."
+    },
+    {
+      "id": "official-notes",
+      "title": "Wo die offiziellen HUNGER-Patchnotizen veröffentlicht werden",
+      "body": "Die offiziellen Hunger-Early-Access-Patchnotizen werden zuerst im Steam-News-Hub für das Spiel erscheinen – dort sind alle bisherigen Mitteilungen gelandet. Auf der Store-Seite finden Sie Ankündigungen zum Start und auf der Website des Entwicklers finden Sie Release-Frames. Diese Seite beobachtet genau diese drei Kanäle und nichts anderes: Es ist absichtlich keine Leckquelle Dritter auf der Liste aufgeführt. Jeder aktualisierte Fakt auf dieser Website stammt von einem dieser Anbieter, und der Anti-Cheat-Status wird nach jedem Schreiben erneut anhand dieser überprüft.",
+      "table": {
+        "columns": [
+          "Kanal",
+          "Verwendet für",
+          "Geprüft"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Steam-News-Hub – App 1752080",
+              "Missive-Beiträge und Patch-Inhalte",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": [
+              "Steam-Store-Seite – Good Fun Corp",
+              "Anti-Cheat-Liste, Early Access-Datum",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Offizielle Website – playhunger.com",
+              "Veröffentlichungsrahmen und Beta-Ankündigungen",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://playhunger.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "how-missives-work",
+      "title": "Was ein Schreiben ist und was wir dagegen tun",
+      "body": "Good Fun Corp veröffentlicht Fortschritte als nummerierte Schreiben; MISSIVE XXIII hat die offene Beta vom 27. bis 29. November 2026 durchgeführt – kostenlos auf Steam über Anforderungszugang – und Early Access folgt am 3. Dezember 2026. Ein Schreiben, das sich mit Beute, Regionen oder Anti-Cheat befasst, bringt die Fakten auf dieser Website erneut ans Licht: Die Zeile ändert sich, das Prüfdatum verschiebt sich und der Unterschied landet im Protokoll oben am selben Tag, an dem wir ihn überprüfen können. Wenn ein sogenannter Shortcut Beute oder Anti-Cheat berühren würde, sortiert unsere [Cheats- und Shortcuts-Seite](/cheats/), was tatsächlich funktioniert, von dem, was zu einem Bann führt. Für alles andere, was Spieler ausprobieren – die Einstellungen, Routen und Konsolenfragen – hält unsere Seite [Hunger-Cheats](/cheats/) die funktionierenden von den verbannbaren fern.",
+      "items": [
+        {
+          "title": "Hier landen nur verifizierte Unterschiede",
+          "body": "Gemunkelte Änderungen warten, bis sie im Build wahr werden. Eine Zeile, die nicht erneut überprüft werden kann, aber ihr altes Datum und ihren unbestätigten Status behält, wird deutlich angegeben."
+        },
+        {
+          "title": "Auch das Hauptbuch auf der Startseite wird verschoben",
+          "body": "Das Faktenbuch der Homepage enthält dieselben Daten mit denselben Daten. Wenn ein Schreiben eine Tatsache ändert, werden sowohl die Hauptbuchzeile als auch dieses Protokoll zusammen verschoben."
+        },
+        {
+          "title": "Schauen Sie sich die offiziellen Kanäle an",
+          "body": "Die Nachrichten landen zuerst im Steam-News-Hub. Die folgenden Links sind die Kanäle, die diese Seite ansieht; Die Liste enthält absichtlich keine Leckquelle von Drittanbietern."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Verwandte Themen: Gegenstände und Talente",
+      "body": "Ein Patch ist nur durch die Zahlen von Bedeutung, die er bewegt. Die [Hunger Game-Waffenliste](/items/) enthält die aktuellen Werte und Rezepte jedes Gegenstands; Die [Hunger Talents-Seite](/talents/) enthält jeden Knoten und sein Stufentor; und wenn ein Patch die Routen und Tricks ändert, die noch funktionieren, sortiert die Seite [Hunger-Cheats](/cheats/) die legitimen Verknüpfungen von denen, die zur Sperrung eines Kontos führen.",
+      "items": [
+        {
+          "title": "[Gegenstände und Waffen](/items/)",
+          "body": "Aktueller Schaden, Nachladung, Gewicht und Rezept für jeden Gegenstand, jede Zeile datiert."
+        },
+        {
+          "title": "[Talente](/talents/)",
+          "body": "Alle 105 Knoten verfügen über Tier-Gates, sodass eine Neuausrichtung leicht zu erkennen ist."
+        },
+        {
+          "title": "[Karten](/maps/)",
+          "body": "Container und Extraktionspunkte pro Region, wie im Beta-Build."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Was hat das letzte HUNGER-Update geändert?",
+      "answer": "MISSIVE XXIII (27. November 2026) hat eine kostenlose offene Beta auf Steam eröffnet, alle drei Startregionen spielbar gemacht, Easy Anti-Cheat in Beta-Sitzungen aktiviert und den Chateau-Marktplatz eröffnet. Darin haben sich keine Waffen-, Beute- oder Talentzahlen geändert."
+    },
+    {
+      "question": "Wann ist das nächste HUNGER-Update?",
+      "answer": "Early Access landet am 3. Dezember 2026. Das Schreiben XXIV und sein Inhalt sind noch nicht bekannt gegeben, daher erscheint in diesem Protokoll nichts darüber – nur bekannt gegebene Fakten."
+    },
+    {
+      "question": "Wo sind die offiziellen HUNGER-Patchnotizen?",
+      "answer": "Auf dem Steam-News-Hub für HUNGER (App 1752080), wo jedes Schreiben gepostet wird. Diese Seite kopiert jede verifizierte Änderung noch am selben Tag in das datierte Protokoll oben."
+    },
+    {
+      "question": "Bleiben alte Patchnotizen hier?",
+      "answer": "Ja. Jedes Schreiben behält seinen Eintrag mit seinem Diff und seinen Verifizierungsdaten, sodass ein wiederkehrender Spieler sehen kann, was sich zwischen seinem letzten Besuch und jetzt geändert hat."
+    }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "HUNGER Updates und Patchnotizen",
+    "about": "HUNGER-Mitteilungsprotokoll: Patch-Änderungen, erneut überprüfte Fakten, Easy Anti-Cheat-Status"
+  }
+}

@@ -28,7 +28,7 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
         <a className="skip-link" href="#main">
           {strings.skipToContent}
         </a>
-        <Link className="brand" href="/" aria-label={`${config.brandName ?? "HUNGER Guide"} — guide home`}>
+        <Link className="brand" href="/" aria-label={`${config.brandName ?? "HUNGER Guide"} — ${strings.brandHome}`}>
           {config.brandLogo ? (
             <img src={config.brandLogo} alt="" width={34} height={34} className="brand-logo" />
           ) : null}
@@ -47,12 +47,18 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
           ))}
         </nav>
         </NavToggle>
+        {config.languageSwitch ? (
+          <Link className="brand lang-switch" href={config.languageSwitch.href} lang={config.languageSwitch.hreflang} aria-label={strings.langSwitch}>
+            {config.languageSwitch.label}
+          </Link>
+        ) : null}
       </div>
     </header>
   );
 }
 
 export function SiteFooter({ config }: { config: SiteConfig }) {
+  const strings = uiStringsFor(config.language);
   const groups = config.footerGroups ?? [];
   const year = new Date().getFullYear();
   return (
@@ -61,11 +67,11 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
         <div className="foot-grid">
           {groups.map((group) => (
             <div key={group.title} className="foot-col">
-              <h3>{group.title}</h3>
+              <h3>{strings.footTitles[group.title] ?? group.title}</h3>
               <ul className="foot-links">
                 {group.links.map((link) => (
                   <li key={link.label}>
-                    <Link href={link.href}>{link.label}</Link>
+                    <Link href={link.href}>{strings.footLabels[link.label] ?? link.label}</Link>
                   </li>
                 ))}
               </ul>
@@ -75,11 +81,11 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
         <div className="foot-note">
           {config.contactEmail ? (
             <p className="foot-contact">
-              Contact: <a href={`mailto:${config.contactEmail}`}>{config.contactEmail}</a>
+              {strings.footContact} <a href={`mailto:${config.contactEmail}`}>{config.contactEmail}</a>
             </p>
           ) : null}
-          <p>{config.footerNote}</p>
-          <p className="foot-copy">© {year} HUNGER Guide. Unofficial fan reference.</p>
+          <p lang={config.language?.startsWith("de") ? "de" : undefined}>{strings.footNote || config.footerNote}</p>
+          <p className="foot-copy" lang={config.language?.startsWith("de") ? "de" : undefined}>© {year} HUNGER Guide. {strings.footCopy}</p>
         </div>
       </div>
     </footer>

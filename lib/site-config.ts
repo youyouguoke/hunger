@@ -212,6 +212,7 @@ export type SiteConfig = {
   footerNote?: string | null;
   /** The site's own domain mailbox (hello@domain), set at build once it is live; null before launch. */
   contactEmail?: string | null;
+  languageSwitch?: { label: string; href: string; hreflang: string };
 };
 
 export const siteConfig = rawSiteConfig as unknown as SiteConfig;
@@ -383,6 +384,8 @@ export type LocaleSwitchLink = { code: string; label: string; href: string; curr
 /** Footer language switcher: each language links the current page's own
  * translation when one exists and that language's homepage when it does not.
  * Empty on single-language sites so nothing renders. */
+import { uiStringsFor } from "./ui-strings";
+
 export function languageSwitcherLinks(path: string): LocaleSwitchLink[] {
   const locales = siteLocales();
   if (!locales.length) return [];
@@ -437,6 +440,13 @@ export function localeNavGroups(locale: SiteLocale): { label: string; items: { l
     label: group.label,
     items: projectNav(locale, group.items),
   }));
+}
+
+/** The footer's link groups projected into a locale: a translated target
+ * links its translation under the locale's own navLabel, the rest stay. */
+export function localeFooterGroups(locale: SiteLocale): { title: string; links: { label: string; href: string }[] }[] {
+  const titles = uiStringsFor(locale.code).footTitles ?? {};
+  return (siteConfig.footerGroups ?? []).map((group) => ({ title: titles[group.title] ?? group.title, links: projectNav(locale, group.links) }));
 }
 
 export function localeNavMore(locale: SiteLocale): { label: string; href: string }[] {
