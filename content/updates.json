@@ -43,7 +43,7 @@
     {
       "id": "loot-changes",
       "title": "Loot and economy changes",
-      "body": "**Unconfirmed — no missive to date lists a loot table or economy change.** The one economy fact that did move is a place, not a number: the Chateau's player-driven marketplace opened with the beta build. Container counts (1,782 across the ten types), item rarities and container shares were walked region by region on December 1, 2026, and the [maps guide](/maps/) and [items list](/items/) carry those values.\n\nIf a missive changes drop rates, item stats or vendor values, the affected rows change, their check dates move, and the before-and-after lands in this section."
+      "body": "**Unconfirmed — no missive to date lists a loot table or economy change.** The one economy fact that did move is a place, not a number: the Chateau's player-driven marketplace opened with the beta build. Container counts (1,782 across the ten types), item rarities and container shares were walked region by region on December 1, 2026, and the [maps guide](/maps/) and [items list](/items/) carry those values. For firearms and ammunition specifically, the [hunger weapons](/items/) comparison is the page that lists each stat and its check date.\n\nIf a missive changes drop rates, item stats or vendor values, the affected rows change, their check dates move, and the before-and-after lands in this section."
     },
     {
       "id": "talent-changes",

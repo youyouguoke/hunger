@@ -224,6 +224,46 @@ export const ITEMS: Item[] = [
     category: "Ranged weapon",
     rarity: "Legendary",
     oneLiner: "The beta's rarest gun: a powder-fed repeater with a machine-gun's cadence.",
+    sections: [
+      {
+        id: "what-it-is",
+        title: "What the Bélier is and its role",
+        body: "The Bélier (most searches spell it belier, without the accent) is a Legendary ranged weapon: a powder-fed repeater with a machine-gun's cadence, and the rarest gun our beta survey met. Its role is volume. Each ball does little, but sixty leave the magazine at a rate no other firearm on the [hunger weapons list](/items/) approaches, so it clears crowds rather than duelling single tough targets.",
+      },
+      {
+        id: "stats",
+        title: "Bélier stats",
+        body: "Recorded in our November survey of the open-beta build (November 27–29, 2026) and last checked December 1, 2026. These are endgame figures seen once: they are marked unconfirmed until a second session re-verifies them, and the [methodology](/methodology/) explains what that status means. Where the game gives no number — sustained fire, spread, armour penetration — this page gives none either.",
+        extra: "stats",
+      },
+      {
+        id: "how-to-use-it",
+        title: "How to use it and what it pairs with",
+        body: "Eleven damage a ball means it lives on volume: superb into a Waif wave, poor against a Brute's armour, where the slow 9.27-second reload is exposed. Fire in bursts, keep the fight at the range where the 600 m/s projectile lands, and do not open on an armoured target you cannot finish from the magazine.\n\nIt is built from [Marksman's Spine](/items/marksman-spine/) and [Iron Ingot](/items/iron-ingot/): craft it only when three Spines are already in the bag. The same components serve the musket loadouts in our [loadouts guide](/loadouts/). Which pouch feeds it was not recorded in our survey; the ammunition rows on the items list are where that will appear once re-verified.",
+      },
+      {
+        id: "where-to-get-it",
+        title: "Where to get it: the bench",
+        body: "It is crafted, not bought: a Gunsmith bench at Gunsmith level 365 — the top crafting tier on this site, where the game's two other level-365 crafts also sit. The [professions guide](/professions/) explains how the crafting lines grow through use.",
+        extra: "recipe",
+      },
+      {
+        id: "where-to-loot-it",
+        title: "Where to loot it",
+        body: "Before that bench is open, the survey found it in chests and racks — on the manor grounds of the Sarlat farm map and at the Star Fort in the Sombre Forest.",
+        extra: "where",
+      },
+      {
+        id: "faq",
+        title: "Bélier FAQ",
+        body: "Short answers on the Bélier, kept to what the beta build and the site's own survey recorded.",
+        items: [
+          { title: "Is the Bélier confirmed?", body: "Its figures come from one pass over the beta build and carry an unconfirmed status until re-verified. They are the game's own values, not estimates." },
+          { title: "Is it the best gun in HUNGER?", body: "Against crowds, nothing on the items list matches its fire rate. Against armour it is the wrong tool." },
+          { title: "What do I need to craft it?", body: "A Gunsmith bench, Gunsmith level 365, three Marksman's Spines and two Iron Ingots." },
+        ],
+      },
+    ],
     stats: [
       { label: "Damage", value: "11" },
       { label: "Fire rate", value: "706 shots/min" },
@@ -461,6 +501,45 @@ export const ITEMS: Item[] = [
     category: "Ammunition",
     rarity: "Uncommon",
     oneLiner: "One ball plus three pellets: a musket load that turns corridors into close work.",
+    sections: [
+      {
+        id: "what-it-is",
+        title: "What Buck & Ball is and its role",
+        body: "Buck and ball is an Uncommon ammunition load for HUNGER's smoothbore muskets: one full-size ball with three pellets behind it, fired as a single cartridge. The ball flies the way any musket ball does; the pellets spread out after it, so a target inside six metres takes the whole load and a distant one takes the ball alone. Its role is to make the musket a close-quarters gun without carrying a second weapon — built for Undercroft-style, door-width rooms rather than the open orchard.",
+      },
+      {
+        id: "pairs-with",
+        title: "Which weapons and items it pairs with",
+        body: "It is a load for the [Charleville musket](/items/charleville-musket/), the game's smoothbore long gun, whose pouch also feeds the [flintlock pistol](/items/flintlock-pistol/). Read it next to the [Round Shot Pouch](/items/round-shot/): twelve plain balls, Common, and the better pick when fights start at range. If you want pellets and nothing else, the [Blunderbuss](/items/blunderbuss/) is the gun built around them. The musket builds in our [loadouts guide](/loadouts/) are where this cartridge belongs.",
+      },
+      {
+        id: "stats",
+        title: "Buck & Ball stats",
+        body: "Recorded in our November survey of the open-beta build (November 27–29, 2026) and last checked December 1, 2026. The game publishes no figure for the damage of each pellet or the size of the close-range bonus, and our survey did not measure one; we do not guess numbers, and the [methodology](/methodology/) says how each row is checked.",
+        extra: "stats",
+      },
+      {
+        id: "where-to-get-it",
+        title: "Where to get it and how much to carry",
+        body: "It is not crafted: it is found in the world, traded at the Chateau's player marketplace, or taken from a kill. It turns up in crates and desks, and our survey met it in the Undercroft on the Sarlat farm map and at the Star Fort in the Sombre Forest. How much to carry: the site has no measured shots-per-pouch figure for this load, so we give no count — see the [methodology](/methodology/). At 0.5 kg a pouch, take enough for the close fights you have planned and no more.",
+        extra: "where",
+      },
+      {
+        id: "when-to-switch",
+        title: "When to bring it and when to swap",
+        body: "**Situational.** Bring it when your route runs through tight rooms such as the Undercroft, where the musket and the pellets work together. Swap to Round Shot for the bridge deck, the orchard terraces or any open approach: there the pellets are wasted weight and the plain ball does the whole job. The full [hunger weapons list](/items/) shows which firearms take which load.",
+      },
+      {
+        id: "faq",
+        title: "Buck & Ball FAQ",
+        body: "Short answers on buck and ball, kept to what the beta build and the site's own survey recorded.",
+        items: [
+          { title: "Is Buck & Ball better than Round Shot?", body: "Only close in. Inside six metres the pellets add to the ball; at range you are shooting one ball either way, and Round Shot gives you twelve of them." },
+          { title: "Can I craft it?", body: "No. It is looted from crates and desks, bought at the Chateau marketplace, or taken from another player." },
+          { title: "Which guns fire it?", body: "The smoothbore muskets — on this site, the Charleville musket entry is the one to read." },
+        ],
+      },
+    ],
     stats: [
       { label: "Load", value: "1 ball + 3 pellets" },
       { label: "Bonus damage", value: "≤ 6 m" },
