@@ -227,35 +227,29 @@ export const ITEMS: Item[] = [
     sections: [
       {
         id: "what-it-is",
-        title: "What the Bélier is and its role",
+        title: "What it is and what it does",
         body: "The Bélier (most searches spell it belier, without the accent) is a Legendary ranged weapon: a powder-fed repeater with a machine-gun's cadence, and the rarest gun our beta survey met. Its role is volume. Each ball does little, but sixty leave the magazine at a rate no other firearm on the [hunger weapons list](/items/) approaches, so it clears crowds rather than duelling single tough targets.",
       },
       {
         id: "stats",
-        title: "Bélier stats",
+        title: "Stats with survey date",
         body: "Recorded in our November survey of the open-beta build (November 27–29, 2026) and last checked December 1, 2026. These are endgame figures seen once: they are marked unconfirmed until a second session re-verifies them, and the [methodology](/methodology/) explains what that status means. Where the game gives no number — sustained fire, spread, armour penetration — this page gives none either.",
         extra: "stats",
       },
       {
         id: "how-to-use-it",
-        title: "How to use it and what it pairs with",
+        title: "How to use it, and which weapons or loadouts it fits",
         body: "Eleven damage a ball means it lives on volume: superb into a Waif wave, poor against a Brute's armour, where the slow 9.27-second reload is exposed. Fire in bursts, keep the fight at the range where the 600 m/s projectile lands, and do not open on an armoured target you cannot finish from the magazine.\n\nIt is built from [Marksman's Spine](/items/marksman-spine/) and [Iron Ingot](/items/iron-ingot/): craft it only when three Spines are already in the bag. The same components serve the musket loadouts in our [loadouts guide](/loadouts/). Which pouch feeds it was not recorded in our survey; the ammunition rows on the items list are where that will appear once re-verified.",
       },
       {
         id: "where-to-get-it",
-        title: "Where to get it: the bench",
-        body: "It is crafted, not bought: a Gunsmith bench at Gunsmith level 365 — the top crafting tier on this site, where the game's two other level-365 crafts also sit. The [professions guide](/professions/) explains how the crafting lines grow through use.",
+        title: "Where to get it",
+        body: "It is crafted, not bought: a Gunsmith bench at Gunsmith level 365 — the top crafting tier on this site, where the game's two other level-365 crafts also sit. The [professions guide](/professions/) explains how the crafting lines grow through use.\n\nBefore that bench is open, the site's survey (November 27–29, 2026) found it in chests and racks: on the manor grounds of the Sarlat farm map and at the Star Fort in the Sombre Forest. The full list is on the [items overview](/items/).",
         extra: "recipe",
       },
       {
-        id: "where-to-loot-it",
-        title: "Where to loot it",
-        body: "Before that bench is open, the survey found it in chests and racks — on the manor grounds of the Sarlat farm map and at the Star Fort in the Sombre Forest.",
-        extra: "where",
-      },
-      {
         id: "faq",
-        title: "Bélier FAQ",
+        title: "FAQ",
         body: "Short answers on the Bélier, kept to what the beta build and the site's own survey recorded.",
         items: [
           { title: "Is the Bélier confirmed?", body: "Its figures come from one pass over the beta build and carry an unconfirmed status until re-verified. They are the game's own values, not estimates." },
@@ -504,7 +498,7 @@ export const ITEMS: Item[] = [
     sections: [
       {
         id: "what-it-is",
-        title: "What Buck & Ball is and its role",
+        title: "What it is and what it does",
         body: "Buck and ball is an Uncommon ammunition load for HUNGER's smoothbore muskets: one full-size ball with three pellets behind it, fired as a single cartridge. The ball flies the way any musket ball does; the pellets spread out after it, so a target inside six metres takes the whole load and a distant one takes the ball alone. Its role is to make the musket a close-quarters gun without carrying a second weapon — built for Undercroft-style, door-width rooms rather than the open orchard.",
       },
       {
@@ -514,7 +508,7 @@ export const ITEMS: Item[] = [
       },
       {
         id: "stats",
-        title: "Buck & Ball stats",
+        title: "Stats with survey date",
         body: "Recorded in our November survey of the open-beta build (November 27–29, 2026) and last checked December 1, 2026. The game publishes no figure for the damage of each pellet or the size of the close-range bonus, and our survey did not measure one; we do not guess numbers, and the [methodology](/methodology/) says how each row is checked.",
         extra: "stats",
       },
@@ -531,7 +525,7 @@ export const ITEMS: Item[] = [
       },
       {
         id: "faq",
-        title: "Buck & Ball FAQ",
+        title: "FAQ",
         body: "Short answers on buck and ball, kept to what the beta build and the site's own survey recorded.",
         items: [
           { title: "Is Buck & Ball better than Round Shot?", body: "Only close in. Inside six metres the pellets add to the ball; at range you are shooting one ball either way, and Round Shot gives you twelve of them." },
