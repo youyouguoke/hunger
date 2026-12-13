@@ -4,10 +4,10 @@
 // surface wording. uiStringsFor(language) hands them to client components as
 // props — a client component never imports lib/site-config.
 
-export type UiStrings = typeof en;
-
 const en = {
   skipToContent: "Skip to content",
+  brandHome: "guide home",
+  introLabel: "About this guide",
   navAria: "Main navigation",
   menuOpen: "Menu",
   menuClose: "Close",
@@ -67,6 +67,108 @@ const en = {
   },
 };
 
-export function uiStringsFor(_language?: string): UiStrings {
-  return en;
+type Deep<T> = { [K in keyof T]: T[K] extends string ? string : Deep<T[K]> };
+
+const de: Deep<typeof en> & Partial<UiStrings> = {
+  skipToContent: "Zum Inhalt springen",
+  brandHome: "zur Startseite des Leitfadens",
+  introLabel: "Über diesen Leitfaden",
+  navAria: "Hauptnavigation",
+  menuOpen: "Menü",
+  menuClose: "Schließen",
+  langSwitch: "Auf Englisch anzeigen",
+  ledger: {
+    stampTemplate: "ZULETZT GEPRÜFT · {date}",
+    searchLabel: "Fakt suchen",
+    searchPlaceholder: "z. B. „Wipe“, „RAM“ oder „Karten“",
+    hint: "Mit „/“ springst du hierher. Synonyme treffen („Specs“ findet RAM). Nichts verlässt deinen Browser.",
+    emptyQuery: "Gib zuerst einen Suchbegriff ein — z. B. „Wipe“, „RAM“ oder „Karten“ —, dann filtert die Tabelle auf dieser Seite. Noch ist nichts gefiltert.",
+    bareRunNote: "Die Suche lief ohne Begriff, deshalb werden alle Fakten gezeigt. Gib oben einen Begriff ein, um die Liste einzugrenzen.",
+    countTemplate: "{shown} von {total} Zeilen angezeigt",
+    noMatchTemplate: "Keine Zeile passt zu dieser Suche — leere das Feld, um alle {total} Fakten wieder zu sehen.",
+    clearSearch: "Suche löschen",
+    validation: "Halte die Suche unter 60 Zeichen",
+    verified: "Geprüft",
+    unconfirmed: "Unbestätigt",
+    expired: "Abgelaufen",
+    sourceFallback: "Offizielle Quelle",
+    caption: "Geprüfte Fakten zum HUNGER-Start, jeweils mit Quelle und Prüfdatum",
+    copyResults: "Ergebnisse kopieren",
+    copied: "Kopiert",
+    copyFailed: "Kopieren fehlgeschlagen",
+  },
+  returnPath: {
+    ariaLabel: "Willkommen zurück",
+    greeting: "Willkommen zurück — der Leitfaden steht dort, wo du ihn verlassen hast.",
+    linkTemplate: "Zurück zu {tool}",
+  },
+  galleryTitle: "Offizielle Aufnahmen",
+  galleryLede: "Die erste Reihe stammt von der offiziellen Steam-Storeseite; die zweite zeigt die Atmosphäre, aus der das Spiel schöpft. Die Bildunterschriften sagen, was was ist.",
+  faqTitle: "Fragen der Leser",
+  contact: {
+    nameLabel: "Name",
+    nameHint: "Optional — nur, wenn du eine persönliche Antwort möchtest.",
+    emailLabel: "E-Mail",
+    emailHint: "Wir nutzen sie nur, um auf diese Nachricht zu antworten.",
+    topicLabel: "Worum geht es?",
+    topicCorrection: "Falschen Fakt melden",
+    topicQuestion: "Frage zum Leitfaden",
+    topicPrivacy: "Datenschutzanfrage",
+    messageLabel: "Nachricht",
+    messageHint: "Bei Faktenmeldungen: Zitiere den Fakt, die Seite, auf der du ihn gesehen hast, und deine Quelle.",
+    send: "Nachricht senden",
+    sending: "Wird gesendet…",
+    successTemplate: "Danke — deine Nachricht ist gespeichert. Wir lesen jede Meldung und antworten an {email}.",
+    sendError: "Die Nachricht konnte gerade nicht gesendet werden. Bitte versuche es gleich noch einmal.",
+    rateLimited: "Du hast in kurzer Zeit mehrere Nachrichten gesendet. Bitte warte etwa zehn Minuten und versuche es erneut.",
+    invalidFields: "Bitte prüfe die markierten Felder und sende erneut.",
+    required: "Dieses Feld ist erforderlich.",
+    emailInvalid: "Gib eine gültige E-Mail-Adresse ein.",
+    nameTooLong: "Halte den Namen unter 100 Zeichen.",
+    messageTooLong: "Halte die Nachricht unter 4000 Zeichen.",
+  },
+  footContact: "Kontakt:",
+  footCopy: "Inoffizielle Fan-Referenz.",
+  footNote: "HUNGER ist eine inoffizielle Fan-Referenz, nicht mit Good Fun Corporation verbunden oder von ihr unterstützt; das Spiel ist eine Marke der Good Fun Corporation Limited. Diese Seite fragt nie nach Spiel- oder Steam-Zugangsdaten, und jeder Fakt zeigt seine Quelle und das Datum seiner letzten Prüfung.",
+  footTitles: { Guide: "Leitfaden", Site: "Seite", Legal: "Rechtliches" } as Record<string, string>,
+  footLabels: {
+    "Verified facts": "Geprüfte Fakten",
+    "Items & weapons": "Items & Waffen",
+    Maps: "Karten",
+    Talents: "Talente",
+    Updates: "Updates",
+    "Beginner's guide": "Einsteigerleitfaden",
+    Loadouts: "Loadouts",
+    "Cheats & Shortcuts": "Cheats & Kurzbefehle",
+    "How we verify": "So prüfen wir",
+    Glossary: "Glossar",
+    "HUNGER Overview": "HUNGER-Übersicht",
+    About: "Über uns",
+    Contact: "Kontakt",
+    Privacy: "Datenschutz",
+    Terms: "Nutzungsbedingungen",
+    Cookies: "Cookies",
+  } as Record<string, string>,
+  doc: {
+    updatedTemplate: "Zuletzt aktualisiert {date}",
+    backToGuide: "Zurück zu den geprüften Fakten des Leitfadens",
+  },
+};
+
+const enStrings = {
+  ...en,
+  langSwitch: "Switch language",
+  footContact: "Contact:",
+  footCopy: "Unofficial fan reference.",
+  footNote: "",
+  footTitles: {},
+  footLabels: {},
+};
+
+export type UiStrings = typeof enStrings;
+
+const deStrings: UiStrings = { ...enStrings, ...(de as Partial<UiStrings>) };
+
+export function uiStringsFor(language?: string): UiStrings {
+  return language?.toLowerCase().startsWith("de") ? deStrings : enStrings;
 }

@@ -1,0 +1,142 @@
+{
+  "title": "Hungergegenstände und Waffenstatistiken: Schaden, Seltenheit, wo zu finden",
+  "description": "Jeder HUNGER-Gegenstand und jede Waffe mit Schaden, Feuerrate, Seltenheit und Ort, an dem sie fallen gelassen werden. Vergleichen Sie die Waffenstatistiken vor Ihrem nächsten Lauf.",
+  "h1": "HUNGER Liste der Gegenstände und Waffen",
+  "eyebrow": "Offener Beta-Build · 25 Artikel überprüft · zuletzt überprüft am 1. Dezember 2026",
+  "heroText": "Fünfundzwanzig Gegenstände aus dem Open-Beta-Build, jeder mit seinen Statistiken, seinem Herstellungsrezept, den Containern und Sehenswürdigkeiten, aus denen er stammt, und einem ehrlichen Urteil: Bring es oder lass es. Die Betaversion enthält mehr als vierzig Waffen – der Rest erscheint hier, sobald wir sie überprüft haben, nicht vorher.",
+  "ctas": [
+    {
+      "label": "Durchsuchen Sie die Tabelle",
+      "href": "#explorer",
+      "primary": true
+    },
+    {
+      "label": "Wie wir einen Artikel verifizieren",
+      "href": "/methodology/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "verdicts",
+      "title": "Wie das werttragende Urteil funktioniert",
+      "body": "Eines von drei Wörtern pro Gegenstand: „Bring es“, „Situativ“ oder „Überspringe es“ – gilt für eine Solo-Expedition im aktuellen Build, nicht für einen Trupp oder einen Loadout-Simulator. Das Urteil ist eine Meinung und wird als Ganzes niedergeschrieben; Die daneben liegenden Statistiken, Rezepte und Behälterzahlen sind Maße. Sobald Ihnen ein Urteil sagt, was es wert ist, getragen zu werden, stellt der [HUNGER Loadouts Guide](/loadouts/) diese Urteile zu vollständigen Kits für jeden Spielstil zusammen. Begriffe, auf denen sich die Urteile stützen, wie etwa Fougasse und Wipe, werden im [Glossar](/glossary/) jeweils in einfachen Worten erklärt. Die handwerkliche Seite derselben Frage – was die Berufe jedes Lebenden freischalten und wann sich die Linie amortisiert – ist das Thema des [Berufsführers](/Berufe/).",
+      "items": [
+        {
+          "title": "Bring es mit",
+          "body": "Verdient in diesem Build einen Slot bei einem normalen Lauf. Nicht der bestmögliche Gegenstand – derjenige, der für seinen Platz bezahlt."
+        },
+        {
+          "title": "Situativ",
+          "body": "Stark in benannten Bedingungen (einer Region, einem Dungeon, einem Brute-Plan) und totem Gewicht außerhalb davon. Die Bedingung wird immer ausgeschrieben."
+        },
+        {
+          "title": "Überspringen Sie es",
+          "body": "Übertroffen von etwas Billigerem oder Leichterem im selben Steckplatz. Wenn ein Schreiben dies ändert, ändert sich das Urteil des Artikels mit einem neuen Prüfdatum."
+        }
+      ]
+    },
+    {
+      "id": "container-share",
+      "title": "Was der Anteil pro Region bedeutet",
+      "body": "Auf jeder Gegenstandsseite werden die Containertypen aufgeführt, in denen er erscheinen kann, und es wird gezählt, wie viele es in jeder Region gibt: Eine Steinschlosspistole, die in Truhen, Regalen und Schreibtischen platziert werden kann, ist in 631 der 1.782 Container der Sarlat-Farm zulässig – dort bleibt das Beutevolumen erhalten, es gibt nie eine Drop-Chance. Regale und Truhen aus mageren Eisenwaren, Schränke und Schreibtische aus mageren Medikamenten, Tröge und Kisten aus mageren Materialien; Die Zehn-Arten-Zählungen pro Region finden Sie auf der [Kartenseite](/maps/), und [die Methodik](/methodology/) enthält die Keine-Prozentsätze-Regel."
+    },
+    {
+      "id": "item-stats",
+      "title": "Lesen der Artikelstatistiken",
+      "body": "Auf jeder Waffenseite werden dieselben Statistikzeilen angezeigt, sodass die Zahlen in der Tabelle vergleichbar sind. Der Schaden ist der Basistreffer eines Schusses. Die effektive Reichweite ist die Entfernung, in der der Ball noch wie beschrieben landet – gemessen bei unseren Testläufen, nicht kopiert aus einem Tooltip. Unter Neuladen versteht man das vollständige Nachladen aus dem Leerzustand. Alle drei stammen aus den Open-Beta-Testsitzungen vom 27. bis 29. November 2026; Eine Zahl, von der wir nur Gebrauchtaufenthalte bestätigen konnten, die in der Tabelle als „unbestätigt“ gekennzeichnet sind. Wir verwenden niemals Trainer oder Gedächtniseditoren, um eine Statistik auszufüllen: Die [Cheats & Shortcuts-Seite](/cheats/) erklärt warum und worauf EAC tatsächlich achtet."
+    },
+    {
+      "id": "weapon-families",
+      "title": "Waffenfamilien auf einen Blick",
+      "body": "Die Hungerspiel-Waffen auf dieser Website lassen sich in fünf Familien einteilen, und die Familie verrät Ihnen, welche Statistiken es wert sind, verglichen zu werden: Nachlade- und Feuerrate für Waffen, Schwungzeit für Nahkampfwaffen, Explosionsradius für Fallen. Jeder Name in der Tabelle öffnet die eigene Seite dieser Waffe. Sobald Sie eine Waffe ausgewählt haben, zeigen die [Hunger-Talente](/talents/), welche Knoten sie versorgen, und die [Hunger-Builds](/Loadouts/) koppeln sie mit einem vollständigen Kit."
+    },
+    {
+      "id": "stat-comparison",
+      "title": "Vergleichstabelle zu Schaden, Feuerrate und Reichweite",
+      "body": "Dies ist die vollständige Hungerwaffen-Statistiktabelle, die auf demselben Kompendium basiert, nach dem der obige Filter sucht, sodass eine korrigierte Zahl beide gleichzeitig verschiebt. Die Feuerrate entspricht Dauerschüssen pro Minute, wobei Nachladungen gezählt werden. Die Reichweite ist die effektive Reichweite für Waffen und die Reichweite für Nahkämpfe."
+    },
+    {
+      "id": "ammo-reloading",
+      "title": "Munition und Nachladen",
+      "body": "Mit Ausnahme der Bélier-Schusswaffe handelt es sich hier bei jeder Schusswaffe um einen Vorderlader. Das Nachladen entscheidet also über Kämpfe: Die Steinschlosspistole lädt in 6,5 Sekunden nach, die Charleville-Muskete in 8,2 Sekunden. Eine [Round Shot Pouch](/items/round-shot/) fasst zwölf Kugeln für jedes Glattrohr mit 0,4 kg; [Buck & Ball](/items/buck-and-ball/) lädt einen Ball plus drei Pellets und wirft ihn innerhalb von sechs Metern ab. Ein [Pulverhorn](/items/powder-horn/) ist sowohl die Ladung als auch ein Herstellungsreagenz, weshalb es in fast jedem Waffenrezept vorkommt. In der Waffenliste des Hungerspiels sind die Angaben von Bélier unbestätigt; Das 60-Schuss-Magazin und die 706 Schüsse pro Minute stammen aus Beta-Endspielberichten, nicht aus unseren eigenen Testläufen."
+    },
+    {
+      "id": "first-raid-weapons",
+      "title": "Welche Waffen du bei deinem ersten Raid mitnehmen solltest",
+      "body": "Nehmen Sie eine [Steinschlosspistole](/items/flintlock-pistol/) und einen [Streitkolben](/items/mace/), beide „Common“ und beide mit „Bring it“ gekennzeichnet. Der Streitkolben benötigt kein Pulver und taumelt einen Dreg aus seinem Ausfallschritt; Die Pistole antwortet einem einsamen Feind aus nächster Nähe. Zwei runde Schrotbeutel decken eine komplette Entnahmeschleife ab. Belassen Sie die [Donnerbüchse](/items/donnerbüchse/) und die [Charleville-Muskete](/items/charleville-musket/) für spätere Überfälle: Der erste ist über sechs Meter hinaus nutzlos, der zweite erfordert einen Büchsenmacher auf Stufe 120. Der [Anfängerführer](/beginners-guide/) beschreibt die restlichen fünf Plätze."
+    },
+    {
+      "id": "drops-vs-loot",
+      "title": "Feindliche Drops vs. Weltbeute",
+      "body": "Die Containerspalten auf jeder Gegenstandsseite sind weltweite Beute: Truhen, Regale, Schreibtische und die anderen sieben Arten, die in der Umfrage gezählt wurden, Region für Region. Es handelt sich dabei um die Anzahl der Behälter, die einen Gegenstand enthalten können, ohne dass es eine Drop-Chance gibt – das Spiel veröffentlicht keine Preise. Was ein Feind fallen lässt, wenn er fällt, ist eine separate Frage, und auf der Website gibt es keine bestätigte Drop-Tabelle pro Feind; Welche Waffen Dregs, Waifs oder Brutes tragen, ist hier unbestätigt.\n\nDie praktische Regel, die die Daten belegen: Hardware tendiert zu Gestellen und Truhen, Munition zu Kisten und Schulranzen. Eine Waffe, die Sie brauchen, ist also eine Art Behälter, nach dem Sie suchen müssen, und die Zeilen, wo sie zu finden ist, benennen auf einer eigenen Seite die Orte."
+    },
+    {
+      "id": "weapon-pages",
+      "title": "Einzelne Waffenseiten",
+      "body": "Jede Hungerspiel-Waffe hat eine eigene Seite mit ihren Statistiken, dem Rezept, den Regionen und benannten Orten, an denen sie gefunden wurde, und einem werthaltigen Urteil. Zwei sind als eigenständige Richtlinien aufgeführt: die [Charleville-Muskete](/items/charleville-musket/) gegen die Steinschlosspistole und die [Fougasse-Ladung](/items/fougasse/) gegen Rundschüsse. Um zu einem von ihnen zu gelangen, filtern Sie die [Gegenstandstabelle](/items/#explorer) nach Waffenfamilie, vergleichen Sie die Statistiken und öffnen Sie die Zeile."
+    },
+    {
+      "id": "sources",
+      "title": "Quellen für diese Seite",
+      "body": "Das Verhalten von Gegenständen wird im Open Beta-Build während seiner Ausführung vom 27. bis 29. November gemessen. Die Store-Seite ist die Quelle für den Inhalt der Betaversion.",
+      "table": {
+        "columns": [
+          "Quelle",
+          "Verwendet für",
+          "Geprüft"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Steam-Store-Seite – Good Fun Corp",
+              "Beta-Bereich, Waffen- und Berufsrahmen",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Unser offener Betatest",
+              "Alle Statistiken, Rezepte und Behälterfunde in der Tabelle",
+              "27.–29. November 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://hungergameguide.com/methodology/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie viele Artikel sind beim Start in HUNGER enthalten?",
+      "answer": "Der Start von Early Access am 3. Dezember 2026 bringt mehr als vierzig Waffen sowie Werkzeuge, Medikamente und Materialien mit sich. Dieses Kompendium enthält die 25, die wir in der offenen Beta überprüft haben; Der Rest wird gemessen und nicht als Platzhalter geliefert."
+    },
+    {
+      "question": "Lohnt sich die Steinschlosspistole?",
+      "answer": "Zunächst einmal, ja – es handelt sich um kostenlosen Schaden ohne Pulverinvestition, und die vollständige Antwort mit Statistiken, Rezept und Behälteranzahl pro Region finden Sie auf der Seite."
+    },
+    {
+      "question": "Kann ich basteln statt zu plündern?",
+      "answer": "Meistens ja, sobald eine Büchsenmacher- oder Artificer-Linie geöffnet ist, listet jedes Rezept im Kompendium seine Station, seine Fähigkeitsstufe und seine Materialien mit Links auf."
+    },
+    {
+      "question": "Wo kann ich die Statistiken eines Artikels überprüfen?",
+      "answer": "Jede Gegenstandsseite in der Tabelle enthält ihre vollständigen Statistikzeilen zusammen mit ihrem Herstellungsrezept und der Anzahl der Container pro Region, jeweils mit dem Datum, an dem wir sie zuletzt gemessen haben."
+    },
+    {
+      "question": "Welche Artikelstatistiken sind am wichtigsten?",
+      "answer": "Zuerst Schaden, dann Nachladen, dann effektive Reichweite: Eine Waffe mit hohem Schaden, die Sie die meiste Zeit eines Kampfes mit Nachladen verbringen, verliert gegen eine Waffe mit mittlerem Schaden, die schnell wieder einsatzbereit ist. Das Wertungsurteil jeder Seite wägt alle drei gegen die Pulverkosten und das Tragegewicht ab."
+    }
+  ],
+  "schema": {
+    "type": "SoftwareApplication",
+    "name": "HUNGER Items & Weapons List",
+    "applicationCategory": "Spielanleitung",
+    "about": "HUNGER Artikelkompendium: Statistiken, Rezepte, wo man die einzelnen Artikel findet, wertvolle Urteile"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "title": "HUNGER Maps Guide – Beute, Schlüssel und Extraktionspunkte",
+  "description": "Wo extrahiert werden soll, welche Container was enthalten und wie viele Schlüssel jede HUNGER-Karte enthält – Zählungen pro Region mit einem Datum der letzten Überprüfung auf jeder Zahl.",
+  "h1": "HUNGER-Karten: Beute, Schlüssel und Extraktionspunkte",
+  "eyebrow": "Offene Beta-Regionen · lief vom 27. bis 29. November 2026",
+  "heroText": "Drei Regionen und drei Dungeons wurden in der offenen Beta ausgeliefert, und wir haben sie alle drei Tage lang, vom 27. bis 29. November, besichtigt: jedes Luftschiff, jede Schlüsselstufe und jeden einzelnen der 4.427 Beutecontainer, die wir gezählt haben, nach Containerart sortiert. Filtern Sie die Tafel, lesen Sie die Zählungen und überprüfen Sie das Datum – auf dieser Seite wird angezeigt, wann die einzelnen Zahlen gezählt wurden.",
+  "ctas": [
+    {
+      "label": "Öffnen Sie die Regionstafel",
+      "href": "#explorer",
+      "primary": true
+    },
+    {
+      "label": "Artikel, die zu jeder Region passen",
+      "href": "/items/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "explorer",
+      "title": "Der Regionalvorstand",
+      "body": ""
+    },
+    {
+      "id": "how-to-read",
+      "title": "So lesen Sie diese Zahlen",
+      "body": "Bei der Anzahl der Container handelt es sich um Zählwerte, nicht um Drop-Chancen. Wenn eine Region 268 Truhen und Truhen auflistet, ist das die Anzahl der Container, die unsere Umfrage in der Region gefunden hat – es sagt aus, wo sich die Menge der Beute befindet, und niemals, dass eine bestimmte Truhe einen bestimmten Gegenstand enthält. Die Schlüsselstufen sind die gleichen: Die Anzahl entspricht den Schlüsseln, von denen wir bestätigt haben, dass sie während des Spaziergangs in der Region platziert wurden.",
+      "items": [
+        {
+          "title": "Bodensatz ist die Bedrohung für die Lautstärke",
+          "body": "Sie tauchen in Rudeln wieder auf und halten Rampen und Brücken. Waifs bestrafen Lärm und Dunkelheit, und Brutes gibt es nur wenige, laute und immer einen Plan wert – die Anzahl der Feinde pro Region steht auf der Tafel."
+        },
+        {
+          "title": "Bronzeschlüssel öffnen das meiste, was Anfängern begegnen",
+          "body": "Über die drei Regionen verteilt befinden sich fünfzehn Bronzeschlüssel, denen vierundfünfzig Silber- und vier Goldschlüssel gegenüberstehen. Ein Dietrich deckt Bronze ab, ganz ohne Schlüssel."
+        },
+        {
+          "title": "Dungeons sind separate Ebenen",
+          "body": "The Undercroft, Jacques Folly und The Pit laden jeweils als eigene Ebene unter ihrer Region. Ihre Markierungen sind ebenfalls auf der Tafel."
+        }
+      ]
+    },
+    {
+      "id": "first-extraction",
+      "title": "Erste Extraktion in jeder Region",
+      "body": "In jeder Region gibt es mehr als eine Unterkunft, und diese Tatsache ist die eigentliche Antwort auf Extraktionscamping: Die Unterkunft, die Sie beobachten, ist optional. Rufen Sie aus der Deckung an, beobachten Sie den Countdown aus dreißig oder vierzig Metern Entfernung und steigen Sie zu spät ein – der Anfängerführer führt Sie Schritt für Schritt durch. Was Sie mit sich führen, sollte zu der Region passen, in die Sie reisen. Im [Loadouts Guide](/loadouts/) ist für jeden Spielstil ein Kit aufgeführt.",
+      "items": [
+        {
+          "title": "Sarlat Farm – erfahren Sie hier",
+          "body": "Elf Pads, langsamer Dreg-Respawn und das Undercroft unterhalb des Herrenhauses. Die beste Erstgewinnungsregion: kurze Strecken zwischen dem Gutshofgelände und dem Mühlenteich, und auf jedem Wiesengrundstück wird ein Lager aufgeschlagen."
+        },
+        {
+          "title": "Jacques-Brücke – achten Sie auf die Sichtlinien",
+          "body": "Elf Haltestellen entlang einer Brücke und ihren Mautstellen. Lange Sichtlinien machen Landeflächen aus großer Entfernung sichtbar, daher hat ein Fernglas hier seinen Platz verdient; Die Abstellflächen der Binnenschiffe sind die leisesten."
+        },
+        {
+          "title": "Düsterer Wald – bringt Licht",
+          "body": "Zwölf Polster unter dem Vordach. Die Sturmlaterne ist abseits der Hauptfahrgeschäfte nahezu erforderlich, und The Pit ist das Verlies der Region – tief, dunkel und dort, wo sich die seltensten Behälter befinden."
+        }
+      ]
+    },
+    {
+      "id": "start-with-map",
+      "title": "Beginnen Sie mit einer Karte?",
+      "body": "Ja. Jede Expedition in HUNGER beginnt mit einer Karte der Region, in der Sie gelandet sind; Das Talent Scrolled Charts bezeichnet es als „Ihre Startkarte“, und das ist die Bestätigung der Seite. Wenn Sie hungrig nach Karten suchen, ist die kurze Antwort, dass Sie bereits eine haben, sobald Sie landen – die offene Frage ist nur, ob weitere abgeholt werden können, und das ist unbestätigt.\n\nDie Startkarte markiert den Boden, den Sie sehen können, und nichts anderes. Die Extraktionspunkte selbst werden nicht aufgelistet. Der [Anfängerleitfaden](/beginners-guide/) führt Sie Schritt für Schritt durch den Aufruf Ihres ersten Luftschiffs."
+    },
+    {
+      "id": "where-maps-come-from",
+      "title": "Woher Karten kommen: Weltbeute und Kisten",
+      "body": "Die Untersuchung des Standorts zählte 1.782 stehende Container in den drei Regionen, sortiert nach zehn Arten. Bei keinem der in diesen Containern bestätigten Artikel handelt es sich um eine Karte, und kein Anbieter in den Daten der Website verkauft eine solche. Für den Hunger, wie man über die Startversion hinaus an Karten kommt, ist der ehrliche Status unbestätigt: Wir haben in der offenen Beta weder einen Kartendrop, noch ein Kartenrezept oder einen Kartenanbieter überprüft.\n\nWas die Umfrage bestätigt, ist, wo sich Beute jeglicher Art konzentriert: Truhen und Regale auf dem Gelände des Herrenhauses der Sarlat Farm, der Lastkahnhof an der Jacques Bridge, das Star Fort im Sombre Forest. Wenn ein späterer Build Karten als Beute hinzufügt, sind dies die Container, die man im Auge behalten sollte, und in diesem Abschnitt wird das Überprüfungsdatum angezeigt, wenn dies der Fall ist."
+    },
+    {
+      "id": "scrolled-charts",
+      "title": "Das Talent „Gescrollte Diagramme“ startet Sie mit einer zusätzlichen Schatzkarte",
+      "body": "Scrolled Charts ist ein Talent der Stufe 6 in der Talentliste der Website und der Wortlaut ist genau: „Ihre Startkarte zeigt eine Silbertruhe, die Sie nicht geöffnet haben.“\n\nLesen Sie das sorgfältig durch, denn es ist enger gefasst, als die Überschrift oben vermuten lässt: Das Talent verteilt keine zweite Karte und plündert keine für Sie. Es ändert die Karte, mit der Sie beginnen, sodass von der ersten Sekunde an eine silberne Truhe darauf markiert ist. Ob eine Schatzkarte als separates Element in HUNGER existiert, ist auf dieser Website nicht bestätigt; Wenn Sie eines gesehen haben, ist es nicht in den von uns überprüften Daten enthalten. Die vollständige Liste mit jedem Stufentor finden Sie auf der [Talentseite](/talents/)."
+    },
+    {
+      "id": "read-the-map",
+      "title": "So lesen Sie die Karte: Extraktionspunkte und Squad-Sharing",
+      "body": "Die wichtigsten Markierungen der Karte sind die Extraktionspunkte: die Luftschiffpads. Sarlat Farm und Jacques Bridge haben jeweils elf, Sombre Forest zwölf, gezählt in der November-Umfrage. Ein Pad, das Sie anrufen, zeigt einen Countdown für jeden Spieler in der Region an, sodass die Markierung auf Ihrer Karte auch eine Markierung auf der eigenen ist – rufen Sie aus der Deckung und treten Sie zu spät ein.\n\nZum Squad-Sharing: Jeder Spieler liest seine eigene Startkarte, und auf der Website gibt es keinen bestätigten Mechanismus, der die Karte oder Brustmarkierungen eines Spielers auf einen Teamkollegen kopiert. Behandeln Sie alles, was Sie über freigegebene Kartenmarkierungen lesen, als unbestätigt, bis es hier mit einem Datum erscheint. Für die Hunger Game-Karten selbst gibt die [Kartensuchtabelle](/maps/#explorer) die Pads und Beute jeder Region an und öffnet dann den passenden Regionsführer."
+    },
+    {
+      "id": "key-spots",
+      "title": "Wichtige Orte auf jeder Karte auf einen Blick",
+      "body": "Eine Zeile pro Region, aus derselben Umfrage wie die Tafel oben. Um die vollständige Anzahl aller Containertypen in einer Region zu erhalten, verwenden Sie die [Kartensuchtabelle](/maps/#explorer) und wählen Sie diese Region aus."
+    },
+    {
+      "id": "faq-teammate-map",
+      "title": "FAQ: Warum hat mein Teamkollege eine Karte und ich nicht?",
+      "body": "Mit einem Wort: Sie verfügen möglicherweise über gescrollte Diagramme, Sie jedoch nicht. Ein Teamkollege mit diesem Talent beginnt mit einer silbernen Truhe auf seiner Karte, die über die Schulter hinweg wie eine andere, reichhaltigere Karte aussieht.\n\nWenn der Unterschied größer als eine Markierung ist – ihre Karte zeigt eine Dungeonebene oder einen größeren Teil der Region als Ihre – ist die Ursache auf dieser Site unbestätigt. Was bestätigt ist: Jeder beginnt mit einer Karte, das Talent fügt ein Brustzeichen hinzu und es wurde kein Kartengegenstand in der Weltbeute verifiziert. Fragen Sie Ihren Teamkollegen, welches Talent er mitgenommen hat, bevor Sie davon ausgehen, dass das Spiel ihm etwas gegeben hat, das Ihnen nicht gegeben wurde."
+    },
+    {
+      "id": "sources",
+      "title": "Quellen und Methode für diese Seite",
+      "body": "Regionsnamen, die Existenz der drei Regionen und Dungeonnamen stammen von den offiziellen Kanälen des Spiels. Die Zählungen liegen bei uns: Zwei von uns gingen zwischen dem 27. und 29. November in der offenen Beta durch jede Region und zählten stehende Container nach Art, sogenannte Luftschiffe, Schlüsselpositionen und feindliche Spawns. Die vollständige Methode und was wir nicht behaupten wollen, finden Sie auf der Seite zur Methodik.",
+      "table": {
+        "columns": [
+          "Quelle",
+          "Verwendet für",
+          "Geprüft"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Steam-Store-Seite – Good Fun Corp",
+              "Fakten zur Region und zum Spiel, Easy Anti-Cheat",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Steam-Neuigkeiten – MISSIVE XXIII",
+              "Umfang und Startdatum der offenen Beta",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": [
+              "Unser Open-Beta-Feldspaziergang",
+              "Alle Container-, Schlüssel-, Pad- und Feindzählungen auf dem Spielbrett",
+              "27.–29. November 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://hungergameguide.com/methodology/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Auf welcher HUNGER-Karte sollte ein Anfänger extrahieren?",
+      "answer": "Sarlat Bauernhof. Es verfügt über elf Luftschiff-Pads, das langsamste Abschaum-Respawnen der drei Regionen, und seine Behälter sind diejenigen, die Anfängerrezepte tatsächlich benötigen."
+    },
+    {
+      "question": "Wie viele Extraktionspunkte gibt es in HUNGER?",
+      "answer": "Vierunddreißig Luftschiffe in den drei Open-Beta-Regionen: elf auf der Sarlat Farm, elf auf der Jacques Bridge und zwölf auf dem Sombre Forest. Alle vierunddreißig sind auf der Tafel oben gezählt."
+    },
+    {
+      "question": "Brauchen Sie Schlüssel oder funktionieren Dietriche?",
+      "answer": "Bronzeschlösser lassen sich mit einem Dietrich öffnen, weshalb der Dietrich auf der Einsteigerliste steht. Silber- und Goldschlösser benötigen ihre Schlüssel – vierundfünfzig Silber- und vier Goldschlösser sind in den Regionen verteilt."
+    },
+    {
+      "question": "Werden sich diese Zahlen ändern?",
+      "answer": "Sie ändern sich, wenn ein Schreiben die Regionen verändert. Das Board stempelt die Walk-Daten auf jede Nummer, und auf der Aktualisierungsseite wird aufgeführt, was ein Patch erneut öffnet."
+    }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "HUNGER-Karten: Beute, Schlüssel und Extraktionspunkte",
+    "about": "HUNGER-Kartenführer: Extraktionspunkte, Schlüsselstufen, Anzahl der Container und Anzahl der Feinde pro Region"
+  }
+}

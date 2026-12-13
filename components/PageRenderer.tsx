@@ -1,5 +1,5 @@
 import type { Route, SiteConfig, SiteLocale } from "../lib/site-config";
-import { absoluteSiteUrl, hreflangAlternates, isPreviewDeployment, localeNav, localeNavGroups, localeNavMore, normalizeRoutePath, ogLocaleFor } from "../lib/site-config";
+import { absoluteSiteUrl, hreflangAlternates, isPreviewDeployment, localeNav, localeNavGroups, localeFooterGroups, languageSwitcherLinks, localeNavMore, normalizeRoutePath, ogLocaleFor } from "../lib/site-config";
 import type { PageContent } from "../lib/content";
 import { recipeStyles } from "./native/recipe-styles";
 import { staticAssetHref } from "../lib/static-assets";
@@ -258,14 +258,21 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
     .filter((value) => value !== ogLocale))];
   // Locale pages get the primary nav projected into their language; nothing
   // else about the composition contract changes per locale.
-  const renderConfig = locale ? { ...config, nav: localeNav(locale), navGroups: localeNavGroups(locale), navMore: localeNavMore(locale) } : config;
+  const switchLink = languageSwitcherLinks(normalizeRoutePath(route.path)).find((link) => !link.current);
+  const renderConfig: SiteConfig = locale
+    ? { ...config, language: locale.code, languageSwitch: switchLink ? { label: switchLink.label, href: switchLink.href, hreflang: switchLink.code } : undefined,
+        footerGroups: localeFooterGroups(locale), nav: localeNav(locale), navGroups: localeNavGroups(locale), navMore: localeNavMore(locale) }
+    : { ...config, languageSwitch: switchLink ? { label: switchLink.label, href: switchLink.href, hreflang: switchLink.code } : undefined };
   const preview = isPreviewDeployment();
   const deployedVersionId = process.env.NEXT_PUBLIC_SHIPSITE_VERSION_ID ?? "unversioned";
   // No analytics, ads, sign-in or checkout script, preview notice or skip
   // link is stamped here (owner 2026-11-20): the site's own code adds each
   // with the owner's connected accounts (.shipsite/plan/owner-accounts.md),
   // and QA measures the outcome.
-  const NativeInterior = nativeInteriorForPath(normalizeRoutePath(route.path)) ?? nativeInteriorForPath(route.path);
+  // A locale page (/de/maps/) is rendered by its primary page's interior.
+  const primaryPath = `/${(normalizeRoutePath(route.path) + "/").replace(/^\/de\//, "").replace(/\/$/, "")}`.replace("//", "/");
+  const NativeInterior = nativeInteriorForPath(normalizeRoutePath(route.path)) ?? nativeInteriorForPath(route.path)
+    ?? (locale ? nativeInteriorForPath(primaryPath) ?? nativeInteriorForPath(primaryPath + "/") : undefined);
   if (route.coverageMode !== "redirect" && !NativeInterior) {
     throw new Error(`native_route_missing:${route.path}`);
   }

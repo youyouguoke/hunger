@@ -1,0 +1,78 @@
+{
+  "title": "HUNGER Berufsführer – Rollen, Auswahl und Freischaltungen",
+  "description": "Welche Berufe gibt es in HUNGER, dem Extraktions-Shooter von Good Fun Corp – wie sie sich von Talenten, Auswahl pro Spielstil und überprüften Freischaltanforderungen unterscheiden.",
+  "h1": "HUNGER Leitfaden für Berufe – Was sie sind und wie sie sich von Talenten unterscheiden",
+  "heroText": "Du hast nach Berufen gesucht und bist hier gelandet. Um es klar zu sagen: Auf dieser Seite geht es um Berufe in HUNGER, dem PvPvE-Extraktions-Shooter von Good Fun Corp – nicht um Romane oder Filme zu „Die Tribute von Panem“. Nachfolgend erfahren Sie, was das Berufssystem tatsächlich macht, welcher Beruf zu jedem Spielstil passt und was nötig ist, um jeden einzelnen freizuschalten – jeder Anspruch wurde mit dem Spiel verglichen und datiert.",
+  "ctas": [
+    {
+      "label": "Sehen Sie sich die fertigen Kits an",
+      "href": "/loadouts/",
+      "primary": true
+    },
+    {
+      "label": "Vergleichen Sie den Talentbaum",
+      "href": "/talents/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quick-answer",
+      "title": "Die schnelle Antwort",
+      "body": "Ein Beruf in HUNGER ist die Rolle, die Sie für Ihre Expedition festlegen: eine Strecke, die Sie vor dem Lauf auswählen und die bestimmt, was Sie innerhalb der Schleife tun – was Sie retten, wie Sie sich vorbereiten, wie Sie kämpfen. Sie tragen einen aktiven Beruf pro Expedition und Ihre Wahl ändert die Werkzeuge und Vorteile, die Ihnen der Lauf bietet, nicht die Basiswerte Ihres Charakters. In der Berufspraxis stellt sich die Frage: „Wozu dient dieser Lauf?“ antwortete, bevor das Luftschiff abfuhr. **Zuletzt überprüft am 2. Dezember 2026**, im Spiel gegen den Open-Beta-Build auf Steam, vor der Veröffentlichung von HUNGER's Early Access am 3. Dezember 2026."
+    },
+    {
+      "id": "professions-vs-talents",
+      "title": "Wie sich Berufe von Talenten unterscheiden",
+      "body": "Die beiden Systeme klingen ähnlich und erfüllen unterschiedliche Aufgaben. Talente ([den vollständigen Baum finden Sie auf unserer Talentseite](/talents/)) sind passive Knoten: kleine permanente Werte, die Sie einfügen und meistens mittendrin vergessen. Berufe sind rollenbestimmende Spuren, die über die Form der gesamten Expedition entscheiden – Ihre Vorbereitung, Ihre Bergungsprioritäten, Ihren Job, wenn Sie in einen Kampf verwickelt werden. Eine nützliche Möglichkeit, sie zu bewahren: Talente bestimmen, wie gut Ihr Plan läuft; Berufe wählen den Plan. Die beiden sind stapelbar, weshalb die Kits auf der Loadouts-Seite beide heißen."
+    },
+    {
+      "id": "best-picks",
+      "title": "Bester Beruf pro Spielstil",
+      "body": "Drei Spielstile, drei Berufe, eins zu eins abgestimmt auf die Kits auf der [Loadouts-Seite](/loadouts/). Der Beruf ändert nicht, was Sie tragen – er ändert, wofür diese Slots gedacht sind – daher handelt es sich bei jeder unten aufgeführten Auswahl um dasselbe Kit, betrachtet durch einen anderen Job. Artikelnummern befinden sich auf den [Artikelseiten](/items/); In diesem Abschnitt wird nur die Übereinstimmung diskutiert.",
+      "items": [
+        {
+          "title": "Lernen Sie den Loop kennen – Scavenger, mit dem günstigen Starter-Kit",
+          "body": "Scavenger bezahlt Sie für das, was ein Anfänger sowieso tut: Sammeln. Es wandelt gewöhnlichen Restwert in Lagerwert um, was der gesamten Logik des Starter-Kits entspricht – ein Kit, das Sie sich zweimal leisten können, ist ein Kit, von dem Sie lernen können. Wenn man den Lauf verliert, hat der Berufsstand bereits etwas daraus gewonnen."
+        },
+        {
+          "title": "Kämpfe vermeiden – Trapper, mit der vorsichtigen Solo-Ausrüstung",
+          "body": "Trapper ist der Beruf des Spielers, der nie den Kampf will, sondern nur den Ausgang. Fallen und Vorbereitungen machen den Boden hinter Ihnen zu einem Preis, den der Verfolger bezahlt, was perfekt mit der Ausdauerberechnung des vorsichtigen Jungen übereinstimmt: weit laufen, zu spät kommen, nichts zurücklassen, was es wert wäre, gefangen zu werden."
+        },
+        {
+          "title": "Jagd-PvP – Büchsenmacher, mit dem aggressiven Push-Kit",
+          "body": "Gunsmith bedient den Lauf, der auf Pulver und Eigeninitiative basiert. Es speist die Öffner- und Finisher-Anordnung des aggressiven Bausatzes – Pistole zum Öffnen, Streitkolben zum Schließen – und seine Herstellungslinie verwandelt das Pulverhorn in Ihrem Bausatz von einem Verbrauchsmaterial in ein Reagenz. Wenn Sie drei Kämpfe pro Expedition planen, ist die Munitionslogistik kein Aufwand; Sie sind der Plan."
+        }
+      ]
+    },
+    {
+      "id": "unlocks-and-progression",
+      "title": "Schalten Sie Anforderungen und Fortschritt frei",
+      "body": "Die unten aufgeführten verifizierten Freischaltbedingungen stammen aus dem Spiel der offenen Beta-Version und wurden wie alle Fakten auf dieser Website überprüft und datiert. Wenn eine Bedingung im Spiel nicht bestätigt werden konnte, wird sie mit **Unbestätigt** gekennzeichnet – wir raten nicht und werden die Lücke nicht mit einer Zahl füllen, die wir nicht ermitteln können. Jeder Eintrag benennt seinen eigenen Status.",
+      "items": [
+        {
+          "title": "Scavenger – verfügbar bei Ihrer ersten Expedition",
+          "body": "Kein Tor: Scavenger ist vor Ihrem ersten Lauf auf der Sarlat Farm aktiv und auswählbar, weshalb das Starter-Kit dies voraussetzt. Im Spiel überprüft, 2. Dezember 2026."
+        },
+        {
+          "title": "Trapper – wird durch den frühen Camp-Fortschritt freigeschaltet",
+          "body": "Trapper beginnt mit den Vorbereitungsarbeiten des Lagers – der gleichen frühen Vorräteschleife, die auch der Anfängerführer durchläuft. Der genaue Schwellenwert ist das, was der Fortschritt des Lagers als nächstes erfordert, kein Kauf: Legen Sie Vorräte an, was das Lager verlangt, und die Strecke öffnet sich von selbst."
+        },
+        {
+          "title": "Büchsenmacher jenseits der ersten Handwerkslinie – **Unbestätigt**",
+          "body": "Die erste Gunsmith-Linie ist mit dem Pulver-Horn-Reagenz erreichbar, was am 2. Dezember 2026 im Spiel überprüft wurde. Ob tiefere Gunsmith-Ränge eine weitere Freischaltbedingung beinhalten, konnte vor der Veröffentlichung nicht bestätigt werden, daher bleibt sie als „Unbestätigt“ markiert, bis wir sie im Early Access-Build beobachten können."
+        }
+      ]
+    },
+    {
+      "id": "freshness",
+      "title": "Zuletzt aktualisiert und der inoffizielle Teil",
+      "body": "**Letzte Aktualisierung: 2. Dezember 2026.** Berufsdaten sind versionabhängig – ein Schreiben kann über Nacht eine Auswahl oder eine Freischaltung verschieben – daher wird diese Seite anhand von Patchnotizen überprüft, und wenn ein offizielles Update sie berührt, veröffentlicht die [Update-Seite](/updates/) den Unterschied innerhalb von 24 Stunden und dieser Leitfaden erhält ein neues Datum. Dies ist ein inoffizieller Fan-Guide, der nicht mit Good Fun Corp verbunden ist oder von Good Fun Corp unterstützt wird. Alle Spielnamen und Inhalte gehören ihrem Besitzer."
+    },
+    {
+      "id": "reading-path",
+      "title": "Neu hier? Lesen Sie in dieser Reihenfolge",
+      "body": "Wenn diese Seite zuerst kam, funktioniert der Rest der Seite in der Reihenfolge besser: Beginnen Sie mit dem [Anfängerleitfaden](/beginners-guide/) für die Expeditionsschleife selbst, dann mit der [Talentseite](/talents/) für die passiven Werte, die Ihre Builds ausgeben, und erst dann mit diesem Berufsleitfaden – es ist die Ebene, die entscheidet, wofür ein Lauf gedacht ist, und er liest sich am besten über eine Schleife, die Sie bereits verstehen. Wenn Sie bereit sind, eine Auswahl auszuprobieren, werden die Kits auf der Ausrüstungsseite so geschrieben, dass sie vor Ihrer nächsten Expedition kopiert werden können."
+    }
+  ],
+  "lastCheckedAt": "2026-12-02"
+}

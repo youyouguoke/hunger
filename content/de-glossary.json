@@ -1,0 +1,142 @@
+{
+  "title": "HUNGER Glossar – Jeder Begriff in einfachen Worten (inoffiziell)",
+  "description": "Klartextdefinitionen aller HUNGER-Begriffe, die Ihnen in Leitfäden und Patchnotizen begegnen – Extraktion, Löschung, Tierierung, Neuladen und mehr. Inoffizieller Fan-Guide, mit Prüfdatum.",
+  "h1": "HUNGER Glossar – Jeder Begriff in einfachen Worten",
+  "heroText": "Jeder in den Leitfäden dieser Website verwendete Begriff wird in jeweils einem einfachen Satz in alphabetischer Reihenfolge definiert. Jeder Eintrag verlinkt auf die Seite, die den Begriff ausführlich behandelt, und alles, was in einem kürzlich verfassten Schreiben geändert wurde, ist markiert, damit Sie nie eine veraltete Definition erfahren. Zuletzt überprüft am 2. Dezember 2026.",
+  "ctas": [
+    {
+      "label": "Durchsuchen Sie die Artikelliste",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Lesen Sie den Anfängerleitfaden",
+      "href": "/beginners-guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-use",
+      "title": "So verwenden Sie dieses Glossar",
+      "body": "Die Einträge sind in alphabetischer Reihenfolge und nach Buchstaben gruppiert, sodass Sie während der Sitzung einen Buchstaben scannen oder direkt zu ihm springen können. Jeder Eintrag besteht aus einer Klartextdefinition und einem einzelnen Link zu der Seite, die den Begriff ausführlich behandelt – Extraktions- und Kartenbegriffe führen zur Kartenseite, Gegenstands- und Waffenbegriffe zur Gegenstandsliste, Talentbegriffe zur Talenteseite, grundlegende Gameplay-Begriffe zum Einsteigerhandbuch und Patchnotiz-Begriffe zur Aktualisierungsseite. Wenn eine Definition von Zahlen abhängt, die sich in einem aktuellen Patch geändert haben, wird dies im Eintrag angegeben und auf den Aktualisierungseintrag verwiesen, anstatt Zahlen anzugeben, die möglicherweise bereits alt sind. Wenn Sie völlig neu im Spiel sind, erfahren Sie in [HUNGER von Good Fun Corp: Das Spiel und wie man es spielt](/hunger-good-funcorp/), was es ist, seine Mechanik und wie man es spielt, bevor Sie sich mit den einzelnen Begriffen befassen."
+    },
+    {
+      "id": "a-c",
+      "title": "A–C",
+      "body": "",
+      "items": [
+        {
+          "title": "Buck und Ball",
+          "body": "Eine Vorderladerladung, die eine große Kugel zusammen mit einer Handvoll Schrot abfeuert und dabei Präzision gegen eine Streuung eintauscht, die ein wackeliges Ziel verzeiht. Die Waffen, die es verwenden, und was es pro Schuss kostet, finden Sie auf der Artikelseite."
+        },
+        {
+          "title": "Chateau",
+          "body": "Ihre Heimatbasis zwischen Expeditionen, wo gespeicherte Ausrüstung, Handwerkslinien und Fortschritt leben. Nichts, was du dort baust, geht mit in einen Raid, und nichts, was du bei einem Raid verlierst, berührt es. Die exemplarische Vorgehensweise für den ersten Tag im Einsteigerhandbuch deckt es ab."
+        }
+      ]
+    },
+    {
+      "id": "d-e",
+      "title": "D–E",
+      "body": "",
+      "items": [
+        {
+          "title": "Luftschiff",
+          "body": "Das Luftschiff, das Sie zum Extrahieren rufen. Durch den Aufruf eines solchen wird ein Countdown gestartet, den jeder Spieler auf der Karte sehen kann, was den Landeplatz zum am stärksten umkämpften Ort in jeder Region macht. Pad-Standorte und Anzahl pro Region finden Sie auf der Kartenseite."
+        },
+        {
+          "title": "Abschaum",
+          "body": "Die häufigsten Feinde der Karte – langsam, allein schwach, gefährlich im Rudel und anfällig für leichte Blutungen. Welche Regionen sie heimsuchen und wie schnell sie wieder erscheinen, steht auf der Kartenseite."
+        },
+        {
+          "title": "Wirkungsreichweite",
+          "body": "Wie weit eine Waffe noch ihren vollen Schaden verursacht, bevor die Zahlen sinken. Darüber hinaus geben Sie Pulver für Plink aus. In einem aktuellen Schreiben geändert – die aktuellen Entfernungen pro Waffe finden Sie im Aktualisierungseintrag und die Tabellen pro Waffe finden Sie auf der Artikelseite."
+        },
+        {
+          "title": "Extraktion",
+          "body": "Verlassen Sie eine Expedition mit Ihrem Rucksack am Leben, indem Sie ein Luftschiff an einem Pad rufen. Stirb zuerst und das Rudel ist weg; Zuerst extrahieren und es geht in die Bank. Wo sich die Pads befinden, steht auf der Kartenseite, und die ganze Angewohnheit, frühzeitig zu extrahieren, wird im Anfängerleitfaden behandelt."
+        }
+      ]
+    },
+    {
+      "id": "f-l",
+      "title": "F–L",
+      "body": "",
+      "items": [
+        {
+          "title": "Fougasse",
+          "body": "Eine improvisierte, im Boden vergrabene Sprengfalle – stellen Sie sie auf einen Weg und sie erledigt den Hinterhalt für Sie. Rezept und Schaden finden Sie auf der Artikelseite."
+        },
+        {
+          "title": "Leben",
+          "body": "Einer von sechs spielbaren Charakteren, jeder mit Startberufen und einer Stimme. The Living bestimmt Ihre erste Handwerkslinie mehr als Ihren Kampfstil; Die Auswahl wird im Anfängerleitfaden erläutert."
+        }
+      ]
+    },
+    {
+      "id": "m-p",
+      "title": "M–P",
+      "body": "",
+      "items": [
+        {
+          "title": "Schreiben",
+          "body": "Der eigene Name des Spiels für eine offizielle Patchnotiz. Wenn eine Nachricht eintrifft, überprüft diese Website die betroffenen Seiten erneut und veröffentlicht den Unterschied innerhalb eines Tages – die Aufzeichnungen werden auf der Aktualisierungsseite aufgezeichnet."
+        },
+        {
+          "title": "Pulverhorn",
+          "body": "Ein mitgeführter Behälter mit Schießpulverladungen, der Ihre Schusswaffen versorgt und gleichzeitig als Herstellungsreagenz dient, sobald Sie eine Büchsenmacherlinie öffnen. Statistiken und Verwendungen finden Sie auf der Artikelseite."
+        }
+      ]
+    },
+    {
+      "id": "r-t",
+      "title": "R–T",
+      "body": "",
+      "items": [
+        {
+          "title": "Seltenheit",
+          "body": "Die farblich gekennzeichnete Qualität eines Artikels, von normal aufwärts. Die Seltenheit gibt einen Hinweis darauf, wie schwer ein Gegenstand zu finden ist, nicht darauf, ob es sich lohnt, ihn mitzunehmen – dieses Urteil steht auf der Artikelseite."
+        },
+        {
+          "title": "Neu laden",
+          "body": "Die Zeit und Animation, die nötig sind, um eine Schusswaffe wieder schussbereit zu machen. In einem kürzlich veröffentlichten Schreiben geändert – die aktualisierten Zeiten finden Sie im Aktualisierungseintrag und die Zahlen pro Waffe finden Sie auf der Artikelseite."
+        },
+        {
+          "title": "Talent",
+          "body": "Eine permanente Charakterverbesserung, die den Tod überlebt und durch Spielen verdient wird. Was einen Wipe überlebt und was nicht, wird auf der Seite „Talente“ aufgeführt."
+        },
+        {
+          "title": "Stufe",
+          "body": "Der Rang eines Gegenstands oder Rezepts innerhalb seines Seltenheitsbereichs – eine Art, „besser häufig“ oder „besser ungewöhnlich“ zu sagen, ohne jeden Wert aufzulisten. Vollständige Statistiktabellen pro Stufe finden Sie auf der Artikelseite."
+        }
+      ]
+    },
+    {
+      "id": "u-w",
+      "title": "U–W",
+      "body": "",
+      "items": [
+        {
+          "title": "Wischen",
+          "body": "Ein in einer Nachricht angekündigter Reset, der bei der Landung einige oder alle Spielerfortschritte löscht. Was ein Wipe braucht und was er verschont, wird auf der Seite „Updates“ aufgezeichnet, und was den gewöhnlichen Tod überlebt, steht auf der Seite „Talente“."
+        }
+      ]
+    },
+    {
+      "id": "checked",
+      "title": "Zuletzt überprüft und wo dieser Leitfaden steht",
+      "body": "Jede Definition auf dieser Seite wurde am 2. Dezember 2026 anhand des aktuellen Builds und der offiziellen Mitteilungen überprüft, und die Seite erhält nach jedem Patch, der einen Begriff berührt, ein neues Prüfdatum. HUNGER ist eine Marke des Entwicklers; Dies ist ein inoffizieller Fanführer ohne Zugehörigkeit, Billigung oder Beteiligung von ihnen."
+    },
+    {
+      "id": "corrections",
+      "title": "Fehlt Ihnen ein Begriff?",
+      "body": "Patchnotizen bewegen sich schneller als Wörterbücher. Wenn in einem Schreiben ein Wort verwendet wird, das in diesem Glossar nicht definiert ist, senden Sie es über die Kontaktseite und es wird im nächsten Durchgang definiert und überprüft."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Warum steht in einigen Einträgen „geändert in einem aktuellen Schreiben“, anstatt die Zahlen anzugeben?",
+      "answer": "Denn wenn man eine Zahl in einem Glossar zitiert, wird sie garantiert veraltet. Der Eintrag verweist auf die Aktualisierungsseite, auf der das Diff innerhalb eines Tages nach dem Patch überprüft wurde, und auf der Deep-Seite sind die aktuellen Zahlen mit eigenem Prüfdatum aufgeführt."
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "title": "Wie wir HUNGER-Daten überprüfen – Quellen, Daten und Grenzen",
+  "description": "Wie jeder Fakt in diesem HUNGER-Leitfaden seine Quelle, seinen Status und sein Datum der letzten Überprüfung erhält – und wie man eine Korrektur meldet.",
+  "h1": "Wie wir HUNGER-Daten überprüfen",
+  "eyebrow": "Die Methode hinter jeder Zeile",
+  "heroText": "Jede Zeile auf dieser Website enthält drei Dinge: was darin steht, woher sie stammt und wann sie zuletzt überprüft wurde. Diese Seite ist die Methode – was als Quelle gilt, was die Status bedeuten, wie die Felduntersuchungen funktionieren und wo die Methode endet.",
+  "ctas": [
+    {
+      "label": "Melden Sie eine Korrektur",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "Sehen Sie das Hauptbuch in Aktion",
+      "href": "/#facts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "statuses",
+      "title": "Die drei Status",
+      "body": "Eine Zeile ist immer nur eines von drei Dingen, und der Status steht in der Zeile selbst:",
+      "table": {
+        "columns": [
+          "Status",
+          "Was es bedeutet",
+          "Anteil der Reihen heute"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Arbeiten",
+              "Im aktuellen Open-Beta-Build durch eigene Tests dieser Website oder einer offiziellen Quelle verifiziert und jeder Patch erneut überprüft.",
+              "Ungefähr 92 % der Reihen"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Unbestätigt",
+              "Von einem glaubwürdigen Kanal gemeldet, aber noch nicht auf dieser Website wiedergegeben – als solcher benannt, nie beschönigt.",
+              "Weniger als 8 % der Zeilen"
+            ],
+            "status": "unconfirmed"
+          },
+          {
+            "cells": [
+              "Abgelaufen",
+              "War wahr und ein Patch hat es kaputt gemacht; Wird mit dem Datum des Bruchs sichtbar gehalten, sodass der Unterschied lesbar ist.",
+              "Im Moment keine"
+            ],
+            "status": "expired"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sources",
+      "title": "Was zählt als Quelle",
+      "body": "Offizielle Kanäle stehen immer an erster Stelle. Unsere eigenen Tests sind die zweite Säule und werden jedes Mal, wenn sie als Quelle dienen, als unsere eigenen gekennzeichnet. Gerüchte Dritter sind hier keine Quellen – eine Tatsache gelangt durch die beiden Türen darunter in das Hauptbuch oder nicht.",
+      "table": {
+        "columns": [
+          "Quelle",
+          "Verwendet für",
+          "Geprüft"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Steam-Store-Seite – Good Fun Corp",
+              "Veröffentlichungsdaten, Systemfakten, Anti-Cheat-Liste",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Steam-News-Hub – App 1752080",
+              "Missive-Beiträge: Was jeder Patch tatsächlich geändert hat",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": [
+              "Offizielle Website – playhunger.com",
+              "Livings, Chateau und Release-Framing",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://playhunger.com/"
+          },
+          {
+            "cells": [
+              "Unsere Open-Beta-Tests und Feldspaziergänge",
+              "Gegenstandsstatistiken, Rezepte, Anzahl der Regionen, Talenteffekte",
+              "27.–29. November 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://steamcommunity.com/app/1752080/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "survey",
+      "title": "Wie die Feldbefragungen funktionieren",
+      "body": "Die Anzahl der Regionen (Container nach Art, Luftschiff-Pads, Schlüsselplatzierungen, Spawn-Punkte) ergibt sich aus Spaziergängen: zwei Personen, eine Region pro Sitzung, Zählung stehender Container nach Art und Gegenprüfung der Gesamtwerte am Ende jeder Sitzung. Sarlat Farm, Jacques Bridge und Sombre Forest wurden zwischen dem 27. und 29. November 2026 jeweils mindestens zweimal erwandert.",
+      "items": [
+        {
+          "title": "Zählt, niemals Chancen",
+          "body": "Die Erhebung zählt, was in einer Region steht. Es misst nicht und kann auch nicht messen, was ein Container erbringt – weshalb diese Website Containeranteile veröffentlicht und sich weigert, Drop-Raten zu veröffentlichen."
+        },
+        {
+          "title": "Die Umfrage hat für jede Sitzung ein Datum",
+          "body": "Jede Zählung trägt das Lauffenster, aus dem sie stammt. Wenn ein Brief eine Region wechselt, bleiben seine Zählungen abgelaufen, bis ein neuer Spaziergang sie neu stempelt."
+        },
+        {
+          "title": "Zwei Marken oder es landet nicht",
+          "body": "Eine Nummer, die nur eine Person gesehen hat, bleibt aus dem Hauptbuch. Die unangenehme Konsequenz – langsamere Updates – ist billiger als eine falsche Zahl, die als gezählt angezeigt wird."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Was diese Methode nicht leisten kann",
+      "body": "Im Klartext: Diese Website kann nicht überprüfen, was die offene Beta nicht preisgibt. Tier-7-Talente über Level 60, Endgame-Legenden wie der genaue Schwellenwert für das Bélier-Rezept und alle Änderungen in Missive XXIV oder später sind unbestätigt oder fehlen, bis die Tests sie erreichen – das ist der Handel dafür, niemals eine Vermutung zu veröffentlichen.",
+      "items": [
+        {
+          "title": "Keine Benutzerzählungen, keine Bewertungen",
+          "body": "Besucherzähler, Sternebewertungen oder Fake-Zitate werden Sie hier nicht finden. Die Autorität des Hauptbuchs soll sich aus seinen Daten ergeben, nicht aus der Dekoration."
+        },
+        {
+          "title": "Keine Versprechen im Namen des Spiels",
+          "body": "Good Fun Corp hat diese Website weder angefordert noch unterstützt. Wo der Entwickler nichts gesagt hat, sagt die Website nichts – die About-Seite enthält den vollständigen inoffiziellen Hinweis."
+        }
+      ]
+    },
+    {
+      "id": "corrections",
+      "title": "Eine Korrektur melden",
+      "body": "In jeder Tabellenzeile wird angegeben, was eine Korrektur erfordert: welche Seite, welche Zeile, was Sie gesehen haben und wann. Korrekturen gehen über das Kontaktformular und werden beantwortet – ein Fix ändert die Zeile, das Datum und landet, wenn er durch eine Nachricht verursacht wurde, auch im Update-Protokoll. Falsche Zeilen sind auf dieser Website am kostengünstigsten zu reparieren, also senden Sie sie.",
+      "steps": [
+        {
+          "title": "Benennen Sie die Seite und die Zeile",
+          "body": "„Kartenseite, Jacques Bridge, silberne Tasten: Wir haben 21 gezählt, Sie listen 21 auf – aber Pad 7 wurde im heutigen Patch entfernt.“ schlägt „Die Karten sind falsch“."
+        },
+        {
+          "title": "Sagen Sie, wann Sie es gesehen haben",
+          "body": "Ein Datum macht einen Bericht zu einem Verifizierungsziel; ohne eine müssen wir von Grund auf reproduzieren."
+        },
+        {
+          "title": "Beobachten Sie, wie das Diff landet",
+          "body": "Akzeptierte Korrekturen stempeln die Zeile neu und erscheinen bei durch Patches verursachten Änderungen im Mitteilungsprotokoll auf der Aktualisierungsseite."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Warum hat jede Tatsache ein Datum?",
+      "answer": "Denn HUNGER ist eine Live-Beta und die Fakten laufen ab. Ein Datum verrät Ihnen, ob der Streit in dem Build, den Sie heute Abend spielen, wahr war, und auf der Aktualisierungsseite wird angezeigt, um was für ein Schreiben es sich handelt."
+    },
+    {
+      "question": "Wer bezahlt diese Seite?",
+      "answer": "Display-Werbung ist der einzige geplante Umsatz – feste Platzierungen, keine bezahlte Stufe, keine Account-Wall – und sie ist noch nicht eingeschaltet; Auf der About-Seite finden Sie den vollständigen Finanzierungshinweis."
+    },
+    {
+      "question": "Kann ich die Tabellen wiederverwenden?",
+      "answer": "Ja, mit Namensnennung und Link. Die Zählungen kosteten zwei Personen drei Tage Fußmarsch, durchgeführt vom 27. bis 29. November 2026; Die Nennung ihrer Herkunft ist der ganze Preis."
+    },
+    {
+      "question": "Was passiert, wenn eine Korrektur falsch ist?",
+      "answer": "Bis zur Reproduktion ändert sich nichts. Ein Bericht, der nicht reproduziert werden kann, lässt die Zeile unberührt, und wenn wir ihn auch nicht reproduzieren können, wird die Zeile in den Status „Unbestätigt“ verschoben, anstatt stillschweigend beibehalten oder stillschweigend geändert zu werden."
+    }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "Wie wir HUNGER-Daten überprüfen",
+    "about": "Methodik: Quellen, Status, Feldbefragungsmethode, Korrekturworkflow"
+  }
+}

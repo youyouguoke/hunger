@@ -4,7 +4,136 @@
   "brandName": "HUNGER",
   "domain": "hunger.shipsite-preview.dev",
   "language": "en",
-  "locales": [],
+  "locales": [
+    {
+      "code": "de",
+      "label": "Deutsch",
+      "ogLocale": "de_DE",
+      "routes": [
+        {
+          "path": "/",
+          "contentKey": "de-home",
+          "title": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
+          "description": "A free unofficial hunger game guide for GOOD FUN CORP's extraction shooter: launch facts, PC requirements, maps, weapons and talents, hand-checked and dated.",
+          "index": true,
+          "navLabel": "Start",
+          "translates": "/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "47342397c32a7530"
+        },
+        {
+          "path": "/beginners-guide/",
+          "contentKey": "de-beginners-guide",
+          "title": "HUNGER Beginner's Guide — Start, Loot & Extract",
+          "description": "From first login to first extraction in five steps: what to bring, how dirigibles work, and fair play in HUNGER's open beta — all checked and dated.",
+          "index": true,
+          "navLabel": "Anfängerleitfaden",
+          "translates": "/beginners-guide/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "cfc7748112b9b574"
+        },
+        {
+          "path": "/items/",
+          "contentKey": "de-items",
+          "title": "Hunger Items & Weapon Stats: Damage, Rarity, Where to Find",
+          "description": "Every HUNGER item and weapon with damage, fire rate, rarity and where it drops. Compare weapon stats before your next run.",
+          "index": true,
+          "navLabel": "Items",
+          "translates": "/items/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "c3abad205839391c"
+        },
+        {
+          "path": "/updates/",
+          "contentKey": "de-updates",
+          "title": "Hunger Patch Notes: Every Update & Change | HUNGER Guide",
+          "description": "Every HUNGER patch with its date and what changed — weapons, loot, talents and maps. Updated as each patch ships, with the official notes linked.",
+          "index": true,
+          "navLabel": "Updates",
+          "translates": "/updates/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "0a6237c465062518"
+        },
+        {
+          "path": "/maps/",
+          "contentKey": "de-maps",
+          "title": "HUNGER Maps Guide — Loot, Keys & Extraction Points",
+          "description": "Where to extract, which containers hold what, and how many keys each HUNGER map carries — per-region counts with a last-checked date on every number.",
+          "index": true,
+          "navLabel": "Karten",
+          "translates": "/maps/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "50d348d4663c1753"
+        },
+        {
+          "path": "/talents/",
+          "contentKey": "de-talents",
+          "title": "HUNGER Talents List — Effects & Requirements (Unofficial)",
+          "description": "All 105 HUNGER talent nodes with what each one changes, tier gates and beta verification status — plus the crafting talents worth taking first.",
+          "index": true,
+          "navLabel": "Talente",
+          "translates": "/talents/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "f86f5757b1ba5a75"
+        },
+        {
+          "path": "/methodology/",
+          "contentKey": "de-methodology",
+          "title": "How We Verify HUNGER Data — Sources, Dates & Limits",
+          "description": "How every fact on this HUNGER guide gets its source, its status and its last-checked date — and how to report a correction.",
+          "index": true,
+          "navLabel": "Methodik",
+          "translates": "/methodology/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "25a61b58cd32e741"
+        },
+        {
+          "path": "/about/",
+          "contentKey": "de-about",
+          "title": "About This Unofficial HUNGER Guide",
+          "description": "Who writes this unofficial HUNGER guide, how it is funded, and what it will never do — no accounts required, no paid tier.",
+          "index": true,
+          "navLabel": "Über uns",
+          "translates": "/about/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "3c359d5eb3fe81ff"
+        },
+        {
+          "path": "/loadouts/",
+          "contentKey": "de-loadouts",
+          "title": "HUNGER Loadouts — Weapon & Talent Kits per Playstyle",
+          "description": "Ready-to-copy HUNGER loadouts for each playstyle: cheap starter kit, cautious solo extraction, aggressive push — built from measured stats with budget swaps.",
+          "index": true,
+          "navLabel": "Loadouts",
+          "translates": "/loadouts/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "4c354713b80cc8b2"
+        },
+        {
+          "path": "/glossary/",
+          "contentKey": "de-glossary",
+          "title": "HUNGER Glossary — Every Term in Plain Words (Unofficial)",
+          "description": "Plain-word definitions of every HUNGER term you meet in guides and patch notes — extraction, wipe, tier, reload and more. Unofficial fan guide, with check date.",
+          "index": true,
+          "navLabel": "Glossar",
+          "translates": "/glossary/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "e107f69dbf3e891c"
+        },
+        {
+          "path": "/professions/",
+          "contentKey": "de-professions",
+          "title": "HUNGER Professions Guide — Roles, Picks & Unlocks",
+          "description": "What professions are in HUNGER, the extraction shooter by Good Fun Corp — how they differ from talents, picks per playstyle, and verified unlock requirements.",
+          "index": true,
+          "navLabel": "Berufe",
+          "translates": "/professions/",
+          "lastModified": "2026-12-13",
+          "sourceHash": "ac3c4a55cda155f8"
+        }
+      ]
+    }
+  ],
   "routes": [
     {
       "path": "/",

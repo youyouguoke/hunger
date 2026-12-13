@@ -1,0 +1,343 @@
+{
+  "title": "HUNGER Anfängerleitfaden – Starten, Plündern und Extrahieren",
+  "description": "Von der ersten Anmeldung bis zur ersten Extraktion in fünf Schritten: Was Sie mitbringen müssen, wie Luftschiffe funktionieren und Fairplay in der offenen Beta von HUNGER – alles überprüft und datiert.",
+  "h1": "HUNGER Anfängerleitfaden",
+  "eyebrow": "Open-Beta-Build · zuletzt überprüft am 2. Dezember 2026",
+  "heroText": "Beginnen Sie hier: Nehmen Sie einen Streitkolben, zwei Feldbinden, einen Dietrich und ein Pulverhorn mit auf die Sarlat-Farm, plündern Sie die Tröge und Schränke entlang der Hauptstraße und rufen Sie ein Luftschiff, bevor Ihr Rucksack halb voll ist. Das ist eine ganz erste Extraktion, und der Rest dieses Hungerspiel-Anfängerleitfadens erklärt jeden Schritt anhand der Zählungen aus der Umfrage der Website vom 27. bis 29. November 2026.",
+  "ctas": [
+    {
+      "label": "Durchsuchen Sie die Artikelliste",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Planen Sie anhand der Karten",
+      "href": "/maps/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "first-ten-minutes",
+      "title": "Die ersten zehn Minuten, Schritt für Schritt",
+      "body": "Die Beta führt Sie ohne Tutorial-Leiste in die Chateau-Umgebung, daher hier die Eröffnung in der richtigen Reihenfolge. Bei jedem Schritt wird nur das verwendet, was in der Umfrage der Website zum offenen Beta-Build (27.–29. November 2026) aufgezeichnet wurde.",
+      "steps": [
+        {
+          "title": "Wählen Sie ein beliebiges Leben aus (Minute 0–1)",
+          "body": "Die sechs Lebenden – Gabriel, Eva, Hugo, Marie, Otto und Serine – bestimmen Ihren Startberuf und Ihre Stimme. Beim ersten Lauf spielt die Wahl kaum eine Rolle; Der [Berufsführer](/Berufe/) vergleicht sie für später."
+        },
+        {
+          "title": "Nehmen Sie das günstige Kit (Minute 1–2)",
+          "body": "Streitkolben, zwei Feldverbände, ein Dietrich, ein Pulverhorn. Im Kit-Abschnitt unten erfahren Sie, was jedes einzelne tut."
+        },
+        {
+          "title": "Wählen Sie Sarlat Farm (Minute 2–3)",
+          "body": "Es ist die Karte, die die Ortsgrafen am besten kennen: 1.782 Container und 11 Luftschiffe. Wählen Sie es aus, stellen Sie es bereit und hören Sie nicht auf, Menüs zu lesen."
+        },
+        {
+          "title": "Plündern Sie zuerst die Kanten (Minute 3–6)",
+          "body": "In Trögen, Säcken und Schränken entlang der Hauptstraße lagern Eisen, [Hungersalpeter](/items/saltpeter/) und Beinwell. Verlassen Sie das Herrenhaus und die Scheune für einen späteren Lauf: Vier Brutes patrouillieren dort."
+        },
+        {
+          "title": "Essen, dann bewegen (Minute 6–8)",
+          "body": "Hunger zehrt an Ausdauer und nicht an Gesundheit. Essen Sie, bevor Sie über offenes Gelände rennen, und nicht, nachdem ein Waif Sie entdeckt hat."
+        },
+        {
+          "title": "Rufen Sie das Luftschiff (Minute 8–10)",
+          "body": "Mit einem Rucksack, der zu einem Drittel voll ist, rufen Sie eine Unterkunft abseits der Hauptstraße auf und gehen an Bord. Ihre erste Extraktion ist gesichert; Der nächste Abschnitt geht ausführlich darauf ein."
+        }
+      ]
+    },
+    {
+      "id": "landing-to-boarding",
+      "title": "Ihre erste Extraktion: von der Landung bis zum Einsteigen in das Luftschiff",
+      "body": "Extraktion, nicht Töten, ist das Ziel: ein Lauf mit drei Kills und keiner Extraktion bedeutet nichts. Hier ist die ganze Reise, wie sie ein Anfänger spielen sollte.",
+      "items": [
+        {
+          "title": "Landung: Schauen Sie sich die Karte an, nicht die Beute",
+          "body": "Bevor Sie einen einzelnen Behälter öffnen, wählen Sie das Luftschiff aus, von dem aus Sie starten möchten. Auf der Sarlat Farm kreisen Luftschiffe um den Hof des Herrenhauses und den Mühlenteich. Die beiden, die der Hauptstraße am nächsten liegen, füllen sich zuerst, da die meisten Spieler dort einfahren. Wählen Sie daher eine ruhigere Straße."
+        },
+        {
+          "title": "Plündern Sie eine Schleife, nicht direkt",
+          "body": "Gehen Sie einen kleinen Kreis zurück zu Ihrem Pad. Jeder Schritt weg davon ist ein Schritt, den du zurückkämpfen musst."
+        },
+        {
+          "title": "Rufen Sie früh an",
+          "body": "Ein sogenanntes Pad zeigt jedem Spieler auf der Karte einen Countdown an, wodurch es vor dem Aufsetzen etwa eine Minute lang zum gefährlichsten Ort wird. Rufen Sie an, wenn Ihr Rucksack es wert ist, verloren zu gehen, und nicht, wenn er voll ist: Eine frühe Entnahme bei vierzig Prozent Fülle ist besser als ein voller Rucksack, den Sie nie aufgeben."
+        },
+        {
+          "title": "Einsteigen: Beobachten Sie den Himmel, nicht die Landeplattform",
+          "body": "Waifs treiben auf Kopfhöhe und signalisieren einem Rudel, bevor sie abtauchen; Durchbrechen Sie die Sichtlinie und rennen Sie dann zur Leiter. Der Bodensatz verteilt sich in losen Packungen zu je drei bis fünf Exemplaren und lässt sich leicht herauslaufen."
+        },
+        {
+          "title": "Wenn du stirbst",
+          "body": "Der Tod bewahrt deine Talente und deinen Fortschritt; Du verlierst das Expeditionspaket. Der nächste Lauf beginnt mit allem, was Sie gelernt haben."
+        }
+      ]
+    },
+    {
+      "id": "cheap-kit",
+      "title": "Was Sie mitbringen sollten: ein günstiges Set, das ausreicht",
+      "body": "Was Sie auf Expedition eins mitbringen müssen, sind fünf Plätze mit gewöhnlicher oder ungewöhnlicher Ausrüstung. Ein Kit, das Sie sich doppelt leisten können, ist ein Kit, aus dem Sie tatsächlich lernen können. Alle folgenden Abbildungen stammen von den Artikelseiten und wurden am 1. Dezember 2026 überprüft.",
+      "items": [
+        {
+          "title": "Ein Streitkolben oder eine Steinschlosspistole",
+          "body": "Auf Sarlat reicht eine Waffe aus und dem [Streitkolben](/items/mace/) geht nie das Pulver aus. Die [Steinschlosspistole](/items/flintlock-pistol/) ist die Alternative; Beide Seiten enthalten vollständige Statistiken."
+        },
+        {
+          "title": "Zwei Bandagen",
+          "body": "Ein [Feldverband](/items/field-bandage/) stellt innerhalb von 4 Sekunden 35 Gesundheit wieder her, stoppt leichte Blutungen und wiegt 0,1 kg. Leichte Blutungen sind das, worum es bei Dregs geht."
+        },
+        {
+          "title": "Ein Dietrich",
+          "body": "Bronzeschlösser sind das meiste, was einem Anfänger begegnet; Eine Spitzhacke reicht für ungefähr zehn, bevor sie abbricht."
+        },
+        {
+          "title": "Ein Pulverhorn",
+          "body": "Zwanzig Ladungen und ein Herstellungsreagenz, sobald Sie eine Büchsenmacherlinie öffnen."
+        },
+        {
+          "title": "Essen",
+          "body": "Beim Kochen im Camp wurden Rationen zum Selbstkostenpreis angeboten. Auf der Website gibt es keine gemessenen Zahlen für den Hunger pro Minute. Dieser Wert wird überprüft."
+        }
+      ]
+    },
+    {
+      "id": "sarlat-farm-walk",
+      "title": "Sarlat Farm: So begehen Sie Ihre erste Karte",
+      "body": "Sarlat Farm ist ein ummauertes Anwesen und sein bewirtschaftetes Ackerland: die dichteste Beute und der dichteste Verkehr der drei Regionen. Bei den hier aufgeführten Zählungen handelt es sich um die eigenen Handläufe der Website des offenen Beta-Builds vom 27. bis 29. November 2026, abgeschlossen am 1. Dezember 2026; Die [Methodik](/methodology/) erklärt, wie sie hergestellt wurden.",
+      "items": [
+        {
+          "title": "1.782 Container",
+          "body": "Fässer und Krüge (456), Säcke und Körbe (304), Truhen und Truhen (268), Kisten und Kisten (168), Schreibtische und Schränke (142), Schränke und Vorratskammern (121), Gestelle und Regale (104), Karren und Schubkarren (83), Tröge und Behälter (76), Schulranzen und Bündel (60) sowie 138 Bodenressourcen und 42 Bodengegenstände."
+        },
+        {
+          "title": "11 Luftschiffpads",
+          "body": "Sie umrunden den Gutshof und den Mühlenteich. Die beiden, die der Hauptstraße am nächsten liegen, füllen sich zuerst."
+        },
+        {
+          "title": "128 Abschaum, 96 Waifs, 4 Brutes",
+          "body": "Abschaum schlendert in Gruppen von drei bis fünf Tieren umher und spawnt langsam genug wieder, um hinauszugehen. Waifs treiben auf Kopfhöhe, bevor sie abtauchen. Vier Brutes patrouillieren im Herrenhaus und in der Scheune; Niemand kann dir durch die niedrigen Türen des Undercroft folgen."
+        },
+        {
+          "title": "Das Undercroft",
+          "body": "Keller unter dem Herrenhaus mit Bronzeschlössern an den meisten Türen – dafür ist Ihr Dietrich da. Die vollständige Aufschlüsselung finden Sie im [Kartenführer](/maps/)."
+        }
+      ]
+    },
+    {
+      "id": "five-mistakes",
+      "title": "Die fünf Fehler, die neue Spieler am häufigsten machen",
+      "body": "Jedes davon kostet häufiger eine erste Extraktion als jeder Feind.",
+      "steps": [
+        {
+          "title": "Sprinten mit leerem Magen",
+          "body": "Hunger zehrt zunächst an der Ausdauer. Essen Sie vor dem Sprint, nicht danach."
+        },
+        {
+          "title": "Plündern der Gefahr entgegen",
+          "body": "Wenn Sie zuerst zum Herrenhaus gehen, liegen zwischen Ihnen und jedem Block vier Brutes. Ziehen Sie stattdessen eine Schlaufe um Ihr Pad."
+        },
+        {
+          "title": "Das Luftschiff zu spät rufen",
+          "body": "Eine volle Packung, die Sie nie aufgeben, ist nichts wert. Rufen Sie bei vierzig Prozent an."
+        },
+        {
+          "title": "Während des Countdowns auf dem Pad stehen",
+          "body": "Jeder auf der Karte kann ein aufgerufenes Pad sehen. Warten Sie in Deckung in der Nähe und rennen Sie beim Aufsetzen hinein."
+        },
+        {
+          "title": "Bringen Sie Ausrüstung mit, die Sie nicht ersetzen können",
+          "body": "Ein Erstausstattungssatz sollte üblich oder ungewöhnlich sein. Bewahren Sie die seltenen Stücke für einen Lauf auf, von dem Sie wissen, dass Sie ihn herausholen können."
+        }
+      ]
+    },
+    {
+      "id": "where-to-go-next",
+      "title": "Wohin als nächstes: Gegenstände, Talente, Karten, Ausrüstungen",
+      "body": "Sobald Ihre erste Extraktion abgeschlossen ist, übernimmt der Rest der Site. Die [Gegenstandsliste](/items/) gibt jeder Waffe, jeder Munitionsladung und jedem Herstellungsreagenz ihre Werte, Rezepte und ein werthaltiges Urteil. Der [Talents-Leitfaden](/talents/) erklärt den Baum, Stufe für Stufe, und was jeder Knoten an der Waffe, die Sie halten, ändert. Der [Kartenführer](/maps/) zählt alle Containertypen, Luftschiffe und Feinde in allen drei Regionen. Der [Loadouts-Leitfaden](/loadouts/) stellt ein komplettes Kit für jeden Spielstil zusammen, sobald Sie aus dem Starter-Kit herausgewachsen sind. Wenn ein Begriff neu ist – Fougasse, Wipe, Missive – wird er im [Glossar](/glossary/) definiert."
+    },
+    {
+      "id": "day-one",
+      "title": "Tag eins, in fünf Schritten",
+      "body": "Wenn Sie noch nie gespielt haben, erklärt [HUNGER von Good Fun Corp: das Spiel und wie man es spielt](/hunger-good-funcorp/), was das Spiel ist und wie seine Mechanik funktioniert – die folgenden fünf Schritte machen danach mehr Sinn. Sie sind den ganzen ersten Abend, in der Reihenfolge:",
+      "steps": [
+        {
+          "title": "Wählen Sie einen Wohnraum, keinen Bau",
+          "body": "Dein Build ergibt sich später aus Talenten und Ausrüstung; Bei der Living-Wahl geht es wirklich darum, welche Handwerkslinie Sie zuerst eröffnen können. Der [Berufsführer](/Berufe/) vergleicht alle sechs und listet jede Freischaltung auf."
+        },
+        {
+          "title": "Gehen Sie zunächst unbewaffnet durch die Sarlat Farm",
+          "body": "Machen Sie Ihre erste Expedition zu einem Sammellauf. Eisen, Salpeter und Beinwell liegen in den Trögen und Schränken der Farm, und der Bodensatz auf Sarlat erscheint langsam genug wieder, dass man ihn einfach überholen kann."
+        },
+        {
+          "title": "Lerne die Hungeruhr",
+          "body": "Hunger zehrt an der Ausdauer, bevor er die Gesundheit raubt, und ein toter Sprint mit leerem Magen endet im schlimmsten Moment. Essen Sie vor dem Sprint, nicht danach – beim Kochen im Camp werden die Rationen nach Kostenvoranschlag berechnet."
+        },
+        {
+          "title": "Früh und hässlich extrahieren",
+          "body": "Rufen Sie das Luftschiff, sobald Ihr Rucksack es wert ist, verloren zu gehen. Eine frühe Entnahme bei 40 Prozent Füllung ist besser als eine volle Packung, die Sie nie aufgeben."
+        },
+        {
+          "title": "Einmal absichtlich sterben",
+          "body": "Der Tod bewahrt deine Talente und deinen Fortschritt; Du verlierst das Expeditionspaket. Sobald Sie den Verlustbildschirm gesehen haben, ist das Risiko nicht mehr beängstigend, sondern rechnerisch."
+        }
+      ]
+    },
+    {
+      "id": "bring",
+      "title": "Was Sie zur ersten Expedition mitbringen sollten",
+      "body": "Fünf Slots, alle mit gewöhnlicher oder ungewöhnlicher Ausrüstung.",
+      "items": [
+        {
+          "title": "Eine Keule oder eine Steinschlosspistole",
+          "body": "Auf Sarlat reicht eine Waffe, und dem Streitkolben geht nie das Pulver aus. Beide Links tragen ihre Statistiken und Rezepte: die Steinschlosspistole und den Streitkolben."
+        },
+        {
+          "title": "Zwei Feldverbände",
+          "body": "Fünfunddreißig Gesundheit über jeweils vier Sekunden. Sie stoppen leichte Blutungen, wofür Dregs eigentlich zuständig sind."
+        },
+        {
+          "title": "Ein Dietrich",
+          "body": "Bronzeschlösser sind das meiste, was einem Anfänger begegnet; Eine Spitzhacke bearbeitet ungefähr zehn davon, bevor sie zerbricht."
+        },
+        {
+          "title": "Ein Pulverhorn",
+          "body": "Zwanzig Ladungen und es dient gleichzeitig als Herstellungsreagenz, sobald Sie eine Büchsenmacherlinie öffnen."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Wo jedes Stück erklärt wird",
+          "body": "Vollständige Statistiken, Rezepte und ein wertvolles Urteil für jeden Sitzplatz auf der Artikelseite; Auf der Seite [wie man Karten in Hunger bekommt](/maps/) wird erklärt, mit welcher Karte Sie beginnen und wo sich die Extraktionspunkte befinden, und auf der Seite [Waffen in Hungerspiel](/items/) werden der Schaden, die Feuerrate und die Reichweite jeder Waffe verglichen."
+        },
+        {
+          "title": "Wenn Sie aus einem Starter-Kit herauswachsen",
+          "body": "Sobald Sie aus einem Starter-Kit herausgewachsen sind, können Sie auf der Seite [hunger builds](/loadouts/) ein vollständiges Kit für jeden Spielstil erstellen. Wenn Ihnen ein Begriff auf dieser Seite neu ist – Fougasse, Wipe, Missive –, gibt das [Glossar](/glossary/) jeden Begriff in einfachen Worten wieder."
+        }
+      ]
+    },
+    {
+      "id": "first-extraction",
+      "title": "Ihre erste Extraktion, ohne zu campen",
+      "body": "Ein sogenanntes Luftschiff zeigt jedem Spieler auf der Karte einen Countdown an, wodurch das Pad vor dem Aufsetzen etwa eine Minute lang zum gefährlichsten Punkt auf der Karte wird. Die Theke ist kein Talent oder Trick – es ist die Entscheidung, dort zu stehen.",
+      "items": [
+        {
+          "title": "Rufen Sie aus der Deckung an, warten Sie von weiter weg",
+          "body": "Rufen Sie das Luftschiff neben dem Pad an und beobachten Sie dann, wie der Countdown aus dreißig oder vierzig Metern Entfernung abläuft, in einer Türöffnung oder an einer Baumgrenze."
+        },
+        {
+          "title": "Kommen Sie zu spät, landen Sie auf der Flucht",
+          "body": "Betreten Sie in den letzten Sekunden des Countdowns das Pad. Wer wartet, hat sich bereits auf eine Position festgelegt; das hast du nicht."
+        },
+        {
+          "title": "Setzen Sie auf den Lauf, nicht auf den Stolz",
+          "body": "Wenn ein Block überwacht wird, gehen Sie zu einem anderen. Jede Region verfügt über mehrere Luftschiffe – die Zählungen pro Region finden Sie auf der Kartenseite."
+        }
+      ]
+    },
+    {
+      "id": "fair-play",
+      "title": "Fairplay in der offenen Beta",
+      "body": "HUNGER enthält Easy Anti-Cheat und lief während der offenen Beta-Sitzungen vom 27. bis 29. November auf Kernel-Ebene. Wir überprüfen den Anti-Cheat-Status nach jeder Nachricht erneut – die Aktualisierungsseite enthält den Live-Check. Das vollständige Bild – was tatsächlich funktioniert und was dazu führt, dass Sie gesperrt werden – finden Sie auf unserer Seite [Hunger-Cheats](/cheats/). Was folgt, ist die gesamte Haltung dieses Leitfadens zum Spiel:",
+      "items": [
+        {
+          "title": "Keine Cheats, keine Exploits",
+          "body": "Radare, Textur-Hacks und Item-Dupes enden in einem Verbot, das kein Guide rückgängig machen kann. In dieser Anleitung wird das Spiel im Lieferzustand behandelt, nicht das Spiel, für das ein Cheat-Anbieter wirbt."
+        },
+        {
+          "title": "Melden Sie sich, üben Sie keine Vergeltung aus",
+          "body": "Melden Sie mutmaßliche Cheats über den In-Client-Bericht von Steam und die offiziellen Kanäle des Spiels, die beide in den unten stehenden Quellen verlinkt sind. Einen Betrüger aus Rache zu jagen, kostet dich das Rudel ein zweites Mal."
+        },
+        {
+          "title": "Camping ist legal; Der Zähler läuft",
+          "body": "Extraktionscamping ist eine legale Strategie mit einem rechtlichen Gegenstück, das im Extraktionsabschnitt oben beschrieben wird. Nichts auf dieser Seite hilft Ihnen, einen anderen Spieler zu betrüben, und nichts muss es tun."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Quellen für diese Seite",
+      "body": "Jeder oben genannte Anspruch geht auf einen dieser Ansprüche zurück, jeder mit seinem eigenen Prüfdatum.",
+      "table": {
+        "columns": [
+          "Quelle",
+          "Verwendet für",
+          "Geprüft"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Steam-Store-Seite – Good Fun Corp",
+              "Spielbeschreibung, Early Access-Datum, Easy Anti-Cheat-Liste",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Offizielle Website – playhunger.com",
+              "Die Livings und der Chateau-Rahmen",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://playhunger.com/"
+          },
+          {
+            "cells": [
+              "Steam-Community-Hub",
+              "Neuigkeiten und Spielerberichte zum Beta-Start",
+              "2. Dezember 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://steamcommunity.com/app/1752080/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "last-checked",
+      "title": "Wann dieser Leitfaden das letzte Mal überprüft wurde",
+      "body": "Dieser Einsteigerleitfaden wurde zuletzt am 2. Dezember 2026 mit dem offenen Beta-Build verglichen, der vom 27. bis 29. November 2026 lief. Die Anzahl der Karten, Container und Gegenstände stammt aus der Umfrage der Website vom 27. bis 29. November 2026, die am 1. Dezember 2026 abgeschlossen wurde. Early Access wird am 3. Dezember 2026 auf Steam freigeschaltet; Wenn ein Schreiben eine Nummer ändert, benennt die [Aktualisierungsseite](/updates/) die Änderung und diese Seite erhält ein neues Prüfdatum."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kann ich HUNGER alleine spielen oder sind es nur Gruppen?",
+      "answer": "Solowerke. Es gibt eine Proximity-Stimme und die Trupps sind stärker, aber jede Empfehlung auf dieser Seite – zuerst einsammeln, früh abholen, spät am Ziel ankommen – ist für eine Solo-Expedition geschrieben."
+    },
+    {
+      "question": "Verliere ich alles, wenn ich sterbe?",
+      "answer": "Du verlierst den Rucksack, den du auf dieser Expedition dabei hattest. Talente, Chateau Fortschritt und angesammelte Ausrüstung überleben, weshalb ein absichtlich früher Tod auf der Tagesliste steht."
+    },
+    {
+      "question": "Ist der Anfängerleitfaden nach einem Patch gültig?",
+      "answer": "Die Schritte überleben Patches; Die Zahlen dürfen nicht. Wenn eine Nachricht Beute-, Extraktions- oder Anti-Cheat-Daten ändert, listet die Aktualisierungsseite den Unterschied auf und die betroffenen Seiten erhalten ein neues Prüfdatum."
+    },
+    {
+      "question": "Kostet es Geld, das Spiel auszuprobieren?",
+      "answer": "HUNGER erscheint am 3. Dezember 2026 auf Steam bei Early Access; Die offene Beta lief vom 27. bis 29. November 2026 kostenlos auf Steam und wurde beendet. Dieser Leitfaden ist kostenlos und es gibt keine kostenpflichtige Stufe."
+    },
+    {
+      "q": "Was sollte ich als Erstes in HUNGER tun?",
+      "a": "Wählen Sie ein beliebiges Lebewesen aus, nehmen Sie ein günstiges Set gewöhnlicher Ausrüstung mit und setzen Sie es auf der Sarlat-Farm für einen Sammellauf ein. Kämpfen Sie nicht auf Ihrer ersten Expedition: Plündern Sie die Ränder und rufen Sie frühzeitig ein Luftschiff."
+    },
+    {
+      "q": "Wie lange dauert eine erste Extraktion?",
+      "a": "Ungefähr zehn Minuten, wenn Sie eine kleine Schleife plündern und das Luftschiff rufen, wenn Ihr Rucksack zu einem Drittel voll ist. Die Site verfügt über keine gemessene Zahl der Raid-Längen aus ihrer Umfrage; Dieser Wert wird überprüft."
+    },
+    {
+      "q": "Ist Sarlat Farm gut für Anfänger?",
+      "a": "Ja. Seine Abschaum erscheinen langsam genug wieder, um hinauszugehen, und seine Beute liegt in Trögen und Schränken entlang der Hauptstraße. Vermeiden Sie das Herrenhaus und die Scheune, wo vier Brutes patrouillieren."
+    }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "HUNGER Anfängerleitfaden",
+    "about": "HUNGER Anfängerleitfaden: Schritte vom ersten Tag, erste Extraktion, Fairplay"
+  }
+}
