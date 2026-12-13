@@ -524,6 +524,7 @@ button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
     --surface-alt:#221e1a;
     --surface-raised:#2a2521;
     --edge:rgba(255,240,220,.12);
+    --edge-field:#85785f; /* form-field border: 4.1:1 on --surface and --surface-alt (WCAG 1.4.11) */
     --line:rgba(255,240,220,.10);
     --band:rgba(255,240,220,.035);
     --radius:14px;
@@ -619,7 +620,7 @@ button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
   :is(.btn,.btn-primary,.btn-wide,.btn-invert,.legend-toggle,.delta-toggle,.clear-btn,.nav-toggle,.region-tab):active{transform:translateY(1px);filter:brightness(.96)}
   .btn-invert{background:var(--surface-raised);color:var(--text);border:1px solid var(--edge)}
   :is(.btn,.btn-primary,.btn-wide,.btn-invert,.legend-toggle,.delta-toggle,.clear-btn):focus-visible,.search-input:focus-visible,.field-select:focus-visible,nav.main a:focus-visible{box-shadow:var(--focus);outline:none}
-  .search-input,.field-select,.field input,.field select{min-height:44px;border-radius:var(--radius-control);border:1px solid var(--edge);background:var(--surface-alt);color:var(--text);padding:0 14px;font:inherit;font-size:.95rem;box-shadow:var(--shadow-card);transition:border-color .15s,background-color .15s,box-shadow .15s}
+  .search-input,.field-select,.field input,.field select{min-height:44px;border-radius:var(--radius-control);border:1px solid var(--edge-field);background:var(--surface-alt);color:var(--text);padding:0 14px;font:inherit;font-size:.95rem;box-shadow:var(--shadow-card);transition:border-color .15s,background-color .15s,box-shadow .15s}
   .search-input::placeholder{color:var(--text-quiet);opacity:.8}
   .search-input:hover,.field-select:hover{border-color:rgba(255,240,220,.24)}
   .search-input:focus,.field-select:focus{border-color:#e0a84c;background:var(--surface);outline:none;box-shadow:var(--focus)}
