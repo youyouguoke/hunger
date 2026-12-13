@@ -99,6 +99,11 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
   // (the tool is the first screen); every other section keeps the copy's
   // array order, and the closing band stays last.
   const flow = sections.filter((section) => section.id !== "closing" && section.id !== "live-data");
+  // The five coverage sections share one anchor (#coverage) between
+  // first-five and how-we-verify; every other section stays outside it.
+  const COVER_SECTION_IDS = ["weapons", "talents-loadouts", "maps-guide", "updates-log", "guides"];
+  const coverStart = flow.findIndex((section) => COVER_SECTION_IDS.includes(section.id));
+  const coverEnd = coverStart + COVER_SECTION_IDS.length;
 
   const hero = (
     <section className="hero" id="top">
@@ -389,7 +394,11 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           strings={strings.returnPath}
         />
         {liveData ? renderSection(liveData, -1) : null}
-        {flow.map(renderSection)}
+        {flow.slice(0, coverStart).map(renderSection)}
+        {/* One anchor for the coverage band, so a link to #coverage lands on
+            the first tile section. */}
+        <div id="coverage">{flow.slice(coverStart, coverEnd).map(renderSection)}</div>
+        {flow.slice(coverEnd).map(renderSection)}
         {faq}
         {closingBand}
       </main>

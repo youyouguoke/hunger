@@ -486,7 +486,7 @@ button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
 @media (min-width:901px){
   #main > section.section{padding-block:var(--space-5) var(--space-4)}
   #gallery .gallery-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
-  #coverage .cover-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  #main > #coverage > section.section{padding-block:var(--space-5) var(--space-4)}
   .closing{padding-block:var(--space-5) var(--space-4)}
   .tips-row{gap:var(--space-6)}
   .steps{gap:var(--space-4)}
