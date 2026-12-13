@@ -186,7 +186,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           <h2 id="heading-closing">{renderCopy(closing.title)}</h2>
           <p>{renderCopy(closing.body ?? "")}</p>
         </div>
-        <a className="btn btn-invert" href="#guides">
+        <a className="btn btn-invert" href="#live-data">
           {closing.ctaLabel ?? "Browse the guide index"}
         </a>
       </div>
