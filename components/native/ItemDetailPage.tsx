@@ -11,7 +11,7 @@ function itemBlock(item: Item, kind: "stats" | "recipe" | "where" | "sources"): 
   if (kind === "stats") {
     return (
       <dl className="stat-list">
-        {item.stats.map((stat) => (
+        {(item.stats ?? []).map((stat) => (
           <div className="stat-row" key={stat.label}>
             <dt>{stat.label}</dt>
             <dd>{stat.value}</dd>
@@ -36,7 +36,7 @@ function itemBlock(item: Item, kind: "stats" | "recipe" | "where" | "sources"): 
     );
   }
   if (kind === "where") {
-    if (item.containers.length === 0) {
+    if (!item.containers?.length) {
       return <p>Crafted, not looted — container shares do not apply here. Come by it at a bench named above.</p>;
     }
     return (
@@ -51,7 +51,7 @@ function itemBlock(item: Item, kind: "stats" | "recipe" | "where" | "sources"): 
           </thead>
           <tbody>
             {REGIONS.map((region) => {
-              const share = containerShare(region, item.containers);
+              const share = containerShare(region, item.containers ?? []);
               return (
                 <tr key={region.id}>
                   <th scope="row">{region.name}</th>
@@ -67,7 +67,7 @@ function itemBlock(item: Item, kind: "stats" | "recipe" | "where" | "sources"): 
           A share is not a drop chance — the game publishes no rates, so this page will not pretend to know one.
         </p>
         <ul className="landmark-list">
-          {item.landmarks.map((entry) => (
+          {(item.landmarks ?? []).map((entry) => (
             <li key={entry.map}>
               <strong>{REGIONS.find((region) => region.id === entry.map)?.name ?? entry.map}:</strong> {entry.places.join(", ")}
             </li>
@@ -138,7 +138,7 @@ export function ItemDetailPage({ route, config }: NativeRouteProps) {
       </>
     );
   }
-  const related = item.related
+  const related = (item.related ?? [])
     .map((relatedSlug) => itemBySlug(relatedSlug))
     .filter((relatedItem): relatedItem is NonNullable<typeof relatedItem> => Boolean(relatedItem));
   const relatedNames = related.map((rel) => rel.name);

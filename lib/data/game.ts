@@ -191,7 +191,7 @@ export function keyTierTotal(tier: (typeof KEY_TIERS)[number]): number {
  * chance — the page copy must keep saying so (no probability promises).
  */
 export function containerShare(region: RegionData, kinds: string[]): { count: number; pct: number } {
-  const count = kinds.reduce((sum, kind) => sum + (region.containers[kind] ?? 0), 0);
+  const count = (kinds ?? []).reduce((sum, kind) => sum + (region.containers[kind] ?? 0), 0);
   const total = regionContainerTotal(region);
   return { count, pct: Math.round((count / total) * 1000) / 10 };
 }
