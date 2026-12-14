@@ -23,12 +23,12 @@
     {
       "id": "third-parties",
       "title": "Third parties",
-      "body": "The site runs on a static host and a domain registrar, and visit measurement runs through Google Tag Manager. That is the whole list today: display advertising, planned through the ad network Adsterra, is not switched on yet. When it is switched on, Adsterra joins this list together with a cookie notice and an opt-out, and this page says so in the same update that turns advertising on — from that update on, the opt-out stops this browser's ad code server-side, before any ad script loads."
+      "body": "The site runs on a static host and a domain registrar, and visit measurement runs through Google Tag Manager. That is the whole list today: display advertising through the ad network Adsterra, which runs in fixed placements and loads only after you click “Allow ads” on the consent banner (a choice you can withdraw on the Cookies page at any time)."
     },
     {
       "id": "your-rights",
       "title": "Your rights",
-      "body": "You can ask what a message of yours contains, or have it deleted, through the contact form or by email to hello@hungergameguide.com. California visitors: if advertising later deploys, a sale or sharing notice and an opt-out link will appear here as required by the CCPA/CPRA."
+      "body": "You can ask what a message of yours contains, or have it deleted, through the contact form or by email to hello@hungergameguide.com. California visitors: advertising is on, so this is the sale or sharing notice and opt-out the CCPA/CPRA requires: withdraw consent on the Cookies page and no ad script loads."
     }
   ],
   "schema": {

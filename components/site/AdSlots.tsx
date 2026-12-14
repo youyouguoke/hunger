@@ -1,22 +1,14 @@
-// Ad-network monetization structure (owner principle P26 / done-criteria D10,
-// ads-only per T6 — no paid tier anywhere). Three placements per page, one
-// instance each, exactly where the contract allows them:
-//   1. popunder loader injected before </head>  (every page, production only)
-//   2. social-bar loader injected above </body> (every page, production only)
-//   3. native banner widget in the body, only at the placements the pricing
-//      contract allows: after a detail page's body, the desktop sidebar of a
-//      table page, and the bottom of the updates page.
-//
-// The owner's ad network is not connected yet (no publisher id in Studio), so
-// `siteConfig.ads` is undefined and every component here renders nothing at
-// all — no script tags, no banner, no consent prompt — and the site works
-// exactly as it does today (owner decision, 2026-12-02). When the owner
-// connects the network, the fields below are filled and these slots go live
-// without another code change. Ad scripts load only after the visitor's
-// functional ad-consent choice (cookies page contract), which is remembered
-// locally and withdrawable from the banner's own controls.
-
-"use no components directive here — this file is server-safe; the client parts are marked.";
+// Ad-network monetization (owner principle P48, ads-only per T6 — no paid
+// tier anywhere). Two placements, one instance each, exactly where the
+// network asks for them:
+//   1. Adsterra Popunder, injected once into <head>
+//   2. Adsterra Social Bar, injected once at the end of <body>
+// Both codes come from lib/site-config.json "ads" (popunderUrl,
+// socialBarUrl). AdScriptMount injects them only after the visitor clicks
+// "Allow ads" in the consent banner (localStorage key hgg.ad-consent,
+// withdrawable on the Cookies page); no backend secret is involved and no
+// native banner is configured (the owner declined it). With a URL missing
+// that slot renders nothing.
 
 import { AdConsentGate, AdScriptMount, type AdSlotPlacement } from "./AdScriptMount";
 
