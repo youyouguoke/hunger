@@ -555,11 +555,11 @@
       "coverageMode": "direct_screen",
       "publicExposure": true,
       "role": "guide",
-      "title": "HUNGER Loadouts — Weapon & Talent Kits per Playstyle",
-      "description": "Ready-to-copy HUNGER loadouts for each playstyle: cheap starter kit, cautious solo extraction, aggressive push — built from measured stats with budget swaps.",
+      "title": "HUNGER Builds & Loadouts — Hunger Builds by Playstyle",
+      "description": "Hunger builds explained and ready to copy: melee brawler, black-powder ranged, stealth scavenging and gathering, each pointing at real talent nodes and gear, plus cheap starter loadouts.",
       "index": true,
       "navLabel": "Loadouts",
-      "lastModified": "2026-12-07",
+      "lastModified": "2026-12-14",
       "canonical": "/loadouts/"
     },
     {
@@ -600,10 +600,10 @@
       "contentKey": "cheats",
       "role": "guide",
       "title": "HUNGER Cheats 2026 — What Gets Banned & Legit Shortcuts",
-      "description": "What players call cheats in HUNGER, what Easy Anti-Cheat blocks during open beta, and the legit settings, builds and routes that give the same edge — dated and sourced.",
+      "description": "Are there HUNGER cheats in 2026 or 2027? The patch-record evidence on Easy Anti-Cheat and bans, forum hack rumours, how to report a suspected cheater, and legit ways to get stronger.",
       "index": true,
       "navLabel": "Cheats & Shortcuts",
-      "lastModified": "2026-12-10",
+      "lastModified": "2026-12-14",
       "canonical": "/cheats/"
     }
   ],
