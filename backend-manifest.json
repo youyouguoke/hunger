@@ -12,14 +12,24 @@
       "metered": false,
       "response_schema": {
         "type": "object",
-        "properties": { "ok": { "type": "boolean" } }
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          }
+        }
       },
       "idempotency": "idempotent (liveness probe, no storage)",
       "side_effects": "none",
       "samples": [
         {
-          "request": { "params": {}, "query": {}, "body": {} },
-          "response": { "ok": true }
+          "request": {
+            "params": {},
+            "query": {},
+            "body": {}
+          },
+          "response": {
+            "ok": true
+          }
         }
       ],
       "note": "Backend smoke liveness probe: JSON 200 {ok:true}, answered before the visitor-redirect branch so GET still gets JSON."
@@ -32,25 +42,67 @@
       "metered": false,
       "request_schema": {
         "type": "object",
-        "required": ["email", "topic", "message"],
+        "required": [
+          "email",
+          "topic",
+          "message"
+        ],
         "properties": {
-          "name": { "type": "string", "maxLength": 100 },
-          "email": { "type": "string", "format": "email", "maxLength": 200 },
-          "topic": { "type": "string", "enum": ["correction", "question", "privacy"] },
-          "message": { "type": "string", "minLength": 1, "maxLength": 4000 }
+          "name": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "email": {
+            "type": "string",
+            "format": "email",
+            "maxLength": 200
+          },
+          "topic": {
+            "type": "string",
+            "enum": [
+              "correction",
+              "question",
+              "privacy"
+            ]
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000
+          }
         }
       },
       "response_schema": {
         "type": "object",
-        "properties": { "ok": { "type": "boolean" }, "received": { "type": "boolean" } }
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "received": {
+            "type": "boolean"
+          }
+        }
       },
       "errors": {
-        "400": { "error": "invalid_input", "detail": "field-level validation messages" },
-        "429": { "error": "rate_limited", "detail": "per-visitor IP limit, Retry-After header set" },
-        "503": { "error": "storage_unavailable", "detail": "D1 unreachable" }
+        "400": {
+          "error": "invalid_input",
+          "detail": "field-level validation messages"
+        },
+        "429": {
+          "error": "rate_limited",
+          "detail": "per-visitor IP limit, Retry-After header set"
+        },
+        "503": {
+          "error": "storage_unavailable",
+          "detail": "D1 unreachable"
+        }
       },
       "idempotency": "none (each submission is a new row)",
-      "rate_limit": { "window": "10min", "max_per_ip": 3, "daily_max_per_ip": 20 },
+      "rate_limit": {
+        "window": "10min",
+        "max_per_ip": 3,
+        "daily_max_per_ip": 20
+      },
       "side_effects": "inserts one row into shipsite_contact_messages in D1 (binding DB)",
       "samples": [
         {
@@ -64,7 +116,10 @@
               "message": "Backend smoke contract sample; stored in the throwaway smoke D1 only."
             }
           },
-          "response": { "ok": true, "received": true }
+          "response": {
+            "ok": true,
+            "received": true
+          }
         }
       ],
       "note": "Platform fixed path (not a parallel route). 202 {ok, received} on success; GET redirects to /contact/."
@@ -77,20 +132,41 @@
       "metered": false,
       "request_schema": {
         "type": "object",
-        "required": ["name"],
+        "required": [
+          "name"
+        ],
         "properties": {
-          "name": { "type": "string", "minLength": 1, "maxLength": 64 },
-          "path": { "type": "string", "maxLength": 200 },
-          "props": { "type": "object" }
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "path": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "props": {
+            "type": "object"
+          }
         }
       },
       "response_schema": {
         "type": "object",
-        "properties": { "ok": { "type": "boolean" } }
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          }
+        }
       },
       "errors": {
-        "400": { "error": "invalid_input or worker_only_event", "detail": "missing name, or a browser-sent reserved event name" },
-        "503": { "error": "storage_unavailable", "detail": "D1 unreachable" }
+        "400": {
+          "error": "invalid_input or worker_only_event",
+          "detail": "missing name, or a browser-sent reserved event name"
+        },
+        "503": {
+          "error": "storage_unavailable",
+          "detail": "D1 unreachable"
+        }
       },
       "idempotency": "none (each event is a new row)",
       "side_effects": "inserts one row into shipsite_events in D1 (binding DB)",
@@ -99,9 +175,17 @@
           "request": {
             "params": {},
             "query": {},
-            "body": { "name": "page_view", "path": "/", "props": { "source": "smoke" } }
+            "body": {
+              "name": "page_view",
+              "path": "/",
+              "props": {
+                "source": "smoke"
+              }
+            }
           },
-          "response": { "ok": true }
+          "response": {
+            "ok": true
+          }
         }
       ],
       "note": "The site's own event store (owner-accounts.md); aggregate pages send no session id, so sid stays NULL. 202 {ok:true} on success; GET redirects to /. Reserved worker_only_event names sent from a browser are refused with 400."
@@ -115,17 +199,31 @@
       "response_schema": {
         "type": "object",
         "properties": {
-          "status": { "type": "string" },
-          "checked_at": { "type": "string" },
-          "source_url": { "type": "string" }
+          "status": {
+            "type": "string"
+          },
+          "checked_at": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string"
+          }
         }
       },
       "idempotency": "idempotent (cached upstream read, 30-minute cache)",
       "side_effects": "none (read-only fetch of the public Steam news feed, cached in the isolate)",
       "samples": [
         {
-          "request": { "params": {}, "query": {}, "body": {} },
-          "response": { "status": "string", "checked_at": "string", "source_url": "string" }
+          "request": {
+            "params": {},
+            "query": {},
+            "body": {}
+          },
+          "response": {
+            "status": "string",
+            "checked_at": "string",
+            "source_url": "string"
+          }
         }
       ],
       "note": "The updates page's live anti-cheat line (parity P6): JSON for the page's own fetch, answered before the human-redirect branch. Falls back to the last cached payload on upstream failure."
@@ -147,9 +245,14 @@
         "ip_hash": "TEXT",
         "created_at": "TEXT NOT NULL"
       },
-      "indexes": ["idx_contact_created_at (created_at)"],
+      "indexes": [
+        "idx_contact_created_at (created_at)"
+      ],
       "retention": "until replied and no longer needed, or on visitor request",
-      "readers": ["site Worker (write only)", "owner's Studio inbox"],
+      "readers": [
+        "site Worker (write only)",
+        "owner's Studio inbox"
+      ],
       "ownership": "site owner"
     },
     {
@@ -166,7 +269,9 @@
       },
       "indexes": [],
       "retention": "site lifetime; snapshot rollback replaces rows",
-      "readers": ["site Worker renders pages from it"],
+      "readers": [
+        "site Worker renders pages from it"
+      ],
       "ownership": "site owner; every fact traceable to a named source with observation date"
     },
     {
@@ -181,9 +286,14 @@
         "occurred_at": "TEXT NOT NULL",
         "sid": "TEXT"
       },
-      "indexes": ["idx_events_occurred_at (occurred_at)"],
+      "indexes": [
+        "idx_events_occurred_at (occurred_at)"
+      ],
       "retention": "site lifetime; aggregate pages store no session id (sid stays NULL)",
-      "readers": ["site Worker (write only)", "owner's analytics review"],
+      "readers": [
+        "site Worker (write only)",
+        "owner's analytics review"
+      ],
       "ownership": "site owner"
     }
   ],
@@ -206,12 +316,13 @@
       "forward_only": true
     }
   ],
-  "secret_names": [
-    "ADSTERRA_POPUNDER_CODE",
-    "ADSTERRA_SOCIAL_BAR_CODE"
-  ],
+  "secret_names": [],
   "new_services": [],
-  "external_hosts": ["www.googletagmanager.com (page-loaded GTM tag, not a Worker call)", "ads.adiq-platform / Adsterra delivery hosts (page-loaded ad scripts, not Worker calls)", "api.steampowered.com (public Steam news feed read by GET /api/updates/eac, no key)"],
+  "external_hosts": [
+    "www.googletagmanager.com (page-loaded GTM tag, not a Worker call)",
+    "abscloud.org, bauval.org (page-loaded Adsterra scripts)",
+    "api.steampowered.com (public Steam news feed read by GET /api/updates/eac, no key)"
+  ],
   "acceptance_tests": [
     "GET /, /updates/, /maps/, /talents/, /methodology/, /about/, /contact/, /privacy/, /terms/, /cookies/ each return 200",
     "GET /api/health returns 200 {ok:true}",
@@ -225,7 +336,7 @@
   ],
   "deferred_acceptance_items": [
     "custom domain, domain mailbox and email sender are purchased at launch (production only, not a build or preview requirement)",
-    "Adsterra Popunder and Social Bar scripts are wired production-only in fixed placements (</head> and </body>) and go live once the owner saves ADSTERRA_POPUNDER_CODE and ADSTERRA_SOCIAL_BAR_CODE; the cookie consent banner activates with them per monetization contract mon-impl-2"
+    "Adsterra Popunder and Social Bar scripts are live in fixed placements (</head> and </body>) from lib/site-config.json ads.popunderUrl / ads.socialBarUrl, injected once per page only after the visitor allows ad scripts (consent banner, localStorage key hgg.ad-consent) per monetization contract mon-impl-2"
   ],
   "blockers": []
 }

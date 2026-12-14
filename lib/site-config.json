@@ -1621,5 +1621,9 @@
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "hungergameguide.com"
     }
+  },
+  "ads": {
+    "popunderUrl": "https://abscloud.org/1/ea7307e0d9ddd04ddc92870013fd0813",
+    "socialBarUrl": "https://bauval.org/14/1ed07fbea6a5f32e3768d6687b9ccf49"
   }
 }

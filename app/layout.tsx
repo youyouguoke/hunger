@@ -20,11 +20,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <AnalyticsTags />
       {children}
       {/* Ad chrome (P26): the consent prompt and the siteConfig.ads mounts.
-          It renders nothing: this site's Adsterra wiring is the backend
-          secrets ADSTERRA_POPUNDER_CODE / ADSTERRA_SOCIAL_BAR_CODE, injected
-          by worker.mjs before </head> / </body> on production pages only
-          (owner requests orq_r10f0y3w11, orq_rhqsn11aav). Keeping this mount
-          silent is what stops the two paths from ever double-injecting. */}
+          The Adsterra Popunder and Social Bar codes come from
+          lib/site-config.json "ads" (popunderUrl, socialBarUrl); AdScriptMount
+          injects each once per page - popunder into head, social bar into
+          body - only after the visitor clicks "Allow ads" (owner requests
+          orq_r10f0y3w11, orq_rhqsn11aav, orq_r1vmkgi35z). No backend secret
+          is involved. */}
       <AdChrome ads={readAdsConfig(siteConfig)} />
     </>
   );
