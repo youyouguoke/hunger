@@ -1,0 +1,142 @@
+{
+  "title": "HUNGER Glossaire — Chaque terme en mots simples (non officiel)",
+  "description": "Définitions en termes simples de chaque terme HUNGER que vous rencontrez dans les guides et les notes de mise à jour : extraction, nettoyage, hiérarchisation, rechargement et bien plus encore. Guide des fans non officiel, avec date de vérification.",
+  "h1": "HUNGER Glossaire — Chaque terme, en termes simples",
+  "heroText": "Chaque terme utilisé par les guides de ce site, défini par une phrase simple chacun, par ordre alphabétique. Chaque entrée renvoie à la page qui couvre le terme en profondeur, et tout ce qu'une missive récente a modifié est marqué afin que vous n'appreniez jamais une définition obsolète. Dernière vérification le 2 décembre 2026.",
+  "ctas": [
+    {
+      "label": "Parcourez la liste des articles",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Lire le guide du débutant",
+      "href": "/beginners-guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-use",
+      "title": "Comment utiliser ce glossaire",
+      "body": "Les entrées sont classées par ordre alphabétique, regroupées par lettre afin que vous puissiez numériser ou accéder directement à une lettre en cours de session. Chaque entrée est une définition en termes simples plus un seul lien vers la page qui couvre le terme en profondeur – les termes d'extraction et de carte mènent à la page des cartes, les termes des objets et des armes à la liste des objets, les termes des talents à la page des talents, les termes de jeu de base au guide du débutant et les termes des notes de mise à jour à la page des mises à jour. Si une définition dépend de numéros qui ont changé dans un correctif récent, l'entrée l'indique et pointe vers l'entrée de mise à jour plutôt que de citer des numéros qui peuvent déjà être anciens. Si vous êtes entièrement nouveau dans le jeu, [HUNGER par Good Fun Corp : le jeu et comment jouer](/hunger-good-funcorp/) explique ce que c'est, ses mécanismes et comment jouer avant de vous plonger dans les termes individuels."
+    },
+    {
+      "id": "a-c",
+      "title": "A–C",
+      "body": "",
+      "items": [
+        {
+          "title": "Buck et balle",
+          "body": "Une charge à chargement par la bouche qui tire une grosse balle avec une poignée de chevrotines, échangeant la précision contre une propagation qui pardonne une visée fragile. Les armes qui l'utilisent et ce que cela coûte par tir se trouvent sur la page des objets."
+        },
+        {
+          "title": "Chateau",
+          "body": "Votre port d'attache entre les expéditions, où vivent les équipements stockés, les lignes d'artisanat et les progrès. Rien de ce que vous construisez là-bas ne vous emporte dans un raid, et rien de ce que vous perdez lors d'un raid ne le touche. La procédure pas à pas du premier jour en parle dans le guide du débutant."
+        }
+      ]
+    },
+    {
+      "id": "d-e",
+      "title": "D–E",
+      "body": "",
+      "items": [
+        {
+          "title": "Dirigeable",
+          "body": "Le dirigeable que vous appelez pour extraire. En appeler un déclenche un compte à rebours que tous les joueurs sur la carte peuvent voir, ce qui fait de l'aire d'atterrissage l'endroit le plus contesté de toutes les régions. Les emplacements des pads et les décomptes par région se trouvent sur la page des cartes."
+        },
+        {
+          "title": "Dregs",
+          "body": "Les ennemis communs de la carte – lents, faibles seuls, dangereux en meute et enclins à infliger de légers saignements. Les régions qu’ils hantent et la vitesse à laquelle ils réapparaissent se trouvent sur la page des cartes."
+        },
+        {
+          "title": "Portée efficace",
+          "body": "Dans quelle mesure une arme inflige-t-elle encore tous ses dégâts avant que les chiffres ne chutent. Au-delà, vous dépensez de la poudre en plink. Modifié dans une missive récente – les distances actuelles par arme se trouvent dans l'entrée des mises à jour et les tableaux par arme sont sur la page des objets."
+        },
+        {
+          "title": "Extraction",
+          "body": "Quitter une expédition vivant avec votre meute, en appelant un dirigeable sur une plateforme. Meurs le premier et la meute est partie ; extrayez d'abord et il se met en banque. L'emplacement des pads se trouve sur la page des cartes, et toute l'habitude d'extraire tôt est couverte dans le guide du débutant."
+        }
+      ]
+    },
+    {
+      "id": "f-l",
+      "title": "F–L",
+      "body": "",
+      "items": [
+        {
+          "title": "Fougasse",
+          "body": "Un piège explosif improvisé enfoui dans le sol : placez-le sur un chemin et il fera l'embuscade pour vous. La recette et les dégâts se trouvent sur la page des objets."
+        },
+        {
+          "title": "Vivre",
+          "body": "L'un des six personnages jouables, chacun avec des métiers de départ et une voix. The Living définit votre première ligne de fabrication plus que votre style de combat ; le choix est détaillé dans le guide du débutant."
+        }
+      ]
+    },
+    {
+      "id": "m-p",
+      "title": "M–P",
+      "body": "",
+      "items": [
+        {
+          "title": "Missive",
+          "body": "Le nom du jeu pour une note de mise à jour officielle. Lorsqu'une missive arrive, ce site revérifie les pages concernées et publie le différentiel dans la journée – cet enregistrement est affiché sur la page des mises à jour."
+        },
+        {
+          "title": "Corne à poudre",
+          "body": "Un conteneur transporté de charges de poudre à canon qui alimente vos armes à feu et sert également de réactif de fabrication une fois que vous ouvrez une ligne Gunsmith. Les statistiques et les utilisations sont sur la page des objets."
+        }
+      ]
+    },
+    {
+      "id": "r-t",
+      "title": "R–T",
+      "body": "",
+      "items": [
+        {
+          "title": "Rareté",
+          "body": "La qualité des bandes de couleur d'un article, du commun vers le haut. La rareté indique à quel point un objet est difficile à trouver, et non s'il vaut la peine d'être transporté – ce verdict se trouve sur la page des objets."
+        },
+        {
+          "title": "Recharger",
+          "body": "Le temps et l'animation nécessaires pour qu'une arme à feu soit prête à tirer à nouveau. Modifié dans une missive récente – les horaires mis à jour se trouvent dans l'entrée des mises à jour et les chiffres par arme se trouvent sur la page des objets."
+        },
+        {
+          "title": "Talents",
+          "body": "Une amélioration permanente du personnage qui survit à la mort, obtenue en jouant. Ce qui survit à un wipe et ce qui ne survit pas est expliqué sur la page des talents."
+        },
+        {
+          "title": "Niveau",
+          "body": "Le rang d'un objet ou d'une recette dans sa tranche de rareté — une manière de dire « mieux commun » ou « mieux rare » sans lister toutes les statistiques. Les tableaux de statistiques complets par niveau se trouvent sur la page des objets."
+        }
+      ]
+    },
+    {
+      "id": "u-w",
+      "title": "U–W",
+      "body": "",
+      "items": [
+        {
+          "title": "Essuyer",
+          "body": "Une réinitialisation, annoncée dans une missive, qui efface tout ou partie de la progression du joueur lorsqu'elle atterrit. Ce qu'un wipe prend et ce qu'il épargne est enregistré sur la page des mises à jour, et ce qui survit à la mort ordinaire est sur la page des talents."
+        }
+      ]
+    },
+    {
+      "id": "checked",
+      "title": "Dernière vérification et où en est ce guide",
+      "body": "Chaque définition de cette page a été vérifiée par rapport à la version actuelle et aux missives officielles le 2 décembre 2026, et la page reçoit une nouvelle date de vérification après chaque correctif touchant un terme. HUNGER est une marque commerciale de son développeur ; il s'agit d'un guide de fans non officiel sans affiliation, approbation ou implication de leur part."
+    },
+    {
+      "id": "corrections",
+      "title": "Il manque un terme ?",
+      "body": "Les notes de mise à jour évoluent plus rapidement que les dictionnaires. Si une missive utilise un mot que ce glossaire ne définit pas, envoyez-le via la page contact et il sera défini et vérifié lors du prochain passage."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Pourquoi certaines entrées disent-elles « modifié dans une missive récente » au lieu de donner les chiffres ?",
+      "answer": "Parce que citer un numéro dans un glossaire garantit qu’il deviendra obsolète. L'entrée renvoie à la page des mises à jour, où la différence a été vérifiée dans la journée suivant le correctif, et la page approfondie contient les chiffres actuels avec leur propre date de vérification."
+    }
+  ]
+}

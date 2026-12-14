@@ -259,10 +259,11 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
   // Locale pages get the primary nav projected into their language; nothing
   // else about the composition contract changes per locale.
   const switchLink = languageSwitcherLinks(normalizeRoutePath(route.path)).find((link) => !link.current);
+  const switchLinks = languageSwitcherLinks(normalizeRoutePath(route.path)).filter((link) => !link.current).map((link) => ({ label: link.label, href: link.href, hreflang: link.code }));
   const renderConfig: SiteConfig = locale
-    ? { ...config, language: locale.code, languageSwitch: switchLink ? { label: switchLink.label, href: switchLink.href, hreflang: switchLink.code } : undefined,
+    ? { ...config, language: locale.code, languageSwitch: switchLinks[0], languageSwitches: switchLinks,
         footerGroups: localeFooterGroups(locale), nav: localeNav(locale), navGroups: localeNavGroups(locale), navMore: localeNavMore(locale) }
-    : { ...config, languageSwitch: switchLink ? { label: switchLink.label, href: switchLink.href, hreflang: switchLink.code } : undefined };
+    : { ...config, languageSwitch: switchLinks[0], languageSwitches: switchLinks };
   const preview = isPreviewDeployment();
   const deployedVersionId = process.env.NEXT_PUBLIC_SHIPSITE_VERSION_ID ?? "unversioned";
   // No analytics, ads, sign-in or checkout script, preview notice or skip
@@ -270,7 +271,7 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
   // with the owner's connected accounts (.shipsite/plan/owner-accounts.md),
   // and QA measures the outcome.
   // A locale page (/de/maps/) is rendered by its primary page's interior.
-  const primaryPath = `/${(normalizeRoutePath(route.path) + "/").replace(/^\/de\//, "").replace(/\/$/, "")}`.replace("//", "/");
+  const primaryPath = `/${(normalizeRoutePath(route.path) + "/").replace(/^\/[a-z]{2}(?:-[a-z]{2})?\//, "").replace(/\/$/, "")}`.replace("//", "/");
   const NativeInterior = nativeInteriorForPath(normalizeRoutePath(route.path)) ?? nativeInteriorForPath(route.path)
     ?? (locale ? nativeInteriorForPath(primaryPath) ?? nativeInteriorForPath(primaryPath + "/") : undefined);
   if (route.coverageMode !== "redirect" && !NativeInterior) {

@@ -213,6 +213,8 @@ export type SiteConfig = {
   /** The site's own domain mailbox (hello@domain), set at build once it is live; null before launch. */
   contactEmail?: string | null;
   languageSwitch?: { label: string; href: string; hreflang: string };
+  /** Every other language the page exists in, for the header's switches. */
+  languageSwitches?: { label: string; href: string; hreflang: string }[];
 };
 
 export const siteConfig = rawSiteConfig as unknown as SiteConfig;
@@ -371,7 +373,7 @@ export function ogLocaleFor(code: string, override?: string): string {
   return OG_LOCALE_BY_LANGUAGE[language] ?? `${language}_${language.toUpperCase()}`;
 }
 
-const LANGUAGE_LABELS: Record<string, string> = { en: "English", zh: "中文", es: "Español", ja: "日本語", de: "Deutsch", pt: "Português" };
+const LANGUAGE_LABELS: Record<string, string> = { en: "English", zh: "中文", es: "Español", ja: "日本語", de: "Deutsch", pt: "Português", fr: "Français" };
 
 /** Self-named label for the primary language (locales carry their own). */
 export function languageLabel(code: string): string {

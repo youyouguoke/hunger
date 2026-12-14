@@ -154,6 +154,156 @@
           "sourceHash": "5a347841b48955d3"
         }
       ]
+    },
+    {
+      "code": "fr",
+      "label": "Français",
+      "ogLocale": "fr_FR",
+      "routes": [
+        {
+          "path": "/",
+          "contentKey": "fr-home",
+          "title": "HUNGER Guide du jeu — Objets, cartes et mises à jour (non officiel)",
+          "description": "Un guide de jeu de faim non officiel et gratuit pour le jeu de tir d'extraction de GOOD FUN CORP : faits de lancement, configuration PC requise, cartes, armes et talents, vérifiés manuellement et datés.",
+          "index": true,
+          "navLabel": "Start",
+          "translates": "/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "47342397c32a7530"
+        },
+        {
+          "path": "/beginners-guide/",
+          "contentKey": "fr-beginners-guide",
+          "title": "HUNGER Guide du débutant — Démarrer, piller et extraire",
+          "description": "De la première connexion à la première extraction en cinq étapes : quoi apporter, comment fonctionnent les dirigeables et le fair-play dans la version bêta ouverte de HUNGER - le tout vérifié et daté.",
+          "index": true,
+          "navLabel": "Guide du débutant",
+          "translates": "/beginners-guide/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "71335229ca6a4384"
+        },
+        {
+          "path": "/items/",
+          "contentKey": "fr-items",
+          "title": "Objets de la faim et statistiques des armes : dégâts, rareté, où les trouver",
+          "description": "Chaque objet et arme HUNGER avec dégâts, cadence de tir, rareté et où il tombe. Comparez les statistiques des armes avant votre prochaine course.",
+          "index": true,
+          "navLabel": "Objets",
+          "translates": "/items/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "c3abad205839391c"
+        },
+        {
+          "path": "/updates/",
+          "contentKey": "fr-updates",
+          "title": "Notes de mise à jour Hunger : chaque mise à jour et changement | Guide HUNGER",
+          "description": "Chaque patch HUNGER avec sa date et ce qui a changé : armes, butin, talents et cartes. Mis à jour au fur et à mesure de l'expédition de chaque patch, avec les notes officielles liées.",
+          "index": true,
+          "navLabel": "Mises à jour",
+          "translates": "/updates/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "0a6237c465062518"
+        },
+        {
+          "path": "/maps/",
+          "contentKey": "fr-maps",
+          "title": "Guide des cartes HUNGER — Butin, clés et points d'extraction",
+          "description": "Où extraire, quels conteneurs contiennent quoi et combien de clés chaque carte HUNGER contient - le nombre par région compte avec une date de dernière vérification sur chaque numéro.",
+          "index": true,
+          "navLabel": "Cartes",
+          "translates": "/maps/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "50d348d4663c1753"
+        },
+        {
+          "path": "/talents/",
+          "contentKey": "fr-talents",
+          "title": "HUNGER Liste des talents — Effets et exigences (non officiel)",
+          "description": "L'arbre des talents de la faim explique : les 105 nœuds d'une liste de compétences de jeu de la faim avec des portes de niveau, les talents à prendre en premier par style de jeu, les règles de respec et le statut de vérification bêta.",
+          "index": true,
+          "navLabel": "Talents",
+          "translates": "/talents/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "f86f5757b1ba5a75"
+        },
+        {
+          "path": "/methodology/",
+          "contentKey": "fr-methodology",
+          "title": "Comment nous vérifions les données HUNGER — Sources, dates et limites",
+          "description": "Comment chaque fait de ce guide HUNGER obtient sa source, son statut et sa date de dernière vérification – et comment signaler une correction.",
+          "index": true,
+          "navLabel": "Méthodologie",
+          "translates": "/methodology/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "25a61b58cd32e741"
+        },
+        {
+          "path": "/about/",
+          "contentKey": "fr-about",
+          "title": "À propos de ce guide non officiel HUNGER",
+          "description": "Qui écrit ce guide non officiel HUNGER, comment il est financé et ce qu'il ne fera jamais – aucun compte requis, aucun niveau payant.",
+          "index": true,
+          "navLabel": "À propos",
+          "translates": "/about/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "3c359d5eb3fe81ff"
+        },
+        {
+          "path": "/loadouts/",
+          "contentKey": "fr-loadouts",
+          "title": "Équipements HUNGER — Kits d'armes et de talents par style de jeu",
+          "description": "Équipements HUNGER prêts à copier pour chaque style de jeu : kit de démarrage bon marché, extraction solo prudente, poussée agressive - construits à partir de statistiques mesurées avec des échanges de budget.",
+          "index": true,
+          "navLabel": "Loadouts",
+          "translates": "/loadouts/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "4c354713b80cc8b2"
+        },
+        {
+          "path": "/glossary/",
+          "contentKey": "fr-glossary",
+          "title": "HUNGER Glossaire — Chaque terme en mots simples (non officiel)",
+          "description": "Définitions en termes simples de chaque terme HUNGER que vous rencontrez dans les guides et les notes de mise à jour : extraction, nettoyage, hiérarchisation, rechargement et bien plus encore. Guide des fans non officiel, avec date de vérification.",
+          "index": true,
+          "navLabel": "Glossaire",
+          "translates": "/glossary/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "e107f69dbf3e891c"
+        },
+        {
+          "path": "/professions/",
+          "contentKey": "fr-professions",
+          "title": "Guide des professions HUNGER – Rôles, choix et déverrouillages",
+          "description": "Quelles sont les professions dans HUNGER, le jeu de tir d'extraction de Good Fun Corp – en quoi elles diffèrent des talents, des choix par style de jeu et des exigences de déverrouillage vérifiées.",
+          "index": true,
+          "navLabel": "Métiers",
+          "translates": "/professions/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "ac3c4a55cda155f8"
+        },
+        {
+          "path": "/hunger-good-funcorp/",
+          "contentKey": "fr-hunger-good-funcorp",
+          "title": "HUNGER par Good Fun Corp — Présentation et guide du jeu",
+          "description": "Qu'est-ce que HUNGER par Good Fun Corp ? Un guide non officiel gratuit sur sa boucle de survie, de butin et d'extraction, ses cartes, ses objets et ses talents – aucun compte n'est nécessaire.",
+          "index": true,
+          "navLabel": "Présentation de HUNGER",
+          "translates": "/hunger-good-funcorp/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "cbcb82126d81ce72"
+        },
+        {
+          "path": "/cheats/",
+          "contentKey": "fr-cheats",
+          "title": "HUNGER Cheats 2026 - Ce qui est interdit et les raccourcis légitimes",
+          "description": "Ce que les joueurs appellent des astuces dans HUNGER, ce que Easy Anti-Cheat bloque pendant la bêta ouverte, et les paramètres, builds et itinéraires légitimes qui donnent le même avantage – datés et sourcés.",
+          "index": true,
+          "navLabel": "Cheats et raccourcis",
+          "translates": "/cheats/",
+          "lastModified": "2026-12-14",
+          "sourceHash": "5a347841b48955d3"
+        }
+      ]
     }
   ],
   "routes": [
@@ -467,18 +617,6 @@
       "href": "/beginners-guide/"
     },
     {
-      "label": "Loadouts",
-      "href": "/loadouts/"
-    },
-    {
-      "label": "Cheats & Shortcuts",
-      "href": "/cheats/"
-    },
-    {
-      "label": "Updates",
-      "href": "/updates/"
-    },
-    {
       "label": "Maps",
       "href": "/maps/"
     },
@@ -487,16 +625,8 @@
       "href": "/talents/"
     },
     {
-      "label": "Professions",
-      "href": "/professions/"
-    },
-    {
-      "label": "Glossary",
-      "href": "/glossary/"
-    },
-    {
-      "label": "HUNGER Overview",
-      "href": "/hunger-good-funcorp/"
+      "label": "Updates",
+      "href": "/updates/"
     }
   ],
   "navGroups": [],
@@ -1422,6 +1552,10 @@
         {
           "label": "Beginner's guide",
           "href": "/beginners-guide/"
+        },
+        {
+          "label": "Professions",
+          "href": "/professions/"
         },
         {
           "label": "Loadouts",

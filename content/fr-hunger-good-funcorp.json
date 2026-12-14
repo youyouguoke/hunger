@@ -1,0 +1,108 @@
+{
+  "title": "HUNGER par Good Fun Corp — Présentation et guide du jeu",
+  "description": "Qu'est-ce que HUNGER par Good Fun Corp ? Un guide non officiel gratuit sur sa boucle de survie, de butin et d'extraction, ses cartes, ses objets et ses talents – aucun compte n'est nécessaire.",
+  "h1": "HUNGER par Good Fun Corp : Le jeu, ses mécanismes et comment jouer",
+  "heroText": "Un jeu de tir d'extraction PvPvE multijoueur en accès anticipé sur Windows, et la boucle en son cœur est simple : entrez, survivez, pillez, extrayez. Cette page parcourt cette boucle étape par étape, résume le contenu du jeu et vous oriente vers les pages les plus profondes de ce site lorsque vous êtes prêt à connaître les chiffres. Chaque fait ici a été vérifié à la main et daté.",
+  "ctas": [
+    {
+      "label": "Ouvrir la liste des éléments",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Commencez par le guide du débutant",
+      "href": "/beginners-guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-hunger",
+      "title": "Qu'est-ce que HUNGER et à qui il s'adresse",
+      "body": "HUNGER is a multiplayer PvPvE extraction shooter by Good Fun Corp, in early access on Windows since December 3, 2026. PvPvE means two kinds of danger share one map: other player expeditions hunting the same loot you are, and the map's own creatures, the Dregs, who mostly want to eat whichever of you is closest. If that mix is new to you, the [glossary](/glossary/) defines the terms this page and the rest of the site lean on. It suits players who like pressure with a price on it — every run risks what you carried in, and every safe extraction banks it. It suits them badly if they want a respawn-and-push shooter: there is no respawn inside an expedition, so caution is a skill, not a personality flaw."
+    },
+    {
+      "id": "core-loop",
+      "title": "La boucle centrale, étape par étape",
+      "body": "Une expédition s'étend sur quatre temps. L’ordre compte plus que n’importe quelle étape, car la boucle ne rapporte qu’à la fin : le butin que vous n’extrayez jamais est un butin que vous n’avez jamais possédé.",
+      "items": [
+        {
+          "title": "1. Venez nous voir",
+          "body": "Vous choisissez une carte et engagez un kit – armes, soins, consommables – avant le début de la course. Tout ce que vous transportez est tout ce que vous pouvez perdre, c'est pourquoi le [guide du débutant](/beginners-guide/) commence par un kit bon marché et pourquoi la [page de chargements](/loadouts/) argumente sur chaque emplacement. Choisissez le kit qui correspond au plan, et non l'inverse."
+        },
+        {
+          "title": "2. Survivre",
+          "body": "Les Dregs sont à pression constante et les autres expéditions sont à pression variable. La faim draine l’endurance avant d’épuiser la santé, donc la nourriture et les pansements ne sont pas un luxe : ils sont le carburant qui vous permet d’échapper aux combats que vous n’avez pas choisis. Survivre dès un premier run signifie surtout choisir de bonnes distances, pas gagner des combats."
+        },
+        {
+          "title": "3. Butin",
+          "body": "Les conteneurs, les stations d'artisanat et les expéditions tombées au combat transportent tous des objets sur la carte. Prenez ce dont le plan a besoin et ce que vous pouvez transporter : un pack complet ralentit les étapes sur lesquelles repose la survie, et les valeurs de la page de butin n'ont d'importance que si vous vivez pour les utiliser."
+        },
+        {
+          "title": "4. Extraire",
+          "body": "Les sorties sont appelées dirigeables : appelez-en une et un compte à rebours s'affiche pour chaque joueur sur la carte, donc la dernière minute d'une course est la plus dangereuse. C’est pourquoi l’objectif est l’extraction, et non la mort – une course avec trois kills et aucune extraction ne stocke rien, et une course avec zéro kill et un pad propre stocke tout ce qu’elle a réalisé. Le nombre de victimes s'estompe à la fin d'une session ; ce n’est pas le cas d’une réserve en banque."
+        }
+      ]
+    },
+    {
+      "id": "at-launch",
+      "title": "Ce que le jeu est livré en accès anticipé",
+      "body": "L'accès anticipé signifie que la forme de cette liste évoluera à mesure que Good Fun Corp corrige le jeu, alors traitez-la comme un instantané plutôt que comme une promesse. Les décomptes ci-dessous correspondent à l'état de lancement, et lorsqu'une mise à jour officielle les modifie, la [page de mises à jour](/updates/) publie la différence dans les 24 heures.",
+      "items": [
+        {
+          "title": "3 cartes",
+          "body": "Trois cartes d'expédition, chacune avec son propre terrain, sa densité et sa disposition des pads. Les itinéraires région par région et le nombre de zones se trouvent sur la [page des cartes](/maps/), vous pouvez donc planifier une première course avec des sorties à portée de main."
+        },
+        {
+          "title": "40+ armes",
+          "body": "Une répartition sur les armes de mêlée et à poudre, de la masse de départ vers le haut. Les statistiques mesurées pour chacun – dégâts, portée, ce qu'il en coûte pour fonctionner – se trouvent dans la [liste d'éléments](/items/), une page par élément."
+        },
+        {
+          "title": "Plus de 100 talents",
+          "body": "Le système de progression : des choix qui augmentent l'endurance, affûtent les armes ou modifient le mode de paiement d'une course. Ce que fait réellement chaque talent, avec ses valeurs actuelles, se trouve sur la [page talents](/talents/)."
+        },
+        {
+          "title": "Le hub social Chateau",
+          "body": "L'espace entre les raids : où vous effectuez des extractions, cuisinez, organisez le prochain kit et rencontrez d'autres joueurs sans aucun enjeu. Rien dans le Chateau ne peut vous tuer, c'est exactement pourquoi c'est là que la prochaine exécution sera construite."
+        }
+      ]
+    },
+    {
+      "id": "early-mistakes",
+      "title": "Erreurs du débutant et où les corriger",
+      "body": "La plupart des erreurs de la première semaine sont des versions de la même : dépenser un kit comme la course est garanti. Chaque point ci-dessous nomme l’erreur une fois et vous renvoie à la page qui la corrige dans son intégralité – cette section ne fait que pointer, elle ne réenseigne pas.",
+      "items": [
+        {
+          "title": "Apporter votre meilleur équipement lors de vos premières courses",
+          "body": "Le classique : un kit solide, un mauvais appel au pad, une perte totale. Exécutez à bas prix jusqu'à ce que l'extraction soit une habitude, pas un espoir - le [guide du débutant](/beginners-guide/) construit ce premier kit élément par élément."
+        },
+        {
+          "title": "Combattre tout ce qui bouge",
+          "body": "Chaque combat est une facture – poudre, bandages, endurance – et la boucle ne paie qu'au pad. Le kit solo prudent sur la [page de chargements](/loadouts/) est entièrement construit autour de combats déclinants de manière rentable."
+        },
+        {
+          "title": "Dépenser des talents en saveur avant la fonction",
+          "body": "Les choix d’endurance et de survie se composent sur toute une course ; Les choix intelligents ne rapportent qu'une fois que vous avez survécu suffisamment longtemps pour les utiliser. La [page des talents](/talents/) classe les premières lignes avec les valeurs actuelles."
+        },
+        {
+          "title": "Pillage lourd et marche lente",
+          "body": "Un pack complet arrive en retard à sa propre extraction. Vérifiez le poids réel d'un emplacement avant de vous y engager - la [liste d'éléments](/items/) contient les nombres mesurés par élément."
+        }
+      ]
+    },
+    {
+      "id": "unofficial",
+      "title": "Une référence non officielle gratuite",
+      "body": "Cette page – et tout le reste sur ce site – est une référence gratuite et non officielle pour les fans. Il n'est pas affilié, approuvé ou connecté à Good Fun Corp, et il ne demande jamais de compte, de connexion ou de paiement : aucun compte n'est requis pour lire quoi que ce soit ici. Les faits sont vérifiés manuellement par rapport au jeu et aux sources officielles, chaque entrée porte sa source et la date à laquelle elle a été observée, et tout ce qui n'a pas encore été vérifié est marqué Non confirmé plutôt que deviné. Les chiffres sur cette page ont été vérifiés pour la dernière fois le **2 décembre 2026**, par rapport à la version bêta ouverte avant l'accès anticipé."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que signifie PvPvE ?",
+      "answer": "Player versus player versus environment: other expeditions and the map's own creatures threaten you at the same time. The [glossary](/glossary/) has the full definitions of this and the site's other shorthand."
+    },
+    {
+      "question": "D'où viennent les faits du site ?",
+      "answer": "Provenant du jeu lui-même et des canaux officiels, vérifié à la main et tamponné de la date à laquelle chaque entrée a été observée. Tout ce qui n'a pas encore été vérifié est étiqueté Non confirmé au lieu d'être complété par une supposition, et lorsqu'une mise à jour officielle déplace un numéro, la différence est publiée dans les 24 heures."
+    }
+  ]
+}

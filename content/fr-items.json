@@ -1,0 +1,142 @@
+{
+  "title": "Objets de la faim et statistiques des armes : dégâts, rareté, où les trouver",
+  "description": "Chaque objet et arme HUNGER avec dégâts, cadence de tir, rareté et où il tombe. Comparez les statistiques des armes avant votre prochaine course.",
+  "h1": "HUNGER Liste des objets et des armes",
+  "eyebrow": "Version bêta ouverte · 25 éléments vérifiés · dernière vérification le 1 décembre 2026",
+  "heroText": "Vingt-cinq objets de la version bêta ouverte, chacun avec ses statistiques, sa recette de fabrication, les conteneurs et les monuments dont il provient, et un verdict honnête : apportez-le ou laissez-le. La version bêta contient plus de quarante armes – le reste est affiché ici au fur et à mesure que nous les vérifions, pas avant.",
+  "ctas": [
+    {
+      "label": "Rechercher dans le tableau",
+      "href": "#explorer",
+      "primary": true
+    },
+    {
+      "label": "Comment nous vérifions un article",
+      "href": "/methodology/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "verdicts",
+      "title": "Comment fonctionne le verdict valable",
+      "body": "One of three words per item: Bring it, Situational, or Skip it — judged for a solo expedition in the current build, not for a squad or a loadout simulator. The verdict is opinion and is written as one; the stats, recipes and container counts beside it are measurements. Once a verdict tells you what is worth carrying, the [HUNGER Loadouts Guide](/loadouts/) assembles those verdicts into full kits for every playstyle. Terms the verdicts lean on, such as fougasse and wipe, are each explained in plain words on the [glossary](/glossary/). The crafting side of the same question — what each Living's professions unlock and when the line pays for itself — is the [professions guide](/professions/)'s subject.",
+      "items": [
+        {
+          "title": "Apportez-le",
+          "body": "Gagne un emplacement lors d'une exécution normale dans cette version. Pas le meilleur article possible – celui qui paie son emplacement."
+        },
+        {
+          "title": "Situationnel",
+          "body": "Fort dans des conditions nommées (une région, un donjon, un plan Brute) et poids mort en dehors d'elles. La condition est toujours écrite."
+        },
+        {
+          "title": "Sautez-le",
+          "body": "Surclassé par quelque chose de moins cher ou de plus léger dans le même emplacement. Lorsqu'une missive change cela, le verdict de l'article change avec une nouvelle date de contrôle."
+        }
+      ]
+    },
+    {
+      "id": "container-share",
+      "title": "Ce que signifie la part par région",
+      "body": "Chaque page d'objet répertorie les types de conteneurs dans lesquels il peut apparaître et compte le nombre de ceux qui se trouvent dans chaque région : un pistolet à silex éligible dans les coffres, les racks et les bureaux est éligible dans 631 des 1 782 conteneurs de Sarlat Farm - où le volume de butin se trouve, sans aucune chance de chute. Les étagères et les coffres contiennent du matériel maigre, les armoires et les bureaux contiennent des médicaments maigres, les auges et les caisses contiennent des matériaux maigres ; les dix types de décomptes par région se trouvent sur la [page des cartes](/maps/), et [la méthodologie](/methodology/) applique la règle de non-pourcentage."
+    },
+    {
+      "id": "item-stats",
+      "title": "Lire les statistiques de l'objet",
+      "body": "Chaque page d'arme affiche les mêmes lignes de statistiques afin que les chiffres se comparent dans le tableau. Les dégâts correspondent au coup de base d'un seul tir. La portée effective est la distance à laquelle la balle atterrit toujours comme indiqué — mesurée lors de nos tests, et non copiée à partir d'une info-bulle. Le rechargement est le rechargement complet à partir de vide. Tous les trois proviennent des sessions de test bêta ouverte du 27 au 29 novembre 2026 ; un nombre que nous n'avons pu confirmer que des séjours d'occasion marqués non confirmés dans le tableau. Nous n'utilisons jamais d'entraîneurs ou d'éditeurs de mémoire pour remplir une statistique : la [page des astuces et des raccourcis](/cheats/) explique pourquoi et ce que l'EAC surveille réellement."
+    },
+    {
+      "id": "weapon-families",
+      "title": "Familles d'armes en un coup d'œil",
+      "body": "Les armes du jeu de la faim sur ce site se répartissent en cinq familles, et la famille vous indique quelles statistiques valent la peine d'être comparées : rechargement et cadence de tir pour les armes à feu, temps de swing pour la mêlée, rayon d'explosion pour les pièges. Chaque nom dans le tableau ouvre la propre page de cette arme. Une fois que vous avez choisi une arme, les [talents de la faim](/talents/) montrent quels nœuds la nourrissent, et les [builds de la faim](/loadouts/) l'associent à un kit complet."
+    },
+    {
+      "id": "stat-comparison",
+      "title": "Tableau de comparaison des dégâts, de la cadence de tir et de la portée",
+      "body": "Il s'agit du tableau complet des statistiques des armes de la faim, construit à partir du même recueil que le filtre ci-dessus recherche, donc un nombre corrigé déplace les deux à la fois. La cadence de tir est de tirs soutenus par minute avec rechargements comptés ; la portée est la portée efficace pour les armes à feu et la portée pour la mêlée."
+    },
+    {
+      "id": "ammo-reloading",
+      "title": "Munitions et rechargement",
+      "body": "Ici, toutes les armes à feu sont à chargement par la bouche, à l'exception du Bélier, le rechargement est donc la statistique qui décide des combats : le pistolet à silex se recharge en 6,5 secondes, le Charleville Musket en 8,2. Une [Pochette à tir rond](/items/round-shot/) contient douze balles pour n'importe quel canon lisse de 0,4 kg ; [Buck & Ball](/items/buck-and-ball/) charge une balle plus trois plombs et paie dans les six mètres. Une [Corne à poudre](/items/powder-horn/) est à la fois une charge et un réactif de fabrication, c'est pourquoi elle apparaît dans presque toutes les recettes d'armes. La liste des armes du jeu de la faim indique que les chiffres de Bélier ne sont pas confirmés ; son chargeur de 60 cartouches et ses 706 tirs par minute proviennent de rapports de fin de jeu bêta, et non de nos propres tests."
+    },
+    {
+      "id": "first-raid-weapons",
+      "title": "Quelles armes emporter lors de votre premier raid",
+      "body": "Prenez un [Pistolet à silex](/items/flintlock-pistol/) et une [Masse](/items/mace/), tous deux communs et tous deux marqués Apportez-le. La masse n'a pas besoin de poudre et fait chanceler une lie hors de sa fente ; le pistolet répond à un ennemi solitaire à courte portée. Deux pochettes rondes couvrent une boucle d'extraction complète. Laissez le [Blunderbus](/items/blunderbuss/) et le [Charleville Musket](/items/charleville-musket/) pour des raids ultérieurs : le premier est inutile au-delà de six mètres, le second nécessite un Gunsmith au niveau 120. Le [guide du débutant](/beginners-guide/) présente le reste du cinq emplacements."
+    },
+    {
+      "id": "drops-vs-loot",
+      "title": "L'ennemi tombe contre le butin mondial",
+      "body": "Les colonnes de conteneurs sur chaque page d'objet représentent le butin mondial : coffres, étagères, bureaux et les sept autres types recensés par l'enquête, région par région. Il s’agit du nombre de conteneurs pouvant contenir un objet, sans aucune chance de le laisser tomber – le jeu ne publie aucun taux. Ce qu'un ennemi lâche lorsqu'il tombe est une question distincte, et le site n'a pas de table de drop confirmée par ennemi ; les armes que portent les Dregs, les Waifs ou les Brutes ne sont pas confirmées ici.\n\nLa règle pratique prise en charge par les données : le matériel se penche vers les racks et les coffres, les munitions vers les caisses et les cartables. Ainsi, une arme que vous voulez est un type de conteneur vers lequel vous diriger, et les lignes où la trouver sur sa propre page nomment les emplacements."
+    },
+    {
+      "id": "weapon-pages",
+      "title": "Pages d'armes individuelles",
+      "body": "Chaque arme du jeu de la faim a sa propre page avec ses statistiques, sa recette, les régions et les lieux nommés où elle a été trouvée, ainsi qu'un verdict intéressant. Deux sont écrits comme guides à part entière : le [Mousquet de Charleville](/items/charleville-musket/) contre le pistolet à silex, et la [Charge Fougasse](/items/fougasse/) contre le tir rond. Pour atteindre l'un d'entre eux, filtrez la [table d'éléments](/items/#explorer) par famille d'armes, comparez les statistiques et ouvrez la ligne."
+    },
+    {
+      "id": "sources",
+      "title": "Sources de cette page",
+      "body": "Le comportement des objets est mesuré dans la version bêta ouverte lors de son exécution du 27 au 29 novembre ; la page du magasin est la source de ce que la version bêta est livrée.",
+      "table": {
+        "columns": [
+          "Source",
+          "Utilisé pour",
+          "Vérifié"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Page du magasin Steam — Good Fun Corp",
+              "Portée bêta, cadrage des armes et des professions",
+              "2 décembre 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Nos tests bêta ouverts",
+              "Toutes les statistiques, recettes et résultats de conteneurs dans le tableau",
+              "27-29 novembre 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://hungergameguide.com/methodology/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Combien d’éléments y a-t-il dans HUNGER au lancement ?",
+      "answer": "Le lancement du Early Access le 3 décembre 2026 expédie plus de quarante armes ainsi que des outils, des médicaments et du matériel. Ce recueil contient les vingt-cinq que nous avons vérifiés dans la version bêta ouverte ; le reste arrive tel que mesuré, et non comme espace réservé."
+    },
+    {
+      "question": "Le pistolet à silex vaut-il la peine d'être pris ?",
+      "answer": "Au début, oui – il s’agit de dégâts gratuits pour un investissement nul en poudre, et la réponse complète avec ses statistiques, ses recettes et le nombre de conteneurs par région se trouve sur sa page."
+    },
+    {
+      "question": "Puis-je fabriquer au lieu de piller ?",
+      "answer": "Généralement, oui, une fois qu'une ligne Gunsmith ou Artificer est ouverte, chaque recette du recueil répertorie sa station, son niveau de compétence et ses matériaux avec des liens."
+    },
+    {
+      "question": "Où puis-je consulter les statistiques d'un objet ?",
+      "answer": "Chaque page d'objet du tableau contient ses lignes de statistiques complètes ainsi que sa recette de fabrication et le nombre de conteneurs par région, chacun avec la date à laquelle nous l'avons mesuré pour la dernière fois."
+    },
+    {
+      "question": "Quelles statistiques d’objets comptent le plus ?",
+      "answer": "Les dégâts d'abord, le rechargement ensuite, la portée effective en troisième : une arme à dégâts élevés que vous passez la majeure partie d'un combat à recharger perd face à une arme à dégâts moyens qui est à nouveau prête rapidement. Le verdict de chaque page pèse les trois par rapport au coût de la poudre et au poids transporté."
+    }
+  ],
+  "schema": {
+    "type": "SoftwareApplication",
+    "name": "HUNGER Items & Weapons List",
+    "applicationCategory": "Guide du jeu",
+    "about": "Recueil d'articles HUNGER : statistiques, recettes, où trouver chaque article, verdicts valables"
+  }
+}
