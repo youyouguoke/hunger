@@ -47,11 +47,11 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
           ))}
         </nav>
         </NavToggle>
-        {config.languageSwitch ? (
-          <Link className="brand lang-switch" href={config.languageSwitch.href} lang={config.languageSwitch.hreflang} aria-label={strings.langSwitch}>
-            {config.languageSwitch.label}
+        {(config.languageSwitches ?? (config.languageSwitch ? [config.languageSwitch] : [])).map((item) => (
+          <Link key={item.href} className="brand lang-switch" href={item.href} lang={item.hreflang} aria-label={`${strings.langSwitch}: ${item.label}`}>
+            {item.label}
           </Link>
-        ) : null}
+        ))}
       </div>
     </header>
   );
@@ -84,8 +84,8 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
               {strings.footContact} <a href={`mailto:${config.contactEmail}`}>{config.contactEmail}</a>
             </p>
           ) : null}
-          <p lang={config.language?.startsWith("de") ? "de" : undefined}>{strings.footNote || config.footerNote}</p>
-          <p className="foot-copy" lang={config.language?.startsWith("de") ? "de" : undefined}>© {year} HUNGER Guide. {strings.footCopy}</p>
+          <p lang={config.language && config.language !== "en" ? config.language : undefined}>{strings.footNote || config.footerNote}</p>
+          <p className="foot-copy" lang={config.language && config.language !== "en" ? config.language : undefined}>© {year} HUNGER Guide. {strings.footCopy}</p>
         </div>
       </div>
     </footer>

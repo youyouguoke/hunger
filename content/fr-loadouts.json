@@ -1,0 +1,151 @@
+{
+  "title": "Équipements HUNGER — Kits d'armes et de talents par style de jeu",
+  "description": "Équipements HUNGER prêts à copier pour chaque style de jeu : kit de démarrage bon marché, extraction solo prudente, poussée agressive - construits à partir de statistiques mesurées avec des échanges de budget.",
+  "h1": "Guide de chargement HUNGER — Des kits pour chaque style de jeu",
+  "lastCheckedAt": "2026-12-02",
+  "heroText": "Trois kits, un par style de jeu, et chaque machine à sous mérite son choix avec des chiffres mesurés sur les propres pages de ce site. Les kits sont vérifiés et datés par rapport à la version bêta ouverte ; lorsqu'une missive modifie les numéros, la page de mises à jour nomme le diff et ces kits sont re-sélectionnés.",
+  "ctas": [
+    {
+      "label": "Ouvrir la liste des éléments",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Vérifier les valeurs des talents",
+      "href": "/talents/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "kits-at-a-glance",
+      "title": "Les trois kits en un coup d'œil",
+      "body": "Choisissez la ligne qui correspond à la façon dont vous souhaitez jouer, faites défiler jusqu'à sa section pour connaître le raisonnement et copiez le kit avant votre prochaine expédition. Les choix ne sont que des noms ici – le pourquoi et les numéros se trouvent dans la propre section de chaque kit.",
+      "items": [
+        {
+          "title": "Kit de démarrage pas cher — pour une première extraction",
+          "body": "Masse, deux bandages de campagne, un crochet, une corne à poudre et un talent de la ligne d'endurance. Construit pour ne coûter presque rien et ne perdre presque rien."
+        },
+        {
+          "title": "Solo prudent – pour les joueurs qui évitent les combats",
+          "body": "Pistolet à silex, bandages de campagne, nourriture de camp cuite et talents qui vous dégourdissent les jambes. L'ensemble du kit consiste à atteindre vivant une plateforme dirigeable lointaine."
+        },
+        {
+          "title": "Poussée agressive — pour les joueurs chassant le PvP",
+          "body": "Pistolet à silex pour ouvrir, masse pour fermer, bandages de terrain et talents d'endurance. Construit autour du début des combats selon vos conditions et de leur fin à pied."
+        }
+      ]
+    },
+    {
+      "id": "starter-kit",
+      "title": "Le kit de démarrage pas cher",
+      "body": "Il s'agit du kit pour l'expédition 1 sur Sarlat Farm. Si la course en elle-même est nouvelle pour vous, le [guide du débutant](/beginners-guide/) parcourt la soirée étape par étape ; cette section ne discute que de la liste de courses. S'il s'agit de votre première course, suivez le [guide du débutant du jeu de la faim](/beginners-guide/) étape par étape et gardez un [bandage de terrain](/items/field-bandage/) en main pour l'offre de saignements légers Dregs. Chaque article ici est un équipement commun ou peu commun, c'est là tout l'intérêt : un kit que vous pouvez vous permettre deux fois est un kit dont vous pouvez réellement apprendre. Vous voulez un primaire différent avant de le copier ? La liste des [armes du jeu de la faim](/items/) compare chaque arme à feu et arme de mêlée avec ses statistiques, et chaque entrée de munitions dans l'aperçu des [armes de la faim](/items/) indique quelle arme prend quelle charge.",
+      "items": [
+        {
+          "title": "Arme : la [masse](/items/mace/)",
+          "body": "Il ne manque jamais de poudre, ce qui signifie que votre seule arme n'est jamais un emplacement épuisé. Sur Sarlat, où les Dregs réapparaissent assez lentement pour sortir, une arme de mêlée fiable est tout ce dont vous avez besoin pour une première extraction."
+        },
+        {
+          "title": "Guérison : deux [bandages de terrain](/items/field-bandage/)",
+          "body": "Trente-cinq points de vie en quatre secondes chacun, et ils arrêtent les légers saignements – ce que le Dregs traite réellement. Deux est le sol pour une course où vous prévoyez d'être touché."
+        },
+        {
+          "title": "Utilitaire : un [lockpick](/items/lockpick/) et un [corne à poudre](/items/powder-horn/)",
+          "body": "Les serrures en bronze sont la plupart de ce qu'un débutant rencontre, et un choix en gère environ dix avant de se casser. Le klaxon transporte vingt charges et sert également de réactif dès que vous ouvrez une ligne Gunsmith – utilitaire maintenant, progressez plus tard."
+        },
+        {
+          "title": "Talent : le premier choix sur la ligne d'endurance ([hunger talents](/talents/))",
+          "body": "Votre plan de survie lors d’une première course est de s’éloigner, et s’éloigner est une facture d’endurance. Prenez le talent d'ouverture de la ligne d'endurance avant tout ce qui est plus intelligent : sa valeur actuelle est répertoriée sur sa page."
+        }
+      ]
+    },
+    {
+      "id": "cautious-solo",
+      "title": "Le chargement prudent d’extraction en solo",
+      "body": "Ce kit est destiné au joueur qui ne veut jamais de combat, seulement la sortie. Sa logique est empruntée directement au guide du débutant : extraire tôt, miser sur la course et traiter chaque confrontation comme un coût. Un dirigeable appelé montre un compte à rebours pour chaque joueur sur la carte, de sorte que le pad est l'endroit le plus dangereux pendant environ une minute avant l'atterrissage - ce qui signifie que votre véritable arme est les jambes pour arriver de loin, en retard.",
+      "items": [
+        {
+          "title": "Arme : le [pistolet à silex](/items/flintlock-pistol/)",
+          "body": "Vous le portez en espérant ne jamais le tirer. Un seul tir vers un combat que vous refusez constitue souvent la totalité de la dispute, et la portée est la seule chose qui permet à une dispute de se terminer avant qu'elle ne devienne un combat. Rien d’autre dans un kit prudent ne fait ce travail."
+        },
+        {
+          "title": "Guérison : bandages de terrain",
+          "body": "Les mêmes bandages que le starter kit, portés dans le même esprit — pour le Dregs vous n'avez pas réussi à sortir. Un joueur prudent rencontre moins de combats, donc les bandages sont une assurance, pas un plan."
+        },
+        {
+          "title": "Nourriture : repas de camp cuisinés",
+          "body": "La faim draine l’endurance avant d’épuiser la santé, et un sprint mort avec un estomac vide se termine au pire moment. Cuisinez au camp avant de partir : la cuisine du camp vaut mieux que les rations transportées au prix coûtant, et une course prudente est généralement une course à pied."
+        },
+        {
+          "title": "Talents : la ligne d'endurance ([talents de la faim](/talents/))",
+          "body": "L'ensemble du kit est arithmétique sur la distance : à quelle distance se trouve le prochain pad, combien de sprint il vous reste. Les talents d’endurance augmentent le budget dépensé par toutes les autres décisions. Le décompte région par région, vous pouvez donc planifier un itinéraire avec des sauvegardes, asseyez-vous sur la [page cartes](/maps/)."
+        }
+      ]
+    },
+    {
+      "id": "aggressive-push",
+      "title": "Le chargement agressif",
+      "body": "Ce kit est destiné au joueur qui considère les autres expéditions comme un butin avec des jambes. La différence avec le kit prudent n'est pas plus de puissance de feu - ce sont les deux mêmes armes disposées en ouverture et en finition, et des talents qui servent à la poursuite.",
+      "items": [
+        {
+          "title": "Ouvreur : le [pistolet à silex](/items/flintlock-pistol/)",
+          "body": "Le chasseur choisit quand le combat commence, et le démarrer à distance est ce qui vous permet de choisir. Le pistolet est votre initiative : tirez en premier, à la distance souhaitée, avant que l'autre pack ne soit disposé."
+        },
+        {
+          "title": "Finisseur : la [masse](/items/mace/)",
+          "body": "Combattez au corps à corps et la masse est déjà entre vos mains quand ils le font. Il termine ce que le pistolet commence sans demander la permission à votre réserve de poudre – ce qui compte lors du troisième combat d’une course, pas du premier."
+        },
+        {
+          "title": "Guérison : bandages de terrain",
+          "body": "Un pousseur rencontre plus de combats, donc les bandages cessent d'être une assurance et deviennent un consommable. Emballez-les comme un joueur prudent emballe les crochets : en espérant les utiliser tous."
+        },
+        {
+          "title": "Talents : la ligne d'endurance ([talents de la faim](/talents/))",
+          "body": "Chasser et s’échapper sont la même statistique. Que le combat se déroule comme vous le souhaitez ou mal, la ligne d'endurance décide si vous le terminez ou si vous le regardez s'éloigner – valeurs actuelles sur la page de chaque talent."
+        }
+      ]
+    },
+    {
+      "id": "budget-swaps",
+      "title": "Échanges de budget, kit par kit",
+      "body": "Chaque échange ci-dessous préserve la logique du kit tout en réduisant son prix. Si un échange rend le kit pire dans son propre travail, il ne figure pas sur cette liste.",
+      "items": [
+        {
+          "title": "Kit de démarrage : déposez le crochet et la corne à poudre",
+          "body": "Le kit de démarrage est déjà au sol, donc son échange est une soustraction. La masse et un bandage constituent toujours un kit légal pour une première manche réservée uniquement au rassemblement ; ajoutez les emplacements utilitaires au moment où vous avez mis quelque chose en banque."
+        },
+        {
+          "title": "Solo prudent : faites-le fonctionner sans arme jusqu'à ce que vous incliniez un pistolet",
+          "body": "Un style de jeu prudent nécessite moins de puissance de feu que tout autre, c'est pourquoi cet échange lui coûte le moins cher. Un itinéraire réservé uniquement au rassemblement, sans arme, le pistolet est la première chose à racheter."
+        },
+        {
+          "title": "Poussée agressive : la version masse uniquement",
+          "body": "Perdre le pistolet, c'est perdre l'initiative, alors jouez l'attente : laissez les combats se terminer avant de vous engager. La poudre que vous économisez finance la corne – et avec elle, le vrai kit."
+        }
+      ]
+    },
+    {
+      "id": "freshness",
+      "title": "Quand ces choix ont été vérifiés pour la dernière fois",
+      "body": "Ces kits ont été vérifiés pour la dernière fois le **2 décembre 2026**, par rapport à la version bêta ouverte de Steam, avant le lancement de Early Access de HUNGER le 3 décembre 2026. Les choix peuvent changer après n'importe quel patch ou missive : lorsqu'une mise à jour officielle déplace un numéro dont dépend cette page, la [page de mises à jour](/updates/) publie le diff dans les 24 heures suivant la mise à jour, et les kits concernés ici sont re-sélectionnés et une nouvelle date de vérification. Si un kit se lit étrangement après un patch, faites confiance à la page de comparaison plutôt qu'à votre mémoire de celui-ci."
+    },
+    {
+      "id": "unofficial",
+      "title": "Un guide des fans non officiel",
+      "body": "Cette page est un guide non officiel des fans. Il n'est pas affilié, approuvé ou produit avec Good Fun Corp, et rien ici n'implique une approbation officielle. Chaque numéro a été mesuré à partir des documents publics du jeu et daté – voir les pages d'objets et de talents pour les sources par entrée."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quel Living dois-je choisir pour ces kits ?",
+      "answer": "N’importe lequel d’entre eux. Les six Livings — Gabriel, Eva, Hugo, Marie, Otto et Serine — définissent vos métiers et votre voix de départ ; les kits ci-dessus fonctionnent sur les six, et votre choix de vie dépend vraiment de la ligne d'artisanat que vous ouvrez en premier – le [guide des professions](/professions/) compare les six ligne par ligne."
+    },
+    {
+      "question": "Qu’arrive-t-il à ces kits à ma mort ?",
+      "answer": "Vous conservez vos talents et votre progression et perdez le pack que vous transportiez – donc une mort coûte l'équipement, jamais les pioches. Rééquipez-le depuis la banque et exécutez le même chargement."
+    },
+    {
+      "question": "Avez-vous des versions en équipe de ces équipements ?",
+      "answer": "Pas encore — cette page est écrite pour les expéditions en solo, comme le reste des guides. La voix de proximité existe et les escouades sont plus fortes, alors considérez ces kits comme la base de référence solo à partir de laquelle une version en escouade serait construite."
+    }
+  ]
+}

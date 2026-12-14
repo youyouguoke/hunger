@@ -1,0 +1,119 @@
+{
+  "title": "À propos de ce guide non officiel HUNGER",
+  "description": "Qui écrit ce guide non officiel HUNGER, comment il est financé et ce qu'il ne fera jamais – aucun compte requis, aucun niveau payant.",
+  "h1": "À propos de ce guide non officiel HUNGER",
+  "eyebrow": "Indépendant · fan-run · depuis les playtests fermés",
+  "heroText": "Ce guide est rédigé et maintenu par deux d'entre nous — des joueurs indépendants de HUNGER. Il n’est pas fabriqué par Good Fun Corp, il n’est pas approuvé par eux et cela ne leur prend aucun argent. Son seul revenu prévu est la publicité display, et celle-ci n'est pas encore activée : pas de niveau payant ni de mur de compte.",
+  "ctas": [
+    {
+      "label": "Signaler une correction",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "Comment les faits sont vérifiés",
+      "href": "/methodology/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "title": "Qui gère ce site",
+      "body": "Deux personnes qui ont joué aux tests de jeu fermés et qui en ont eu assez de répondre aux trois mêmes questions dans le chat vocal : où se trouve le butin, quel patch a changé et si une arme vaut la peine. Le site contient les réponses, avec les sources et les dates jointes afin que le prochain patch ne les pourrisse pas silencieusement.",
+      "items": [
+        {
+          "title": "Tout est mesuré, puis écrit",
+          "body": "Les promenades sur le terrain, les tests d'objets et la table des talents sont à nous ; les faits de publication proviennent des propres chaînes de Good Fun Corp. La page méthodologie montre exactement comment chaque type de fait est vérifié."
+        },
+        {
+          "title": "Le formulaire de contact est lu",
+          "body": "Les corrections, les sujets manquants et les demandes de confidentialité sont tous envoyés dans la même boîte de réception et reçoivent une réponse. Les mauvaises lignes sont la chose la moins chère à corriger sur ce site."
+        }
+      ]
+    },
+    {
+      "id": "unofficial",
+      "title": "La note non officielle",
+      "body": "HUNGER est développé par Good Fun Corp. Ce site est un guide de fans indépendant : non affilié, non officiel et non approuvé par ou connecté au développeur. Les noms et termes des jeux appartiennent à leur propriétaire ; ils apparaissent ici uniquement pour décrire le jeu dans un guide à ce sujet. Les faits officiels sont diffusés en direct sur les chaînes officielles, reliées partout.",
+      "items": [
+        {
+          "title": "Où vivent les réponses officielles",
+          "body": "La page de la boutique Steam, le hub d'actualités Steam et le site officiel sont liés dans la section sources de chaque page de données. Lorsque ce site et une chaîne officielle sont en désaccord, la chaîne officielle gagne et la dispute est résolue."
+        }
+      ]
+    },
+    {
+      "id": "funding",
+      "title": "Comment ce site est financé",
+      "body": "De la publicité display, et rien d’autre – et elle n’est pas encore activée. Il n'y a pas de niveau payant, pas d'abonnement, pas de mur de comptes devant une seule table et pas d'« accès anticipé pour les supporters ». Lorsque la publicité est activée, elle s'exécute uniquement à des emplacements fixes – après le corps des articles, un emplacement dans la barre latérale sur les tables de bureau, un emplacement sous le journal de mise à jour – et jamais à l'intérieur d'une ligne de tableau ou dans les données elles-mêmes.",
+      "items": [
+        {
+          "title": "Rien n'est porteur sur un script publicitaire",
+          "body": "Le site fonctionne avec des scripts carrément bloqués, et tous les outils de requête qu'il contient s'exécutent dans votre navigateur sans envoyer votre recherche nulle part. La publicité, lorsqu’elle s’allume, n’y change rien."
+        },
+        {
+          "title": "Pas de vente de données, jamais",
+          "body": "La page de confidentialité est courte parce que les pratiques sont courtes : pas de compte, pas de profil, le nombre total de pages uniquement. Si jamais cela change, c'est sur cette page que le changement est annoncé en premier."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources de cette page",
+      "body": "Les chaînes officielles auxquelles ce site se réfère, chacune avec sa date de vérification.",
+      "table": {
+        "columns": [
+          "Source",
+          "Utilisé pour",
+          "Vérifié"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Page du magasin Steam — Good Fun Corp",
+              "Faits sur le développeur et la version",
+              "2 décembre 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Site officiel — playhunger.com",
+              "Annonces officielles",
+              "2 décembre 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://playhunger.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ce guide est-il réalisé par les développeurs de HUNGER ?",
+      "answer": "Non. Il s'agit d'un guide de fans indépendant, non affilié et non approuvé par Good Fun Corp. Tout ce qui est officiel provient de leurs chaînes, qui sont liées sur chaque page de données."
+    },
+    {
+      "question": "Ai-je besoin d'un compte pour utiliser quoi que ce soit ici ?",
+      "answer": "Non. Chaque tableau, recherche et page fonctionne sans connexion. La mesure reste globale : le nombre de visites de Google Tag Manager (les cookies qu'il définit sont répertoriés dans la politique en matière de cookies) et un compteur de pages côté serveur sont les seuls éléments qui mesurent quoi que ce soit."
+    },
+    {
+      "question": "Pourquoi des publicités au lieu d'un niveau payant ?",
+      "answer": "Parce qu'un niveau payant diviserait les données derrière un mur et que la valeur d'un grand livre peut être vérifiée par n'importe qui. La publicité dans des emplacements fixes – une fois activée – maintient l’ensemble du site gratuit sans en avoir un."
+    },
+    {
+      "question": "Puis-je suggérer un sujet ?",
+      "answer": "Oui, le formulaire de contact prend en charge les corrections et les demandes de sujets, et chaque message est lu."
+    }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "À propos de ce guide non officiel HUNGER",
+    "about": "Qui dirige le guide, financement, note non officielle"
+  }
+}

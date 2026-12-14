@@ -1,0 +1,160 @@
+{
+  "title": "Notes de mise à jour Hunger : chaque mise à jour et changement | Guide HUNGER",
+  "description": "Chaque patch HUNGER avec sa date et ce qui a changé : armes, butin, talents et cartes. Mis à jour au fur et à mesure de l'expédition de chaque patch, avec les notes officielles liées.",
+  "h1": "HUNGER Mises à jour et notes de mise à jour",
+  "eyebrow": "Dernière mise à jour de la faim : MISSIVE XXIII · 27 novembre 2026",
+  "heroText": "La dernière mise à jour de HUNGER est **MISSIVE XXIII, publiée le 27 novembre 2026**, qui a exécuté la version bêta ouverte jusqu'au 29 novembre. Ses trois changements les plus importants : **accès gratuit à la bêta ouverte sur Steam** (demande accès, pas de clé), **les trois régions de lancement jouables** (Sarlat Farm, Jacques Bridge, Sombre Forest) et **Easy Anti-Cheat actif** dans la build. Early Access se déverrouille le 3 décembre 2026. Cette page est l'historique des patchs de faim : chaque changement daté, qui il affecte et ce que nous avons revérifié par la suite.",
+  "ctas": [
+    {
+      "label": "Voir le grand livre actuel",
+      "href": "/#facts",
+      "primary": true
+    },
+    {
+      "label": "Comment un changement est vérifié",
+      "href": "/methodology/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "log",
+      "title": "HUNGER mettre à jour la liste par date",
+      "body": "Chaque entrée dans les notes du patch de faim ci-dessous indique ce qui a changé, qui cela affecte et quand nous l'avons revérifié. Good Fun Corp publie les progrès sous forme de missives numérotées ; une missive qui touche au butin, aux régions ou à l'anti-triche rouvre les faits sur ce site : la ligne change, la date de contrôle bouge, et le diff atterrit dans ce log le jour même où nous pouvons le vérifier. Les changements rumeurs attendent jusqu'à ce qu'ils soient vrais dans la version, et le registre des faits de la page d'accueil évolue avec eux, car les deux lisent les mêmes données.\n\nLa mise à jour de la faim Early Access du 3 décembre 2026 est la prochaine entrée datée. Ce qu'il change au-delà de l'état de publication n'est **non confirmé** jusqu'à ce que le développeur le publie.",
+      "items": [
+        {
+          "title": "27 novembre 2026 — MISSIVE XXIII (bêta ouverte)",
+          "body": "Qui est concerné : tous ceux qui n'ont pas pu participer aux tests de jeu fermés. Accès au build ouvert gratuitement sur Steam ; les trois régions sont devenues jouables ; Easy Anti-Cheat a été exécuté lors de sessions bêta ; le hub Chateau a ouvert ses portes avec sa place de marché."
+        },
+        {
+          "title": "29 novembre 2026 : clôture de la version bêta ouverte",
+          "body": "Qui cela affecte : les joueurs bêta. La construction gratuite s'arrête ; les progrès réalisés dans la version bêta ne sont pas intégrés dans Early Access sur la base des preuves que nous détenons – si l'un de ces transferts n'est pas confirmé."
+        },
+        {
+          "title": "3 décembre 2026 — lancement de Early Access (à venir)",
+          "body": "Qui cela affecte : tout le monde achète. Le jeu se déverrouille sur Steam dans Early Access, avec des mises à jour continues du contenu et des fonctionnalités prévues via Early Access."
+        }
+      ]
+    },
+    {
+      "id": "weapon-changes",
+      "title": "Changements d'armes et de munitions",
+      "body": "**Non confirmé — aucune note de patch de faim à ce jour ne répertorie un changement d'arme ou de munitions.** MISSIVE XXIII a changé qui peut jouer et où, pas comment les armes se comportent. Chaque chiffre d’armes et de munitions sur ce site a été lu à partir de la version bêta ouverte du 1er décembre 2026 et reste valable jusqu’à ce qu’une missive indique le contraire.\n\nLorsqu'une passe d'équilibrage atterrit, les lignes de dégâts par arme, de rechargement et de cadence de tir de la [liste des armes du jeu de la faim](/items/) se déplacent avec elle, et la différence est ajoutée ici. Pour l'instant le [pistolet à silex](/items/flintlock-pistol/), le mousquet de Charleville et la corne à poudre portent leurs valeurs bêta."
+    },
+    {
+      "id": "loot-changes",
+      "title": "Changements de butin et d’économie",
+      "body": "**Non confirmé — aucune missive à ce jour ne répertorie une table de butin ou un changement économique.** Le seul fait économique qui a changé est un lieu, pas un nombre : le marché piloté par les joueurs de Chateau a ouvert avec la version bêta. Le nombre de conteneurs (1 782 pour les dix types), les raretés des objets et les parts de conteneurs ont été parcourus région par région le 1er décembre 2026, et le [guide des cartes](/maps/) et la [liste des éléments](/items/) contiennent ces valeurs. Pour les armes à feu et les munitions en particulier, la comparaison [armes de la faim](/items/) est la page qui répertorie chaque statistique et sa date de vérification.\n\nSi une missive modifie les taux d'obtention, les statistiques des objets ou les valeurs des fournisseurs, les lignes concernées changent, leurs dates de contrôle sont déplacées et l'avant et l'après arrivent dans cette section."
+    },
+    {
+      "id": "talent-changes",
+      "title": "Changements de talents et de compétences",
+      "body": "**Unconfirmed — no missive to date lists a talent change.** The tree stands at 105 nodes in 7 tiers, opening at level 1, 8, 16, 24, 32, 45 and 60, as read node by node in the beta build on December 1, 2026. Tier-7 rows have not been reached by testing and are marked unconfirmed on the [hunger talents page](/talents/).\n\nA talent rebalance would show up here first as a list of nodes whose numbers moved, with the old and new values side by side."
+    },
+    {
+      "id": "official-notes",
+      "title": "Où sont publiées les notes de mise à jour officielles de HUNGER",
+      "body": "Les notes de mise à jour officielles de l'accès anticipé à Hunger apparaîtront d'abord sur le centre d'actualités de Steam pour le jeu – c'est là que toutes les missives ont atterri jusqu'à présent. La page du magasin contient des annonces de lancement et le propre site du développeur propose un cadrage de version. Cette page surveille exactement ces trois chaînes et rien d’autre : aucune source de fuite tierce ne figure volontairement sur la liste. Chaque fait de mise à jour sur ce site provient de l'un d'entre eux, et le statut anti-triche est revérifié par rapport à eux après chaque missive.",
+      "table": {
+        "columns": [
+          "Chaîne",
+          "Utilisé pour",
+          "Vérifié"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Centre d'actualités Steam — application 1752080",
+              "Messages missifs et contenu des correctifs",
+              "2 décembre 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": [
+              "Page du magasin Steam — Good Fun Corp",
+              "Liste anti-triche, date Early Access",
+              "2 décembre 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Site officiel — playhunger.com",
+              "Cadre de publication et annonces bêta",
+              "2 décembre 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://playhunger.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "how-missives-work",
+      "title": "Qu'est-ce qu'une missive et que faisons-nous à ce sujet ?",
+      "body": "Good Fun Corp publie les progrès sous forme de missives numérotées ; MISSIVE XXIII a exécuté la version bêta ouverte du 27 au 29 novembre 2026 – gratuitement sur Steam via un accès sur demande – et Early Access suivra le 3 décembre. 2026. Une missive qui touche au butin, aux régions ou à l'anti-triche rouvre les faits sur ce site : la ligne change, la date de contrôle bouge, et le diff atterrit dans le log ci-dessus le jour même où nous pouvons le vérifier. Lorsqu'un soi-disant raccourci touche au butin ou à l'anti-triche, notre [page astuces et raccourcis](/cheats/) trie ce qui fonctionne réellement de ce qui vous fait bannir. Pour tout ce que les joueurs essaient – ​​les paramètres, les itinéraires et les questions sur la console – notre page [hunger cheats](/cheats/) sépare ceux qui fonctionnent de ceux qui peuvent être bannis.",
+      "items": [
+        {
+          "title": "Seuls les différences vérifiées atterrissent ici",
+          "body": "Les changements rumeurs attendent d'être vrais dans la version. Une ligne qui ne peut pas être revérifiée mais conserve son ancienne date et son statut non confirmé est clairement indiqué."
+        },
+        {
+          "title": "Le grand livre de la page d'accueil bouge également",
+          "body": "Le registre des faits de la page d'accueil contient les mêmes données avec les mêmes dates. Lorsqu'une missive modifie un fait, la ligne du grand livre et ce journal se déplacent ensemble."
+        },
+        {
+          "title": "Regardez les chaînes officielles",
+          "body": "Les missives atterrissent en premier sur le hub d'actualités de Steam. Les liens ci-dessous sont les chaînes que cette page regarde ; il n’y a volontairement aucune source de fuite tierce dans la liste."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Connexes : objets et talents",
+      "body": "Un patch n'a d'importance que par les nombres qu'il déplace. La [liste d'armes du Huner Game](/items/) contient les statistiques et la recette actuelles de chaque objet ; la [page des talents de la faim](/talents/) contient chaque nœud et sa porte de niveau ; et lorsqu'un correctif modifie les itinéraires et les astuces qui fonctionnent toujours, la page [hunger cheats](/cheats/) trie les raccourcis légitimes à partir de ce qui fait bannir un compte.",
+      "items": [
+        {
+          "title": "[Objets et armes](/items/)",
+          "body": "Dégâts actuels, rechargement, poids et recette pour chaque objet, chaque ligne datée."
+        },
+        {
+          "title": "[Talents](/talents/)",
+          "body": "Les 105 nœuds sont dotés de portes de niveau, un rééquilibrage est donc facile à repérer."
+        },
+        {
+          "title": "[Maps](/maps/)",
+          "body": "Conteneurs et points d'extraction par région, comme indiqué dans la version bêta."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Qu'a changé la dernière mise à jour HUNGER ?",
+      "answer": "MISSIVE XXIII (27 novembre 2026) a ouvert une version bêta ouverte gratuite sur Steam, a rendu les trois régions de lancement jouables, a activé Easy Anti-Cheat en sessions bêta et a ouvert le marché Chateau. Aucun numéro d’arme, de butin ou de talent n’y a été modifié."
+    },
+    {
+      "question": "Quand aura lieu la prochaine mise à jour de HUNGER ?",
+      "answer": "Early Access atterrit le 3 décembre 2026. La Missive XXIV et son contenu n'ont pas encore été annoncés, donc rien à ce sujet n'apparaît dans ce journal - les faits annoncés uniquement."
+    },
+    {
+      "question": "Où sont les notes de mise à jour officielles de HUNGER ?",
+      "answer": "Sur le hub d'actualités Steam pour HUNGER (application 1752080), où chaque missive est publiée. Cette page copie chaque modification vérifiée dans le journal daté ci-dessus dans la même journée."
+    },
+    {
+      "question": "Les anciennes notes de mise à jour restent-elles ici ?",
+      "answer": "Oui. Chaque missive conserve son entrée avec ses différences et ses dates de vérification, afin qu'un joueur qui revient puisse voir ce qui a changé entre sa dernière visite et maintenant."
+    }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "HUNGER Mises à jour et notes de mise à jour",
+    "about": "Journal des missives HUNGER : modifications des correctifs, faits revérifiés, statut Easy Anti-Cheat"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "title": "HUNGER Liste des talents — Effets et exigences (non officiel)",
+  "description": "L'arbre des talents de la faim explique : les 105 nœuds d'une liste de compétences de jeu de la faim avec des portes de niveau, les talents à prendre en premier par style de jeu, les règles de respec et le statut de vérification bêta.",
+  "h1": "HUNGER Liste des talents",
+  "eyebrow": "Cinq familles de maîtrise · 105 nœuds · bêta-vérifié au niveau 6",
+  "heroText": "Vous recherchez la liste des talents de la faim ? L'**arbre des talents de la faim comporte 7 niveaux et 105 nœuds – 15 nœuds par niveau, 3 dans chacune des cinq familles de maîtrise**. Les niveaux s'ouvrent aux niveaux 1, 8, 16, 24, 32, 45 et 60. Nous suivons ce que chacun change réellement : l'effet sur les nombres lorsque le jeu affiche un nombre et la porte de niveau qui le déverrouille. Les lignes vérifiées dans la version bêta ouverte sont marquées comme telles ; les rangées de niveau 7 sont toujours d'occasion et le disent.",
+  "ctas": [
+    {
+      "label": "Rechercher dans la table des talents",
+      "href": "#talent-table",
+      "primary": true
+    },
+    {
+      "label": "Des objets qui correspondent aux talents",
+      "href": "/items/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "talent-tier-gates",
+      "title": "Portes de niveau de talent : le niveau auquel chaque niveau s'ouvre",
+      "body": "Les [portes de niveau de talent](#talent-table) sont des niveaux de caractère simples. Rien d'autre – pas de quête, pas de rang de profession – ne se situe entre un niveau et son niveau dans les données dont nous disposons. Chaque niveau contient 15 nœuds : trois en ruse, trois en arts martiaux, trois en armes, trois en physiologie et trois en survie.\n\nLe nombre de points de talent distribués par niveau n'est **pas confirmé** : l'arbre bêta montre les portes et les nœuds, pas la courbe de points par niveau, nous n'en imprimons donc pas.\n\n| Niveau | Ouvre au niveau | Nœuds du niveau | Statut dans notre tableau |\n| --- | --- | --- | --- |\n| 1 | 1 | 15 | Vérifié |\n| 2 | 8 | 15 | Vérifié |\n| 3 | 16 | 15 | Vérifié |\n| 4 | 24 | 15 | Vérifié |\n| 5 | 32 | 15 | Vérifié |\n| 6 | 45 | 15 | Vérifié |\n| 7 | 60 | 15 | Non confirmé",
+      "table": {
+        "columns": [
+          "Niveau",
+          "Ouvre au niveau",
+          "Nœuds du niveau",
+          "Statut dans notre tableau"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "1",
+              "1",
+              "15",
+              "Ouvert dès la première expédition"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "2",
+              "8",
+              "15",
+              "Premiers nœuds de fabrication (Powder Discipline, Herb Walker)"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "3",
+              "16",
+              "15",
+              "Field Chemist et les nœuds Silver-lock Cunning"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "4",
+              "24",
+              "15",
+              "Powder Press; Deuxième regard et gardien"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "5",
+              "32",
+              "15",
+              "Homme gris, Dead Air, Hollow Ride"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "6",
+              "45",
+              "15",
+              "Main de Gunsmith, quartier-maître, maître serrurier"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "7",
+              "60",
+              "15",
+              "Lignes de fin de partie : Whisper Cut, Shadow Ledger, Into the Dark"
+            ],
+            "status": "unconfirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "class-priority",
+      "title": "Quels talents prendre en premier, par style de jeu",
+      "body": "Il n'y a pas de classe dans HUNGER : votre Living (Gabriel, Eva, Hugo, Marie, Otto ou Serine) fixe des métiers de départ, et l'arbre est partagé. Ainsi, les meilleurs talents dans le jeu de la faim pour vous sont ceux qui financent votre façon de jouer déjà. Ce sont les **meilleurs talents du jeu de la faim** que les joueurs devraient ouvrir en premier dans chaque famille, dans l'ordre de déverrouillage, tirés uniquement du tableau ci-dessus.\n\nQuel Living s'associe à quelle famille est **non confirmé** — le guide des professions répertorie la ligne d'artisanat de chaque Living, et aucune missive ne relie un Living à une famille de talents.",
+      "items": [
+        {
+          "title": "Poudre noire et à distance : Armes",
+          "body": "Niveau 1 : prenez les nœuds d'armes de niveau 1 pour que le premier mousquet se comporte bien. Niveau 8 : Discipline de poudre réduit la brume de poudre de 20 % et ajoute une charge par artisanat de poudre. Niveau 45 : La main de Gunsmith fait que chaque recette de Gunsmith coûte 10 % de matériaux en moins. La [liste des armes du Huner Game](/items/) montre ce que mange chaque recette."
+        },
+        {
+          "title": "Pilleur sournois : rusé",
+          "body": "Niveau 1 : Semelles souples (-10 % de bruit de pas), Quick Eyes (les marqueurs durent 2 s de plus), Light Fingers (crochetage 15 % plus rapide). Niveau 24 : Second Glance permet de fouiller à nouveau un conteneur recherché. Niveau 45 : Le maître serrurier empêche les crochets de claquer sur les serrures en bronze."
+        },
+        {
+          "title": "Le butineur et bâtisseur de camp : Survie",
+          "body": "Level 8: Herb Walker gives +1 per Comfrey patch. Level 16: Field Chemist adds one salve per craft — see the [comfrey salve](/items/comfrey-salve/) recipe. Level 24: Powder Press adds one per powder craft. Level 45: Quartermaster gives backpacks two extra slots."
+        },
+        {
+          "title": "Mêlée et corps : arts martiaux et physiologie",
+          "body": "Ouvrez les nœuds Martiaux et Physiologie de niveau 1 au niveau 1 et suivez le numéro qui manque à vos courses - les lignes de rechargement et de santé de l'arbre sont celles qui affichent un chiffre (-8% de rechargement, +10 santé maximale). Les noms des lignes martiales restantes et leurs valeurs exactes se trouvent dans la table des talents ; nous ne classons pas ce que nous n'avons pas lu."
+        }
+      ]
+    },
+    {
+      "id": "respec",
+      "title": "Règles de respec et de réinitialisation",
+      "body": "Deux règles sont confirmées, une ne l'est pas.\n\n**La mort n'est pas une réinitialisation.** Les talents survivent à la mort, tout comme les niveaux ; le pack d'expédition est ce que vous perdez. **Aucun effacement n'est prévu.** Le développeur n'a annoncé aucun effacement de progression dans aucune missive à ce jour, et la [page de mises à jour](/updates/) enregistre toute réinitialisation dès qu'elle est annoncée.\n\n**Une option de respec payante ou gratuite n'est pas confirmée.** Aucun texte de missive ou de page de magasin que nous détenons ne décrit le respecing d'un point dépensé, donc cette page n'en promet ni ne l'exclut. Prévoyez que les points seront permanents jusqu'à ce qu'une missive indique le contraire.",
+      "items": [
+        {
+          "title": "Ce qui survit à un décès",
+          "body": "Talents, niveaux, progression Chateau et équipement en banque. Le sac que vous avez emporté lors de l'expédition est perdu."
+        },
+        {
+          "title": "Qu'est-ce qu'une lingette prendrait",
+          "body": "Un wipe est une réinitialisation côté développeur annoncée dans une missive. Aucun n'est annoncé. L'[entrée wipe](/glossary/#w) du glossaire explique le terme."
+        }
+      ]
+    },
+    {
+      "id": "crafting",
+      "title": "Talents artisanaux : la réponse rapide",
+      "body": "Pouvez-vous fabriquer au lieu de piller ? Surtout, oui – une fois qu’une ligne de fabrication est ouverte. Les métiers viennent de votre Vie et grandissent grâce à leur utilisation ; les talents rendent alors les mêmes recettes moins chères, plus rapides ou plus fortes. Une recette plus forte ne s'affiche que sur l'arme que vous portez, alors vérifiez le résultat par rapport aux statistiques des [armes de la faim](/items/) avant de dépenser un nœud. Le [guide des professions](/professions/) répertorie chaque rôle, par lequel Living le démarre et jusqu'où chaque ligne se débloque. Les cinq nœuds ci-dessous sont ceux sur lesquels nos tests se sont réellement appuyés, répertoriés dans l'ordre dans lequel vous les déverrouillez : Discipline de la poudre d'abord au niveau 2, puis Field Chemist au niveau 3, Powder Press au niveau 3. 4 et les deux nœuds de niveau 6. Un avertissement : aucune triche, macro ou exploit ne crée quoi que ce soit plus rapidement – ​​et ceux qui prétendent le faire vous coûteront le compte, comme le montrent nos documents [page de triche](/cheats/).",
+      "items": [
+        {
+          "title": "Discipline de la poudre (armes, niveau 2)",
+          "body": "Réduit la brume de poudre noire de vingt pour cent et votre propre vaisseau de poudre rapporte une charge supplémentaire – le premier talent d'artisanat qu'une construction à distance rencontre."
+        },
+        {
+          "title": "Field Chemist (Survie, niveau 3)",
+          "body": "L'artisanat de baume de consoude donne un baume supplémentaire. La ligne de guérison la moins chère de la version bêta ; la recette se trouve sur la page [baume de consoude](/items/comfrey-salve/)."
+        },
+        {
+          "title": "Powder Press (Survie, niveau 4)",
+          "body": "L'artisanat en poudre rapporte un supplément par artisanat. Le salpêtre est le goulot d'étranglement, et la [page sur le salpêtre](/items/saltpeter/) indique où il vit."
+        },
+        {
+          "title": "Main de Gunsmith (armes, niveau 6)",
+          "body": "Les recettes Gunsmith coûtent dix pour cent de matériaux en moins. C’est la raison pour laquelle le nombre de lingots de fer dans chaque recette de mousquet cesse de faire mal – associez-le à la boucle de culture des lingots de fer."
+        },
+        {
+          "title": "Intendant (Survie, niveau 6)",
+          "body": "Les objets artisanaux pour sacs à dos sont dotés de deux emplacements supplémentaires. Cela augmente le plafond d'un butin plus que n'importe quel talent d'arme du même niveau."
+        }
+      ]
+    },
+    {
+      "id": "how-points-work",
+      "title": "Comment fonctionnent les points et les niveaux de talent",
+      "body": "Les nœuds se débloquent en sept niveaux derrière les portes de niveau – les niveaux s'ouvrent aux niveaux 1, 8, 16, 24, 32, 45 et 60. Les points sont gagnés par personnage et survivent à la mort, c'est pourquoi le guide du débutant vous dit de mourir une fois exprès : l'arbre, contrairement au pack, est permanent. Les points s'associent à l'équipement, pas contre lui : le [Guide des chargements](/loadouts/) associe un kit complet à chaque style de jeu.",
+      "items": [
+        {
+          "title": "Cinq familles, cinq styles de jeu",
+          "body": "La ruse couvre la furtivité et les verrous, la mêlée martiale et le décalage, les armes à feu et la poudre, la physiologie, la santé et la faim, les embarcations et le camp de survie. Une construction est constituée de deux familles, pas de cinq."
+        },
+        {
+          "title": "Les nombres battent les adjectifs",
+          "body": "Là où le jeu indique un chiffre – moins huit pour cent de rechargement, plus dix points de vie maximum – le tableau indique ce chiffre. Là où il ne montre que de la prose, le rang conserve la prose et ne prend aucune liberté avec elle."
+        },
+        {
+          "title": "Le niveau 7 est honnête quant au fait d'être de seconde main",
+          "body": "Les portes de niveau 60 se situent au-dessus de ce que nos tests bêta ont atteint. Ces lignes sont marquées comme non confirmées plutôt que habillées – la même règle que suit l’ensemble du grand livre."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Connexes : équipement et cartes",
+      "body": "Un talent ne rapporte qu'avec le kit et le parcours en dessous. La liste des [armes du jeu de la faim](/items/) donne les dégâts, le rechargement et la recette de chaque arme ; la [page de chargements](/loadouts/) associe un kit à chaque style de jeu ; et le [guide des cartes](/maps/) montre où se trouvent les conteneurs et les points d'extraction de chaque région, ce que nourrissent réellement les nœuds Cunning et Survival.",
+      "items": [
+        {
+          "title": "[Liste des armes du Hunger Game](/items/)",
+          "body": "Chaque arme à feu et arme de mêlée avec ses statistiques, ses recettes et l'endroit où elle tombe - choisissez l'arme que servent vos nœuds d'armes."
+        },
+        {
+          "title": "[Cartes et points d'extraction](/maps/)",
+          "body": "Les 1 782 conteneurs par type et région, ainsi que l'endroit où appeler le dirigeable."
+        },
+        {
+          "title": "[Beginner's guide](/beginners-guide/)",
+          "body": "Connectez-vous d'abord à la première extraction, y compris l'astuce du premier jour consistant à mourir une fois pour que la meute cesse de vous faire peur."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources de cette page",
+      "body": "Les noms, familles et niveaux de talents proviennent de la version bêta ouverte ; la page du magasin ancre ce que la version bêta livre et la date de sortie vers laquelle l'arbre grandit.",
+      "table": {
+        "columns": [
+          "Source",
+          "Utilisé pour",
+          "Vérifié"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Page du magasin Steam — Good Fun Corp",
+              "Cadrage du système de talents, date Early Access",
+              "2 décembre 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Nos tests bêta ouverts",
+              "Effets de nœud, portes de niveau, statut de vérification",
+              "27-29 novembre 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://hungergameguide.com/methodology/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Combien de nœuds de talents possède HUNGER ?",
+      "answer": "Cent cinq, répartis dans les cinq familles de maîtrise : Ruse, Martial, Armes, Physiologie et Survie. Cela représente 7 niveaux de 15 nœuds, 3 par famille dans chaque niveau. La liste complète des compétences du jeu de la faim avec l'effet de chaque nœud et la porte de niveau est ci-dessus."
+    },
+    {
+      "question": "Combien de niveaux y a-t-il dans l'arbre de talents HUNGER ?",
+      "answer": "Sept. Ils s'ouvrent aux niveaux 1, 8, 16, 24, 32, 45 et 60, quinze nœuds chacun."
+    },
+    {
+      "question": "Les talents se réinitialisent-ils à la mort ?",
+      "answer": "Non. Les talents survivent à la mort ; ce n'est pas le cas du pack d'expédition. Les portes de niveau sont des portes de niveau, et les niveaux persistent également."
+    },
+    {
+      "question": "Pouvez-vous respécialiser les talents dans HUNGER ?",
+      "answer": "Non confirmé. Aucune missive ne décrit une option de respec, alors considérez les points dépensés comme permanents jusqu'à ce qu'une option soit annoncée ; tout changement de ce type sera enregistré sur la page des mises à jour."
+    },
+    {
+      "question": "Quels talents sont importants pour l'artisanat ?",
+      "answer": "La main de Gunsmith, la discipline de la poudre, Field Chemist, Powder Press et l'intendant portent les lignes de fabrication - la section de fabrication ci-dessus montre chacune avec son niveau. et ce que cela sauve."
+    },
+    {
+      "question": "Les 105 nœuds sont-ils vérifiés ?",
+      "answer": "Quatre-vingt-dix d’entre eux le sont, du niveau 1 au niveau 6 dans la version bêta ouverte. Les quinze nœuds de niveau 7 au-dessus du niveau 60 sont marqués comme non confirmés dans le tableau jusqu'à ce que les tests les atteignent."
+    }
+  ],
+  "schema": {
+    "type": "SoftwareApplication",
+    "name": "HUNGER Talents List",
+    "applicationCategory": "Guide du jeu",
+    "about": "Arbre de talents HUNGER : tous les nœuds, effets, portes de niveau et statut de vérification"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Guide des professions HUNGER – Rôles, choix et déverrouillages",
+  "description": "Quelles sont les professions dans HUNGER, le jeu de tir d'extraction de Good Fun Corp – en quoi elles diffèrent des talents, des choix par style de jeu et des exigences de déverrouillage vérifiées.",
+  "h1": "HUNGER Guide des professions — Qu'est-ce qu'elles sont et en quoi elles diffèrent des talents",
+  "heroText": "Vous avez recherché des métiers et avez atterri ici, alors soyons clairs : cette page concerne les métiers de HUNGER, le jeu de tir d'extraction PvPvE de Good Fun Corp — et non les romans ou les films de The Hunger Games. Vous trouverez ci-dessous ce que fait réellement le système de profession, quelle profession convient à chaque style de jeu et ce qu'il faut pour débloquer chacune d'entre elles – chaque réclamation vérifiée par rapport au jeu et datée.",
+  "ctas": [
+    {
+      "label": "Voir les kits prêts à l'emploi",
+      "href": "/loadouts/",
+      "primary": true
+    },
+    {
+      "label": "Comparez l'arbre des talents",
+      "href": "/talents/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quick-answer",
+      "title": "La réponse rapide",
+      "body": "Une profession dans HUNGER est le rôle que vous déclarez pour votre expédition : une piste que vous choisissez avant la course et qui façonne ce que vous faites dans la boucle : ce que vous récupérez, comment vous vous préparez, comment vous combattez. Vous possédez une profession active par expédition, et votre choix modifie les outils et les avantages que la course vous offre, pas les statistiques de base de votre personnage. Dans la pratique, la profession se pose la question « à quoi sert cette course ? » répondit avant que le dirigeable ne parte. **Dernière vérification le 2 décembre 2026**, en jeu contre la version bêta ouverte de Steam, avant le lancement de Early Access de HUNGER le 3 décembre 2026."
+    },
+    {
+      "id": "professions-vs-talents",
+      "title": "Comment les professions diffèrent des talents",
+      "body": "Les deux systèmes se ressemblent et effectuent des tâches différentes. Les talents ([l'arbre complet est sur notre page talents](/talents/)) sont des nœuds passifs : de petites valeurs permanentes que vous insérez et que vous oubliez généralement à mi-parcours. Les professions sont des pistes déterminantes qui déterminent la forme de l'expédition dans son ensemble : votre préparation, vos priorités de sauvetage, votre travail lorsqu'un combat vous surprend. Un moyen utile de les conserver : les talents déterminent le bon fonctionnement de votre plan ; les professions choisissent le plan. Les deux s'empilent, c'est pourquoi les kits sur la page de chargement nomment les deux."
+    },
+    {
+      "id": "best-picks",
+      "title": "Meilleur métier par style de jeu",
+      "body": "Trois styles de jeu, trois métiers, assortis en tête-à-tête avec les kits de la [page de chargement](/loadouts/). La profession ne change pas ce que vous transportez – elle change à quoi servent ces emplacements – donc chaque choix ci-dessous est le même kit vu dans le cadre d’un travail différent. Les numéros d'articles figurent sur les [pages d'articles](/items/) ; cette section ne fait que discuter du match.",
+      "items": [
+        {
+          "title": "Apprendre la boucle — Scavenger, avec le kit de démarrage pas cher",
+          "body": "Scavenger vous rémunère pour ce qu'un débutant fait de toute façon : rassembler. Il transforme la récupération courante en valeur de stock, ce qui correspond à toute la logique du kit de démarrage : un kit que vous pouvez vous permettre deux fois est un kit dont vous pouvez apprendre. Perdez la course, et la profession en a déjà engrangé quelque chose."
+        },
+        {
+          "title": "Éviter les combats — Trapper, avec le kit solo prudent",
+          "body": "Trapper est le métier du joueur qui ne veut jamais le combat, seulement la sortie. Les pièges et les préparatifs transforment le terrain derrière vous en un coût que le chasseur paie, ce qui correspond parfaitement à l'arithmétique d'endurance du kit prudent : marcher loin, arriver tard, ne laisser rien derrière lui qui vaille la peine d'être attrapé."
+        },
+        {
+          "title": "Chasse PvP — Gunsmith, avec le kit de poussée agressif",
+          "body": "Gunsmith sert la course construite autour de la poudreuse et de l'initiative. Il alimente l'arrangement d'ouverture et de finition agressif du kit – pistolet pour ouvrir, masse pour fermer – et sa ligne de fabrication transforme la corne à poudre de votre kit d'un consommable en un réactif. Lorsque vous prévoyez trois combats par expédition, la logistique des munitions n’est pas une surcharge ; ils sont le plan."
+        }
+      ]
+    },
+    {
+      "id": "unlocks-and-progression",
+      "title": "Débloquez les exigences et la progression",
+      "body": "Les conditions de déverrouillage vérifiées ci-dessous proviennent du jeu sur la version bêta ouverte, vérifiées et datées comme tous les faits sur ce site. Lorsqu'une condition n'a pas pu être confirmée dans le jeu, elle est marquée **Non confirmé** — nous ne devinons pas et nous ne comblerons pas le vide avec un chiffre que nous ne pouvons pas trouver. Chaque entrée nomme son propre statut.",
+      "items": [
+        {
+          "title": "Scavenger — disponible dès votre première expédition",
+          "body": "Pas de porte : Scavenger est actif et sélectionnable avant votre première exécution sur Sarlat Farm, c'est pourquoi le kit de démarrage le suppose. Vérifié en jeu, le 2 décembre 2026."
+        },
+        {
+          "title": "Trapper – débloqué au début du camp",
+          "body": "Trapper s'ouvre sur le travail de préparation du camp – la même boucle de stockage initiale que parcourt le guide du débutant. Le seuil exact correspond à ce que demande ensuite la progression du camp, pas à un achat : stockez ce que le camp demande et la piste s'ouvre d'elle-même."
+        },
+        {
+          "title": "Gunsmith au-delà de la première ligne de fabrication — **Non confirmé**",
+          "body": "La ligne d'ouverture Gunsmith est accessible avec le réactif de corne à poudre, vérifié dans le jeu le 2 décembre 2026. La question de savoir si les rangs Gunsmith plus profonds comportent une autre condition de déverrouillage n'a pas pu être confirmée avant le lancement, elle reste donc marquée Non confirmé jusqu'à ce que nous puissions l'observer dans le Early Access construire."
+        }
+      ]
+    },
+    {
+      "id": "freshness",
+      "title": "Dernière mise à jour et le bit non officiel",
+      "body": "**Dernière mise à jour : 2 décembre 2026.** Les données de profession dépendent de la version — une missive peut déplacer un choix ou un déverrouillage du jour au lendemain — donc cette page est examinée par rapport aux notes de patch, et lorsqu'une mise à jour officielle y touche, la [page de mises à jour](/updates/) publie la différence dans les 24 heures et ce guide obtient une nouvelle date. Ceci est un guide de fans non officiel, non affilié ou approuvé par Good Fun Corp ; tous les noms de jeux et contenus appartiennent à leur propriétaire."
+    },
+    {
+      "id": "reading-path",
+      "title": "Nouveau ici ? Lire dans cet ordre",
+      "body": "Si cette page apparaît en premier, le reste du site fonctionne mieux dans l'ordre : commencez par le [guide du débutant](/beginners-guide/) pour la boucle d'expédition elle-même, puis la [page des talents](/talents/) pour les valeurs passives dépensées par vos builds, et ensuite seulement ce guide des professions - c'est la couche qui décide à quoi sert une course, et elle se lit mieux sur une boucle que vous comprenez déjà. Lorsque vous êtes prêt à essayer un choix, les kits sur la page des chargements sont écrits pour être copiés avant votre prochaine expédition."
+    }
+  ],
+  "lastCheckedAt": "2026-12-02"
+}

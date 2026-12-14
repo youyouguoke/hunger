@@ -1,0 +1,101 @@
+{
+  "title": "HUNGER Cheats 2026 - Ce qui est interdit et les raccourcis légitimes",
+  "description": "Ce que les joueurs appellent des astuces dans HUNGER, ce que Easy Anti-Cheat bloque pendant la bêta ouverte, et les paramètres, builds et itinéraires légitimes qui donnent le même avantage – datés et sourcés.",
+  "h1": "HUNGER 'Cheats' 2026 : ce qui fonctionne réellement, ce qui vous fait bannir",
+  "heroText": "Réponse rapide, vérifiée le **2 décembre 2026** par rapport à la version bêta ouverte sur Steam : aucune triche fonctionnelle dans HUNGER n'est sûre. Easy Anti-Cheat est actif dans le client, et chaque promesse faite par un vendeur tricheur – voir à travers les murs, butin gratuit, endurance infinie – a un équivalent légitime dans le jeu qui ne coûte rien et ne risque aucun compte. Cette page couvre uniquement le statut anti-triche et le jeu légitime ; il ne crée jamais de liens ni ne donne d'instructions pour les logiciels de triche.",
+  "ctas": [
+    {
+      "label": "Obtenez un avantage légitime : ouvrez les chargements",
+      "href": "/loadouts/",
+      "primary": true
+    },
+    {
+      "label": "Découvrez ce que le dernier patch a changé",
+      "href": "/updates/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-cheats-mean",
+      "title": "Que signifie « tricheurs » dans HUNGER",
+      "body": "Recherchez « HUNGER cheats » et vous obtenez deux choses différentes portant le même mot. La plupart de ce que les joueurs appellent des astuces ne sont pas du tout de la triche : c'est de la configuration et des connaissances. Le reste est constitué de logiciels, et cette moitié est la seule qui intéresse Easy Anti-Cheat.",
+      "items": [
+        {
+          "title": "Ce que les joueurs appellent des tricheurs (et ne le sont pas)",
+          "body": "Des paramètres graphiques qui assombrissent les ombres et dissipent le brouillard, des configurations audio qui rendent les pas plus forts, des recettes de chargement bon marché, des itinéraires de pad qui évitent les zones chaudes, des choix de talents et de professions qui raccourcissent le travail. Rien de tout cela ne touche la mémoire ou le réseau du jeu – c'est le jeu qui se déroule comme prévu, joué par quelqu'un qui a lu en premier. Tout sur cette page à partir de maintenant est dans cette catégorie."
+        },
+        {
+          "title": "Ce que Easy Anti-Cheat bloque réellement",
+          "body": "Vérifié **2 décembre 2026** : EAC charge le client HUNGER et surveille ce qu'il surveille dans chaque jeu qu'il protège : les programmes qui lisent ou écrivent la mémoire du jeu (wallhacks, révélateurs de butin, aide à la visée), le code injecté et les paquets manipulés. Il n'analyse pas vos fichiers de paramètres, vos pilotes audio ou vos habitudes de lecture. Les modifications officielles apportées à la configuration anti-triche sont enregistrées sur la [page des mises à jour](/updates/) dans les 24 heures suivant l'annonce."
+        }
+      ]
+    },
+    {
+      "id": "ban-risk",
+      "title": "Pourquoi les vrais tricheurs font bannir les comptes pendant la bêta ouverte",
+      "body": "La version bêta ouverte est la phase pendant laquelle les éditeurs surveillent le plus la lutte contre la triche, et celle de HUNGER ne fait pas exception : l'EAC est requis depuis la version bêta ouverte, vérifiée le **2 décembre 2026**. Les promesses de triche visant actuellement HUNGER sont pour la plupart des escroqueries liées à ce risque : des logiciels qui ne fonctionnent pas, vendus à des personnes dont les comptes déclenchent ensuite l'EAC.",
+      "items": [
+        {
+          "title": "Ce que disent les rapports d'interdiction",
+          "body": "Les bannissements signalés par les joueurs circulent dans les discussions de la communauté Steam, et les rapports que nous avons observés lors de la vérification du **2 décembre 2026** suivent la même forme : des bannissements arrivant peu de temps après un comportement suspect d'un client pendant la fenêtre de bêta ouverte. Nous traitons ces rapports comme des rapports, et non comme des verdicts – les chiffres exacts de l'application n'existent que du côté du développeur – mais la direction est cohérente et l'activité de l'EAC est confirmée et non comme une rumeur."
+        },
+        {
+          "title": "Ce que cela signifie pour votre compte",
+          "body": "Dans un jeu d’extraction, votre compte est votre équipement en banque, vos professions, toute votre progression – le perdre à cause d’un tricheur qui ne fonctionne pas non plus est le pire échange disponible. Early Access commence le **3 décembre 2026** et l'historique de la version bêta ouverte a tendance à se poursuivre. Le seul raccourci sûr est celui qui vient d’une meilleure connaissance du jeu, c’est-à-dire le reste de cette page."
+        }
+      ]
+    },
+    {
+      "id": "legit-head-start",
+      "title": "Astuces légitimes pour commencer",
+      "body": "Ce sont les raccourcis que les joueurs expérimentés utilisent réellement – ils fonctionnent tous comme prévu, et chacun a été vérifié pour la dernière fois le **2 décembre 2026** par rapport à la version bêta ouverte. Tous les détails se trouvent sur les pages liées, il s'agit donc de la carte, pas du territoire.",
+      "items": [
+        {
+          "title": "XP le plus rapide : exécutions bon marché, exécutions fréquentes",
+          "body": "Le raccourci n'est pas un hack, c'est de l'arithmétique : un kit qui ne coûte presque rien peut être exécuté à plusieurs reprises, et des extractions répétées et bon marché rapportent plus qu'une exécution coûteuse qui se termine par un sac perdu. Le [chargement de démarrage bon marché](/loadouts/) est conçu exactement pour cela : un équipement commun, un talent d'endurance, rien que vous pleuriez."
+        },
+        {
+          "title": "Chargements bon marché : ne perdez rien, apprenez tout",
+          "body": "Chaque kit de la [page de chargements](/loadouts/) comporte une section d'échange de budget qui le dépouille jusqu'au sol sans briser sa logique. Le principe que partagent les listes d'échange : un kit que vous pouvez vous permettre deux fois est un kit dont vous pouvez réellement apprendre, et l'apprentissage est la véritable valeur du compte."
+        },
+        {
+          "title": "Voies d'extraction : planifier les pads, éviter la foule",
+          "body": "A called dirigible pad shows a countdown to every player on the map, so pads are danger zones for about a minute before touchdown. The trick is arriving from far away, late — which means routing through regions other players skip. Region-by-region pad counts for building a route with backups are on the [maps page](/maps/)."
+        }
+      ]
+    },
+    {
+      "id": "safe-alternatives",
+      "title": "Des alternatives sûres à toute promesse de « triche »",
+      "body": "Chaque ligne associe un argumentaire commun de vendeur de triche à la version légitime du même avantage. Aucun d’entre eux ne peut être interdit, car ils constituent tous le jeu lui-même.",
+      "items": [
+        {
+          "title": "« Voir les joueurs à travers les murs » → paramètres et audio",
+          "body": "L'assombrissement des ombres, la suppression du brouillard et une configuration d'écouteurs qui met les pas en position vous permettent d'obtenir l'essentiel de ce que les vendeurs de wallhack annoncent : vous détectez les joueurs avant le contact plutôt qu'à travers la géométrie. Le jeu vous donne les outils ; la connaissance de ceux qui comptent est gratuite sur ce site."
+        },
+        {
+          "title": "« Endurance infinie » → la ligne de talents d'endurance",
+          "body": "Chasser et s'échapper sont la même statistique, donc les talents de la ligne d'endurance sont la version honnête du pitch de sprint sans fin. Les valeurs actuelles par talent se trouvent sur la [page des talents](/talents/), et la nourriture cuite du camp empêche le budget de s'épuiser à mi-parcours."
+        },
+        {
+          "title": "« Équipement instantané de haut niveau » → métiers",
+          "body": "L'itinéraire de création personnelle surpasse celui de récupération, et c'est tout l'intérêt du système de profession : choisissez la ligne d'artisanat qui alimente votre kit et les emplacements coûteux cessent d'être chers. Quelle ligne alimente quel kit est présenté sur la [page des professions](/professions/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "HUNGER est-il trichable hors ligne ?",
+      "answer": "Aucun itinéraire hors ligne vérifié au **2 décembre 2026** : les expéditions s'exécutent sur des serveurs connectés et l'EAC se charge avec le client, il n'y a donc pas de mode hors ligne pour tricher - et les astuces hors ligne n'apporteraient de toute façon rien à votre compte, puisque la progression se déroule côté serveur."
+    },
+    {
+      "question": "Les paramètres graphiques ou audio peuvent-ils vous bannir ?",
+      "answer": "Non. Depuis la vérification du **2 décembre 2026**, l'EAC surveille la mémoire, le code et le trafic réseau du jeu, et non votre configuration. Les bords basés sur les paramètres décrits sur cette page s'exécutent entièrement dans les propres options du jeu et ne peuvent pas le déclencher."
+    },
+    {
+      "question": "D'où viennent les rapports d'interdiction ?",
+      "answer": "D'après les publications des joueurs sur les discussions de la communauté Steam, observées lors de nos vérifications — le plus récemment le **2 décembre 2026**. Nous les lions et les datatons plutôt que d'affirmer des numéros d'application, dont seul le développeur dispose ; lorsqu'une déclaration officielle ou une vague de rapports apparaît, la [page de mises à jour](/updates/) l'enregistre dans les 24 heures."
+    }
+  ]
+}

@@ -6,17 +6,194 @@
     "keywordVolumes": null,
     "note": "No Semrush, DataForSEO, Search Console or Trends figure was measured for this market, so every volume is null and no number is claimed. German pages mirror the English primary pages one to one (primary keyword kept in its English game terms, e.g. HUNGER, Loadouts, Talents), because the owner asked for a German version of the existing site rather than for pages chosen by German demand.",
     "pages": [
-      { "path": "/de/", "keyword": "HUNGER Spiel Guide", "volume": null },
-      { "path": "/de/items/", "keyword": "HUNGER Items", "volume": null },
-      { "path": "/de/beginners-guide/", "keyword": "HUNGER Beginner Guide", "volume": null },
-      { "path": "/de/loadouts/", "keyword": "HUNGER Loadouts", "volume": null },
-      { "path": "/de/cheats/", "keyword": "HUNGER Cheats", "volume": null },
-      { "path": "/de/updates/", "keyword": "HUNGER Update", "volume": null },
-      { "path": "/de/maps/", "keyword": "HUNGER Map", "volume": null },
-      { "path": "/de/talents/", "keyword": "HUNGER Talente", "volume": null },
-      { "path": "/de/professions/", "keyword": "HUNGER Professionen", "volume": null },
-      { "path": "/de/glossary/", "keyword": "HUNGER Glossar", "volume": null },
-      { "path": "/de/hunger-good-funcorp/", "keyword": "HUNGER Good Fun Corp", "volume": null }
+      {
+        "path": "/de/",
+        "keyword": "HUNGER Spiel Guide",
+        "volume": null
+      },
+      {
+        "path": "/de/items/",
+        "keyword": "HUNGER Items",
+        "volume": null
+      },
+      {
+        "path": "/de/beginners-guide/",
+        "keyword": "HUNGER Beginner Guide",
+        "volume": null
+      },
+      {
+        "path": "/de/loadouts/",
+        "keyword": "HUNGER Loadouts",
+        "volume": null
+      },
+      {
+        "path": "/de/cheats/",
+        "keyword": "HUNGER Cheats",
+        "volume": null
+      },
+      {
+        "path": "/de/updates/",
+        "keyword": "HUNGER Update",
+        "volume": null
+      },
+      {
+        "path": "/de/maps/",
+        "keyword": "HUNGER Map",
+        "volume": null
+      },
+      {
+        "path": "/de/talents/",
+        "keyword": "HUNGER Talente",
+        "volume": null
+      },
+      {
+        "path": "/de/professions/",
+        "keyword": "HUNGER Professionen",
+        "volume": null
+      },
+      {
+        "path": "/de/glossary/",
+        "keyword": "HUNGER Glossar",
+        "volume": null
+      },
+      {
+        "path": "/de/hunger-good-funcorp/",
+        "keyword": "HUNGER Good Fun Corp",
+        "volume": null
+      }
+    ]
+  },
+  {
+    "code": "fr",
+    "market": "Germany, Austria, Switzerland (German-speaking search)",
+    "source": "owner request orq_rwpcjdt1s4 「做德语版」; requested by the owner in chat, not chosen from Trends or keyword data",
+    "keywordVolumes": null,
+    "note": "No Semrush, DataForSEO, Search Console or Trends figure was measured for this market, so every volume is null and no number is claimed. French pages mirror the English primary pages one to one (primary keyword kept in its English game terms, e.g. HUNGER, Loadouts, Talents), because the owner asked for a French version of the existing site rather than for pages chosen by French demand.",
+    "pages": [
+      {
+        "path": "/de/",
+        "keyword": "HUNGER Spiel Guide",
+        "volume": null
+      },
+      {
+        "path": "/de/items/",
+        "keyword": "HUNGER Items",
+        "volume": null
+      },
+      {
+        "path": "/de/beginners-guide/",
+        "keyword": "HUNGER Beginner Guide",
+        "volume": null
+      },
+      {
+        "path": "/de/loadouts/",
+        "keyword": "HUNGER Loadouts",
+        "volume": null
+      },
+      {
+        "path": "/de/cheats/",
+        "keyword": "HUNGER Cheats",
+        "volume": null
+      },
+      {
+        "path": "/de/updates/",
+        "keyword": "HUNGER Update",
+        "volume": null
+      },
+      {
+        "path": "/de/maps/",
+        "keyword": "HUNGER Map",
+        "volume": null
+      },
+      {
+        "path": "/de/talents/",
+        "keyword": "HUNGER Talente",
+        "volume": null
+      },
+      {
+        "path": "/de/professions/",
+        "keyword": "HUNGER Professionen",
+        "volume": null
+      },
+      {
+        "path": "/de/glossary/",
+        "keyword": "HUNGER Glossar",
+        "volume": null
+      },
+      {
+        "path": "/de/hunger-good-funcorp/",
+        "keyword": "HUNGER Good Fun Corp",
+        "volume": null
+      }
+    ],
+    "label": "Français",
+    "ogLocale": "fr_FR",
+    "keywords": [
+      {
+        "path": "/fr/",
+        "keyword": "HUNGER Guide du jeu",
+        "volume": null
+      },
+      {
+        "path": "/fr/beginners-guide/",
+        "keyword": "HUNGER Guide du débutant",
+        "volume": null
+      },
+      {
+        "path": "/fr/items/",
+        "keyword": "Objets de la faim et statistiques des armes : dégâts, rareté",
+        "volume": null
+      },
+      {
+        "path": "/fr/updates/",
+        "keyword": "Notes de mise à jour Hunger : chaque mise à jour et changeme",
+        "volume": null
+      },
+      {
+        "path": "/fr/maps/",
+        "keyword": "Guide des cartes HUNGER",
+        "volume": null
+      },
+      {
+        "path": "/fr/talents/",
+        "keyword": "HUNGER Liste des talents",
+        "volume": null
+      },
+      {
+        "path": "/fr/methodology/",
+        "keyword": "Comment nous vérifions les données HUNGER",
+        "volume": null
+      },
+      {
+        "path": "/fr/about/",
+        "keyword": "À propos de ce guide non officiel HUNGER",
+        "volume": null
+      },
+      {
+        "path": "/fr/loadouts/",
+        "keyword": "Équipements HUNGER",
+        "volume": null
+      },
+      {
+        "path": "/fr/glossary/",
+        "keyword": "HUNGER Glossaire",
+        "volume": null
+      },
+      {
+        "path": "/fr/professions/",
+        "keyword": "Guide des professions HUNGER – Rôles, choix et déverrouillag",
+        "volume": null
+      },
+      {
+        "path": "/fr/hunger-good-funcorp/",
+        "keyword": "HUNGER par Good Fun Corp",
+        "volume": null
+      },
+      {
+        "path": "/fr/cheats/",
+        "keyword": "HUNGER Cheats 2026 - Ce qui est interdit et les raccourcis l",
+        "volume": null
+      }
     ]
   }
 ]

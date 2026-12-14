@@ -1,0 +1,161 @@
+{
+  "title": "Guide des cartes HUNGER — Butin, clés et points d'extraction",
+  "description": "Où extraire, quels conteneurs contiennent quoi et combien de clés chaque carte HUNGER contient - le nombre par région compte avec une date de dernière vérification sur chaque numéro.",
+  "h1": "Cartes HUNGER : butin, clés et points d'extraction",
+  "eyebrow": "Régions bêta ouvertes · marche du 27 au 29 novembre 2026",
+  "heroText": "Trois régions et trois donjons ont été livrés dans la version bêta ouverte, et nous les avons tous parcourus au cours des trois jours de la version bêta, du 27 au 29 novembre : chaque plateforme de dirigeable, chaque niveau clé et chacun des 4 427 conteneurs de butin que nous avons comptés, par type de conteneur. Filtrez le tableau, lisez les décomptes et vérifiez la date – cette page indique quand chaque numéro a été compté.",
+  "ctas": [
+    {
+      "label": "Ouvrir le tableau régional",
+      "href": "#explorer",
+      "primary": true
+    },
+    {
+      "label": "Des articles adaptés à chaque région",
+      "href": "/items/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "explorer",
+      "title": "Le conseil régional",
+      "body": ""
+    },
+    {
+      "id": "how-to-read",
+      "title": "Comment lire ces chiffres",
+      "body": "Le nombre de conteneurs est un décompte, pas des chances de chute. Lorsqu’une région répertorie 268 coffres et malles, c’est le nombre de conteneurs que notre enquête a trouvés dans la région – cela indique où se trouve le volume de butin, jamais qu’un coffre donné contiendra un objet donné. Les niveaux de clés sont les mêmes : les décomptes sont les clés que nous avons confirmées placées dans la région pendant la marche.",
+      "items": [
+        {
+          "title": "Dregs sont la menace du volume",
+          "body": "Ils réapparaissent en meute et tiennent des rampes et des ponts. Les Waifs punissent le bruit et l'obscurité, et les Brutes sont peu nombreuses, bruyantes et valent toujours un plan – le nombre d'ennemis par région est indiqué sur le tableau."
+        },
+        {
+          "title": "Les clés de bronze ouvrent la plupart de ce que les débutants rencontrent",
+          "body": "Quinze clés de bronze sont réparties dans les trois régions, contre cinquante-quatre clés d'argent et quatre d'or. Un crochet couvre le bronze sans aucune clé."
+        },
+        {
+          "title": "Les donjons sont des couches distinctes",
+          "body": "Le Undercroft, Jacques Folly et The Pit se chargent chacun comme leur propre couche sous leur région. Leurs marqueurs sont également sur le plateau."
+        }
+      ]
+    },
+    {
+      "id": "first-extraction",
+      "title": "Première extraction sur chaque région",
+      "body": "Chaque région possède plus d'un pad, et c'est là toute la réponse au camping d'extraction : le pad que vous regardez est facultatif. Appelez depuis votre abri, regardez le compte à rebours à trente ou quarante mètres et montez tard - le guide du débutant le parcourt étape par étape. Ce que vous transportez doit correspondre à la région dans laquelle vous vous trouvez ; le [Loadouts Guide](/loadouts/) décompose un kit pour chaque style de jeu.",
+      "items": [
+        {
+          "title": "Sarlat Farm — apprenez ici",
+          "body": "Onze pads, réapparition lente de Dreg et le Undercroft sous le manoir. La meilleure région de première extraction : de courts trajets entre le domaine du manoir et l'étang du moulin, et n'importe quelle prairie brise un camp."
+        },
+        {
+          "title": "Pont Jacques – attention aux lignes de visibilité",
+          "body": "Onze plots le long d'un pont et de ses péages. Les longues lignes de visibilité rendent les coussinets observables de loin, donc une longue-vue mérite sa place ici ; les quais de triage pour barges sont les plus silencieux."
+        },
+        {
+          "title": "Sombre Forest – apportez la lumière",
+          "body": "Douze patins sous verrière. La lanterne tempête est presque obligatoire sur les manèges principaux, et The Pit est le donjon de la région – profond, sombre et où se trouvent ses conteneurs les plus rares."
+        }
+      ]
+    },
+    {
+      "id": "start-with-map",
+      "title": "Commencez-vous par une carte ?",
+      "body": "Yes. Every expedition in HUNGER starts with a map of the region you dropped into; the talent Scrolled Charts refers to it as \"your starting map\", and that is the site's confirmation. If you are searching for how to get maps in hunger, the short answer is that you already have one the moment you land — the open question is only whether more can be picked up, and that is unconfirmed.\n\nThe starting map is what marks the ground you can see, and nothing else. It does not list extraction points by itself; the [beginner guide](/beginners-guide/) walks through calling your first dirigible."
+    },
+    {
+      "id": "where-maps-come-from",
+      "title": "D'où viennent les cartes : butin et caisses du monde",
+      "body": "L'enquête du site a dénombré 1 782 conteneurs sur pied répartis dans les trois régions, répartis en dix sortes. Aucun des éléments confirmés dans ces conteneurs n'est une carte, et aucun fournisseur figurant dans les données du site n'en vend une. Donc, pour savoir comment obtenir des cartes au-delà de celle de départ, le statut honnête n'est pas confirmé : nous n'avons pas vérifié de drop de carte, de recette de carte ou de vendeur de carte dans la version bêta ouverte.\n\nCe que l'enquête confirme, c'est que le butin de toutes sortes se concentre : coffres et râteliers sur le terrain du manoir de Sarlat Farm, le chantier des barges sur le pont Jacques, le Star Fort sur la forêt de Sombre. Si une version ultérieure ajoute des cartes comme butin, ce sont les conteneurs à surveiller, et cette section portera la date de vérification lorsque ce sera le cas."
+    },
+    {
+      "id": "scrolled-charts",
+      "title": "Le talent Scrolled Charts vous démarre avec une carte au trésor supplémentaire",
+      "body": "Scrolled Charts est un talent de niveau 6 dans la liste des talents du site, et sa formulation est exacte : \"Votre carte de départ montre un coffre Argent que vous n'avez pas ouvert.\"\n\nLisez-le attentivement, car il est plus étroit que ce que suggère le titre ci-dessus : le talent ne distribue pas de deuxième carte et n'en pille pas une pour vous. Cela change la carte avec laquelle vous commencez, donc un coffre Argent y est marqué dès la première seconde. L'existence d'une carte au trésor en tant qu'élément distinct dans HUNGER n'est pas confirmée sur ce site ; si vous en avez vu un, il ne figure pas dans les données que nous avons vérifiées. La liste complète, avec chaque porte de niveau, se trouve sur la [page des talents](/talents/)."
+    },
+    {
+      "id": "read-the-map",
+      "title": "Comment lire la carte : points d'extraction et partage d'escouade",
+      "body": "Les repères les plus importants de la carte sont les points d'extraction : les coussinets dirigeables. Sarlat Farm et Jacques Bridge en ont chacun onze, Sombre Forest douze, recensés lors de l'enquête de novembre. Un pad que vous appelez affiche un compte à rebours pour chaque joueur de la région, donc la marque sur votre carte est également une marque sur la leur – appelez depuis votre abri et entrez tard.\n\nSur le partage d'équipe : chaque joueur lit sa propre carte de départ, et le site n'a pas de mécanisme confirmé qui copie la carte ou les marques de poitrine d'un joueur sur un coéquipier. Considérez tout ce que vous lisez sur les marqueurs de carte partagés comme non confirmé jusqu'à ce qu'il apparaisse ici avec une date. Pour les cartes du jeu de la faim elles-mêmes, la [table de recherche de carte](/maps/#explorer) donne les pads et le butin de chaque région, puis ouvre le guide de la région correspondante."
+    },
+    {
+      "id": "key-spots",
+      "title": "Points clés sur chaque carte en un coup d'œil",
+      "body": "Une ligne par région, issue de la même enquête que le tableau ci-dessus. Pour connaître le nombre complet de chaque type de conteneur dans une région, utilisez la [table de recherche de carte](/maps/#explorer) et choisissez cette région."
+    },
+    {
+      "id": "faq-teammate-map",
+      "title": "FAQ : pourquoi mon coéquipier a-t-il une carte et moi pas",
+      "body": "En un mot : ils peuvent avoir des graphiques défilants et vous non. Un coéquipier avec ce talent commence avec un coffre Argent marqué sur sa carte, qui, vu par-dessus son épaule, ressemble à une carte différente et plus riche.\n\nSi la différence est supérieure à une marque – leur carte montre une couche de donjon ou plus de la région que la vôtre – la cause n'est pas confirmée sur ce site. Ce qui est confirmé : tout le monde commence avec une carte, le talent y ajoute une marque de poitrine, et aucun élément de la carte n'a été vérifié dans le butin mondial. Demandez à votre coéquipier quel talent il a choisi avant de supposer que le jeu lui a donné quelque chose qu'il ne vous a pas donné."
+    },
+    {
+      "id": "sources",
+      "title": "Sources et méthode pour cette page",
+      "body": "Les noms des régions, l'existence des trois régions et les noms des donjons proviennent des chaînes officielles du jeu. Les comptes nous appartiennent : deux d'entre nous ont parcouru chaque région lors de la bêta ouverte entre le 27 et le 29 novembre, en comptant les conteneurs permanents par type, appelés plates-formes dirigeables, emplacements clés et apparitions d'ennemis. La méthode complète, et ce que nous refusons de revendiquer, se trouve sur la page méthodologie.",
+      "table": {
+        "columns": [
+          "Source",
+          "Utilisé pour",
+          "Vérifié"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Page du magasin Steam — Good Fun Corp",
+              "Faits sur la région et le jeu, Easy Anti-Cheat",
+              "2 décembre 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Steam nouvelles — MISSIVE XXIII",
+              "Portée de la version bêta ouverte et date de lancement",
+              "2 décembre 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": [
+              "Notre visite sur le terrain en version bêta ouverte",
+              "Tous les conteneurs, clés, pads et ennemis sur le plateau",
+              "27-29 novembre 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://hungergameguide.com/methodology/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Sur quelle carte HUNGER un débutant doit-il extraire ?",
+      "answer": "Sarlat Farm. Il dispose de onze coussinets dirigeables, la réapparition de Dreg la plus lente des trois régions, et ses conteneurs sont ceux dont les recettes pour débutants ont réellement besoin."
+    },
+    {
+      "question": "Combien de points d'extraction y a-t-il dans HUNGER ?",
+      "answer": "Trente-quatre plates-formes dirigeables réparties dans les trois régions en version bêta ouverte : onze sur Sarlat Farm, onze sur Jacques Bridge et douze sur Sombre Forest. Les trente-quatre sont comptés sur le tableau ci-dessus."
+    },
+    {
+      "question": "Avez-vous besoin de clés ou les crochets fonctionnent-ils ?",
+      "answer": "Les serrures en bronze s'ouvrent avec un crochet, c'est pourquoi le crochet est sur la liste des débutants. Les serrures en argent et en or ont besoin de leurs clés : cinquante-quatre pièces d'argent et quatre pièces d'or sont placées dans les régions."
+    },
+    {
+      "question": "Ces chiffres vont-ils changer ?",
+      "answer": "Ils changent quand une missive change les régions. Le tableau indique les dates de marche sur chaque numéro et la page de mises à jour répertorie les correctifs rouverts."
+    }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "Cartes HUNGER : butin, clés et points d'extraction",
+    "about": "Guide de carte HUNGER : points d'extraction, niveaux clés, nombre de conteneurs et nombre d'ennemis par région"
+  }
+}
