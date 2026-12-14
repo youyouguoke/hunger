@@ -705,7 +705,7 @@ export const ITEMS: Item[] = [
         id: "how-many",
         title: "How many to bring",
         body:
-          "Two salves carry a whole forest loop, and at 0.2 kg that costs less than one Powder Horn. Pair them with five Field Bandages for the light bleeds so the salves stay free for Waif wounds. With Field Chemist (Survival, tier 3, level 24) every craft yields one extra salve, so one craft then covers a loop on its own.",
+          "Two salves carry a whole forest loop, and at 0.2 kg that costs less than one Powder Horn. Pair them with five Field Bandages for the light bleeds so the salves stay free for Waif wounds. With Field Chemist (Survival, tier 3, level 16) every craft yields one extra salve, so one craft then covers a loop on its own.",
       },
       {
         id: "faq",
@@ -722,7 +722,7 @@ export const ITEMS: Item[] = [
         id: "related",
         title: "Related: the item list and the beginner's guide",
         body:
-          "For every other healing item and its stats, see the full [HUNGER item list](/items/). If this is your first raid, the [beginner's guide](/beginners-guide/) walks the gathering route that fills a Camp kitchen.",
+          "For every other healing item and its stats, see the full [HUNGER item table](/items/). If this is your first raid, the [beginner's guide](/beginners-guide/) walks the gathering route that fills a Camp kitchen.",
       },
     ],
     stats: [
@@ -1105,34 +1105,59 @@ export const ITEMS: Item[] = [
         id: "what",
         title: "What saltpeter is",
         body:
-          "Saltpeter in HUNGER — some players spell it saltpetre — is a Common crafting material and the powder craft's binding reagent. It is not ammunition and you do not fire it: you carry it to a bench, where the site's item record lists its use as powder and Fougasse crafts. Powder is always short, so this always matters.",
+          "Saltpeter in HUNGER (players who search for hunger saltpetre land here) is a Common crafting material and the powder craft's binding reagent. It is not ammunition and you do not fire it: you carry it to a bench, where the site's item record lists its use as powder and Fougasse crafts. Powder is always short, so this always matters.",
         extra: "stats",
       },
       {
         id: "where-to-get-saltpeter",
-        title: "Where to get saltpeter: world containers vs enemies",
+        title: "Where to find saltpetre: maps and drop sources",
         body:
-          "If you are asking how to get saltpeter, the short answer is the world's containers, by rarity. As a Common material it is eligible in troughs and barrels, which are among the most plentiful container kinds on the farm. The site's compendium holds no enemy drop entry for saltpeter: whether Dregs, Waifs or Brutes can carry it is **unconfirmed**, so plan a container route and treat any kill loot as a bonus. These are counts of containers that can hold it, never drop chances. The named places the survey ties it to are the orchard terraces on Sarlat Farm and the charcoal camp in the Sombre Forest.",
+          "If you are asking where to get saltpeter in HUNGER, the short answer is the world's containers, by rarity. As a Common material it is eligible in troughs and barrels, which are among the most plentiful container kinds on the farm. Each line below is marked as the site's own records support it. The table shows counts of containers that can hold it, never drop chances.",
         extra: "where",
+        items: [
+          { title: "Sarlat Farm, the orchard terraces: troughs and barrels — verified", body: "The survey ties saltpeter to the orchard terraces; troughs on the farm's field edges hold most of the map's supply." },
+          { title: "Sombre Forest, the charcoal camp: troughs and barrels — verified", body: "The camp is the second named place in the site's landmark records." },
+          { title: "Other regions — unverified", body: "No other map has a named place for saltpeter in the site's records. The container table below shows where its two container kinds sit in each region." },
+          { title: "Enemy drops (Dregs, Waifs, Brutes) — unverified", body: "The compendium holds no enemy drop entry for saltpeter, so plan a container route and treat any kill loot as a bonus." },
+        ],
       },
       {
         id: "saltpeter-use",
-        title: "Saltpeter use: powder and ammunition",
+        title: "What saltpeter is used for: gunpowder recipes and talents",
         body:
-          "The saltpeter use that is confirmed in the site's recipe data is the Fougasse Charge. The powder horn itself, the item every muzzle-loader fires from, is listed as found rather than crafted: the compendium has no bench recipe that turns saltpeter into a Powder Horn, so how to get saltpeter into powder form is **unconfirmed** here. The Survival talent Powder Press (tier 4, level 32) adds one to every powder craft, which is the talent to pair with a saltpeter run.",
+          "The saltpeter use that is confirmed in the site's recipe data is the Fougasse Charge: two units at an Artificer bench. The Powder Horn, the item every muzzle-loader fires from, is listed as found rather than crafted: the compendium has no bench recipe that turns saltpeter into a Powder Horn, so a gunpowder recipe in the strict sense is **unconfirmed** here. Three talents on the [talent tree](/talents/) belong beside a saltpeter run, and only one of them touches powder itself.",
         table: {
           columns: ["Craft", "Bench and skill", "Saltpeter per craft"],
           rows: [
             { cells: ["[Fougasse Charge](/items/fougasse/)", "Artificer bench · Artificer level 80", "2 (plus 1 Powder Horn, 1 Pitch)"] },
-            { cells: ["Powder (any form)", "unconfirmed", "unconfirmed"] },
+            { cells: ["Gunpowder or a Powder Horn", "unconfirmed", "unconfirmed"] },
+          ],
+        },
+        items: [
+          { title: "Powder Press (Survival, tier 4, level 32)", body: "Powder crafting +1 yield. This is the node that pays for a saltpeter run; see it in the [talents table](/talents/)." },
+          { title: "Powder Discipline (Arms, tier 2, level 8)", body: "Black-powder haze −20%, so you can see your own shots indoors. It does not consume or save saltpeter." },
+          { title: "Field Chemist (Survival, tier 3, level 16)", body: "Salve crafting +1 yield. It is a healing-craft node, not a powder one: listed here because players pair it with Powder Press on an Artificer build." },
+        ],
+      },
+      {
+        id: "powder-ingredients-compared",
+        title: "Saltpeter against the other powder ingredients",
+        body:
+          "Three things go into the crafts around black powder, and they behave differently in the backpack. Saltpeter is the heavy raw material; the Powder Horn is the common ingredient every gun recipe and every Fougasse Charge also names. The site's item list has no page of its own for pitch, so its weight and stack are **unverified** here.",
+        table: {
+          columns: ["Ingredient", "Rarity", "Weight and stack", "Confirmed use"],
+          rows: [
+            { cells: ["[Saltpeter](/items/saltpeter/)", "Common", "0.8 kg · 15 per stack", "2 per Fougasse Charge"] },
+            { cells: ["[Powder Horn](/items/powder-horn/)", "Uncommon", "0.6 kg · 20 charges", "Fires every muzzle-loader; 1 per Fougasse Charge"] },
+            { cells: ["Pitch", "unverified", "unverified", "1 per Fougasse Charge"] },
           ],
         },
       },
       {
         id: "how-much-to-carry",
-        title: "How much to carry, by weapon",
+        title: "How much saltpeter to bring on a descent",
         body:
-          "Count it by what you plan to make, not by the gun in your hand. A stack holds fifteen at 0.8 kg each, so a full stack weighs 12 kg: take it only on a run with a bench at the end. No firearm's loading or ammunition recipe in the compendium names saltpeter, so for every weapon below the direct figure is zero and the rest is unconfirmed.",
+          "Count it by what you plan to make, not by the gun in your hand. A stack holds fifteen at 0.8 kg each, so a full stack weighs 12 kg: take it only on a run with a bench at the end. The conversions are simple: two saltpeter make one Fougasse Charge, so six makes three and a full stack makes seven with one left over; with Powder Press each craft yields one more. No firearm's loading or ammunition recipe in the compendium names saltpeter, so for every weapon below the direct figure is zero and the rest is unconfirmed.",
         table: {
           columns: ["Weapon", "Saltpeter it consumes directly", "What to carry instead"],
           rows: [
@@ -1151,20 +1176,22 @@ export const ITEMS: Item[] = [
       },
       {
         id: "faq",
-        title: "Saltpeter FAQ",
-        body: "Short answers on the salve: the heavy-bleed stop, the Comfrey sprig source and how many to bring.",
+        title: "Questions readers ask: where is hunger saltpetre",
+        body: "Short answers on saltpeter: the spelling, whether a gun fires it, and where to look.",
         items: [
-          { title: "Is saltpeter the same as saltpetre in HUNGER?", body: "Yes. Saltpetre is the British spelling; the game's item is Saltpeter. Both searches land on this page." },
+          { title: "Is saltpeter the same as hunger saltpetre?", body: "Yes. Saltpetre is the British spelling; the game's item is Saltpeter. Saltpeter and saltpetre are the same item, so both searches land on this page." },
+          { title: "Where is saltpetre in HUNGER?", body: "In troughs and barrels. The named places are the orchard terraces on Sarlat Farm and the charcoal camp in the Sombre Forest." },
           { title: "Can I load a gun with saltpeter?", body: "No entry in the compendium loads a firearm with it directly. Guns fire Powder Horn charges; saltpeter's confirmed use is the Fougasse craft." },
-          { title: "Which container holds the most saltpeter?", body: "Troughs and barrels are the two kinds that can hold it. The table above shows each region's share." },
-          { title: "Do enemies drop saltpeter?", body: "Unconfirmed. The compendium records no enemy drop for it; loot the world's containers instead." },
+          { title: "Which container holds the most saltpeter?", body: "Troughs and barrels are the two kinds that can hold it. The table in the first section shows each region's share." },
+          { title: "Do enemies drop saltpeter?", body: "Unverified. The compendium records no enemy drop for it; loot the world's containers instead." },
+          { title: "Where is hunger saltpetre on the item list?", body: "In the crafting materials, next to Powder Horn and Iron Ingot. The [item table](/items/) lists it among the crafting materials and every recipe that consumes it." },
         ],
       },
       {
         id: "related",
         title: "Related: the flintlock pistol and the full item list",
         body:
-          "Most runs that pick up saltpeter carry a [Flintlock Pistol](/items/flintlock-pistol/) as the sidearm. For every other weapon, its ammo and its recipe, see the full [HUNGER item list](/items/).",
+          "Most runs that pick up saltpeter carry a [Flintlock Pistol](/items/flintlock-pistol/) as the sidearm. For every other weapon, its ammo and its recipe, see the full [HUNGER item table](/items/).",
       },
     ],
     stats: [

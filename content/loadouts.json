@@ -1,9 +1,9 @@
 {
   "title": "HUNGER Loadouts — Weapon & Talent Kits per Playstyle",
-  "description": "Ready-to-copy HUNGER loadouts for each playstyle: cheap starter kit, cautious solo extraction, aggressive push — built from measured stats with budget swaps.",
+  "description": "Hunger builds for every playstyle: what a build is made of, four hunger build templates — melee brawler, black-powder gunner, stealth scavenger, gatherer-builder — with talent points and matching gear, plus ready kits with budget swaps.",
   "h1": "HUNGER Loadouts Guide — Kits for Every Playstyle",
   "lastCheckedAt": "2026-12-02",
-  "heroText": "Three kits, one per playstyle, and every slot earns its pick with numbers measured on this site's own pages. The kits are checked and dated against the open-beta build; when a missive changes the numbers, the updates page names the diff and these kits get re-picked.",
+  "heroText": "A hunger build is four decisions: origin, talents, gear and backpack. The four builds below name the real talent nodes and the real items for each, and the three kits after them are ready to copy. Everything is checked and dated against the open-beta build; when a missive changes the numbers, the updates page names the diff and these hunger game builds get re-picked.",
   "ctas": [
     {
       "label": "Open the items list",
@@ -16,6 +16,136 @@
     }
   ],
   "sections": [
+    {
+      "id": "what-a-build-is",
+      "title": "What a hunger build is made of",
+      "body": "Before the kits: the four slots every hunger build fills. Change one and the other three should be re-read, because a build is a set of things that pay for each other.",
+      "items": [
+        {
+          "title": "Origin (your Living)",
+          "body": "Your Living sets the starting professions, which decide which crafting line you open first. All six work with every build here; the [professions guide](/professions/) compares them line by line."
+        },
+        {
+          "title": "Talents",
+          "body": "Five branches — Martial, Physiology, Arms, Cunning and Survival — each with 21 nodes unlocked by tier. A build spends its points on one main branch and dips into a second. Every node named below is listed with its value on the [talents page](/talents/)."
+        },
+        {
+          "title": "Gear",
+          "body": "Weapons, healing and utility, chosen to match the talents rather than the other way round. Every item named below has its own page with weight, stack and the containers it drops from, from the [items list](/items/)."
+        },
+        {
+          "title": "Backpack",
+          "body": "The pack sets how much of the run you bring home. A [Provision Backpack](/items/provision-backpack/) carries 24 capacity in 8 slots for 1.8 kg. What you leave room for is a build decision, not an afterthought."
+        }
+      ]
+    },
+    {
+      "id": "melee-brawler-build",
+      "title": "Melee brawler build",
+      "body": "For the player who wants fights to end in one exchange. Main branch Martial, dip into Physiology so the exchange does not end you.",
+      "items": [
+        {
+          "title": "Points: Martial — [Heavy Hand](/talents/), [Butcher's Rhythm](/talents/), [Skull Cracker](/talents/), [Boot Knife](/talents/)",
+          "body": "Heavy Hand (tier 1, melee damage +6%) opens the chain; Butcher's Rhythm (tier 2) makes the third swing +15%; Skull Cracker (tier 3) adds +10% stagger to the mace; Boot Knife (tier 3) adds +25 damage to staggered enemies. The mace already staggers at 40, so Skull Cracker and Boot Knife pay each other off. Deeper tiers: Relentless (tier 5, stamina pool +20) and Killing Word (tier 7, a melee kill refunds its stamina cost)."
+        },
+        {
+          "title": "Points: Physiology — Thick Blood, Hearty Meal, Field Staunch",
+          "body": "Thick Blood (tier 1) cuts bleed ticks 10%, Hearty Meal (tier 1) adds 10 maximum health and Field Staunch (tier 2) makes bandages act 1 s faster. A brawler is touched more than anyone, so the first three Physiology nodes are the cheapest insurance in the tree."
+        },
+        {
+          "title": "Weapons: the mace, the boarding axe, the sabre",
+          "body": "The [mace](/items/mace/) is the build's core (30 damage, 40 stagger, 1.3 s swing). The [boarding axe](/items/boarding-axe/) is the heavy option (42 damage) and splinters a door in 3 hits; the [cavalry sabre](/items/cavalry-sabre/) trades stagger for speed (38 damage, 1.1 s swing) and pairs with Fencing Drill, which cuts its charged attack's stamina cost 15%."
+        },
+        {
+          "title": "Gear and pack",
+          "body": "Field bandages are a consumable here, not insurance — [field bandages](/items/field-bandage/) heal 35 HP over 4 s and stop light bleeds. Carry the mace as the only weapon and the rest of the pack is loot space."
+        }
+      ]
+    },
+    {
+      "id": "black-powder-build",
+      "title": "Ranged black-powder build",
+      "body": "For the player who starts fights at range. Main branch Arms; the gear question is mostly how much powder you can carry.",
+      "items": [
+        {
+          "title": "Points: Arms — [Oiled Lock](/talents/), [Powder Discipline](/talents/), [Fast Ram](/talents/), [Buckshot Placement](/talents/)",
+          "body": "Oiled Lock (tier 1, reload +8%) and Fast Ram (tier 2, musket reload −10%) shorten the long reloads; Powder Discipline (tier 2) cuts the black-powder haze 20% so your own shot does not blind you indoors; Buckshot Placement (tier 4) tightens pellet spread 15% for the blunderbuss. Deeper: Ramrod Speed (tier 5, all reloads +15%), Nock Full (tier 6, ammo pouches hold +4 shots) and Gunsmith's Hand (tier 6, gunsmith recipes cost 10% less)."
+        },
+        {
+          "title": "Points: Survival — Powder Press and Field Chemist",
+          "body": "Powder Press (tier 4, powder crafting +1 yield) stretches a [saltpeter](/items/saltpeter/) supply into more charges; Field Chemist (tier 3, salve crafting +1 yield) keeps the healing coming from gathered comfrey. Both are on the [talents page](/talents/)."
+        },
+        {
+          "title": "Powder and firearms",
+          "body": "The [flintlock pistol](/items/flintlock-pistol/) (22 damage, 15 m effective range, 6.5 s reload) is the cheap entry; the blunderbuss (4 × 9 pellets, 6 m maximum range) is the close-room gun; the musket is the long barrel. A [powder horn](/items/powder-horn/) carries 20 charges at 0.6 kg. Which gun takes which load is on each ammunition entry of the [items list](/items/)."
+        },
+        {
+          "title": "Gear and pack",
+          "body": "One firearm, one pouch of its ammunition, one [powder horn](/items/powder-horn/), bandages. A second gun is a second ammunition type, and a build that carries two kinds of shot runs out of both."
+        }
+      ]
+    },
+    {
+      "id": "stealth-scavenger-build",
+      "title": "Stealth scavenging build",
+      "body": "For the player whose run is a route between containers. Main branch Cunning; the goal is to be through the lock and gone before the pad countdown draws a crowd.",
+      "items": [
+        {
+          "title": "Points: Cunning — [Soft Soles](/talents/), [Light Fingers](/talents/), [Quiet Takedown](/talents/), [Ghost Weight](/talents/)",
+          "body": "Soft Soles cuts footstep noise, Light Fingers speeds lockpicking, Quiet Takedown removes the sound of the one fight you cannot walk around and Ghost Weight quiets the sprint that leaves it. Tiers and current values are on the [talents page](/talents/). Night Blur is the later pick if your route runs after dark."
+        },
+        {
+          "title": "Lockpicking and quiet-movement gear",
+          "body": "A [lockpick](/items/lockpick/) opens Bronze locks, needs 3 picks for a Silver lock and lasts about 10 uses — carry per lock you plan, not per run. A [spyglass](/items/spyglass/) marks at up to 120 m with 8× zoom, so you read a pad from outside its sight lines. Quiet movement is a Cunning matter; the gear only keeps you from having to fight."
+        },
+        {
+          "title": "Points: Physiology — Country Lungs and Long March",
+          "body": "Country Lungs (tier 1, sprint cost −8%) and Long March (tier 7, final sprint to a dirigible +20% speed) are the quiet build's exit. Add Farmhand's Back (tier 6, carry capacity +10) when the route pays."
+        },
+        {
+          "title": "Backpack",
+          "body": "The [Provision Backpack](/items/provision-backpack/) (8 slots, +24 capacity). A scavenger's profit is the pack, so this is the slot a quiet build upgrades first."
+        }
+      ]
+    },
+    {
+      "id": "gathering-building-build",
+      "title": "Gathering and building build",
+      "body": "For the player who banks materials instead of fights. Main branch Survival, with Cunning's lockpicking so no chest is skipped.",
+      "items": [
+        {
+          "title": "Points: Survival — [Woodcraft](/talents/), [Tinder Sense](/talents/), [Field Cook](/talents/), [Quarry Eye](/talents/)",
+          "body": "Woodcraft (tier 1, wood gathering +1 yield), Tinder Sense (tier 1, campfires cost −1 resource) and Field Cook (tier 1, cooked food +1 yield) make the camp pay for itself; Quarry Eye (tier 3) puts ore nodes on the compass. Herb Walker (tier 2, comfrey patches +1) and Hide Runner (tier 5, leather +1) are the second wave."
+        },
+        {
+          "title": "Camp supplies",
+          "body": "The site's item table has no separate camp-supply entries yet — wood, stone, tallow and leather are named by the talents that use them, and their drop weights are **unverified** on this site. What is verified is the gear: a [storm lantern](/items/storm-lantern/) (6 m light, 45 min burn) and an [entrenching spade](/items/entrenching-spade/) (15 s dig time)."
+        },
+        {
+          "title": "Backpack and the crafting talents",
+          "body": "Quartermaster (tier 6, crafted backpacks +2 slots) stacks with a [Provision Backpack](/items/provision-backpack/); Grand Alchemist (tier 7, all craft stations +10% output) is the end-node of a builder. An [iron ingot](/items/iron-ingot/) is smelted from 3 iron ore and stacks to 10 at 2.0 kg — the heaviest thing a gatherer carries, so smelt before you walk."
+        }
+      ]
+    },
+    {
+      "id": "before-every-descent",
+      "title": "The three things to decide before every descent",
+      "body": "Whichever hunger build you run, these three are decided at the desk, not at the gate.",
+      "steps": [
+        {
+          "title": "Your exit",
+          "body": "Which dirigible pad, and which is the backup if the first is called early. Pad counts per region are on the [maps page](/maps/)."
+        },
+        {
+          "title": "Your budget for the run",
+          "body": "What you can afford to lose. The budget swaps below keep a kit's logic at a lower price; nothing else on this page does."
+        },
+        {
+          "title": "Your first ten minutes",
+          "body": "Where you land, what you loot first and when you stop looting. The [beginner's guide](/beginners-guide/) walks the first ten minutes step by step and is the page to read before the first time you run any build above."
+        }
+      ]
+    },
     {
       "id": "kits-at-a-glance",
       "title": "The three kits at a glance",
@@ -147,5 +277,6 @@
       "question": "Do you have squad versions of these loadouts?",
       "answer": "Not yet — this page is written for solo expeditions, like the rest of the guides. Proximity voice exists and squads are stronger, so treat these kits as the solo baseline a squad version would build from."
     }
-  ]
+  ],
+  "faqTitle": "Questions readers ask: how to choose hunger builds"
 }

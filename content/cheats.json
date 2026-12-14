@@ -1,8 +1,8 @@
 {
   "title": "HUNGER Cheats 2026 — What Gets Banned & Legit Shortcuts",
-  "description": "What players call cheats in HUNGER, what Easy Anti-Cheat blocks during open beta, and the legit settings, builds and routes that give the same edge — dated and sourced.",
-  "h1": "HUNGER 'Cheats' 2026: What Actually Works, What Gets You Banned",
-  "heroText": "Quick answer, checked **December 2, 2026** against the open-beta build on Steam: no working cheat in HUNGER is safe. Easy Anti-Cheat is active in the client, and every promise a cheat seller makes — seeing through walls, free loot, endless stamina — has a legit in-game equivalent that costs nothing and risks no account. This page covers anti-cheat status and legit play only; it never links or gives instructions for cheat software.",
+  "description": "Are there HUNGER cheats in 2026 or 2027? Cheat codes, what Easy Anti-Cheat blocks, what players call cheats, how to report a cheater, and the legit edge from talents, gear and maps — dated and sourced.",
+  "h1": "HUNGER Cheats 2026: Are There Cheat Codes, and What Gets You Banned",
+  "heroText": "Direct answer, checked **December 14, 2026** against the official missives and this site's own records: there are no HUNGER cheat codes for 2026 or 2027, and no working cheat is safe. Good Fun Corp has published no console commands, redeem codes or trainer support, and Easy Anti-Cheat ran in every open-beta session. Every promise a cheat seller makes — seeing through walls, free loot, endless stamina — has a legit in-game equivalent that costs nothing and risks no account. This page never links or gives instructions for cheat software.",
   "ctas": [
     {
       "label": "Get the legit edge: open the loadouts",
@@ -16,86 +16,161 @@
   ],
   "sections": [
     {
-      "id": "what-cheats-mean",
-      "title": "What 'cheats' means in HUNGER",
-      "body": "Search 'HUNGER cheats' and you get two different things wearing the same word. Most of what players call cheats is not cheating at all — it is configuration and knowledge. The rest is software, and that half is the only kind Easy Anti-Cheat cares about.",
+      "id": "are-there-cheats",
+      "title": "Are there HUNGER cheats in 2026?",
+      "body": "No. Searching for **hunger cheats 2026** turns up no official cheat codes: no developer missive, store page or patch record names a console, a redeem code or a debug command in the live client. Expeditions run on connected servers, so the usual single-player tricks — editing a save, an offline trainer — have nothing to edit. Anything sold as 'hunger cheats' is third-party software that reads or writes the game's memory, and that is exactly what the anti-cheat watches.",
       "items": [
         {
-          "title": "What players call cheats (and isn't)",
-          "body": "Graphics settings that darken shadows and clear fog, audio setups that make footsteps louder, cheap loadout recipes, pad routes that dodge the hot zones, talent and profession picks that shortcut the grind. None of it touches the game's memory or network — it is the game running as designed, played by someone who read up first. Everything on this page from here down is in this category."
+          "title": "Hunger cheats 2027",
+          "body": "Nothing changes on January 1. Every Early Access and full-release patch on the [updates page](/updates/) is checked for an announced console, creative mode or test server; none has appeared as of **December 14, 2026**, and until Good Fun Corp announces one there is no reason to expect **hunger cheats 2027** to look any different from **hunger cheats** today. If an official test environment with commands ever opens, this section is the first thing that gets rewritten."
         },
         {
-          "title": "What Easy Anti-Cheat actually blocks",
-          "body": "Verified **December 2, 2026**: EAC loads with the HUNGER client and watches for what it watches for in every game it protects — programs that read or write the game's memory (wallhacks, loot revealers, aim assistance), injected code, and manipulated packets. It does not scan your settings files, your audio drivers, or your reading habits. Official changes to the anti-cheat setup get logged on the [updates page](/updates/) within 24 hours of the announcement."
+          "title": "What about trainers, generators and 'free silver' sites?",
+          "body": "They are not cheat codes and not from the developer. HUNGER keeps progression server-side, so a downloaded trainer cannot grant items or currency — it can only get the account flagged, or the device infected with what came bundled with it. Treat every 'hunger cheats' download, key generator and currency giveaway as a scam by default."
         }
       ]
     },
     {
-      "id": "ban-risk",
-      "title": "Why real cheats get accounts banned during open beta",
-      "body": "Open beta is the phase where publishers watch anti-cheat most closely, and HUNGER's is no exception: EAC has been required since the open-beta build, checked on **December 2, 2026**. Cheat promises aimed at HUNGER right now are mostly scams layered on that risk — software that does not work, sold to people whose accounts then trip EAC.",
+      "id": "anti-cheat-enforcement",
+      "title": "Official anti-cheat and enforcement: what the patch records show",
+      "body": "This is the part that is documented rather than rumoured. Every claim below is taken from a dated official missive or from this site's check of the store page; each one is logged on the [updates page](/updates/).",
       "items": [
         {
-          "title": "What the ban reports say",
-          "body": "Player-reported bans circulate on Steam community discussions, and the reports we observed during the **December 2, 2026** check follow the same shape: bans arriving shortly after suspicious client behavior during the open-beta window. We treat these reports as reports, not verdicts — the exact enforcement numbers exist only on the developer's side — but the direction is consistent, and EAC being active is confirmed, not rumored."
+          "title": "Easy Anti-Cheat ran in the open beta",
+          "body": "MISSIVE XXIII (November 27, 2026), which opened the free open beta on Steam, lists Easy Anti-Cheat as running in beta sessions. The store page's system listing carried the same anti-cheat requirement, re-checked by this site on **December 2, 2026**. That is the official statement: EAC is in the client, by the developer's own record."
         },
         {
-          "title": "What this means for your account",
-          "body": "In an extraction game your account is your banked gear, your professions, your whole progression — losing it to a cheat that also does not work is the worst trade available. Early Access begins **December 3, 2026**, and open-beta history tends to carry forward. The only safe shortcut is the kind that comes from knowing the game better, which is the rest of this page."
+          "title": "What EAC is there to catch",
+          "body": "EAC's documented job in every game it protects is software that reads or writes the game's memory (wallhacks, loot revealers, aim assistance), injected code and manipulated packets. It does not scan your settings files, your audio drivers or your reading habits — the settings-based edges described lower on this page run entirely inside the game's own options."
+        },
+        {
+          "title": "What is not published",
+          "body": "Good Fun Corp has published no ban-wave numbers, no enforcement statistics and no named penalty policy as of **December 14, 2026**. Whether a first detection costs a match, a season or the account is **unverified**; treat the strongest penalty as the likely one, because in an extraction game the account *is* the banked gear and professions."
+        },
+        {
+          "title": "How this page stays current",
+          "body": "When a missive changes the anti-cheat setup, announces a ban wave or adds a reporting tool, the [updates page](/updates/) logs the diff within 24 hours and this section is rewritten to match. Nothing here rests on a forum screenshot."
         }
       ]
     },
     {
-      "id": "legit-head-start",
-      "title": "Legit head-start tricks",
-      "body": "These are the shortcuts experienced players actually use — all of them are the game working as intended, and each was last verified **December 2, 2026** against the open-beta build. Full detail lives on the pages linked, so this is the map, not the territory.",
+      "id": "what-players-call-cheats",
+      "title": "What players on forums actually call 'cheats'",
+      "body": "Open any Steam discussion thread titled 'cheater' and most of what is described is not software at all — it is the game played by someone who read up first. This is the honest inventory, with what this site tested during the November 27–29, 2026 open-beta walk.",
       "items": [
         {
-          "title": "Fastest early XP: cheap runs, run often",
-          "body": "The grind shortcut is not a hack, it is arithmetic: a kit that costs almost nothing can be run repeatedly, and repeated cheap extractions out-earn one expensive run that ends in a lost bag. The [cheap starter loadout](/loadouts/) is built for exactly this — common gear, one stamina talent, nothing you mourn."
+          "title": "Exploits that are really map knowledge (tested, legit)",
+          "body": "Routes through regions other players skip, looting the edges before the centre, arriving at a called dirigible late and from far away: none of it touches the game's memory, and all of it was walked and timed for the [maps page](/maps/). Calling this a cheat is a compliment to the route, not a confession."
         },
         {
-          "title": "Cheap loadouts: lose nothing, learn everything",
-          "body": "Every kit on the [loadouts page](/loadouts/) has a budget-swap section that strips it to the floor without breaking its logic. The principle the swap lists share: a kit you can afford twice is a kit you can actually learn from, and learning is the real account value."
+          "title": "Settings that look like wallhacks (tested, legit)",
+          "body": "Darkened shadows, cleared fog and a headphone setup that puts footsteps in position let you detect players before contact instead of through geometry. They live in the game's own options menu and are the settings-based equivalent of the wallhack pitch — legal because they are configuration, not code."
         },
         {
-          "title": "Extraction routes: plan the pads, dodge the crowd",
-          "body": "A called dirigible pad shows a countdown to every player on the map, so pads are danger zones for about a minute before touchdown. The trick is arriving from far away, late — which means routing through regions other players skip. Region-by-region pad counts for building a route with backups are on the [maps page](/maps/)."
+          "title": "Hack rumours: what is and is not confirmed",
+          "body": "Posts claiming a working wallhack, loot highlighter or speed hack circulated during the beta weekend. **None was reproduced by this site and none is confirmed to work**; what is confirmed is that software of that kind is what EAC exists to detect, so a seller's video is evidence of a scam, not of a cheat. Whether any specific clip showed a real hack is **unverified**."
+        },
+        {
+          "title": "Player-reported bans",
+          "body": "Reports of bans arriving shortly after suspicious client behaviour circulate on Steam community discussions, observed during our **December 2, 2026** check. We treat these as reports, not verdicts — the enforcement numbers exist only on the developer's side — but the direction is consistent with EAC being active, which is confirmed rather than rumoured."
         }
       ]
     },
     {
-      "id": "safe-alternatives",
-      "title": "Safe alternatives to every 'cheat' promise",
-      "body": "Each row pairs a common cheat-seller pitch with the legit version of the same edge. None of these can be banned, because all of them are the game itself.",
+      "id": "reporting-a-cheater",
+      "title": "What to do when you meet a suspected cheater",
+      "body": "A calm report with evidence is worth more than a thread, and it is the only thing that puts the case in front of the people who can act on it. Do it from the game first, the platform second.",
+      "steps": [
+        {
+          "title": "Do not accuse in chat",
+          "body": "A public accusation starts an argument and tells the suspect to stop. Note the name, the map, the region and the time, and keep playing; most 'cheaters' turn out to be a player with better audio and a route you did not know."
+        },
+        {
+          "title": "Use the in-game report if the build offers one",
+          "body": "The open-beta build's report tool was not confirmed by this site; whether a dedicated cheater-report button exists in the current client is **unverified**. If the menu has one, use it — it attaches the match data the developer actually needs."
+        },
+        {
+          "title": "Report on the player's Steam profile",
+          "body": "Every player in a Steam session can be reported from their profile ('Report violation' under the profile's menu). Name the map, the time and what you saw; this is the confirmed route while the in-game tool is unconfirmed."
+        },
+        {
+          "title": "Keep evidence that can be checked",
+          "body": "A clip showing the kill cam or the suspect's movement, your match time in UTC, the region name and the player's exact Steam name. Do not edit the clip and do not post the suspect's profile link publicly — send it through the report, not the forum."
+        },
+        {
+          "title": "Do not retaliate with a 'counter-cheat'",
+          "body": "Software that 'levels the field' is the same violation. The answer to a cheater is a report and the next descent with a better [loadout](/loadouts/), not a download."
+        }
+      ]
+    },
+    {
+      "id": "legit-edge",
+      "title": "Getting stronger without cheats: talents, gear and maps",
+      "body": "Every cheat-seller pitch has an in-game equivalent. These are the real ones, and each links to the page with the current measured values.",
       "items": [
         {
-          "title": "'See players through walls' → settings and audio",
-          "body": "Darkening shadows, clearing fog, and a headphone setup that puts footsteps in position gets you most of what wallhack sellers advertise: you detect players before contact instead of through geometry. The game gives you the tools; the knowledge of which ones matter is free on this site."
+          "title": "'Infinite stamina' → the Physiology and Martial stamina nodes",
+          "body": "Chasing and escaping are the same stat. [Country Lungs](/talents/) (Physiology, tier 1) cuts sprint cost, [Deep Breath](/talents/) (tier 3) adds to the pool, [Relentless](/talents/) (Martial, tier 5) adds more, and [Long March](/talents/) (Physiology, tier 7) speeds the final sprint to a dirigible. Values and tier gates are on the [talents page](/talents/)."
         },
         {
-          "title": "'Infinite stamina' → the stamina talent line",
-          "body": "Chasing and escaping are the same stat, so the stamina line's talents are the honest version of the endless-sprint pitch. Current values per talent are on the [talents page](/talents/), and cooked camp food keeps the budget from draining mid-run."
+          "title": "'Free loot' → the right gear for the container you are looting",
+          "body": "A [lockpick](/items/lockpick/) opens the Bronze chests other players leave behind; a [Provision Backpack](/items/provision-backpack/) turns the same walk into more carried out. The [items list](/items/) gives every item's weight, stack and the containers it drops from."
         },
         {
-          "title": "'Instant high-tier gear' → professions",
-          "body": "The crafted-your-own route beats the scavenged one, and it is the entire point of the profession system: pick the craft line that feeds your kit and the expensive slots stop being expensive. Which line feeds which kit is laid out on the [professions page](/professions/)."
+          "title": "'See the map' → the maps page",
+          "body": "Region-by-region container, key and dirigible-pad counts are on the [maps page](/maps/), so a route with backups is a thing you plan at the desk rather than a thing a hack draws for you. A called pad shows a countdown to every player on the map, so arriving late and from far away is the legal version of 'radar'."
+        },
+        {
+          "title": "'Instant high-tier gear' → crafting and professions",
+          "body": "The crafted-your-own route beats the scavenged one, and it is the whole point of the profession system: pick the craft line that feeds your kit and the expensive slots stop being expensive. The [professions page](/professions/) lays out which line feeds which kit."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "This page's sources and last-checked date",
+      "body": "Last checked **December 14, 2026**. Every claim above traces to one of the sources below or is marked **unverified**.",
+      "items": [
+        {
+          "title": "Official missives (via the Steam news feed)",
+          "body": "MISSIVE XXIII, November 27, 2026 — open beta and Easy Anti-Cheat in beta sessions; MISSIVE XXII, November 26, 2026 — beta announcement. Summaries with dates on the [updates page](/updates/)."
+        },
+        {
+          "title": "Steam store listing",
+          "body": "GOOD FUN CORP's store page for HUNGER, re-checked December 2, 2026 for the anti-cheat requirement, platform and release facts."
+        },
+        {
+          "title": "Steam community discussions",
+          "body": "Player reports of bans and hack rumours, read during the December 2, 2026 check and treated as reports, not verdicts."
+        },
+        {
+          "title": "This site's own field walk",
+          "body": "Container, pad and route counts from the November 27–29, 2026 open-beta build, finalised December 1, 2026 — method on the [methodology page](/methodology/)."
         }
       ]
     }
   ],
+  "faqTitle": "Questions readers ask: hunger cheats 2026 / 2027",
   "faq": [
     {
+      "question": "Are there any HUNGER cheat codes?",
+      "answer": "No. As of **December 14, 2026** no developer missive, store page or patch record names a console, redeem code or debug command in the live client, and no offline mode exists to edit a save in. Anything sold as **hunger cheats** is third-party software, not a code."
+    },
+    {
+      "question": "Will hunger cheats 2027 be different?",
+      "answer": "Not unless Good Fun Corp announces a test server or creative mode; none is announced. Every patch is checked on the [updates page](/updates/) and this page is rewritten the day one appears."
+    },
+    {
       "question": "Is HUNGER offline-cheatable?",
-      "answer": "No offline route verified as of **December 2, 2026**: expeditions run on connected servers and EAC loads with the client, so there is no offline mode to cheat in — and offline cheats would not carry anything to your account anyway, since progression lives server-side."
+      "answer": "No offline route verified as of **December 14, 2026**: expeditions run on connected servers and EAC loads with the client, so there is no offline mode to cheat in — and progression lives server-side, so an offline edit would carry nothing to the account anyway."
     },
     {
       "question": "Can graphics or audio settings get you banned?",
-      "answer": "No. As of the **December 2, 2026** check, EAC watches the game's memory, code and network traffic — not your configuration. The settings-based edges described on this page run entirely inside the game's own options and cannot trip it."
+      "answer": "No. EAC watches the game's memory, code and network traffic, not your configuration. The settings-based edges described on this page run entirely inside the game's own options."
     },
     {
-      "question": "Where do the ban reports come from?",
-      "answer": "From player posts on Steam community discussions, observed during our checks — most recently **December 2, 2026**. We link and date them rather than asserting enforcement numbers, which only the developer has; when an official statement or wave of reports appears, the [updates page](/updates/) logs it within 24 hours."
+      "question": "How do I report a cheater?",
+      "answer": "Note the name, map, region and time, clip what you saw, and report the player from their Steam profile; use the in-game report tool if the current build has one (unverified). Details in the reporting section above."
     }
   ]
 }
