@@ -92,6 +92,9 @@ function Paragraphs({ body }: { body: string }) {
 export function SectionBlock({ section, after }: { section: PageSection; after?: React.ReactNode }) {
   return (
     <section className="article-section" id={section.id || undefined}>
+      {section.anchors?.map((anchor) => (
+        <span key={anchor} id={anchor} className="anchor-target" aria-hidden="true" />
+      ))}
       <h2>{section.title}</h2>
       {section.body ? <Paragraphs body={section.body} /> : null}
       {section.items?.length ? (

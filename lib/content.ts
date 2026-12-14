@@ -56,6 +56,8 @@ export type PageVideo = { src: string; title: string };
 
 export type PageSection = {
   id: string;
+  /** Extra anchor names the same section also answers to (links from other pages, translations). */
+  anchors?: string[];
   title: string;
   body: string;
   items?: { title: string; body: string }[];

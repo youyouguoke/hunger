@@ -28,6 +28,9 @@
           "title": "What about trainers, generators and 'free silver' sites?",
           "body": "They are not cheat codes and not from the developer. HUNGER keeps progression server-side, so a downloaded trainer cannot grant items or currency — it can only get the account flagged, or the device infected with what came bundled with it. Treat every 'hunger cheats' download, key generator and currency giveaway as a scam by default."
         }
+      ],
+      "anchors": [
+        "what-cheats-mean"
       ]
     },
     {
@@ -51,6 +54,9 @@
           "title": "How this page stays current",
           "body": "When a missive changes the anti-cheat setup, announces a ban wave or adds a reporting tool, the [updates page](/updates/) logs the diff within 24 hours and this section is rewritten to match. Nothing here rests on a forum screenshot."
         }
+      ],
+      "anchors": [
+        "ban-risk"
       ]
     },
     {
@@ -74,6 +80,9 @@
           "title": "Player-reported bans",
           "body": "Reports of bans arriving shortly after suspicious client behaviour circulate on Steam community discussions, observed during our **December 2, 2026** check. We treat these as reports, not verdicts — the enforcement numbers exist only on the developer's side — but the direction is consistent with EAC being active, which is confirmed rather than rumoured."
         }
+      ],
+      "anchors": [
+        "safe-alternatives"
       ]
     },
     {
@@ -124,6 +133,9 @@
           "title": "'Instant high-tier gear' → crafting and professions",
           "body": "The crafted-your-own route beats the scavenged one, and it is the whole point of the profession system: pick the craft line that feeds your kit and the expensive slots stop being expensive. The [professions page](/professions/) lays out which line feeds which kit."
         }
+      ],
+      "anchors": [
+        "legit-head-start"
       ]
     },
     {
