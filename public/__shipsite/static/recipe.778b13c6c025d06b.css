@@ -421,14 +421,17 @@ button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
 
 /* --- Ad slots (owner principle P26): quiet, labelled, never overlapping
    content. The sidebar slot is desktop-only so no phone page carries an
-   in-body ad; the consent prompt is fixed and dismissible. --- */
+   in-body ad; the consent prompt is a bar in flow above the page: it takes
+   its own space and never covers page text. --- */
 .ad-slot{margin-top:var(--space-6);padding:12px;border:1px dashed var(--edge);border-radius:var(--radius);color:var(--text-quiet);font-size:.8rem}
 .ad-slot::before{content:'Advertisement';display:block;letter-spacing:.08em;text-transform:uppercase;font-size:.7rem;margin-bottom:8px}
 .ad-table-sidebar{display:none}
 @media (min-width:1000px){.ad-table-sidebar{display:block}}
-.ad-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:90;background:var(--surface-raised);border:1px solid var(--edge);border-radius:8px;padding:14px 16px;display:grid;gap:10px;box-shadow:0 10px 30px rgba(0,0,0,.5);max-width:520px}
-.ad-consent p{margin:0;font-size:.92rem;line-height:1.5}
+.ad-consent{display:grid;gap:8px 16px;padding:12px clamp(16px,4vw,32px);background:var(--surface-raised);border-bottom:1px solid var(--edge)}
+html.ad-consent-known .ad-consent{display:none}
+.ad-consent p{margin:0;align-self:center;font-size:.92rem;line-height:1.5}
 .ad-consent-actions{display:flex;gap:10px;flex-wrap:wrap}
+@media (min-width:760px){.ad-consent{grid-template-columns:minmax(0,1fr) auto;align-items:center}}
 
 /* --- Table tools on phones: one column, full-width controls. --- */
 @media (max-width:760px){
@@ -536,6 +539,7 @@ button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
   .skip-link:focus-visible{border-radius:var(--radius-sm)}
 
   /* Header: sticky, blurred, clear active state, 44px targets. */
+  html:not(.ad-consent-known) body:has(.ad-consent) header.site{position:static;backdrop-filter:none;-webkit-backdrop-filter:none}
   header.site{position:sticky;top:0;z-index:80;background:color-mix(in srgb,var(--background) 82%,transparent);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(0,0,0,.2)}
   .site-inner{min-height:64px;gap:var(--space-3)}
   .brand{min-height:44px;display:inline-flex;align-items:center;gap:10px;border-radius:var(--radius-sm)}

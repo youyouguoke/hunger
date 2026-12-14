@@ -440,7 +440,6 @@ button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
 .ad-table-sidebar{display:none}
 @media (min-width:1000px){.ad-table-sidebar{display:block}}
 .ad-consent{display:grid;gap:8px 16px;padding:12px clamp(16px,4vw,32px);background:var(--surface-raised);border-bottom:1px solid var(--edge)}
-html.ad-consent-known .ad-consent{display:none}
 .ad-consent p{margin:0;align-self:center;font-size:.92rem;line-height:1.5}
 .ad-consent-actions{display:flex;gap:10px;flex-wrap:wrap}
 @media (min-width:760px){.ad-consent{grid-template-columns:minmax(0,1fr) auto;align-items:center}}
@@ -551,7 +550,7 @@ html.ad-consent-known .ad-consent{display:none}
   .skip-link:focus-visible{border-radius:var(--radius-sm)}
 
   /* Header: sticky, blurred, clear active state, 44px targets. */
-  html:not(.ad-consent-known) body:has(.ad-consent) header.site{position:static;backdrop-filter:none;-webkit-backdrop-filter:none}
+  body:has(.ad-consent:not([hidden])) header.site{position:static;backdrop-filter:none;-webkit-backdrop-filter:none}
   header.site{position:sticky;top:0;z-index:80;background:color-mix(in srgb,var(--background) 82%,transparent);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(0,0,0,.2)}
   .site-inner{min-height:64px;gap:var(--space-3)}
   .brand{min-height:44px;display:inline-flex;align-items:center;gap:10px;border-radius:var(--radius-sm)}

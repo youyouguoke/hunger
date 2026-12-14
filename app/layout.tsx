@@ -25,15 +25,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           body - only after the visitor clicks "Allow ads" (owner requests
           orq_r10f0y3w11, orq_rhqsn11aav, orq_r1vmkgi35z). No backend secret
           is involved. */}
-      {/* The consent bar is SSR'd in flow above the page, so it never covers
-          page text. Before first paint this hides it when the visitor already
-          answered (hgg.ad-consent), so returning visitors see no jump. */}
-      <script
-        dangerouslySetInnerHTML={{
-          __html:
-            "try{if(localStorage.getItem('hgg.ad-consent'))document.documentElement.classList.add('ad-consent-known')}catch(e){}",
-        }}
-      />
+      {/* The consent bar is rendered in flow above the page, so it never
+          covers page text; AdChrome hides it once a stored answer is read. */}
       <AdChrome ads={readAdsConfig(siteConfig)} />
       {children}
     </>
