@@ -154,7 +154,29 @@
     {
       "id": "where-to-go-next",
       "title": "Wohin als nächstes: Gegenstände, Talente, Karten, Ausrüstungen",
-      "body": "Sobald Ihre erste Extraktion abgeschlossen ist, übernimmt der Rest der Site. Die [Gegenstandsliste](/items/) gibt jeder Waffe, jeder Munitionsladung und jedem Herstellungsreagenz ihre Werte, Rezepte und ein werthaltiges Urteil. Der [Talents-Leitfaden](/talents/) erklärt den Baum, Stufe für Stufe, und was jeder Knoten an der Waffe, die Sie halten, ändert. Der [Kartenführer](/maps/) zählt alle Containertypen, Luftschiffe und Feinde in allen drei Regionen. Der [Loadouts-Leitfaden](/loadouts/) stellt ein komplettes Kit für jeden Spielstil zusammen, sobald Sie aus dem Starter-Kit herausgewachsen sind. Wenn ein Begriff neu ist – Fougasse, Wipe, Missive – wird er im [Glossar](/glossary/) definiert."
+      "body": "Sobald Ihre erste Extraktion abgeschlossen ist, übernimmt der Rest der Site:",
+      "items": [
+        {
+          "title": "Gegenstände",
+          "body": "Die [Gegenstandsliste](/items/) gibt jeder Waffe, jeder Munitionsladung und jedem Herstellungsreagenz ihre Werte, Rezepte und ein werthaltiges Urteil."
+        },
+        {
+          "title": "Talente",
+          "body": "Der [Talents-Leitfaden](/talents/) erklärt den Baum, Stufe für Stufe, und was jeder Knoten an der Waffe, die Sie halten, ändert."
+        },
+        {
+          "title": "Karten",
+          "body": "Der [Kartenführer](/maps/) zählt alle Containertypen, Luftschiffe und Feinde in allen drei Regionen."
+        },
+        {
+          "title": "Loadouts",
+          "body": "Der [Loadouts-Leitfaden](/loadouts/) stellt ein komplettes Kit für jeden Spielstil zusammen, sobald Sie aus dem Starter-Kit herausgewachsen sind."
+        },
+        {
+          "title": "Glossar",
+          "body": "Wenn ein Begriff neu ist – Fougasse, Wipe, Missive – wird er im [Glossar](/glossary/) definiert."
+        }
+      ]
     },
     {
       "id": "day-one",

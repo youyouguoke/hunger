@@ -154,7 +154,29 @@
     {
       "id": "where-to-go-next",
       "title": "Où aller ensuite : objets, talents, cartes, équipements",
-      "body": "Once your first extraction is banked, the rest of the site takes over. The [items list](/items/) gives every weapon, ammunition load and crafting reagent its stats, recipe and a worth-carrying verdict. The [talents guide](/talents/) explains the tree, tier by tier, and what each node changes on the gun you hold. The [maps guide](/maps/) counts every container kind, dirigible pad and enemy on all three regions. The [loadouts guide](/loadouts/) builds a full kit for every playstyle once you outgrow the starter kit. If a term is new — fougasse, wipe, missive — the [glossary](/glossary/) defines it."
+      "body": "Une fois votre première extraction mise en sécurité, le reste du site prend le relais :",
+      "items": [
+        {
+          "title": "Objets",
+          "body": "La [liste des objets](/items/) donne à chaque arme, chaque charge de munitions et chaque réactif d'artisanat ses valeurs, sa recette et un verdict sur sa valeur en course."
+        },
+        {
+          "title": "Talents",
+          "body": "Le [guide des talents](/talents/) explique l'arbre, palier par palier, et ce que chaque nœud change sur l'arme que vous tenez."
+        },
+        {
+          "title": "Cartes",
+          "body": "Le [guide des cartes](/maps/) compte chaque type de conteneur, chaque plateforme de dirigeable et chaque ennemi sur les trois régions."
+        },
+        {
+          "title": "Équipements",
+          "body": "Le [guide des équipements](/loadouts/) construit un kit complet pour chaque style de jeu une fois que vous dépassez le kit de départ."
+        },
+        {
+          "title": "Glossaire",
+          "body": "Si un terme est nouveau — fougasse, wipe, missive — le [glossaire](/glossary/) le définit."
+        }
+      ]
     },
     {
       "id": "day-one",

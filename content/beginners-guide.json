@@ -154,7 +154,29 @@
     {
       "id": "where-to-go-next",
       "title": "Where to go next: items, talents, maps, loadouts",
-      "body": "Once your first extraction is banked, the rest of the site takes over. The [items list](/items/) gives every weapon, ammunition load and crafting reagent its stats, recipe and a worth-carrying verdict. The [talents guide](/talents/) explains the tree, tier by tier, and what each node changes on the gun you hold. The [maps guide](/maps/) counts every container kind, dirigible pad and enemy on all three regions. The [loadouts guide](/loadouts/) builds a full kit for every playstyle once you outgrow the starter kit. If a term is new — fougasse, wipe, missive — the [glossary](/glossary/) defines it."
+      "body": "Once your first extraction is banked, the rest of the site takes over:",
+      "items": [
+        {
+          "title": "Items",
+          "body": "The [items list](/items/) gives every weapon, ammunition load and crafting reagent its stats, recipe and a worth-carrying verdict."
+        },
+        {
+          "title": "Talents",
+          "body": "The [talents guide](/talents/) explains the tree, tier by tier, and what each node changes on the gun you hold."
+        },
+        {
+          "title": "Maps",
+          "body": "The [maps guide](/maps/) counts every container kind, dirigible pad and enemy on all three regions."
+        },
+        {
+          "title": "Loadouts",
+          "body": "The [loadouts guide](/loadouts/) builds a full kit for every playstyle once you outgrow the starter kit."
+        },
+        {
+          "title": "Glossary",
+          "body": "If a term is new — fougasse, wipe, missive — the [glossary](/glossary/) defines it."
+        }
+      ]
     },
     {
       "id": "day-one",
