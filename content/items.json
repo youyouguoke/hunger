@@ -19,7 +19,7 @@
     {
       "id": "verdicts",
       "title": "How the worth-carrying verdict works",
-      "body": "One of three words per item: Bring it, Situational, or Skip it — judged for a solo expedition in the current build, not for a squad or a loadout simulator. The verdict is opinion and is written as one; the stats, recipes and container counts beside it are measurements. Once a verdict tells you what is worth carrying, the [HUNGER Loadouts Guide](/loadouts/) assembles those verdicts into full kits for every playstyle. Terms the verdicts lean on, such as fougasse and wipe, are each explained in plain words on the [glossary](/glossary/). The crafting side of the same question — what each Living's professions unlock and when the line pays for itself — is the [professions guide](/professions/)'s subject.",
+      "body": "One of three words per item: Bring it, Situational, or Skip it — judged for a solo expedition in the current build, not for a squad or a loadout simulator. The verdict is opinion and is written as one; the stats, recipes and container counts beside it are measurements. Once a verdict tells you what is worth carrying, the [HUNGER Loadouts Guide](/loadouts/) assembles those verdicts into full kits for every playstyle. Terms the verdicts lean on, such as [fougasse](/items/fougasse/) and wipe, are each explained in plain words on the [glossary](/glossary/). The crafting side of the same question — what each Living's professions unlock and when the line pays for itself — is the [professions guide](/professions/)'s subject.",
       "items": [
         {
           "title": "Bring it",
@@ -38,7 +38,7 @@
     {
       "id": "container-share",
       "title": "What the per-region share means",
-      "body": "Each item page lists the container kinds it can appear in and counts how many stand in each region: a flintlock pistol eligible in chests, racks and desks is eligible in 631 of Sarlat Farm's 1,782 containers — where loot volume lives, never a drop chance. Racks and chests lean hardware, cupboards and desks lean medicine, troughs and crates lean materials; the ten-kind counts per region are on the [maps page](/maps/), and [the methodology](/methodology/) holds the no-percentages rule."
+      "body": "Each item page lists the container kinds it can appear in and counts how many stand in each region: a flintlock pistol eligible in chests, racks and desks is eligible in 631 of Sarlat Farm's 1,782 containers — where loot volume lives, never a drop chance. Racks and chests lean hardware such as an [armour plate](/items/armour-plate/), cupboards and desks lean medicine such as [comfrey salve](/items/comfrey-salve/), troughs and crates lean materials; the ten-kind counts per region are on the [maps page](/maps/), and [the methodology](/methodology/) holds the no-percentages rule."
     },
     {
       "id": "item-stats",
@@ -73,7 +73,7 @@
     {
       "id": "weapon-pages",
       "title": "Individual weapon pages",
-      "body": "Each hunger game weapon has its own page with its stats, recipe, the regions and named places it was found, and a worth-carrying verdict. Two are written as guides in their own right: the [Charleville Musket](/items/charleville-musket/) against the flintlock pistol, and the [Fougasse Charge](/items/fougasse/) against round shot. To reach any of them, filter the [item table](/items/#explorer) by weapon family, compare the stats, and open the row."
+      "body": "Each hunger game weapon has its own page with its stats, recipe, the regions and named places it was found, and a worth-carrying verdict. Two are written as guides in their own right: the [Charleville Musket](/items/charleville-musket/) against the flintlock pistol, the [Fougasse Charge](/items/fougasse/) against round shot, and the [buff coat](/items/buff-coat/) against other armour. To reach any of them, filter the [item table](/items/#explorer) by weapon family, compare the stats, and open the row."
     },
     {
       "id": "sources",

@@ -840,6 +840,72 @@ export const ITEMS: Item[] = [
     category: "Tool",
     rarity: "Uncommon",
     oneLiner: "Eight-power zoom that marks hostiles out to 120 metres.",
+    title: "The HUNGER Spyglass: what it does, where to find it and when to pack it",
+    sections: [
+      {
+        id: "where-to-find",
+        title: "Where the spyglass comes from",
+        body:
+          "There is no hunger spyglass recipe: the compendium lists no bench and no Gunsmith level for it, so it is a thing you pick up, not one you make. Two container kinds can hold it, chests and desks. Desks are the ones worth knowing: the farm outbuildings and tollhouses are full of them, so a route that already opens desks adds no detour to check for a spyglass.\\n\\nThe November survey placed it at the bridgehead batteries on Jacques Bridge and on the orchard terraces on Sarlat Farm. Those are counts of containers that can hold the item, not a drop chance; the game publishes no rates. The survey's rows:",
+        extra: "where",
+      },
+      {
+        id: "what-it-does",
+        title: "What the spyglass actually does for you",
+        body:
+          "If you have been asking what the spyglass does in HUNGER, the short answer is this: it zooms eight times and marks any hostile you hold in view out to 120 metres. A marked Waif, Dreg or Brute is one you see coming, from far beyond the six metres a [Storm Lantern](/items/storm-lantern/)'s light reaches. It does no damage, spends no powder and lists no use time, so raising it only spends the seconds you choose to spend looking.\\n\\nWhy that matters: the spyglass hunger question is usually about ambushes. A Waif you spot at 120 m is a fight you pick; the same Waif at ten metres is a fight that picks you. The site's verdict is **Bring it**. The compendium's own rows:",
+        extra: "stats",
+      },
+      {
+        id: "when-to-use",
+        title: "When it is worth taking out",
+        body:
+          "Take it out before you cross anything long. A bridge, a field, a fort approach or a treeline you intend to walk through is where the 120-metre marking range pays: stop at the edge, scan, mark, then move. Once you are inside a building the walls are closer than anything you could mark, so put it away.\\n\\nIt weighs 0.4 kg, less than a [Powder Horn](/items/powder-horn/)'s 0.6, and it is a tool, so it does not displace a weapon. That is why our verdict is Bring it rather than Situational: on the long maps it costs almost nothing and saves a fight. If your run is a short loot loop between two farm outbuildings, leave it in the chest.",
+      },
+      {
+        id: "differences",
+        title: "How the spyglass differs from similar items",
+        body:
+          "Two other items get confused with the spyglass, and neither does its job. The [Storm Lantern](/items/storm-lantern/) is the night-time answer: it lights six metres around you so nothing waits in a dark room. It cannot reach down a bridge. The spyglass is the daylight answer, for distance rather than darkness, and the two together cover the two ways a Waif gets the jump on you.\\n\\nThe other mix-up is with a scoped gun. No firearm in the compendium lists a scope or an attachment slot, and the [Charleville Musket](/items/charleville-musket/)'s 60-metre effective range is half the spyglass's marking range, so a musket is no substitute. The spyglass tells you where the target is; the gun still has to get close enough.",
+        table: {
+          columns: ["", "Spyglass", "Storm Lantern"],
+          rows: [
+            { cells: ["Job", "Mark hostiles at distance", "Light the ground around you"] },
+            { cells: ["Reach", "120 m marking range", "6 m light radius"] },
+            { cells: ["Zoom", "8×", "none listed"] },
+            { cells: ["Rarity", "Uncommon", "Common"] },
+            { cells: ["How you get it", "Looted: chests, desks", "see its page"] },
+          ],
+        },
+      },
+      {
+        id: "questions",
+        title: "Questions readers ask",
+        body: "",
+        items: [
+          {
+            title: "What does the spyglass do in HUNGER?",
+            body: "It zooms eight times and marks hostiles you keep in view out to 120 metres, so you see a patrol before it sees you. It deals no damage and spends nothing.",
+          },
+          {
+            title: "Is there a spyglass recipe?",
+            body: "No. The compendium lists no crafting station or skill level for it; it is world loot only, found in chests and desks.",
+          },
+          {
+            title: "Where is the best place to look for one?",
+            body: "The bridgehead batteries on Jacques Bridge and the orchard terraces on Sarlat Farm, in the chests and desks there. Our verdict is Bring it on both of those maps.",
+          },
+          {
+            title: "Should a beginner bring one?",
+            body: "On Jacques Bridge, yes: the long sightlines are where it earns its slot. If you are still learning the first ten minutes, the [HUNGER beginner's guide](/beginners-guide/) covers what to carry before a spyglass makes the list.",
+          },
+          {
+            title: "Is it better than the storm lantern?",
+            body: "They do different jobs. The lantern lights six metres in the dark; the spyglass marks at 120 metres in daylight. Carry both when the slot allows, and see every other tool in the [HUNGER item list](/items/).",
+          },
+        ],
+      },
+    ],
     stats: [
       { label: "Zoom", value: "8×" },
       { label: "Marking range", value: "120 m" },
