@@ -357,6 +357,58 @@ export const ITEMS: Item[] = [
     category: "Melee weapon",
     rarity: "Rare",
     oneLiner: "A weapon that is also a door key: three hits splinter any boarded door.",
+    title: "Boarding Axe: hunger weapon stats and when to bring it",
+    sections: [
+      {
+        id: "how-to-get-boarding-axe",
+        title: "How to get the boarding axe",
+        extra: "where",
+        body:
+          "The Boarding Axe is not crafted: it has no recipe in the compendium, so it is found in the world, traded at the Chateau, or taken from a kill. It is a Rare drop, so it turns up less often than the Common mace every player finds first. The container counts and the named places below are from our open-beta survey; the [hunger maps](/maps/) page shows where those containers cluster in each region.\n\nThe shortest answer to how to get the boarding axe: head for the racks and chests on Jacques Bridge or Sombre Forest, which is where the survey met it.",
+      },
+      {
+        id: "damage-and-swing",
+        title: "Damage and swing time",
+        extra: "stats",
+        body:
+          "These are the Boarding Axe's hunger weapon stats exactly as the compendium holds them, measured in the open-beta build. Its 42 damage is the highest of any melee weapon on this site, and its 1.4-second swing is the slowest. Its 1.5 m reach sits between the mace and the sabre. The row that makes it different is door damage: three hits splinter a boarded door, which no other melee weapon here does.\n\nEvery figure is checked against the same table as the other [hunger game weapons](/items/), so a corrected number moves on both pages at once.",
+      },
+      {
+        id: "vs-other-melee",
+        title: "Boarding axe vs the cavalry sabre and the other melee",
+        body:
+          "Against the [Cavalry Sabre](/items/cavalry-sabre/) the trade is simple: the axe hits harder per swing and opens doors, the sabre swings faster, reaches further and adds a charged attack. The sabre is also Uncommon where the axe is Rare, so it is easier to replace. Against the [Mace](/items/mace/) the axe gives up the stagger that stops a Dreg's lunge.\n\nFor the rest of the hunger game weapons list, including the guns, the [full hunger weapon stats table](/items/#explorer) compares every verified weapon in one view.",
+        table: {
+          columns: ["Stat", "Boarding Axe", "Cavalry Sabre", "Mace"],
+          rows: [
+            { cells: ["Damage", "42", "38", "30"] },
+            { cells: ["Charged attack", "none listed", "55", "none listed"] },
+            { cells: ["Stagger", "none listed", "none listed", "40"] },
+            { cells: ["Swing time", "1.4 s", "1.1 s", "1.3 s"] },
+            { cells: ["Reach", "1.5 m", "1.8 m", "1.2 m"] },
+            { cells: ["Door damage", "Splinters in 3 hits", "none listed", "none listed"] },
+            { cells: ["Rarity", "Rare", "Uncommon", "Common"] },
+            { cells: ["Recipe", "none listed", "Gunsmith bench, Gunsmith level 90", "none listed"] },
+          ],
+        },
+      },
+      {
+        id: "when-to-bring-boarding-axe",
+        title: "When the boarding axe is worth bringing",
+        body:
+          "Our verdict is **Situational**. On maps where a locked or boarded door is the only shortcut — Jacques Folly, the fort's inner ring — it earns its two slots; otherwise the sabre out-swings it. The 1.4-second swing means you lose a straight duel with the sabre, so bring it as a tool that fights, not as your main answer to a Dreg.\n\nPair it with a [Lockpick](/items/lockpick/) for the bronze locks it cannot break, and read the [hunger game beginners guide](/beginners-guide/) for the first-expedition kit it fits into. The full list with every verdict is the [hunger weapons list](/items/).",
+      },
+      {
+        id: "boarding-axe-questions",
+        title: "Questions readers ask",
+        body: "Short answers on the boarding axe's stats, where it drops and when it is worth a slot.",
+        items: [
+          { title: "Is the boarding axe good in HUNGER?", body: "In the right place, yes: it has the most melee damage in the compendium and it is the only melee weapon that breaks down boarded doors. Elsewhere its slow swing makes the sabre the better fight." },
+          { title: "How do you craft the boarding axe?", body: "You do not, as far as the open-beta build showed us: no recipe for it is listed, and it is found in the world, traded at the Chateau, or taken from a kill." },
+          { title: "Where does the boarding axe drop?", body: "In racks and chests, with the survey meeting it around Jacques Bridge's barge yard and the Star Fort on Sombre Forest. The per-region counts are in the table at the top of this page." },
+        ],
+      },
+    ],
     stats: [
       { label: "Damage", value: "42" },
       { label: "Door damage", value: "Splinters in 3 hits" },
