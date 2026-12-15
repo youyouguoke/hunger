@@ -6,6 +6,7 @@
 import "./globals.css";
 import { AnalyticsTags } from "@/components/site/AnalyticsTags";
 import { siteConfig } from "@/lib/site-config";
+import { uiStringsFor } from "@/lib/ui-strings";
 import { AdChrome, readAdsConfig } from "@/components/site/AdSlots";
 
 export const metadata = {
@@ -18,6 +19,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <>
       <AnalyticsTags />
+      {/* The skip link is the very first focusable element on every page,
+          ahead of the header's buttons and of the ad consent bar. */}
+      <a className="skip-link" href="#main">
+        {uiStringsFor(siteConfig.language).skipToContent}
+      </a>
       {/* Ad chrome (P26): the consent prompt and the siteConfig.ads mounts.
           The Adsterra Popunder and Social Bar codes come from
           lib/site-config.json "ads" (popunderUrl, socialBarUrl); AdScriptMount

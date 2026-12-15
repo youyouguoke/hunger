@@ -25,9 +25,6 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
   return (
     <header className="site">
       <div className="container site-inner">
-        <a className="skip-link" href="#main">
-          {strings.skipToContent}
-        </a>
         <Link className="brand" href="/" aria-label={`${config.brandName ?? "HUNGER Guide"} — ${strings.brandHome}`}>
           {config.brandLogo ? (
             <img src={config.brandLogo} alt="" width={34} height={34} className="brand-logo" />
