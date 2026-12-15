@@ -361,15 +361,15 @@
     {
       "path": "/items/",
       "contentKey": "items",
-      "title": "Hunger Items & Weapon Stats: Damage, Rarity, Where to Find",
-      "description": "Every HUNGER item and weapon with damage, fire rate, rarity and where it drops. Compare weapon stats before your next run.",
+      "title": "HUNGER Items & Weapons List: Damage, Rarity, Where to Find",
+      "description": "Every HUNGER item and weapon with damage, fire rate, rarity and where it drops. 25 items verified in the open-beta build; compare stats before your next raid.",
       "index": true,
       "canonical": "/items/",
       "navLabel": "Items",
       "routeArchetype": "tool",
       "coverageMode": "direct_screen",
       "publicExposure": true,
-      "lastModified": "2026-12-02"
+      "lastModified": "2026-12-15"
     },
     {
       "path": "/updates/",
@@ -387,15 +387,15 @@
     {
       "path": "/maps/",
       "contentKey": "maps",
-      "title": "HUNGER Maps Guide — Loot, Keys & Extraction Points",
-      "description": "Where to extract, which containers hold what, and how many keys each HUNGER map carries — per-region counts with a last-checked date on every number.",
+      "title": "HUNGER Maps: How to Get Maps & Where Each One Drops",
+      "description": "How to get maps in HUNGER, which region each map covers and where it drops, checked against the open-beta build. Clear answers before your next raid.",
       "index": true,
       "canonical": "/maps/",
       "navLabel": "Maps",
       "routeArchetype": "tool",
       "coverageMode": "direct_screen",
       "publicExposure": true,
-      "lastModified": "2026-12-02"
+      "lastModified": "2026-12-15"
     },
     {
       "path": "/talents/",
