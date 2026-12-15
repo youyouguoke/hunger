@@ -98,6 +98,10 @@
         {
           "title": "Food",
           "body": "Camp cooking beats carried rations on cost. The site has no measured figure for hunger per minute; that value is being verified."
+        },
+        {
+          "title": "Healing supplies",
+          "body": "Add one [comfrey salve](/items/comfrey-salve/) for the wounds a bandage does not close; its page gives weight and where it drops."
         }
       ]
     },

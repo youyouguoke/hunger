@@ -5,36 +5,134 @@
   "eyebrow": "Five mastery families · 105 nodes · beta-checked to tier 6",
   "heroText": "Looking for the hunger talents list? The **hunger talent tree has 7 tiers and 105 nodes — 15 nodes per tier, 3 in each of the five mastery families**. Tiers open at level 1, 8, 16, 24, 32, 45 and 60. We track what each one actually changes: the effect in numbers where the game shows a number, and the tier gate that unlocks it. Rows verified in the open beta are marked as such; the tier-7 rows are still second-hand and say so.",
   "ctas": [
-    { "label": "Search the talent table", "href": "#talent-table", "primary": true },
-    { "label": "Items that pair with talents", "href": "/items/" }
+    {
+      "label": "Search the talent table",
+      "href": "#talent-table",
+      "primary": true
+    },
+    {
+      "label": "Items that pair with talents",
+      "href": "/items/"
+    }
   ],
   "sections": [
+    {
+      "id": "talents-at-a-glance",
+      "title": "Hunger talents at a glance (tiers, how they unlock)",
+      "body": "The hunger talent tree has 7 tiers and 105 nodes — 15 per tier, 3 in each of the five mastery families (Cunning, Martial, Arms, Physiology, Survival). Tiers open at level 1, 8, 16, 24, 32, 45 and 60; a node can only be taken once its tier is open.",
+      "items": []
+    },
+    {
+      "id": "talent-list-by-tier",
+      "title": "Skills/talent list by tier (fencing etc. searchable)",
+      "body": "The [full talent table](#talent-table) below lists every node with its family, tier, level gate and effect, and its search box filters by name — type a weapon or a word, for example **fencing**, to see the nodes around sabre play.",
+      "items": []
+    },
     {
       "id": "talent-tier-gates",
       "title": "Talent tier gates: the level each tier opens at",
       "body": "The [talent tier gates](#talent-table) are plain character levels. Nothing else — no quest, no profession rank — stands between a level and its tier in the data we have. Each tier holds 15 nodes: three in Cunning, three in Martial, three in Arms, three in Physiology and three in Survival.\n\nHow many talent points a level hands out is **unconfirmed**: the beta tree shows the gates and the nodes, not the points-per-level curve, so we do not print one.\n\n| Tier | Opens at level | Nodes in the tier | Status in our table |\n| --- | --- | --- | --- |\n| 1 | 1 | 15 | Verified |\n| 2 | 8 | 15 | Verified |\n| 3 | 16 | 15 | Verified |\n| 4 | 24 | 15 | Verified |\n| 5 | 32 | 15 | Verified |\n| 6 | 45 | 15 | Verified |\n| 7 | 60 | 15 | Unconfirmed",
       "table": {
-        "columns": ["Tier", "Opens at level", "Nodes in the tier", "Status in our table"],
+        "columns": [
+          "Tier",
+          "Opens at level",
+          "Nodes in the tier",
+          "Status in our table"
+        ],
         "rows": [
-          { "cells": ["1", "1", "15", "Open from the first expedition"], "status": "working" },
-          { "cells": ["2", "8", "15", "First crafting nodes (Powder Discipline, Herb Walker)"], "status": "working" },
-          { "cells": ["3", "16", "15", "Field Chemist and the Silver-lock Cunning nodes"], "status": "working" },
-          { "cells": ["4", "24", "15", "Powder Press; Second Glance and Watchman"], "status": "working" },
-          { "cells": ["5", "32", "15", "Grey Man, Dead Air, Hollow Ride"], "status": "working" },
-          { "cells": ["6", "45", "15", "Gunsmith's Hand, Quartermaster, Master Locksmith"], "status": "working" },
-          { "cells": ["7", "60", "15", "Endgame rows: Whisper Cut, Shadow Ledger, Into the Dark"], "status": "unconfirmed" }
+          {
+            "cells": [
+              "1",
+              "1",
+              "15",
+              "Open from the first expedition"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "2",
+              "8",
+              "15",
+              "First crafting nodes (Powder Discipline, Herb Walker)"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "3",
+              "16",
+              "15",
+              "Field Chemist and the Silver-lock Cunning nodes"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "4",
+              "24",
+              "15",
+              "Powder Press; Second Glance and Watchman"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "5",
+              "32",
+              "15",
+              "Grey Man, Dead Air, Hollow Ride"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "6",
+              "45",
+              "15",
+              "Gunsmith's Hand, Quartermaster, Master Locksmith"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "7",
+              "60",
+              "15",
+              "Endgame rows: Whisper Cut, Shadow Ledger, Into the Dark"
+            ],
+            "status": "unconfirmed"
+          }
         ]
       }
+    },
+    {
+      "id": "fencing-perk",
+      "title": "The hunger fencing perk",
+      "body": "There is no node called simply \"fencing\". The hunger game skills list holds sabre craft under the Martial family: **Fencing Drill** (tier 3, opens at level 16) cuts the stamina cost of the sabre's charged attack by 15%, and **Duellist** follows it a tier later (tier 4, level 24). It is in the [table](#talent-table): search \"fencing\".",
+      "items": []
     },
     {
       "id": "class-priority",
       "title": "Which talents to take first, by playstyle",
       "body": "There is no class in HUNGER: your Living (Gabriel, Eva, Hugo, Marie, Otto or Serine) sets starting professions, and the tree is shared. So the best talents in the hunger game for you are the ones that fund the way you already play. These are the **best talents hunger game** players should open first in each family, in unlock order, taken only from the table above.\n\nWhich Living pairs with which family is **unconfirmed** — the professions guide lists each Living's crafting line, and no missive ties a Living to a talent family.",
       "items": [
-        { "title": "Ranged and black powder: Arms", "body": "Level 1: take the tier-1 Arms nodes so the first musket behaves. Level 8: Powder Discipline cuts powder haze by 20% and adds one charge per powder craft. Level 45: Gunsmith's Hand makes every Gunsmith recipe cost 10% fewer materials. The [hunger game weapons list](/items/) shows what each recipe eats." },
-        { "title": "Sneaky looter: Cunning", "body": "Level 1: Soft Soles (−10% footstep noise), Quick Eyes (markers last 2 s longer), Light Fingers (lockpicking 15% faster). Level 24: Second Glance lets a searched container be searched once more. Level 45: Master Locksmith stops picks snapping on Bronze locks." },
-        { "title": "The forager and camp builder: Survival", "body": "Level 8: Herb Walker gives +1 per Comfrey patch. Level 16: Field Chemist adds one salve per craft — see the [comfrey salve](/items/comfrey-salve/) recipe. Level 24: Powder Press adds one per powder craft. Level 45: Quartermaster gives backpacks two extra slots." },
-        { "title": "Melee and body: Martial and Physiology", "body": "Open the tier-1 Martial and Physiology nodes at level 1 and follow whichever number your runs lack — the tree's reload and health rows are the ones that show a figure (−8% reload, +10 max health). The remaining Martial row names and their exact values are in the talent table; we do not rank what we have not read." }
+        {
+          "title": "Ranged and black powder: Arms",
+          "body": "Level 1: take the tier-1 Arms nodes so the first musket behaves. Level 8: Powder Discipline cuts powder haze by 20% and adds one charge per powder craft. Level 45: Gunsmith's Hand makes every Gunsmith recipe cost 10% fewer materials. The [hunger game weapons list](/items/) shows what each recipe eats."
+        },
+        {
+          "title": "Sneaky looter: Cunning",
+          "body": "Level 1: Soft Soles (−10% footstep noise), Quick Eyes (markers last 2 s longer), Light Fingers (lockpicking 15% faster). Level 24: Second Glance lets a searched container be searched once more. Level 45: Master Locksmith stops picks snapping on Bronze locks."
+        },
+        {
+          "title": "The forager and camp builder: Survival",
+          "body": "Level 8: Herb Walker gives +1 per Comfrey patch. Level 16: Field Chemist adds one salve per craft — see the [comfrey salve](/items/comfrey-salve/) recipe. Level 24: Powder Press adds one per powder craft. Level 45: Quartermaster gives backpacks two extra slots."
+        },
+        {
+          "title": "Melee and body: Martial and Physiology",
+          "body": "Open the tier-1 Martial and Physiology nodes at level 1 and follow whichever number your runs lack — the tree's reload and health rows are the ones that show a figure (−8% reload, +10 max health). The remaining Martial row names and their exact values are in the talent table; we do not rank what we have not read."
+        }
       ]
     },
     {
@@ -42,8 +140,14 @@
       "title": "Respec and reset rules",
       "body": "Two rules are confirmed, one is not.\n\n**Death is not a reset.** Talents survive death, and so do levels; the expedition pack is what you lose. **No wipe is scheduled.** The developer has announced no progress wipe in any missive to date, and the [updates page](/updates/) records any reset the moment one is announced.\n\n**A paid or free respec option is unconfirmed.** No missive or store page text we hold describes respeccing a spent point, so this page neither promises one nor rules it out. Plan on points being permanent until a missive says otherwise.",
       "items": [
-        { "title": "What survives a death", "body": "Talents, levels, Chateau progress and banked gear. The pack you carried into the expedition is lost." },
-        { "title": "What a wipe would take", "body": "A wipe is a developer-side reset announced in a missive. None is announced. The glossary's [wipe entry](/glossary/#w) explains the term." }
+        {
+          "title": "What survives a death",
+          "body": "Talents, levels, Chateau progress and banked gear. The pack you carried into the expedition is lost."
+        },
+        {
+          "title": "What a wipe would take",
+          "body": "A wipe is a developer-side reset announced in a missive. None is announced. The glossary's [wipe entry](/glossary/#w) explains the term."
+        }
       ]
     },
     {
@@ -51,11 +155,26 @@
       "title": "Crafting talents: the quick answer",
       "body": "Can you craft instead of loot? Mostly, yes — once a crafting line is open. Professions come from your Living and grow through use; talents then make the same recipes cheaper, faster or stronger. A stronger recipe only shows on the gun you carry, so check the result against the [hunger weapons](/items/) stats before spending a node. The [professions guide](/professions/) lists every role, which Living starts it and how far each line unlocks. The five nodes below are the crafting-relevant ones our testing actually leaned on, listed in the order you unlock them: Powder Discipline first at tier 2, then Field Chemist at tier 3, Powder Press at tier 4, and the two tier-6 nodes. One warning: no cheat, macro or exploit crafts anything faster — and the ones that claim to will cost you the account, as our [cheats page](/cheats/) documents.",
       "items": [
-        { "title": "Powder Discipline (Arms, tier 2)", "body": "Cuts black-powder haze by twenty percent, and your own powder craft yields one extra charge — the first crafting talent a ranged build meets." },
-        { "title": "Field Chemist (Survival, tier 3)", "body": "Comfrey salve craft yields one extra salve. The cheapest healing line in the beta; the recipe sits on the [comfrey salve](/items/comfrey-salve/) page." },
-        { "title": "Powder Press (Survival, tier 4)", "body": "Powder craft yields one extra per craft. Saltpeter is the bottleneck, and the [saltpeter page](/items/saltpeter/) says where it lives." },
-        { "title": "Gunsmith's Hand (Arms, tier 6)", "body": "Gunsmith recipes cost ten percent fewer materials. It is the reason the iron ingot count on every musket recipe stops hurting — pair it with the iron ingot farming loop." },
-        { "title": "Quartermaster (Survival, tier 6)", "body": "Backpack crafts come out with two extra slots. It turns a loot run's ceiling up more than any weapon talent at the same tier." }
+        {
+          "title": "Powder Discipline (Arms, tier 2)",
+          "body": "Cuts black-powder haze by twenty percent, and your own powder craft yields one extra charge — the first crafting talent a ranged build meets."
+        },
+        {
+          "title": "Field Chemist (Survival, tier 3)",
+          "body": "Comfrey salve craft yields one extra salve. The cheapest healing line in the beta; the recipe sits on the [comfrey salve](/items/comfrey-salve/) page."
+        },
+        {
+          "title": "Powder Press (Survival, tier 4)",
+          "body": "Powder craft yields one extra per craft. Saltpeter is the bottleneck, and the [saltpeter page](/items/saltpeter/) says where it lives."
+        },
+        {
+          "title": "Gunsmith's Hand (Arms, tier 6)",
+          "body": "Gunsmith recipes cost ten percent fewer materials. It is the reason the iron ingot count on every musket recipe stops hurting — pair it with the iron ingot farming loop."
+        },
+        {
+          "title": "Quartermaster (Survival, tier 6)",
+          "body": "Backpack crafts come out with two extra slots. It turns a loot run's ceiling up more than any weapon talent at the same tier."
+        }
       ]
     },
     {
@@ -63,9 +182,18 @@
       "title": "How talent points and tiers work",
       "body": "Nodes unlock in seven tiers behind level gates — tiers open at level 1, 8, 16, 24, 32, 45 and 60. Points are earned per character and survive death, which is why the beginner guide tells you to die once on purpose: the tree, unlike the pack, is permanent. Points pair with gear, not against it — the [Loadouts Guide](/loadouts/) matches a full kit to every playstyle.",
       "items": [
-        { "title": "Five families, five playstyles", "body": "Cunning covers stealth and locks, Martial melee and stagger, Arms firearms and powder, Physiology health and hunger, Survival craft and camp. A build is two families deep, not five." },
-        { "title": "Numbers beat adjectives", "body": "Where the game shows a number — minus eight percent reload, plus ten maximum health — the table shows that number. Where it shows only prose, the row keeps the prose and takes no liberty with it." },
-        { "title": "Tier 7 is honest about being second-hand", "body": "Level 60 gates sit above what our beta testing reached. Those rows are marked unconfirmed rather than dressed up — the same rule the whole ledger follows." }
+        {
+          "title": "Five families, five playstyles",
+          "body": "Cunning covers stealth and locks, Martial melee and stagger, Arms firearms and powder, Physiology health and hunger, Survival craft and camp. A build is two families deep, not five."
+        },
+        {
+          "title": "Numbers beat adjectives",
+          "body": "Where the game shows a number — minus eight percent reload, plus ten maximum health — the table shows that number. Where it shows only prose, the row keeps the prose and takes no liberty with it."
+        },
+        {
+          "title": "Tier 7 is honest about being second-hand",
+          "body": "Level 60 gates sit above what our beta testing reached. Those rows are marked unconfirmed rather than dressed up — the same rule the whole ledger follows."
+        }
       ]
     },
     {
@@ -73,32 +201,87 @@
       "title": "Related: gear and maps",
       "body": "A talent only pays off with the kit and the route under it. The [hunger game weapons](/items/) list gives every weapon's damage, reload and recipe; the [loadouts page](/loadouts/) matches a kit to each playstyle; and the [maps guide](/maps/) shows where each region's containers and extraction points sit, which is what the Cunning and Survival nodes really feed.",
       "items": [
-        { "title": "[Hunger game weapons list](/items/)", "body": "Every firearm and melee weapon with stats, recipes and where it drops — pick the gun your Arms nodes serve." },
-        { "title": "[Maps and extraction points](/maps/)", "body": "All 1,782 containers by type and region, plus where to call the dirigible." },
-        { "title": "[Beginner's guide](/beginners-guide/)", "body": "First login to first extraction, including the day-one trick of dying once so the pack stops scaring you." }
+        {
+          "title": "[Hunger game weapons list](/items/)",
+          "body": "Every firearm and melee weapon with stats, recipes and where it drops — pick the gun your Arms nodes serve."
+        },
+        {
+          "title": "[Maps and extraction points](/maps/)",
+          "body": "All 1,782 containers by type and region, plus where to call the dirigible."
+        },
+        {
+          "title": "[Beginner's guide](/beginners-guide/)",
+          "body": "First login to first extraction, including the day-one trick of dying once so the pack stops scaring you."
+        }
       ]
+    },
+    {
+      "id": "hand-off-loadouts",
+      "title": "Hand-off to the loadouts page",
+      "body": "Points on their own win nothing; the [loadouts page](/loadouts/) turns them into three builds you can copy as they are — melee, black powder, and looting/survival — each with its talent picks named.",
+      "items": []
     },
     {
       "id": "sources",
       "title": "Sources for this page",
       "body": "Talent names, families and tier gates come from the open-beta build; the store page anchors what the beta ships and the release date the tree grows toward.",
       "table": {
-        "columns": ["Source", "Used for", "Checked"],
+        "columns": [
+          "Source",
+          "Used for",
+          "Checked"
+        ],
         "rows": [
-          { "cells": ["Steam store page — Good Fun Corp", "Talent system framing, Early Access date", "December 2, 2026"], "status": "working", "observedAt": "2026-12-02", "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/" },
-          { "cells": ["Our open-beta testing", "Node effects, tier gates, verification status", "November 27–29, 2026"], "status": "working", "observedAt": "2026-12-01", "sourceUrl": "https://hungergameguide.com/methodology/" }
+          {
+            "cells": [
+              "Steam store page — Good Fun Corp",
+              "Talent system framing, Early Access date",
+              "December 2, 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Our open-beta testing",
+              "Node effects, tier gates, verification status",
+              "November 27–29, 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://hungergameguide.com/methodology/"
+          }
         ],
         "lastCheckedAt": "2026-12-01"
       }
     }
   ],
   "faq": [
-    { "question": "How many talent nodes does HUNGER have?", "answer": "One hundred and five, across the five mastery families — Cunning, Martial, Arms, Physiology and Survival. That is 7 tiers of 15 nodes, 3 per family in each tier. The full hunger game skills list with every node's effect and tier gate is above." },
-    { "question": "How many tiers are in the HUNGER talent tree?", "answer": "Seven. They open at level 1, 8, 16, 24, 32, 45 and 60, fifteen nodes each." },
-    { "question": "Do talents reset on death?", "answer": "No. Talents survive death; the expedition pack does not. The tier gates are level gates, and levels persist too." },
-    { "question": "Can you respec talents in HUNGER?", "answer": "Unconfirmed. No missive describes a respec option, so treat spent points as permanent until one is announced; any such change will be logged on the updates page." },
-    { "question": "Which talents matter for crafting?", "answer": "Gunsmith's Hand, Powder Discipline, Field Chemist, Powder Press and Quartermaster carry the crafting lines — the crafting section above shows each with its tier and what it saves." },
-    { "question": "Are all 105 nodes verified?", "answer": "Ninety of them are, from tier 1 through tier 6 in the open beta. The fifteen tier-7 nodes above level 60 are marked unconfirmed in the table until testing reaches them." }
+    {
+      "question": "How many talent nodes does HUNGER have?",
+      "answer": "One hundred and five, across the five mastery families — Cunning, Martial, Arms, Physiology and Survival. That is 7 tiers of 15 nodes, 3 per family in each tier. The full hunger game skills list with every node's effect and tier gate is above."
+    },
+    {
+      "question": "How many tiers are in the HUNGER talent tree?",
+      "answer": "Seven. They open at level 1, 8, 16, 24, 32, 45 and 60, fifteen nodes each."
+    },
+    {
+      "question": "Do talents reset on death?",
+      "answer": "No. Talents survive death; the expedition pack does not. The tier gates are level gates, and levels persist too."
+    },
+    {
+      "question": "Can you respec talents in HUNGER?",
+      "answer": "Unconfirmed. No missive describes a respec option, so treat spent points as permanent until one is announced; any such change will be logged on the updates page."
+    },
+    {
+      "question": "Which talents matter for crafting?",
+      "answer": "Gunsmith's Hand, Powder Discipline, Field Chemist, Powder Press and Quartermaster carry the crafting lines — the crafting section above shows each with its tier and what it saves."
+    },
+    {
+      "question": "Are all 105 nodes verified?",
+      "answer": "Ninety of them are, from tier 1 through tier 6 in the open beta. The fifteen tier-7 nodes above level 60 are marked unconfirmed in the table until testing reaches them."
+    }
   ],
   "schema": {
     "type": "SoftwareApplication",
