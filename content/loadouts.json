@@ -18,6 +18,7 @@
   "sections": [
     {
       "id": "direct-answer",
+      "anchors": ["kits-at-a-glance"],
       "title": "The direct answer: three hunger builds you can copy as they are",
       "body": "These are the three hunger loadouts this page stands behind. Each is a whole hunger build — weapon, healing, utility and the talent line to spend on — written so you can copy it before your next expedition and read the reasoning afterwards. The four detailed hunger builds further down (melee, ranged, looting and survival) explain how such picks are made.",
       "table": {
@@ -91,6 +92,7 @@
     },
     {
       "id": "melee-brawler-build",
+      "anchors": ["starter-kit"],
       "title": "Melee hunger build: talent picks and items",
       "body": "For the player who wants fights to end in one exchange. Main branch Martial, dip into Physiology so the exchange does not end you.",
       "items": [
@@ -114,6 +116,7 @@
     },
     {
       "id": "black-powder-build",
+      "anchors": ["aggressive-push"],
       "title": "Ranged hunger build: talent picks and items",
       "body": "For the player who starts fights at range. Main branch Arms; the gear question is mostly how much powder you can carry.",
       "items": [
@@ -137,6 +140,7 @@
     },
     {
       "id": "looting-survival",
+      "anchors": ["cautious-solo"],
       "title": "Looting and survival hunger builds: talent picks and items",
       "body": "Two hunger loadouts that bank loot instead of fights. The first is a route between containers (Cunning); the second is a camp that pays for itself (Survival). Both end at the same pack.",
       "items": [
@@ -180,6 +184,7 @@
     },
     {
       "id": "builds-professions-maps",
+      "anchors": ["budget-swaps"],
       "title": "How hunger builds pair with professions and maps",
       "body": "A hunger build is four decisions — origin, talents, gear and backpack — and two of them are decided by pages of their own: the [professions guide](/professions/) for the crafting line your Living opens, and the [maps page](/maps/) for the region you drop into and the pad you leave by.",
       "items": [
@@ -220,6 +225,7 @@
     },
     {
       "id": "verify-talents-items",
+      "anchors": ["freshness","unofficial"],
       "title": "Verify every pick on the talents and items pages",
       "body": "This page names the picks; it does not re-list the numbers. Check each one where the figure and its source live: the [talents page](/talents/) for tier gates and current values, and the [items list](/items/) for weight, stack size and drop containers. These kits were last verified on **December 2, 2026**, against the open-beta build on Steam, ahead of HUNGER's Early Access launch on December 3, 2026. Picks can change after any patch or missive: when an official update moves a number this page depends on, the [updates page](/updates/) publishes the diff within 24 hours of the update, and the affected kits here get re-picked and a new check date. If a kit reads strangely after a patch, trust the diff page over your memory of this one.",
       "items": [
