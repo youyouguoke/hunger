@@ -12,8 +12,64 @@
   ],
   "sections": [
     {
+      "id": "what-this-guide-covers",
+      "title": "What this guide covers (beginners, items, maps, talents, loadouts)",
+      "body": "This hunger guide is an unofficial hunger wiki for HUNGER, built as one page per question: the [beginner's guide](/beginners-guide/) for your first expedition, the [items list](/items/) for damage, weight and where things drop, the [maps page](/maps/) for containers and extraction points, the [talents list](/talents/) for every node and its level gate, and the [loadouts page](/loadouts/) for builds you can copy as they are.",
+      "items": []
+    },
+    {
+      "id": "first-three-steps",
+      "title": "First three steps before your first expedition",
+      "body": "Three things to settle before the dirigible leaves; each has its own page.",
+      "items": [
+        {
+          "title": "Pick a Living and a profession",
+          "body": "Your Living sets the starting profession. The [professions guide](/professions/) compares them line by line."
+        },
+        {
+          "title": "Spend your first talent points",
+          "body": "Tier 1 opens at level 1. The [talents list](/talents/) shows every node and the level it unlocks at."
+        },
+        {
+          "title": "Pack a kit you can afford to lose",
+          "body": "The [beginner's guide](/beginners-guide/) lists a cheap first kit; the [items list](/items/) gives weight and drop containers for each piece."
+        }
+      ]
+    },
+    {
+      "id": "each-system-one-line",
+      "title": "Each system in one line, with links",
+      "body": "",
+      "items": [
+        {
+          "title": "Items",
+          "body": "[Every item, its numbers and where it drops](/items/)."
+        },
+        {
+          "title": "Maps",
+          "body": "[Containers, landmarks and extraction points by region](/maps/)."
+        },
+        {
+          "title": "Talents",
+          "body": "[Seven tiers, 105 nodes, the level each opens at](/talents/)."
+        },
+        {
+          "title": "Loadouts",
+          "body": "[Melee, ranged and looting builds ready to copy](/loadouts/)."
+        },
+        {
+          "title": "Professions",
+          "body": "[What each one does and how it unlocks](/professions/)."
+        },
+        {
+          "title": "Patch notes",
+          "body": "[Every verified change, dated](/updates/)."
+        }
+      ]
+    },
+    {
       "id": "quick-answer",
-      "title": "Quick answers about HUNGER",
+      "title": "FAQ kept to questions only the home page answers",
       "body": "New to the game or deciding whether to buy? These are the basics, straight from the official Steam page, each one checked on December 2, 2026.",
       "items": [
         {

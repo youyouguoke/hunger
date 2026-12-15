@@ -932,6 +932,49 @@ export const ITEMS: Item[] = [
     category: "Tool",
     rarity: "Common",
     oneLiner: "Digs caches in fifteen seconds and swings badly if it must.",
+    title: "Entrenching Spade: where it drops and when it is worth a slot",
+    sections: [
+      {
+        id: "what-this-item-is",
+        title: "What this item is",
+        body: "The entrenching spade (players also call it the hunger entrenching spade) is a common Tool. It digs up buried caches in 15 seconds, weighs 1.2 kg, needs no recipe and swings for 22 damage if you have nothing else.",
+      },
+      {
+        id: "where-it-drops",
+        title: "Where it drops, by region",
+        body: "The spade is found in carts and barrels. The table below counts those containers per region from the maps data; it has also been seen by the Fern hollow on Sombre Forest and the mill pond on Sarlat Farm. This site has no per-region drop rate for the spade itself.",
+      },
+      {
+        id: "damage-and-feel",
+        title: "Damage and feel",
+        body: "Melee damage is 22 with no stagger value listed. That is enough for a Dregs you surprise, not for a fight you choose.",
+      },
+      {
+        id: "compared-melee",
+        title: "Compared with other melee weapons",
+        body: "The [mace](/items/mace/) does 30 damage with 40 stagger, a 1.3 s swing and 1.2 m reach, at half the spade's weight. The [cavalry sabre](/items/cavalry-sabre/) does 38 (55 charged) in 1.1 s with 1.8 m reach. The [boarding axe](/items/boarding-axe/) is the third to compare. Every weapon's numbers sit in the [items table](/items/#explorer).",
+      },
+      {
+        id: "loadouts",
+        title: "Which loadouts bring it and which don't",
+        body: "The melee brawler and black powder builds on the [loadouts page](/loadouts/) leave it out: they spend the slot on a weapon and powder. The looting/survival build is the one that brings it, on loops planned around buried caches.",
+      },
+      {
+        id: "common-mistakes",
+        title: "Common mistakes",
+        body: "Taking it as a weapon (the mace is better and lighter), carrying it on a loop with no cache planned, and digging in the open instead of clearing the Dregs nearby first.",
+      },
+      {
+        id: "sources",
+        title: "Sources and verification date",
+        body: "Figures are the compendium's own, from the open-beta build; last checked December 1, 2026.",
+      },
+      {
+        id: "back-to-items",
+        title: "Back to the items table",
+        body: "[Search and compare every item on the items page](/items/).",
+      },
+    ],
     stats: [
       { label: "Dig time", value: "15 s" },
       { label: "Melee damage", value: "22" },
