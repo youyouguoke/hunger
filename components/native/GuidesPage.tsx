@@ -42,13 +42,24 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
             ) : null}
           </header>
           <div className="article-body">
-            <SectionList sections={content.sections} />
-            {content.faq?.length ? (
-              <section className="article-section" id="faq">
-                <h2>Questions readers ask</h2>
-                <FaqList faq={content.faq} />
-              </section>
-            ) : null}
+            {(() => {
+              const at = content.sections.findIndex((s) => s.insertFaq);
+              const split = at >= 0 && content.faq?.length;
+              const shown = (list: typeof content.sections) =>
+                list.filter((s) => !s.insertFaq);
+              return (
+                <>
+                  <SectionList sections={shown(split ? content.sections.slice(0, at) : content.sections)} />
+                  {content.faq?.length ? (
+                    <section className="article-section" id="faq">
+                      <h2>{content.faqTitle ?? "Questions readers ask"}</h2>
+                      <FaqList faq={content.faq} />
+                    </section>
+                  ) : null}
+                  {split ? <SectionList sections={shown(content.sections.slice(at + 1))} /> : null}
+                </>
+              );
+            })()}
             {route.path === "/beginners-guide/" ? (
               <RelatedGuides
                 links={[
@@ -57,7 +68,7 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
                   { href: "/professions/", label: "Professions guide: every role, pick and unlock" },
                   { href: "/maps/", label: "Maps: loot, keys and extraction points" },
                   { href: "/glossary/", label: "Glossary: every term in plain words" },
-                  { href: "/hunger-good-funcorp/", label: "HUNGER by Good Fun Corp: the game and how to play" },
+                  { href: "/hunger-good-funcorp/", label: "Good Fun Corp: the HUNGER developer and its official channels" },
                 ]}
               />
             ) : null}

@@ -1,108 +1,168 @@
 {
-  "title": "HUNGER by Good Fun Corp — Game Overview & Guide",
-  "description": "What is HUNGER by Good Fun Corp? A free unofficial guide to its survival, loot and extract loop, maps, items and talents — no account needed.",
-  "h1": "HUNGER by Good Fun Corp: The Game, Its Mechanics and How to Play",
-  "heroText": "A multiplayer PvPvE extraction shooter in early access on Windows, and the loop at its heart is simple: drop in, survive, loot, extract. This page walks that loop step by step, sums up what the game ships with, and points you to the deeper pages on this site when you are ready for numbers. Every fact here was checked by hand and dated.",
+  "title": "Good Fun Corp — HUNGER Developer: Official Channels & What This Guide Covers",
+  "description": "Who Good Fun Corp is (the hunger developer), where its official channels and announcements appear, what the official site does versus this guide, and where to read the patch notes.",
+  "h1": "Good Fun Corp: The HUNGER Developer, Its Official Channels and This Guide",
+  "heroText": "Good Fun Corp is the hunger developer: the studio behind HUNGER, a multiplayer PvPvE extraction shooter in early access on Windows since December 3, 2026. This page says who the studio is, where its official channels publish announcements, what the official site does that this guide does not, and where to read every update. It is a free unofficial fan guide, written in English, and it never asks for an account.",
   "ctas": [
     {
-      "label": "Open the items list",
-      "href": "/items/",
+      "label": "Read the hunger updates log",
+      "href": "/updates/",
       "primary": true
     },
     {
-      "label": "Start with the beginner's guide",
-      "href": "/beginners-guide/"
+      "label": "Back to the guide",
+      "href": "/"
     }
   ],
   "sections": [
     {
-      "id": "what-is-hunger",
-      "title": "What HUNGER is, and who it is for",
-      "body": "HUNGER is a multiplayer PvPvE extraction shooter by Good Fun Corp, in early access on Windows since December 3, 2026. PvPvE means two kinds of danger share one map: other player expeditions hunting the same loot you are, and the map's own creatures, the Dregs, who mostly want to eat whichever of you is closest. If that mix is new to you, the [glossary](/glossary/) defines the terms this page and the rest of the site lean on. It suits players who like pressure with a price on it — every run risks what you carried in, and every safe extraction banks it. It suits them badly if they want a respawn-and-push shooter: there is no respawn inside an expedition, so caution is a skill, not a personality flaw."
-    },
-    {
-      "id": "core-loop",
-      "title": "The core loop, step by step",
-      "body": "One expedition runs through four beats. The order matters more than any single step, because the loop only pays out at the end: loot you never extract is loot you never owned.",
+      "id": "who-is-good-fun-corp",
+      "title": "Good Fun Corp: who the hunger developer is",
+      "body": "Good Fun Corp — listed on Steam as publisher GOOD FUN CORP (Good Fun Corporation Limited) — develops and publishes HUNGER, which unlocks on Steam in Early Access on December 3, 2026. The Steam listing supports Windows only, with no Mac or Linux build, and the store page is English; there is no console version listed. The developer plans continual content and feature updates through Early Access, which is why this site dates every fact it publishes. These basics come straight from the official Steam page and were checked on December 2, 2026.",
       "items": [
         {
-          "title": "1. Drop in",
-          "body": "You pick a map and commit a kit — weapons, healing, consumables — before the run starts. Whatever you carry in is whatever you can lose, which is why the [beginner's guide](/beginners-guide/) starts with a cheap kit and why the [loadouts page](/loadouts/) argues every slot. Choose the kit to match the plan, not the other way round."
+          "title": "The game it makes",
+          "body": "HUNGER is a multiplayer extraction RPG: you scavenge a decaying Europe twisted by an unknown Bacterium, run high-risk expeditions, and get out alive with what you found. You can venture alone or in duos or trios, and the Chateau acts as a social hub between runs. PvPvE means two kinds of danger share one map — other player expeditions and the map's own creatures, the Dregs. The [glossary](/glossary/) defines those terms."
         },
         {
-          "title": "2. Survive",
-          "body": "The Dregs are the constant pressure and other expeditions are the variable one. Hunger drains stamina before it drains health, so food and bandages are not luxuries — they are the fuel that lets you walk away from the fights you did not choose. Survival on a first run mostly means choosing good distances, not winning fights."
+          "title": "How it talks to players",
+          "body": "Good Fun Corp publishes progress as numbered missives. MISSIVE XXII announced a free open beta and MISSIVE XXIII, posted November 27, 2026, ran it from November 27 to 29, 2026 on Steam through Request Access. Early Access followed on December 3, 2026. The [updates page](/updates/) lists every missive this site has checked."
         },
         {
-          "title": "3. Loot",
-          "body": "Containers, crafting stations and fallen expeditions all carry items out into the map. Take what the plan needs and what you can carry — a full pack slows the legs that survival runs on, and the loot page's values only matter if you live to use them."
-        },
-        {
-          "title": "4. Extract",
-          "body": "Exits are called dirigible pads: call one and a countdown shows to every player on the map, so the last minute of a run is its most dangerous. This is why extraction, not killing, is the goal — a run with three kills and no extraction banks nothing, and a run with zero kills and a clean pad banks everything it carried out. Kill counts fade at the end of a session; a banked stash does not."
+          "title": "Its plan for Early Access",
+          "body": "HUNGER has no wipe mechanic: what you earn and unlock stays. Progress runs from level 1 to 100 through quests, surviving expeditions and a skill system. The endgame expands into distinct PvP and PvE modes. All of it is the developer's stated framing, and it can move with a patch."
         }
       ]
     },
     {
-      "id": "at-launch",
-      "title": "What the game ships with in early access",
-      "body": "Early access means the shape of this list will move as Good Fun Corp patches the game, so treat it as a snapshot rather than a promise. The counts below are the launch state, and when an official update shifts them, the [updates page](/updates/) publishes the diff within 24 hours.",
+      "id": "official-channels",
+      "title": "Good Fun Corp's official channels and where announcements appear",
+      "body": "There are three official places a HUNGER announcement can come from, and this site watches exactly those three. No third-party leak source is on the list, on purpose: a rumour that has not reached one of these channels is not yet a fact.",
       "items": [
         {
-          "title": "3 maps",
-          "body": "Three expedition maps, each with its own terrain, Dregs density and pad layout. Region-by-region routes and pad counts sit on the [maps page](/maps/), so you can plan a first run with exits in reach."
+          "title": "Steam news hub — missives and patch notes first",
+          "body": "[Steam's news hub for HUNGER](https://store.steampowered.com/news/app/1752080) is where every missive so far has landed first, and where the Early Access patch notes will appear. If you follow one channel, follow this one."
         },
         {
-          "title": "40+ weapons",
-          "body": "A spread across melee and powder weapons, from the starter mace upward. Measured stats for each one — damage, range, what it costs to run — live in the [items list](/items/), one page per item."
+          "title": "Steam store page — release framing and launch announcements",
+          "body": "The [official Steam store page](https://store.steampowered.com/app/1752080/HUNGER/) carries the developer's description of the game, the beta scope and launch announcements. It is the source for the basics in the section above."
         },
         {
-          "title": "100+ talents",
-          "body": "The progression system: picks that stretch stamina, sharpen weapons or change how a run pays. What each talent actually does, with current values, is on the [talents page](/talents/)."
+          "title": "The developer's own site — playhunger.com",
+          "body": "[playhunger.com](https://playhunger.com/) is Good Fun Corp's own website and carries release framing in the studio's words. It rounds out the three; it is not where the item-by-item patch notes go."
         },
         {
-          "title": "The Chateau social hub",
-          "body": "The between-raid space: where you bank extractions, cook, arrange the next kit and meet other players without anything at stake. Nothing in the Chateau can kill you, which is exactly why it is where the next run gets built."
+          "title": "What is not an official channel",
+          "body": "This site. It is an unofficial fan guide with no affiliation to Good Fun Corp, and neither are the wikis, videos and forums that quote it. When one of those disagrees with a missive on Steam, the missive wins."
         }
       ]
     },
     {
-      "id": "early-mistakes",
-      "title": "Beginner mistakes, and where to fix them",
-      "body": "Most first-week mistakes are versions of the same one: spending kit like the run is guaranteed. Each point below names the mistake once and sends you to the page that fixes it in full — this section only points, it does not re-teach.",
+      "id": "official-site-vs-guide",
+      "title": "What the official site does, and what this guide does",
+      "body": "The two answer different questions. The official channels tell you what Good Fun Corp is doing and what it says the game contains; this guide tells you what the game actually measured when it was played. Use the first for announcements, the second for numbers.",
+      "table": {
+        "caption": "Official channels versus this guide",
+        "columns": [
+          "Question",
+          "Official channels (Good Fun Corp)",
+          "This guide"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "What changed in the latest update?",
+              "The missive itself, on Steam's news hub",
+              "A dated diff within 24 hours, on the [updates page](/updates/)"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "How much damage does a weapon do?",
+              "Framing only: \"40+ weapons\"",
+              "Measured stats per weapon on the [items list](/items/)"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "What does a talent do at each tier?",
+              "Framing only: \"100+ talents\"",
+              "Tier gates and current values on the [talents page](/talents/)"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Where do I loot and extract?",
+              "Three maps are named",
+              "Routes, pad counts and 1,782 counted containers on the [maps page](/maps/)"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "How do I start?",
+              "The store page pitch",
+              "The first ten minutes, step by step, in the [beginner's guide](/beginners-guide/)"
+            ],
+            "status": "working"
+          }
+        ]
+      },
       "items": [
         {
-          "title": "Bringing your best gear on your first runs",
-          "body": "The classic: a strong kit, a bad pad call, a full loss. Run cheap until extraction is a habit, not a hope — the [beginner's guide](/beginners-guide/) builds that first kit item by item."
+          "title": "The launch state, as the developer frames it",
+          "body": "Early access ships with 3 maps, 40+ weapons across melee and black powder, 100+ talents and the Chateau social hub. Treat that as a snapshot: when an official update shifts a count, the [updates page](/updates/) publishes the diff within 24 hours."
         },
         {
-          "title": "Fighting everything that moves",
-          "body": "Every fight is a bill — powder, bandages, stamina — and the loop only pays at the pad. The cautious solo kit on the [loadouts page](/loadouts/) is built entirely around declining fights profitably."
-        },
-        {
-          "title": "Spending talents on flavour before function",
-          "body": "Stamina and survival picks compound over a whole run; clever payoff picks only pay off after you survive long enough to use them. The [talents page](/talents/) ranks the early lines with current values."
-        },
-        {
-          "title": "Looting heavy and walking slow",
-          "body": "A full pack arrives late to its own extraction. Check what a slot actually weighs before committing to it — the [items list](/items/) carries the measured numbers per item."
+          "title": "How this guide checks itself",
+          "body": "Facts are checked by hand against the game and the official channels, each entry carries its source and the date it was observed, and anything not yet checked is marked unconfirmed rather than guessed. The figures on this page were last verified on **December 2, 2026**, against the open-beta build ahead of early access; the [methodology](/methodology/) page shows how every fact is verified."
         }
       ]
     },
     {
-      "id": "unofficial",
-      "title": "A free unofficial reference",
-      "body": "This page — and everything else on this site — is a free, unofficial fan reference. It is not affiliated with, endorsed by or connected to Good Fun Corp, and it never asks for an account, a login or a payment: no account is required to read anything here. Facts are checked by hand against the game and official sources, each entry carries its source and the date it was observed, and anything not yet checked is marked Unconfirmed rather than guessed at. The figures on this page were last verified on **December 2, 2026**, against the open-beta build ahead of early access."
-    }
-  ],
-  "faq": [
-    {
-      "question": "What does PvPvE stand for?",
-      "answer": "Player versus player versus environment: other expeditions and the map's own creatures threaten you at the same time. The [glossary](/glossary/) has the full definitions of this and the site's other shorthand."
+      "id": "where-to-read-updates",
+      "title": "Where to read the hunger patch notes",
+      "body": "Read the missive on Steam's news hub, then read the diff here. A missive tells you what Good Fun Corp intended; the diff tells you which rows on this site moved because of it.",
+      "items": [
+        {
+          "title": "Step 1: the missive, on Steam",
+          "body": "Good Fun Corp publishes as numbered missives on the [Steam news hub](https://store.steampowered.com/news/app/1752080). That is the primary source and the only place a change is official."
+        },
+        {
+          "title": "Step 2: the dated diff, on this site",
+          "body": "The [hunger patch notes](/updates/) page lists each missive with what changed, who it affects and when this site re-verified it. A missive that touches loot, regions or anti-cheat re-opens facts here: the row changes, the check date moves, and the diff lands within 24 hours of verification."
+        },
+        {
+          "title": "What to do when a number disagrees",
+          "body": "Trust the diff page over your memory of any guide, this one included. If a page reads strangely after a patch, the [updates page](/updates/) says which facts were re-checked and when."
+        }
+      ]
     },
     {
-      "question": "Where do the site's facts come from?",
-      "answer": "From the game itself and from official channels, checked by hand and stamped with the date each entry was observed. Anything that has not been verified yet is labelled Unconfirmed instead of being filled in with a guess, and when an official update moves a number, the diff is published within 24 hours."
+      "id": "back-to-the-guide",
+      "title": "Back to the guide",
+      "body": "That is the whole picture of Good Fun Corp: the hunger developer, its three official channels and the line between what it publishes and what this site measures. From here the guide takes over.",
+      "items": [
+        {
+          "title": "[HUNGER guide and fact ledger](/)",
+          "body": "The home page: the basics, checked and dated, with links to every guide on the site."
+        },
+        {
+          "title": "[Beginner's guide](/beginners-guide/)",
+          "body": "Your first ten minutes in an expedition, step by step, with a cheap first kit."
+        },
+        {
+          "title": "[Loadouts](/loadouts/), [talents](/talents/), [items](/items/) and [maps](/maps/)",
+          "body": "Ready-to-copy hunger builds, the talent values behind them, measured item stats and routes with exits in reach."
+        },
+        {
+          "title": "[Hunger updates](/updates/)",
+          "body": "Every missive from Good Fun Corp with its dated diff, so your guide is never a patch behind."
+        }
+      ]
     }
   ]
 }
