@@ -13,6 +13,7 @@ import { ReturnPath } from "@/components/site/ReturnPath";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { LedgerQuery, type LedgerDataset, type LedgerRow } from "./LedgerQuery";
 import type { NativeRouteProps } from "./registry";
+import { Section } from "@/components/Layout";
 import { renderCopy } from "@/components/site/CopyText";
 
 type Cta = { label: string; href: string; primary?: boolean };
@@ -293,6 +294,48 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
       case "maps-guide":
       case "updates-log":
       case "guides":
+        // A one-row table under a full-width heading leaves the right of the
+        // screen empty at 1440: compose the short sections from the layout
+        // kit's Section, the page's coverage index beside the prose and table.
+        if ((section.items ?? []).length <= 2) {
+          const siblings = flow
+            .filter((other) => other.id !== section.id && COVER_SECTION_IDS.includes(other.id))
+            .map((other) => (other.items ?? []).find((item) => item.href))
+            .filter((item): item is NonNullable<typeof item> => Boolean(item));
+          return (
+            <Section id={section.id} title={section.title}
+              aside={siblings.length ? (
+                <nav aria-label="Also in this guide">
+                  <h3>Also in this guide</h3>
+                  <ul>
+                    {siblings.map((item) => (
+                      <li key={item.href}><a href={item.href}>{item.title}</a></li>
+                    ))}
+                  </ul>
+                </nav>
+              ) : null}>
+              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
+              <div className="table-wrap ss-scroll" tabIndex={0} role="region" aria-label={section.title}>
+                <table className="data-table scan-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Page</th>
+                      <th scope="col">What it gives you</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {(section.items ?? []).map((item) => (
+                      <tr key={item.title}>
+                        <th scope="row">{item.href ? <a href={item.href}>{item.title}</a> : item.title}</th>
+                        <td>{renderCopy(item.body)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </Section>
+          );
+        }
         return (
           <section className="section" id={section.id} key={section.id} aria-labelledby={`heading-${section.id}`}>
             <div className="container">
@@ -320,7 +363,9 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           </section>
         );
       case "how-we-verify": {
-        const tips = flow[index + 1]?.id === "beginner-tips" ? flow[index + 1] : null;
+        // The tips always sit beside the verify column, whatever the copy's
+        // array order (a slice boundary must not leave this column empty).
+        const tips = flow.find((candidate) => candidate.id === "beginner-tips") ?? null;
         return (
           <section className="section" key={section.id} aria-labelledby="heading-tips">
             <div className="container tips-row">
@@ -378,7 +423,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
       case "beginner-tips":
         // Rendered beside how-we-verify above; a standalone render only if the
         // Studio ever moves it away from that neighbour.
-        if (previous?.id === "how-we-verify") return null;
+        if (sections.some((candidate) => candidate.id === "how-we-verify")) return null;
         return (
           <section className="section" key={section.id} aria-labelledby="heading-tips">
             <div className="container">
