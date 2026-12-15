@@ -1,6 +1,32 @@
 import type React from "react";
 import type { PageContent, PageSection, PageTable } from "@/lib/content";
 import { renderCopy } from "@/components/site/CopyText";
+import { Section } from "@/components/Layout";
+import { ITEMS } from "@/lib/data/items";
+
+/** Key numbers beside the verdict prose: how many items in the compendium carry each verdict word. */
+export function VerdictCounts() {
+  const counts = new Map<string, number>();
+  for (const item of ITEMS) {
+    const verdict = item.worthIt?.verdict?.trim();
+    if (verdict) counts.set(verdict, (counts.get(verdict) ?? 0) + 1);
+  }
+  return (
+    <div className="table-wrap">
+      <table className="data-table">
+        <caption>Verdicts in the compendium</caption>
+        <thead>
+          <tr><th scope="col">Verdict</th><th scope="col">Items</th></tr>
+        </thead>
+        <tbody>
+          {[...counts].map(([verdict, count]) => (
+            <tr key={verdict}><th scope="row">{verdict}</th><td>{count}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
 
 export function formatDate(iso?: string): string {
   if (!iso) return "";
@@ -79,6 +105,49 @@ export function DataTable({ table }: { table: PageTable }) {
   );
 }
 
+/**
+ * A long list item that opens on a bold phrase reads as a wall: its first sentence stands alone as the
+ * conclusion, and what follows expands it as short points. Nothing is dropped or reworded.
+ */
+export function ConclusionThenPoints({ body, className }: { body: string; className?: string }) {
+  // The conclusion is the first sentence; the rest becomes short bullets. A bullet is closed only
+  // when its bold spans are balanced, so a sentence never splits a bold phrase open.
+  const sentences = body.replace(/\s+/g, " ").match(/[^.!?]+[.!?]+(?:["”’)*]+)?(?:\s+|$)|[^.!?]+$/g) ?? [body];
+  if (sentences.length < 2) return <p>{renderCopy(body)}</p>;
+  const balanced = (text: string) => (text.match(/\*\*/g) ?? []).length % 2 === 0;
+  // The conclusion opens with the first sentence and runs until its bold phrase is closed.
+  let first = "";
+  let start = 0;
+  while (start < sentences.length) {
+    first = `${first} ${sentences[start].trim()}`.trim();
+    start += 1;
+    if (balanced(first)) break;
+  }
+  const rest: string[] = [];
+  let open = "";
+  for (const sentence of sentences.slice(start)) {
+    const text = sentence.trim();
+    if (!text) continue;
+    open = open ? `${open} ${text}` : text;
+    if (balanced(open)) {
+      rest.push(open);
+      open = "";
+    }
+  }
+  if (open) rest.push(open);
+  if (!rest.length) return <p>{renderCopy(body)}</p>;
+  return (
+    <div className={className}>
+      <p className="item-conclusion">{renderCopy(first)}</p>
+      <ul className="item-points">
+        {rest.map((sentence, i) => (
+          <li key={i}>{renderCopy(sentence)}</li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 function Paragraphs({ body }: { body: string }) {
   return (
     <>
@@ -90,20 +159,21 @@ function Paragraphs({ body }: { body: string }) {
 }
 
 /** `after`: a block built from data (a table, a stat list) shown under the section's own text. */
-export function SectionBlock({ section, after }: { section: PageSection; after?: React.ReactNode }) {
+/** The section's own text, shared by the plain article section and the layout kit's Section. */
+function BlockBody({ section }: { section: PageSection }) {
   return (
-    <section className="article-section" id={section.id || undefined}>
-      {section.anchors?.map((anchor) => (
-        <span key={anchor} id={anchor} className="anchor-target" aria-hidden="true" />
-      ))}
-      <h2>{section.title}</h2>
+    <>
       {section.body ? <Paragraphs body={section.body} /> : null}
       {section.items?.length ? (
         <ul className="section-items">
           {section.items.map((item) => (
             <li key={item.title}>
               <h3>{renderCopy(item.title)}</h3>
-              <p>{renderCopy(item.body)}</p>
+              {item.body.length >= 240 ? (
+                <ConclusionThenPoints body={item.body} />
+              ) : (
+                <p>{renderCopy(item.body)}</p>
+              )}
             </li>
           ))}
         </ul>
@@ -118,6 +188,32 @@ export function SectionBlock({ section, after }: { section: PageSection; after?:
           ))}
         </ol>
       ) : null}
+    </>
+  );
+}
+
+/**
+ * A reading section beside the layout kit's Section: what the section already has that belongs
+ * beside its prose (key numbers, a table) goes in its aside, so no half of the screen stays empty.
+ */
+function AsideBlock({ section, after, aside }: { section: PageSection; after?: React.ReactNode; aside?: React.ReactNode }) {
+  return (
+    <Section id={section.id} title={section.title} aside={aside} className="article-section">
+      <BlockBody section={section} />
+      {after ?? null}
+    </Section>
+  );
+}
+
+export function SectionBlock({ section, after, aside }: { section: PageSection; after?: React.ReactNode; aside?: React.ReactNode }) {
+  if (aside) return <AsideBlock section={section} after={after} aside={aside} />;
+  return (
+    <section className="article-section" id={section.id || undefined}>
+      {section.anchors?.map((anchor) => (
+        <span key={anchor} id={anchor} className="anchor-target" aria-hidden="true" />
+      ))}
+      <h2>{section.title}</h2>
+      <BlockBody section={section} />
       {after ?? null}
       {section.table ? <DataTable table={section.table} /> : null}
     </section>
@@ -128,15 +224,17 @@ export function SectionBlock({ section, after }: { section: PageSection; after?:
 export function SectionList({
   sections,
   after,
+  asides,
 }: {
   sections?: PageSection[];
   after?: Record<string, React.ReactNode>;
+  asides?: Record<string, React.ReactNode>;
 }) {
   if (!sections?.length) return null;
   return (
     <>
       {sections.map((section) => (
-        <SectionBlock key={section.id ?? section.title} section={section} after={after?.[section.id ?? ""]} />
+        <SectionBlock key={section.id ?? section.title} section={section} after={after?.[section.id ?? ""]} aside={asides?.[section.id ?? ""]} />
       ))}
     </>
   );

@@ -131,6 +131,13 @@ table.ledger{font-variant-numeric:tabular-nums}
 .verify-col h2{font-size:1.3rem;margin:0 0 var(--space-4)}
 .verify-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--space-4)}
 .verify-list h3{margin:0 0 4px;font-size:1rem}
+.verify-list h4{margin:0 0 4px;font-size:1rem}
+/* A long point opens with its one-line conclusion; the detail follows as short bullets */
+.item-conclusion{margin:0;color:var(--text);font-weight:600}
+ul.item-points{margin:var(--space-2) 0 0;padding-left:18px;display:grid;gap:var(--space-1)}
+ul.item-points li{color:var(--text-quiet)}
+.verify-item .item-conclusion{font-weight:400;color:var(--text-quiet);font-size:.95rem}
+.tips-row .section-lede{max-width:none}
 .verify-list p{margin:0;color:var(--text-quiet);font-size:.95rem}
 
 /* FAQ and the closing band that returns to the ledger. */
@@ -248,7 +255,7 @@ table.ledger{font-variant-numeric:tabular-nums}
 .article-hero{max-width:880px;padding-block:var(--space-5)}
 .article-hero h1{font-size:clamp(1.9rem,1.3rem + 1.6vw,2.5rem);margin:0 0 var(--space-3)}
 .eyebrow{font-family:'Cinzel',serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--secondary);font-size:.8rem;margin:0 0 var(--space-2)}
-.article-body{max-width:760px}
+.article-body>:where(:not(.ss-section)){max-width:760px}
 .detail-grid{display:grid;gap:var(--space-5)}
 .detail-grid>*{min-width:0}
 .article-section{margin-top:var(--space-6)}

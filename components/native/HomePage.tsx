@@ -14,6 +14,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
 import { LedgerQuery, type LedgerDataset, type LedgerRow } from "./LedgerQuery";
 import type { NativeRouteProps } from "./registry";
 import { Section } from "@/components/Layout";
+import { ConclusionThenPoints } from "./SectionList";
 import { renderCopy } from "@/components/site/CopyText";
 
 type Cta = { label: string; href: string; primary?: boolean };
@@ -298,10 +299,10 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
         // screen empty at 1440: compose the short sections from the layout
         // kit's Section, the page's coverage index beside the prose and table.
         if ((section.items ?? []).length <= 2) {
-          const siblings = flow
-            .filter((other) => other.id !== section.id && COVER_SECTION_IDS.includes(other.id))
-            .map((other) => (other.items ?? []).find((item) => item.href))
-            .filter((item): item is NonNullable<typeof item> => Boolean(item));
+          const neighbours = flow.filter((other) => other.id !== section.id && COVER_SECTION_IDS.includes(other.id));
+          const siblings = neighbours
+            .map((other) => (other.items ?? []).find((item) => item.href) ?? { href: `#${other.id}`, title: other.title })
+            .filter((item) => Boolean(item.title));
           return (
             <Section id={section.id} title={section.title}
               aside={siblings.length ? (
@@ -367,12 +368,26 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
         // array order (a slice boundary must not leave this column empty).
         const tips = flow.find((candidate) => candidate.id === "beginner-tips") ?? null;
         return (
-          <section className="section" key={section.id} aria-labelledby="heading-tips">
-            <div className="container tips-row">
-              <div className="tips-col" id="beginner-tips">
+          // The layout kit's Section: the tips beside the verify column on one grid, the
+          // same aside line as the sections above.
+          <Section id="beginner-tips" title={tips?.title} className="tips-row"
+            aside={
+              <div className="verify-col" id="how-we-verify">
+                <h3 id="heading-verify">{section.title}</h3>
+                <ul className="verify-list">
+                  {(section.items ?? []).map((item) => (
+                    <li key={item.title}>
+                      <h4>{item.title}</h4>
+                      <ConclusionThenPoints body={item.body} className="verify-item" />
+                    </li>
+                  ))}
+                </ul>
+                {section.body ? <p className="more-link">{renderCopy(section.body)}</p> : null}
+              </div>
+            }>
+            <div className="tips-col">
                 {tips ? (
                   <>
-                    <h2 id="heading-tips">{tips.title}</h2>
                     {tips.body ? <p className="section-lede">{renderCopy(tips.body)}</p> : null}
                     <div className="steps">
                       {(tips.steps ?? []).map((step, stepIndex) => (
@@ -403,21 +418,8 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                     </div>
                   </>
                 ) : null}
-              </div>
-              <aside className="verify-col" id="how-we-verify" aria-labelledby="heading-verify">
-                <h2 id="heading-verify">{section.title}</h2>
-                <ul className="verify-list">
-                  {(section.items ?? []).map((item) => (
-                    <li key={item.title}>
-                      <h3>{item.title}</h3>
-                      <p>{renderCopy(item.body)}</p>
-                    </li>
-                  ))}
-                </ul>
-                {section.body ? <p className="more-link">{renderCopy(section.body)}</p> : null}
-              </aside>
             </div>
-          </section>
+          </Section>
         );
       }
       case "beginner-tips":

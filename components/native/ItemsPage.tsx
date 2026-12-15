@@ -1,6 +1,6 @@
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
-import { FaqList, SectionList } from "./SectionList";
+import { FaqList, SectionList, VerdictCounts } from "./SectionList";
 import { ItemsSearch } from "./ItemsSearch";
 import { RelatedGuides } from "./RelatedGuides";
 import { WeaponFamiliesTable, WeaponStatsTable } from "./WeaponTables";
@@ -37,7 +37,7 @@ export function ItemsPage({ content, config }: NativeRouteProps) {
             <ItemsSearch />
           </section>
           <div className="article-body">
-            <SectionList sections={sections} after={DATA_TABLES} />
+            <SectionList sections={sections} after={DATA_TABLES} asides={{ verdicts: <VerdictCounts /> }} />
             {content.faq?.length ? (
               <section className="article-section" id="faq">
                 <h2>Questions readers ask</h2>
