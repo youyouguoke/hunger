@@ -67,6 +67,8 @@ export type PageSection = {
   steps?: { title: string; body: string; image?: PageImage }[];
   /** Item pages only: a block pulled from the item's own data instead of copy. */
   extra?: "stats" | "recipe" | "where" | "sources";
+  /** Page marker: the FAQ block renders at this section's place; the marker itself is not shown. */
+  insertFaq?: boolean;
 };
 
 export type PageContent = {
@@ -80,6 +82,7 @@ export type PageContent = {
   ctas: PageCta[];
   sections: PageSection[];
   faq?: { question: string; answer: string }[];
+  faqTitle?: string;
   schema?: Record<string, unknown>;
   hero?: PageImage;
   gallery?: PageImage[];

@@ -1,6 +1,6 @@
 {
   "title": "HUNGER Loadouts — Weapon & Talent Kits per Playstyle",
-  "description": "Hunger builds for every playstyle: what a build is made of, four hunger build templates — melee brawler, black-powder gunner, stealth scavenger, gatherer-builder — with talent points and matching gear, plus ready kits with budget swaps.",
+  "description": "Hunger builds explained: three ready-to-copy hunger loadouts, the melee, ranged, looting and survival hunger build options with talent picks and items, and how each pairs with professions and maps.",
   "h1": "HUNGER Loadouts Guide — Kits for Every Playstyle",
   "lastCheckedAt": "2026-12-02",
   "heroText": "A hunger build is four decisions: origin, talents, gear and backpack. The four builds below name the real talent nodes and the real items for each, and the three kits after them are ready to copy. Everything is checked and dated against the open-beta build; when a missive changes the numbers, the updates page names the diff and these hunger game builds get re-picked.",
@@ -17,31 +17,81 @@
   ],
   "sections": [
     {
-      "id": "what-a-build-is",
-      "title": "What a hunger build is made of",
-      "body": "Before the kits: the four slots every hunger build fills. Change one and the other three should be re-read, because a build is a set of things that pay for each other.",
+      "id": "direct-answer",
+      "title": "The direct answer: three hunger builds you can copy as they are",
+      "body": "These are the three hunger loadouts this page stands behind. Each is a whole hunger build — weapon, healing, utility and the talent line to spend on — written so you can copy it before your next expedition and read the reasoning afterwards. The four detailed hunger builds further down (melee, ranged, looting and survival) explain how such picks are made.",
+      "table": {
+        "columns": [
+          "Build",
+          "Weapon",
+          "Healing",
+          "Utility",
+          "Talents",
+          "Made for"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Cheap starter kit",
+              "Mace",
+              "Two field bandages",
+              "Lockpick, powder horn",
+              "First pick on the stamina line",
+              "A first extraction on Sarlat Farm"
+            ]
+          },
+          {
+            "cells": [
+              "Cautious solo",
+              "Flintlock pistol",
+              "Field bandages",
+              "Cooked camp meals",
+              "The stamina line",
+              "Reaching a far dirigible pad alive"
+            ]
+          },
+          {
+            "cells": [
+              "Aggressive push",
+              "Flintlock pistol, then mace",
+              "Field bandages",
+              "—",
+              "Stamina talents",
+              "Hunting PvP on your own terms"
+            ]
+          }
+        ]
+      },
       "items": [
         {
-          "title": "Origin (your Living)",
-          "body": "Your Living sets the starting professions, which decide which crafting line you open first. All six work with every build here; the [professions guide](/professions/) compares them line by line."
+          "title": "The cheap starter kit",
+          "body": "This is the kit for expedition one on Sarlat Farm. If the run itself is new to you, the [beginner's guide](/beginners-guide/) walks the evening step by step; this section only argues the shopping list. If it is your first run, follow the [hunger game beginners guide](/beginners-guide/) step by step and keep a [field bandage](/items/field-bandage/) in hand for the light bleeds Dregs deal. Every item here is common or uncommon gear, which is the whole point: a kit you can afford twice is a kit you can actually learn from. Want a different primary before you copy it? The [hunger game weapons](/items/) list compares every firearm and melee weapon with its stats, and each ammunition entry on the [hunger weapons](/items/) overview says which gun takes which load.\n\n**Weapon: the [mace](/items/mace/)** — It never runs out of powder, which means your only weapon is never a spent slot. On Sarlat, where the Dregs respawn slowly enough to out-walk, one dependable melee weapon is all a first extraction needs.\n\n**Healing: two [field bandages](/items/field-bandage/)** — Thirty-five health over four seconds each, and they stop light bleeds — which is what the Dregs actually deal. Two is the floor for a run where you plan to be touched at all.\n\n**Utility: a [lockpick](/items/lockpick/) and a [powder horn](/items/powder-horn/)** — Bronze locks are most of what a beginner meets, and one pick handles roughly ten of them before it snaps. The horn carries twenty charges and doubles as a reagent the moment you open a Gunsmith line — utility now, progress later.\n\n**Talent: the first pick on the stamina line ([hunger talents](/talents/))** — Your survival plan on a first run is walking away, and walking away is a stamina bill. Take the stamina line's opening talent before anything cleverer — its current value is listed on its page."
         },
         {
-          "title": "Talents",
-          "body": "Five branches — Martial, Physiology, Arms, Cunning and Survival — each with 21 nodes unlocked by tier. A build spends its points on one main branch and dips into a second. Every node named below is listed with its value on the [talents page](/talents/)."
+          "title": "The cautious solo extraction loadout",
+          "body": "This kit is for the player who never wants the fight — only the exit. Its logic is borrowed straight from the beginner's guide: extract early, bank the run, and treat every confrontation as a cost. A called dirigible pad shows a countdown to every player on the map, so the pad is the most dangerous spot for about a minute before touchdown — which means your real weapon is the legs to arrive from far away, late.\n\n**Weapon: the [flintlock pistol](/items/flintlock-pistol/)** — You carry it hoping never to fire it. A single shot toward a fight you are declining is often the entire argument, and range is the one thing that lets an argument end before it becomes a fight. Nothing else in a cautious kit does that job.\n\n**Healing: field bandages** — The same bandages as the starter kit, carried in the same spirit — for the Dregs you failed to out-walk. A cautious player meets fewer fights, so the bandages are insurance, not a plan.\n\n**Food: cooked camp meals** — Hunger drains stamina before it drains health, and a dead sprint on an empty stomach ends at the worst moment. Cook at camp before you set out: camp cooking beats carried rations on cost, and a cautious run is mostly running.\n\n**Talents: the stamina line ([hunger talents](/talents/))** — The entire kit is arithmetic about distance — how far the next pad is, how much sprint you have left. Stamina talents raise the budget every other decision spends from. Region-by-region pad counts, so you can plan a route with backups, sit on the [maps page](/maps/)."
         },
         {
-          "title": "Gear",
-          "body": "Weapons, healing and utility, chosen to match the talents rather than the other way round. Every item named below has its own page with weight, stack and the containers it drops from, from the [items list](/items/)."
+          "title": "The aggressive push loadout",
+          "body": "This kit is for the player who treats other expeditions as loot with legs. The difference from the cautious kit is not more firepower — it is the same two weapons arranged as an opening and a finish, and talents that serve the chase.\n\n**Opener: the [flintlock pistol](/items/flintlock-pistol/)** — The hunter chooses when the fight starts, and starting it at range is what lets you choose. The pistol is your initiative: fire first, from the distance you want, before the other pack is arranged.\n\n**Finisher: the [mace](/items/mace/)** — Fights close to melee, and the mace is already in your hands when they do. It finishes what the pistol starts without asking your powder supply for permission — which matters on the third fight of a run, not the first.\n\n**Healing: field bandages** — A pusher meets more fights, so the bandages stop being insurance and become a consumable. Pack them the way a cautious player packs lockpicks: expecting to use them all.\n\n**Talents: the stamina line ([hunger talents](/talents/))** — Chasing and escaping are the same stat. Whether the fight goes your way or badly, the stamina line decides whether you finish it or watch it walk away — current values on each talent's page."
         },
         {
-          "title": "Backpack",
-          "body": "The pack sets how much of the run you bring home. A [Provision Backpack](/items/provision-backpack/) carries 24 capacity in 8 slots for 1.8 kg. What you leave room for is a build decision, not an afterthought."
+          "title": "Cheap starter kit — for a first extraction",
+          "body": "Mace, two field bandages, lockpick, powder horn, and one talent from the stamina line. Built to cost almost nothing and lose almost nothing."
+        },
+        {
+          "title": "Cautious solo — for players who avoid fights",
+          "body": "Flintlock pistol, field bandages, cooked camp food, and talents that stretch your legs. The whole kit is about reaching a far dirigible pad alive."
+        },
+        {
+          "title": "Aggressive push — for players hunting PvP",
+          "body": "Flintlock pistol to open, the mace to close, field bandages, and stamina talents. Built around starting fights on your terms and finishing them on foot."
         }
       ]
     },
     {
       "id": "melee-brawler-build",
-      "title": "Melee brawler build",
+      "title": "Melee hunger build: talent picks and items",
       "body": "For the player who wants fights to end in one exchange. Main branch Martial, dip into Physiology so the exchange does not end you.",
       "items": [
         {
@@ -64,7 +114,7 @@
     },
     {
       "id": "black-powder-build",
-      "title": "Ranged black-powder build",
+      "title": "Ranged hunger build: talent picks and items",
       "body": "For the player who starts fights at range. Main branch Arms; the gear question is mostly how much powder you can carry.",
       "items": [
         {
@@ -86,10 +136,14 @@
       ]
     },
     {
-      "id": "stealth-scavenger-build",
-      "title": "Stealth scavenging build",
-      "body": "For the player whose run is a route between containers. Main branch Cunning; the goal is to be through the lock and gone before the pad countdown draws a crowd.",
+      "id": "looting-survival",
+      "title": "Looting and survival hunger builds: talent picks and items",
+      "body": "Two hunger loadouts that bank loot instead of fights. The first is a route between containers (Cunning); the second is a camp that pays for itself (Survival). Both end at the same pack.",
       "items": [
+        {
+          "title": "Stealth scavenging hunger build",
+          "body": "For the player whose run is a route between containers. Main branch Cunning; the goal is to be through the lock and gone before the pad countdown draws a crowd."
+        },
         {
           "title": "Points: Cunning — [Soft Soles](/talents/), [Light Fingers](/talents/), [Quiet Takedown](/talents/), [Ghost Weight](/talents/)",
           "body": "Soft Soles cuts footstep noise, Light Fingers speeds lockpicking, Quiet Takedown removes the sound of the one fight you cannot walk around and Ghost Weight quiets the sprint that leaves it. Tiers and current values are on the [talents page](/talents/). Night Blur is the later pick if your route runs after dark."
@@ -105,14 +159,11 @@
         {
           "title": "Backpack",
           "body": "The [Provision Backpack](/items/provision-backpack/) (8 slots, +24 capacity). A scavenger's profit is the pack, so this is the slot a quiet build upgrades first."
-        }
-      ]
-    },
-    {
-      "id": "gathering-building-build",
-      "title": "Gathering and building build",
-      "body": "For the player who banks materials instead of fights. Main branch Survival, with Cunning's lockpicking so no chest is skipped.",
-      "items": [
+        },
+        {
+          "title": "Gathering and building hunger build",
+          "body": "For the player who banks materials instead of fights. Main branch Survival, with Cunning's lockpicking so no chest is skipped."
+        },
         {
           "title": "Points: Survival — [Woodcraft](/talents/), [Tinder Sense](/talents/), [Field Cook](/talents/), [Quarry Eye](/talents/)",
           "body": "Woodcraft (tier 1, wood gathering +1 yield), Tinder Sense (tier 1, campfires cost −1 resource) and Field Cook (tier 1, cooked food +1 yield) make the camp pay for itself; Quarry Eye (tier 3) puts ore nodes on the compass. Herb Walker (tier 2, comfrey patches +1) and Hide Runner (tier 5, leather +1) are the second wave."
@@ -128,10 +179,26 @@
       ]
     },
     {
-      "id": "before-every-descent",
-      "title": "The three things to decide before every descent",
-      "body": "Whichever hunger build you run, these three are decided at the desk, not at the gate.",
-      "steps": [
+      "id": "builds-professions-maps",
+      "title": "How hunger builds pair with professions and maps",
+      "body": "A hunger build is four decisions — origin, talents, gear and backpack — and two of them are decided by pages of their own: the [professions guide](/professions/) for the crafting line your Living opens, and the [maps page](/maps/) for the region you drop into and the pad you leave by.",
+      "items": [
+        {
+          "title": "Origin (your Living)",
+          "body": "Your Living sets the starting professions, which decide which crafting line you open first. All six work with every build here; the [professions guide](/professions/) compares them line by line."
+        },
+        {
+          "title": "Talents",
+          "body": "Five branches — Martial, Physiology, Arms, Cunning and Survival — each with 21 nodes unlocked by tier. A build spends its points on one main branch and dips into a second. Every node named below is listed with its value on the [talents page](/talents/)."
+        },
+        {
+          "title": "Gear",
+          "body": "Weapons, healing and utility, chosen to match the talents rather than the other way round. Every item named below has its own page with weight, stack and the containers it drops from, from the [items list](/items/)."
+        },
+        {
+          "title": "Backpack",
+          "body": "The pack sets how much of the run you bring home. A [Provision Backpack](/items/provision-backpack/) carries 24 capacity in 8 slots for 1.8 kg. What you leave room for is a build decision, not an afterthought."
+        },
         {
           "title": "Your exit",
           "body": "Which dirigible pad, and which is the backup if the first is called early. Pad counts per region are on the [maps page](/maps/)."
@@ -147,121 +214,25 @@
       ]
     },
     {
-      "id": "kits-at-a-glance",
-      "title": "The three kits at a glance",
-      "body": "Pick the row that matches how you want to play, scroll to its section for the reasoning, and copy the kit before your next expedition. The picks are names only here — the why and the numbers live in each kit's own section.",
+      "id": "faq",
+      "title": "FAQ",
+      "insertFaq": true
+    },
+    {
+      "id": "verify-talents-items",
+      "title": "Verify every pick on the talents and items pages",
+      "body": "This page names the picks; it does not re-list the numbers. Check each one where the figure and its source live: the [talents page](/talents/) for tier gates and current values, and the [items list](/items/) for weight, stack size and drop containers. These kits were last verified on **December 2, 2026**, against the open-beta build on Steam, ahead of HUNGER's Early Access launch on December 3, 2026. Picks can change after any patch or missive: when an official update moves a number this page depends on, the [updates page](/updates/) publishes the diff within 24 hours of the update, and the affected kits here get re-picked and a new check date. If a kit reads strangely after a patch, trust the diff page over your memory of this one.",
       "items": [
         {
-          "title": "Cheap starter kit — for a first extraction",
-          "body": "Mace, two field bandages, lockpick, powder horn, and one talent from the stamina line. Built to cost almost nothing and lose almost nothing."
+          "id": "unofficial",
+          "title": "An unofficial fan guide",
+          "body": "This page is an unofficial fan guide. It is not affiliated with, endorsed by, or produced with Good Fun Corp, and nothing here implies official approval. Every number on it was measured from the game's own public materials and dated — see the item and talent pages for the per-entry sources."
         },
         {
-          "title": "Cautious solo — for players who avoid fights",
-          "body": "Flintlock pistol, field bandages, cooked camp food, and talents that stretch your legs. The whole kit is about reaching a far dirigible pad alive."
-        },
-        {
-          "title": "Aggressive push — for players hunting PvP",
-          "body": "Flintlock pistol to open, the mace to close, field bandages, and stamina talents. Built around starting fights on your terms and finishing them on foot."
+          "title": "Where to go next",
+          "body": "New to the run itself? The [beginner's guide](/beginners-guide/) walks the first ten minutes, and the [updates page](/updates/) names every change that could move a pick on this page."
         }
       ]
-    },
-    {
-      "id": "starter-kit",
-      "title": "The cheap starter kit",
-      "body": "This is the kit for expedition one on Sarlat Farm. If the run itself is new to you, the [beginner's guide](/beginners-guide/) walks the evening step by step; this section only argues the shopping list. If it is your first run, follow the [hunger game beginners guide](/beginners-guide/) step by step and keep a [field bandage](/items/field-bandage/) in hand for the light bleeds Dregs deal. Every item here is common or uncommon gear, which is the whole point: a kit you can afford twice is a kit you can actually learn from. Want a different primary before you copy it? The [hunger game weapons](/items/) list compares every firearm and melee weapon with its stats, and each ammunition entry on the [hunger weapons](/items/) overview says which gun takes which load.",
-      "items": [
-        {
-          "title": "Weapon: the [mace](/items/mace/)",
-          "body": "It never runs out of powder, which means your only weapon is never a spent slot. On Sarlat, where the Dregs respawn slowly enough to out-walk, one dependable melee weapon is all a first extraction needs."
-        },
-        {
-          "title": "Healing: two [field bandages](/items/field-bandage/)",
-          "body": "Thirty-five health over four seconds each, and they stop light bleeds — which is what the Dregs actually deal. Two is the floor for a run where you plan to be touched at all."
-        },
-        {
-          "title": "Utility: a [lockpick](/items/lockpick/) and a [powder horn](/items/powder-horn/)",
-          "body": "Bronze locks are most of what a beginner meets, and one pick handles roughly ten of them before it snaps. The horn carries twenty charges and doubles as a reagent the moment you open a Gunsmith line — utility now, progress later."
-        },
-        {
-          "title": "Talent: the first pick on the stamina line ([hunger talents](/talents/))",
-          "body": "Your survival plan on a first run is walking away, and walking away is a stamina bill. Take the stamina line's opening talent before anything cleverer — its current value is listed on its page."
-        }
-      ]
-    },
-    {
-      "id": "cautious-solo",
-      "title": "The cautious solo extraction loadout",
-      "body": "This kit is for the player who never wants the fight — only the exit. Its logic is borrowed straight from the beginner's guide: extract early, bank the run, and treat every confrontation as a cost. A called dirigible pad shows a countdown to every player on the map, so the pad is the most dangerous spot for about a minute before touchdown — which means your real weapon is the legs to arrive from far away, late.",
-      "items": [
-        {
-          "title": "Weapon: the [flintlock pistol](/items/flintlock-pistol/)",
-          "body": "You carry it hoping never to fire it. A single shot toward a fight you are declining is often the entire argument, and range is the one thing that lets an argument end before it becomes a fight. Nothing else in a cautious kit does that job."
-        },
-        {
-          "title": "Healing: field bandages",
-          "body": "The same bandages as the starter kit, carried in the same spirit — for the Dregs you failed to out-walk. A cautious player meets fewer fights, so the bandages are insurance, not a plan."
-        },
-        {
-          "title": "Food: cooked camp meals",
-          "body": "Hunger drains stamina before it drains health, and a dead sprint on an empty stomach ends at the worst moment. Cook at camp before you set out: camp cooking beats carried rations on cost, and a cautious run is mostly running."
-        },
-        {
-          "title": "Talents: the stamina line ([hunger talents](/talents/))",
-          "body": "The entire kit is arithmetic about distance — how far the next pad is, how much sprint you have left. Stamina talents raise the budget every other decision spends from. Region-by-region pad counts, so you can plan a route with backups, sit on the [maps page](/maps/)."
-        }
-      ]
-    },
-    {
-      "id": "aggressive-push",
-      "title": "The aggressive push loadout",
-      "body": "This kit is for the player who treats other expeditions as loot with legs. The difference from the cautious kit is not more firepower — it is the same two weapons arranged as an opening and a finish, and talents that serve the chase.",
-      "items": [
-        {
-          "title": "Opener: the [flintlock pistol](/items/flintlock-pistol/)",
-          "body": "The hunter chooses when the fight starts, and starting it at range is what lets you choose. The pistol is your initiative: fire first, from the distance you want, before the other pack is arranged."
-        },
-        {
-          "title": "Finisher: the [mace](/items/mace/)",
-          "body": "Fights close to melee, and the mace is already in your hands when they do. It finishes what the pistol starts without asking your powder supply for permission — which matters on the third fight of a run, not the first."
-        },
-        {
-          "title": "Healing: field bandages",
-          "body": "A pusher meets more fights, so the bandages stop being insurance and become a consumable. Pack them the way a cautious player packs lockpicks: expecting to use them all."
-        },
-        {
-          "title": "Talents: the stamina line ([hunger talents](/talents/))",
-          "body": "Chasing and escaping are the same stat. Whether the fight goes your way or badly, the stamina line decides whether you finish it or watch it walk away — current values on each talent's page."
-        }
-      ]
-    },
-    {
-      "id": "budget-swaps",
-      "title": "Budget swaps, kit by kit",
-      "body": "Each swap below keeps the kit's logic intact while cutting its price. If a swap makes the kit worse at its own job, it is not on this list.",
-      "items": [
-        {
-          "title": "Starter kit: drop the lockpick and the powder horn",
-          "body": "The starter kit is already the floor, so its swap is subtraction. The mace and one bandage still make a legal kit for a gathering-only first run; add the utility slots back the moment you have banked anything."
-        },
-        {
-          "title": "Cautious solo: run it unarmed until you bank a pistol",
-          "body": "A cautious playstyle needs less firepower than any other, which is why this swap costs it least. A gathering-only route with no weapon works — the pistol is the first thing to buy back."
-        },
-        {
-          "title": "Aggressive push: the mace-only version",
-          "body": "Losing the pistol means losing the initiative, so play the wait: let fights close before you commit. The powder you save funds the horn back — and with it, the real kit."
-        }
-      ]
-    },
-    {
-      "id": "freshness",
-      "title": "When these picks were last verified",
-      "body": "These kits were last verified on **December 2, 2026**, against the open-beta build on Steam, ahead of HUNGER's Early Access launch on December 3, 2026. Picks can change after any patch or missive: when an official update moves a number this page depends on, the [updates page](/updates/) publishes the diff within 24 hours of the update, and the affected kits here get re-picked and a new check date. If a kit reads strangely after a patch, trust the diff page over your memory of this one."
-    },
-    {
-      "id": "unofficial",
-      "title": "An unofficial fan guide",
-      "body": "This page is an unofficial fan guide. It is not affiliated with, endorsed by, or produced with Good Fun Corp, and nothing here implies official approval. Every number on it was measured from the game's own public materials and dated — see the item and talent pages for the per-entry sources."
     }
   ],
   "faq": [
@@ -278,5 +249,5 @@
       "answer": "Not yet — this page is written for solo expeditions, like the rest of the guides. Proximity voice exists and squads are stronger, so treat these kits as the solo baseline a squad version would build from."
     }
   ],
-  "faqTitle": "Questions readers ask: how to choose hunger builds"
+  "faqTitle": "FAQ"
 }
