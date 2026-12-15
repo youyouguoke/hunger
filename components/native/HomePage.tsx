@@ -149,18 +149,20 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
     </section>
   );
 
+  const firstCredited = galleryTiles.findIndex((tile) => Boolean(tile.credit));
   const gallery = (
     <section className="section gallery-band" id="gallery" aria-labelledby="heading-gallery">
       <div className="container">
         <h2 id="heading-gallery">{strings.galleryTitle}</h2>
         <p className="section-lede">{strings.galleryLede}</p>
         <div className="gallery-grid">
-          {galleryTiles.map((tile) => (
+          {galleryTiles.map((tile, tileIndex) => (
             <figure className="tile" key={tile.src}>
-              <img src={tile.src} alt={tile.alt} width={640} height={360} loading="lazy" />
+              <img src={tile.src} alt={tile.alt} width="640" height="360" loading="lazy" />
               <figcaption>
                 {tile.caption}
-                {tile.credit ? (
+              {/* The credit is said once per band, on the first Steam capture. */}
+              {(tileIndex === firstCredited ? tile.credit : null) ? (
                   <>
                     {" "}
                     <a href={tile.creditHref} target="_blank" rel="noopener noreferrer">
@@ -475,6 +477,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
             the first tile section. */}
         <div id="coverage">{flow.slice(coverStart, coverEnd).map(renderSection)}</div>
         {flow.slice(coverEnd).map(renderSection)}
+        {/* Questions come last, after the sections that back them. */}
         {faq}
         {closingBand}
       </main>
