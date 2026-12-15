@@ -212,7 +212,11 @@ export function UpdatesLog({ updates, eacFallback }: { updates: UpdateEntry[]; e
                 </span>
               ) : null}
             </p>
-            <p>{entry.summary}</p>
+            {String(entry.summary ?? "")
+              .split(/\n{2,}/)
+              .map((paragraph, index) => (
+                <p key={index}>{paragraph.trim()}</p>
+              ))}
             {entry.changes.length > 0 ? (
               <div className="table-wrap">
                 <table className="data-table">

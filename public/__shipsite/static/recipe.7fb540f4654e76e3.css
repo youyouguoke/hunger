@@ -116,14 +116,15 @@ table.ledger{font-variant-numeric:tabular-nums}
 .step-fig{margin:var(--space-3) 0 0}
 .step-fig img{display:block;width:320px;max-width:100%;height:auto;border-radius:6px}
 .step-fig figcaption{font-size:.8rem;color:var(--text-quiet);margin-top:6px}
-.verify-col{background:var(--surface);border-radius:6px;padding:var(--space-4)}
+/* Reading measure: its points run about 45-90 characters a line beside the tips, never a narrow strip */
+.verify-col{background:var(--surface);border-radius:6px;padding:var(--space-4);min-inline-size:52ch}
 .verify-col h2{font-size:1.3rem;margin:0 0 var(--space-4)}
 .verify-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--space-4)}
 .verify-list h3{margin:0 0 4px;font-size:1rem}
 .verify-list h4{margin:0 0 4px;font-size:1rem}
 /* A long point opens with its one-line conclusion; the detail follows as short bullets */
 .item-conclusion{margin:0;color:var(--text);font-weight:600}
-ul.item-points{margin:var(--space-2) 0 0;padding-left:18px;display:grid;gap:var(--space-1)}
+ul.item-points{margin:var(--space-2) 0 0;padding-left:18px;display:grid;gap:var(--space-4)}
 ul.item-points li{color:var(--text-quiet)}
 .verify-item .item-conclusion{font-weight:400;color:var(--text-quiet);font-size:.95rem}
 .tips-row .section-lede{max-width:none}
