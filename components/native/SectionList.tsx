@@ -106,8 +106,8 @@ export function DataTable({ table }: { table: PageTable }) {
 }
 
 /**
- * A long list item that opens on a bold phrase reads as a wall: its first sentence stands alone as the
- * conclusion, and what follows expands it as short points. Nothing is dropped or reworded.
+ * A list item that opens on a bold phrase or runs several sentences reads as a wall: its first sentence stands alone as the
+ * conclusion, and what follows expands it as short points. Nothing is dropped or reworded; a single sentence stays a paragraph.
  */
 export function ConclusionThenPoints({ body, className }: { body: string; className?: string }) {
   // The conclusion is the first sentence; the rest becomes short bullets. A bullet is closed only
@@ -169,11 +169,7 @@ function BlockBody({ section }: { section: PageSection }) {
           {section.items.map((item) => (
             <li key={item.title}>
               <h3>{renderCopy(item.title)}</h3>
-              {item.body.length >= 240 ? (
-                <ConclusionThenPoints body={item.body} />
-              ) : (
-                <p>{renderCopy(item.body)}</p>
-              )}
+              <ConclusionThenPoints body={item.body} />
             </li>
           ))}
         </ul>
