@@ -42,6 +42,21 @@ export function UpdatesPage({ content, config }: NativeRouteProps) {
               </div>
             ) : null}
           </header>
+          <section className="article-section" id="patch-notes-index" aria-label="Patch notes index">
+            <h2>HUNGER patch notes, version by version</h2>
+            <p>
+              Every patch and update this page records, in date order. Each link jumps to the entry&apos;s diff, the
+              rows re-verified afterwards and its sources.
+            </p>
+            <ol className="section-items">
+              {UPDATES.map((entry) => (
+                <li key={entry.id}>
+                  <a href={`#${entry.id}`}>{entry.name}</a> — {entry.state === "shipped" ? "shipped" : "upcoming"}{" "}
+                  <time dateTime={entry.date}>{formatDay(entry.date)}</time>
+                </li>
+              ))}
+            </ol>
+          </section>
           <section className="article-section" aria-label="Update log">
             <UpdatesLog updates={UPDATES} eacFallback={EAC_FALLBACK} />
             <NativeBannerSlot ads={ads} placement="updates-bottom" />
@@ -60,6 +75,15 @@ export function UpdatesPage({ content, config }: NativeRouteProps) {
       <SiteFooter config={config} />
     </>
   );
+}
+
+function formatDay(iso: string): string {
+  return new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {
+    timeZone: "UTC",
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+  });
 }
 
 function renderCopy(value: string) {
