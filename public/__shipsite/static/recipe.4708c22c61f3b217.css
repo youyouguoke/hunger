@@ -126,6 +126,8 @@ table.ledger{font-variant-numeric:tabular-nums}
 ul.item-points{margin:var(--space-2) 0 0;padding-left:18px;display:grid;gap:var(--space-1)}
 ul.item-points li{color:var(--text-quiet)}
 .verify-item .item-conclusion{font-weight:400;color:var(--text-quiet);font-size:.95rem}
+.tips-row > .ss-container{padding-inline:clamp(16px,4vw,32px)}
+#main li.marker-row,#main .marker-row span{line-height:1.5}
 .tips-row .section-lede{max-width:none}
 .verify-list p{margin:0;color:var(--text-quiet);font-size:.95rem}
 
