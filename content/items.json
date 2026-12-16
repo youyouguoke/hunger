@@ -38,12 +38,12 @@
     {
       "id": "container-share",
       "title": "What the per-region share means",
-      "body": "Each item page lists the container kinds it can appear in and counts how many stand in each region: a flintlock pistol eligible in chests, racks and desks is eligible in 631 of Sarlat Farm's 1,782 containers — where loot volume lives, never a drop chance. Racks and chests lean hardware such as an [armour plate](/items/armour-plate/), cupboards and desks lean medicine such as [comfrey salve](/items/comfrey-salve/), troughs and crates lean materials; the ten-kind counts per region are on the [maps page](/maps/), and [the methodology](/methodology/) holds the no-percentages rule."
+      "body": "Each item page lists the container kinds it can appear in and counts how many stand in each region: a flintlock pistol eligible in chests, racks and desks is eligible in 631 of Sarlat Farm's 1,782 containers — where loot volume lives, never a drop chance. Racks and chests lean hardware such as an [armour plate](/items/armour-plate/), cupboards and desks lean medicine such as [comfrey salve](/items/comfrey-salve/), troughs and crates lean materials such as the [iron ingot](/items/iron-ingot/); the ten-kind counts per region are on the [maps page](/maps/), and [the methodology](/methodology/) holds the no-percentages rule."
     },
     {
       "id": "item-stats",
       "title": "Reading the item stats",
-      "body": "Every weapon page shows the same stat rows so the numbers compare across the table. Damage is the base hit of one shot. Effective range is the distance at which the ball still lands as written — measured on our test runs, not copied from a tooltip. Reload is the full reload from empty. All three come from the open-beta test sessions of November 27–29, 2026; a number we could only confirm second-hand stays marked unconfirmed in the table. We never use trainers or memory editors to fill in a stat: the [cheats & shortcuts page](/cheats/) explains why, and what EAC actually watches for."
+      "body": "Every weapon page shows the same stat rows so the numbers compare across the table. Damage is the base hit of one shot. Effective range is the distance at which the ball still lands as written — measured on our test runs, not copied from a tooltip. Reload is the full reload from empty. All three come from the open-beta test sessions of November 27–29, 2026; a number we could only confirm second-hand stays marked unconfirmed in the table. A [fougasse charge](/items/fougasse/) is read by its blast radius, an [armour plate](/items/armour-plate/) by its protection rows — the same rows that decide whether a [buff coat](/items/buff-coat/) is the lighter pick. We never use trainers or memory editors to fill in a stat: the [cheats & shortcuts page](/cheats/) explains why, and what EAC actually watches for."
     },
     {
       "id": "weapon-families",

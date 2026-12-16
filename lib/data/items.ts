@@ -294,6 +294,63 @@ export const ITEMS: Item[] = [
     category: "Melee weapon",
     rarity: "Uncommon",
     oneLiner: "Reach and tempo — the melee that answers Dregs without spending powder.",
+    title: "Cavalry Sabre: hunger weapon stats, reach and when to bring it",
+    sections: [
+      {
+        id: "where-the-sabre-sits",
+        title: "Where the sabre sits among the weapon families",
+        body:
+          "The Cavalry Sabre is an Uncommon melee weapon: one of the five families on the [hunger weapons list](/items/), where the stat worth comparing is swing time, not reload. It is the fastest-reaching blade in the compendium and the natural step up from the Common [mace](/items/mace/) once Gunsmith level 90 is open.",
+      },
+      {
+        id: "damage-swing-reach",
+        title: "Damage, swing speed and reach",
+        extra: "stats",
+        body:
+          "Its cavalry sabre stats from the open-beta build: 38 damage per swing, 55 on a charged attack, a 1.1 s swing and 1.8 m reach. The charged attack is what lets it interrupt a Dreg's lunge from outside the distance the lunge covers, and 1.8 m is the longest reach of any melee weapon on this site.",
+      },
+      {
+        id: "where-to-find",
+        title: "Where to find it, by region",
+        extra: "where",
+        body:
+          "The sabre can appear in racks and desks. In the survey that makes 246 of Sarlat Farm's 1,782 containers (13.8%), 216 of Jacques Bridge's 1,431 (15.1%) and 152 of Sombre Forest's 1,214 (12.5%) eligible — a count of where loot volume lives, never a drop chance. It was met at the orchard terraces, the tollhouse and the charcoal camp. It is also crafted at a Gunsmith bench from one [iron ingot](/items/iron-ingot/) and a leather wrap.",
+      },
+      {
+        id: "vs-other-melee",
+        title: "Cavalry sabre vs the mace and the boarding axe",
+        body:
+          "Against the [mace](/items/mace/) the sabre gives up the 40 stagger but gains 8 damage, a 0.2 s faster swing and 0.6 m more reach. Against the [boarding axe](/items/boarding-axe/) it gives up 4 damage and the door damage, and gains 0.3 s per swing, 0.3 m of reach and the charged attack. Neither of the other two lists a charged attack.",
+        table: {
+          columns: ["Stat", "Cavalry Sabre", "Boarding Axe", "Mace"],
+          rows: [
+            { cells: ["Damage", "38", "42", "30"] },
+            { cells: ["Charged attack", "55", "none listed", "none listed"] },
+            { cells: ["Stagger", "none listed", "none listed", "40"] },
+            { cells: ["Swing time", "1.1 s", "1.4 s", "1.3 s"] },
+            { cells: ["Reach", "1.8 m", "1.5 m", "1.2 m"] },
+            { cells: ["Door damage", "none listed", "Splinters in 3 hits", "none listed"] },
+            { cells: ["Rarity", "Uncommon", "Rare", "Common"] },
+          ],
+        },
+      },
+      {
+        id: "when-to-bring",
+        title: "Bring-it verdict and when",
+        body:
+          "Our verdict is **Bring it**. Its reach lets you hit Dregs outside their lunge range, which saves the powder horn for what actually shoots back. Take it on any loop that expects close fights in the open — Sarlat Farm's courtyards, the bridge ramps — and leave it for the axe only when boarded doors are the route. The [hunger builds](/loadouts/) that carry it pair it with a flintlock pistol; the [hunger talents](/talents/) pages name the nodes that feed a melee line.",
+      },
+      {
+        id: "faq",
+        title: "FAQ",
+        body: "Short answers on the sabre, kept to what the beta build and the site's own survey recorded.",
+        items: [
+          { title: "Is the cavalry sabre the best melee weapon in HUNGER?", body: "It is the best all-round one: fastest swing and longest reach. The boarding axe hits harder and opens doors; the mace staggers." },
+          { title: "What do I need to craft it?", body: "A Gunsmith bench, Gunsmith level 90, one Iron Ingot and one Leather Wrap." },
+          { title: "Does it need powder?", body: "No. It is the melee answer that lets a run save every charge for the guns." },
+        ],
+      },
+    ],
     stats: [
       { label: "Damage", value: "38" },
       { label: "Charged attack", value: "55" },
