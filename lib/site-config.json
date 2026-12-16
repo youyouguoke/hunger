@@ -361,8 +361,8 @@
     {
       "path": "/items/",
       "contentKey": "items",
-      "title": "HUNGER Items & Weapons List: Damage, Rarity, Where to Find",
-      "description": "Every HUNGER item and weapon with damage, fire rate, rarity and where it drops. 25 items verified in the open-beta build; compare stats before your next raid.",
+      "title": "HUNGER Weapons & Items List: Stats, Worth & Locations",
+      "description": "Every HUNGER weapon and item with damage, fire rate, rarity and where it drops, plus a bring-it-or-leave-it verdict for 25 verified open-beta items.",
       "index": true,
       "canonical": "/items/",
       "navLabel": "Items",
