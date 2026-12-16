@@ -60,6 +60,11 @@
       ]
     },
     {
+      "id": "how-to-get-maps",
+      "title": "How to get maps in HUNGER: the short answer",
+      "body": "Three questions cover it, and each has its own section below. How maps are obtained: [every expedition starts with one](#start-with-map), and a [second one is unconfirmed](#where-maps-come-from). How to read them: [the dirigible pads are the marks that matter](#read-the-map). What to bring: [a kit that matches the region](#what-to-bring). The [beginner guide](/beginners-guide/) walks the first expedition that uses all three, and the [items list](/items/) gives every tool named here its stats."
+    },
+    {
       "id": "start-with-map",
       "title": "Do you start with a map?",
       "body": "Yes. Every expedition in HUNGER starts with a map of the region you dropped into; the talent Scrolled Charts refers to it as \"your starting map\", and that is the site's confirmation. If you are searching for how to get maps in hunger, the short answer is that you already have one the moment you land — the open question is only whether more can be picked up, and that is unconfirmed.\n\nThe starting map is what marks the ground you can see, and nothing else. It does not list extraction points by itself; the [beginner guide](/beginners-guide/) walks through calling your first dirigible."
@@ -78,6 +83,29 @@
       "id": "read-the-map",
       "title": "How to read the map: extraction points and squad sharing",
       "body": "The map's most important marks are the extraction points: the dirigible pads. Sarlat Farm and Jacques Bridge each have eleven, Sombre Forest twelve, counted in the November survey. A pad you call shows a countdown to every player on the region, so the mark on your map is also a mark on theirs — call from cover and step on late.\n\nOn squad sharing: each player reads their own starting map, and the site has no confirmed mechanic that copies one player's map or chest marks to a teammate. Treat anything you read about shared map markers as unconfirmed until it appears here with a date. For the hunger game maps themselves, the [map lookup table](/maps/#explorer) gives every region's pads and loot, then opens the matching region guide."
+    },
+    {
+      "id": "what-to-bring",
+      "title": "What to bring to read the map and get out",
+      "body": "The map tells you where to walk; what you carry decides whether you get there. The kit below is the one the [beginner guide](/beginners-guide/) opens with, checked against the item pages on December 1, 2026 — every piece has its full stats on the [items list](/items/).",
+      "items": [
+        {
+          "title": "A lockpick",
+          "body": "Bronze locks cover most of The Undercroft's side rooms, and one [lockpick](/items/lockpick/) opens roughly ten of them before it snaps. Without it, the rooms your map points you toward stay shut."
+        },
+        {
+          "title": "A spyglass on Jacques Bridge",
+          "body": "The bridge's long sightlines let other players watch a pad from far away. The [spyglass](/items/spyglass/) gives eight-power zoom and marks hostiles out to 120 metres, so you check the pad from cover before you commit."
+        },
+        {
+          "title": "A storm lantern on Sombre Forest",
+          "body": "Twelve pads under canopy, and The Pit is deep and dark. The [storm lantern](/items/storm-lantern/) throws 6 m of light and is near-required off the main rides."
+        },
+        {
+          "title": "Two field bandages and a weapon",
+          "body": "Each [field bandage](/items/field-bandage/) restores 35 health over 4 seconds and stops light bleeding. A [mace](/items/mace/) needs no powder, which leaves the [powder horn](/items/powder-horn/) and its twenty charges for a run that carries a firearm."
+        }
+      ]
     },
     {
       "id": "key-spots",
