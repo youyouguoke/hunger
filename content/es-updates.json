@@ -1,0 +1,145 @@
+{
+  "title": "Notas del parche contra el hambre: cada actualización y cambio | HUNGER Guía",
+  "description": "Cada parche HUNGER con su fecha y qué cambió: armas, botín, talentos y mapas. Actualizado a medida que se envía cada parche, con las notas oficiales vinculadas.",
+  "h1": "HUNGER Actualizaciones y notas de parche",
+  "eyebrow": "Última actualización sobre el hambre: MISSIVE XXIII · 27 de noviembre de 2026",
+  "heroText": "La última actualización de HUNGER es **MISSIVE XXIII, publicada el 27 de noviembre de 2026**, que ejecutó la beta abierta hasta el 29 de noviembre. Sus tres cambios más importantes: **acceso gratuito a la beta abierta en Steam** (solicitar acceso, no key), **las tres regiones de lanzamiento jugables** (Sarlat Farm, Jacques Bridge, Sombre Forest) y **Easy Anti-Cheat activa** en la compilación. Early Access se desbloquea el 3 de diciembre de 2026. Esta página es el historial del parche de hambre: cada cambio de fecha, a quién afecta y qué volvimos a verificar después. Cada actualización sobre el hambre aparece ordenada por fecha con las notas del parche sobre el hambre de donde proviene.",
+  "ctas": [
+    {
+      "label": "Ver el libro de contabilidad actual",
+      "href": "/#facts",
+      "primary": true
+    },
+    {
+      "label": "Cómo se verifica un cambio",
+      "href": "/methodology/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "official-notes",
+      "title": "Donde se publican las notas oficiales del parche HUNGER",
+      "body": "Las notas oficiales del parche de acceso temprano del hambre aparecerán primero en el centro de noticias del juego de Steam; ahí es donde han aterrizado todas las misivas hasta ahora. La página de la tienda incluye anuncios de lanzamiento y el propio sitio del desarrollador incluye marcos de lanzamiento. Esta página observa exactamente esos tres canales y nada más: no hay ninguna fuente de filtración de terceros en la lista, a propósito. Cada dato actualizado en este sitio proviene de uno de estos, y el estado anti-trampas se vuelve a verificar después de cada misiva. Esta página mantiene las actualizaciones sobre el hambre en una lista fechada.",
+      "table": {
+        "columns": [
+          "canal",
+          "Utilizado para",
+          "Comprobado"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Steam centro de noticias - aplicación 1752080",
+              "Publicaciones misivas y contenidos de parches",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": [
+              "Página de la tienda Steam - Good Fun Corp",
+              "Listado anti-trampas, fecha Early Access",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Sitio oficial: playhunger.com",
+              "Marcos de lanzamiento y anuncios beta",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://playhunger.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "three-changes",
+      "title": "Tres cambios para leer primero en cada actualización sobre el hambre",
+      "body": "Cada actualización del hambre mueve las mismas tres cosas, por lo que esos son los tres lugares que este sitio vuelve a verificar primero: armas y municiones, botín y economía, talentos y habilidades. Para MISSIVE XXIII ninguno de los tres tiene un cambio confirmado, y las notas del parche de hambre en esta página lo dicen en lugar de adivinar.",
+      "items": [
+        {
+          "title": "Cambios de armas y municiones.",
+          "body": "**Sin confirmar: hasta la fecha no hay notas del parche de hambre que indiquen un cambio de arma o munición.** MISSIVE XXIII cambió quién puede jugar y dónde, no cómo se comportan las armas. Todas las figuras de armas y municiones en este sitio se leyeron desde la versión beta abierta el 1 de diciembre de 2026 y permanecen en pie hasta que una misiva diga lo contrario.\n\nCuando aterriza un pase de equilibrio, las filas de daño por arma, recarga y cadencia de tiro en la [lista de armas del juego del hambre](/items/) se mueven con él, y la diferencia se agrega aquí. Por ahora, la [pistola de chispa](/items/flintlock-pistol/), el mosquete Charleville y el cuerno de pólvora tienen sus valores beta."
+        },
+        {
+          "title": "Botín y cambios en la economía.",
+          "body": "**Sin confirmar: ninguna misiva hasta la fecha enumera una tabla de botín o un cambio económico.** El único hecho económico que sí cambió es un lugar, no un número: el mercado impulsado por jugadores de Chateau se abrió con la versión beta. El recuento de contenedores (1782 en los diez tipos), las rarezas de los artículos y las proporciones de contenedores se recorrieron región por región el 1 de diciembre de 2026, y la [guía de mapas](/maps/) y la [lista de artículos](/items/) contienen esos valores. Específicamente para armas de fuego y municiones, la comparación de [armas del hambre](/items/) es la página que enumera cada estadística y su fecha de verificación.\n\nSi una misiva cambia las tasas de caída, las estadísticas de los artículos o los valores de los proveedores, las filas afectadas cambian, sus fechas de verificación se mueven y el antes y el después aparecen en esta sección."
+        },
+        {
+          "title": "Cambios de talento y habilidades.",
+          "body": "**Unconfirmed — no missive to date lists a talent change.** The tree stands at 105 nodes in 7 tiers, opening at level 1, 8, 16, 24, 32, 45 and 60, as read node by node in the beta build on December 1, 2026. Tier-7 rows have not been reached by testing and are marked unconfirmed on the [hunger talents page](/talents/).\n\nA talent rebalance would show up here first as a list of nodes whose numbers moved, with the old and new values side by side."
+        }
+      ]
+    },
+    {
+      "id": "how-missives-work",
+      "title": "Cómo leer una entrada de versión y cómo este sitio la vuelve a verificar",
+      "body": "Each entry in the hunger patch notes below says what changed, who it affects, and when we re-verified it. Good Fun Corp publishes progress as numbered missives; a missive that touches loot, regions or anti-cheat re-opens facts on this site: the row changes, the check date moves, and the diff lands in this log the same day we can verify it. Rumoured changes wait until they are true in the build, and the home page's fact ledger moves with it, because both read the same data.\n\nThe Early Access hunger update on December 3, 2026 is the next dated entry. What it changes beyond the release state is **unconfirmed** until the developer posts it.\n\nGood Fun Corp publishes progress as numbered missives; MISSIVE XXIII ran the open beta from November 27 to 29, 2026 — free on Steam through request access — and Early Access follows on December 3, 2026. A missive that touches loot, regions or anti-cheat re-opens facts on this site: the row changes, the check date moves, and the diff lands in the log above the same day we can verify it. When a so-called shortcut would touch loot or anti-cheat, our [cheats & shortcuts page](/cheats/) sorts what actually works from what gets you banned. For everything else players try — the settings, routes and console questions — our [hunger cheats](/cheats/) page keeps the working ones apart from the bannable ones.",
+      "items": [
+        {
+          "title": "Aquí solo llegan las diferencias verificadas",
+          "body": "Los cambios rumoreados esperan hasta que se hagan realidad en la versión. Una fila que no se puede volver a verificar pero mantiene su fecha anterior y su estado no confirmado se indica claramente."
+        },
+        {
+          "title": "El libro de contabilidad de la página de inicio también se mueve",
+          "body": "El libro de hechos de la página de inicio contiene los mismos datos con las mismas fechas. Cuando una misiva cambia un hecho, tanto la fila del libro mayor como este registro se mueven juntos."
+        },
+        {
+          "title": "Mira los canales oficiales",
+          "body": "Las misivas llegan primero al centro de noticias de Steam. Los enlaces a continuación son los canales que ve esta página; No hay ninguna fuente de filtración de terceros en la lista, a propósito."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Haga coincidir cada cambio con las páginas de elementos, talentos y mapas.",
+      "body": "Una línea en la lista de actualizaciones sobre el hambre solo ayuda una vez que puedes ver lo que tocó. Busque el elemento modificado en la [tabla de elementos](/items/#explorer), luego lea su página junto a la región en la que se encuentra.",
+      "items": [
+        {
+          "title": "[Objetos y armas](/items/)",
+          "body": "Daño actual, recarga, peso y receta para cada artículo, cada fila con fecha."
+        },
+        {
+          "title": "[Talents](/talents/)",
+          "body": "Los 105 nodos con puertas de nivel, por lo que es fácil detectar un reequilibrio."
+        },
+        {
+          "title": "[Maps](/maps/)",
+          "body": "Contenedores y puntos de extracción por región, como se indicó en la versión beta."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué cambió la última actualización HUNGER?",
+      "answer": "MISSIVE XXIII (27 de noviembre de 2026) abrió una beta abierta gratuita en Steam, hizo que las tres regiones de lanzamiento fueran jugables, activó Easy Anti-Cheat en beta sesiones y abrió el mercado Chateau. No se modificaron los números de armas, botín o talentos."
+    },
+    {
+      "question": "¿Cuándo será la próxima actualización de HUNGER?",
+      "answer": "Early Access aterriza el 3 de diciembre de 2026. La misiva XXIV y su contenido aún no se han anunciado, por lo que no aparece nada al respecto en este registro: solo hechos anunciados."
+    },
+    {
+      "question": "¿Dónde están las notas oficiales del parche HUNGER?",
+      "answer": "En el centro de noticias Steam para HUNGER (aplicación 1752080), donde se publica cada misiva. Esta página copia todos los cambios verificados en el registro fechado anterior dentro del mismo día."
+    },
+    {
+      "question": "¿Se quedan aquí las notas antiguas del parche?",
+      "answer": "Sí. Cada misiva mantiene su entrada con su diferencia y sus fechas de verificación, por lo que un jugador que regresa puede ver qué cambió entre su última visita y ahora."
+    }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "HUNGER Actualizaciones y notas de parche",
+    "about": "Registro de misiva HUNGER: cambios de parche, hechos reverificados, estado de Easy Anti-Cheat"
+  }
+}

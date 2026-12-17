@@ -1,0 +1,188 @@
+{
+  "title": "Trucos HUNGER 2026: qué se prohíbe y atajos legítimos",
+  "description": "¿Hay trucos HUNGER en 2026 o 2027? Códigos de trucos, qué bloquea Easy Anti-Cheat, cómo llaman los jugadores trucos, cómo denunciar a un tramposo y la ventaja legítima de los talentos, el equipo y los mapas, con fecha y origen.",
+  "h1": "Trucos HUNGER 2026: ¿Existen códigos de trucos y qué hace que te prohíban?",
+  "heroText": "Respuesta directa, verificada **14 de diciembre de 2026** con las misivas oficiales y los propios registros de este sitio: no hay códigos de trucos HUNGER para 2026 o 2027, y ningún truco que funcione es seguro. Good Fun Corp no ha publicado comandos de consola, códigos de canje ni soporte para entrenadores, y Easy Anti-Cheat se ejecutó en todas las sesiones de beta abierta. Cada promesa que hace un vendedor de trampas (ver a través de las paredes, botín gratis, resistencia infinita) tiene un equivalente legítimo en el juego que no cuesta nada y no pone en riesgo ninguna cuenta. Esta página nunca incluye enlaces ni proporciona instrucciones sobre software de trampa.",
+  "ctas": [
+    {
+      "label": "Obtenga la ventaja legítima: abra las cargas",
+      "href": "/loadouts/",
+      "primary": true
+    },
+    {
+      "label": "Vea lo que cambió el último parche",
+      "href": "/updates/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "are-there-cheats",
+      "title": "¿Hay trucos HUNGER en 2026?",
+      "body": "No. La búsqueda de **trucos del hambre 2026** no arroja códigos de trucos oficiales: ninguna misiva del desarrollador, página de la tienda o registro de parche nombra una consola, un código de canje o un comando de depuración en el cliente en vivo. Las expediciones se ejecutan en servidores conectados, por lo que los trucos habituales para un jugador (editar un guardado, un entrenador fuera de línea) no tienen nada que editar. Todo lo que se vende como 'trucos del hambre' es software de terceros que lee o escribe la memoria del juego, y eso es exactamente lo que vigila el anti-trampas.",
+      "items": [
+        {
+          "title": "Trucos del hambre 2027",
+          "body": "Nada cambia el 1 de enero. Cada Early Access y parche de lanzamiento completo en la [página de actualizaciones](/updates/) se verifica para detectar una consola, un modo creativo o un servidor de prueba anunciados; ninguno ha aparecido hasta el **14 de diciembre de 2026**, y hasta que Good Fun Corp anuncie uno, no hay razón para esperar que **trampas del hambre 2027** se vea diferente de los **trampas del hambre** hoy. Si alguna vez se abre un entorno de prueba oficial con comandos, esta sección es lo primero que se reescribe."
+        },
+        {
+          "title": "¿Qué pasa con los entrenadores, generadores y sitios de 'plata gratis'?",
+          "body": "No son códigos de trucos y no provienen del desarrollador. HUNGER mantiene la progresión en el servidor, por lo que un entrenador descargado no puede otorgar artículos ni moneda; solo puede marcar la cuenta o infectar el dispositivo con lo que viene incluido. Trate cada descarga, generador de claves y obsequio de moneda de 'trucos contra el hambre' como una estafa de forma predeterminada."
+        }
+      ],
+      "anchors": [
+        "what-cheats-mean"
+      ]
+    },
+    {
+      "id": "anti-cheat-enforcement",
+      "title": "Antitrampas y cumplimiento oficial: lo que muestran los registros del parche",
+      "body": "Ésta es la parte que está más documentada que rumoreada. Cada reclamo a continuación está tomado de una misiva oficial fechada o de la revisión de la página de la tienda de este sitio; cada uno está registrado en la [página de actualizaciones](/updates/).",
+      "items": [
+        {
+          "title": "Easy Anti-Cheat se ejecutó en la beta abierta",
+          "body": "MISSIVE XXIII (27 de noviembre de 2026), que abrió la beta abierta gratuita en Steam, enumera Easy Anti-Cheat como ejecutándose en sesiones beta. El listado del sistema de la página de la tienda tenía el mismo requisito anti-trampas, que este sitio volvió a verificar el **2 de diciembre de 2026**. Esa es la declaración oficial: EAC está en el cliente, según el propio registro del desarrollador."
+        },
+        {
+          "title": "¿Qué EAC está allí para capturar?",
+          "body": "El trabajo documentado de EAC en cada juego que protege es software que lee o escribe la memoria del juego (wallhacks, reveladores de botín, asistencia de puntería), código inyectado y paquetes manipulados. No escanea tus archivos de configuración, tus controladores de audio ni tus hábitos de lectura; los bordes basados ​​en la configuración que se describen más abajo en esta página se ejecutan completamente dentro de las opciones del juego."
+        },
+        {
+          "title": "lo que no esta publicado",
+          "body": "Good Fun Corp no ha publicado números de oleadas de prohibiciones, ni estadísticas de aplicación ni políticas de sanciones nombradas hasta el **14 de diciembre de 2026**. Si una primera detección cuesta un partido, una temporada o la cuenta está **no verificada**; Trate la penalización más fuerte como la más probable, porque en un juego de extracción la cuenta *es* el equipo y las profesiones depositados."
+        },
+        {
+          "title": "Cómo se mantiene actualizada esta página",
+          "body": "Cuando una misiva cambia la configuración anti-trampas, anuncia una ola de prohibición o agrega una herramienta de informes, la [página de actualizaciones](/updates/) registra la diferencia dentro de las 24 horas y esta sección se reescribe para que coincida. Nada aquí se basa en una captura de pantalla del foro."
+        }
+      ],
+      "anchors": [
+        "ban-risk"
+      ]
+    },
+    {
+      "id": "what-players-call-cheats",
+      "title": "Lo que los jugadores en los foros realmente llaman \"trampas\"",
+      "body": "Abra cualquier hilo de discusión Steam titulado 'tramposo' y la mayor parte de lo que se describe no es software en absoluto: es el juego que juega alguien que leyó primero. Este es el inventario honesto, con lo que este sitio probó durante la caminata beta abierta del 27 al 29 de noviembre de 2026.",
+      "items": [
+        {
+          "title": "Exploits que realmente son conocimiento de mapas (probados, legítimos)",
+          "body": "Rutas a través de regiones que otros jugadores se saltan, saqueando los bordes antes del centro, llegando tarde y desde muy lejos a un dirigible llamado: nada de eso toca la memoria del juego, y todo fue recorrido y cronometrado para la [página de mapas](/maps/). Llamar a esto trampa es un cumplido a la ruta, no una confesión."
+        },
+        {
+          "title": "Configuraciones que parecen wallhacks (probadas, legítimas)",
+          "body": "Las sombras oscurecidas, la niebla despejada y una configuración de auriculares que coloca los pasos en posición te permiten detectar jugadores antes del contacto en lugar de hacerlo a través de la geometría. Viven en el propio menú de opciones del juego y son el equivalente basado en configuraciones del wallhack pitch: legales porque son configuración, no código."
+        },
+        {
+          "title": "Rumores de hackers: lo que está confirmado y lo que no",
+          "body": "Durante el fin de semana beta circularon publicaciones que afirmaban un wallhack funcional, un resaltador de botín o un truco de velocidad. **Ninguno fue reproducido en este sitio y no se ha confirmado que ninguno funcione**; lo que está confirmado es que EAC existe para detectar software de ese tipo, por lo que el video de un vendedor es evidencia de una estafa, no de un engaño. **No está verificado** si algún clip específico mostró un truco real."
+        },
+        {
+          "title": "Prohibiciones reportadas por jugadores",
+          "body": "Los informes de prohibiciones que llegan poco después de un comportamiento sospechoso de un cliente circulan en las discusiones de la comunidad Steam, observados durante nuestra verificación del **2 de diciembre de 2026**. Los tratamos como informes, no como veredictos (las cifras de cumplimiento existen solo por parte del desarrollador), pero la dirección es consistente con la actividad de EAC, lo cual se confirma en lugar de ser un rumor."
+        }
+      ],
+      "anchors": [
+        "safe-alternatives"
+      ]
+    },
+    {
+      "id": "reporting-a-cheater",
+      "title": "Qué hacer cuando te encuentras con un presunto tramposo",
+      "body": "Un informe tranquilo y con pruebas vale más que un hilo, y es lo único que pone el caso delante de las personas que pueden actuar en consecuencia. Hazlo primero desde el juego y luego desde la plataforma.",
+      "steps": [
+        {
+          "title": "No acusar en el chat",
+          "body": "Una acusación pública inicia una discusión y le dice al sospechoso que se detenga. Anota el nombre, el mapa, la región y la hora, y sigue jugando; La mayoría de los 'tramposos' resultan ser jugadores con mejor audio y una ruta que no conocías."
+        },
+        {
+          "title": "Utilice el informe del juego si la versión ofrece uno.",
+          "body": "Este sitio no confirmó la herramienta de informes de la versión beta abierta; **No está verificado** si existe un botón dedicado para informar de tramposos en el cliente actual. Si el menú tiene uno, úselo: adjunta los datos de coincidencia que el desarrollador realmente necesita."
+        },
+        {
+          "title": "Informar sobre el perfil Steam del jugador",
+          "body": "Cada jugador en una sesión Steam puede ser reportado desde su perfil ('Reportar violación' en el menú del perfil). Nombra el mapa, la hora y lo que viste; esta es la ruta confirmada mientras que la herramienta del juego no está confirmada."
+        },
+        {
+          "title": "Mantenga evidencia que pueda ser verificada.",
+          "body": "Un clip que muestra la cámara asesina o el movimiento del sospechoso, la hora de la partida en UTC, el nombre de la región y el nombre exacto del jugador Steam. No edite el clip ni publique públicamente el enlace del perfil del sospechoso; envíelo a través del informe, no del foro."
+        },
+        {
+          "title": "No tomes represalias con un 'contra-trampa'",
+          "body": "Software that 'levels the field' is the same violation. The answer to a cheater is a report and the next descent with a better [loadout](/loadouts/), not a download."
+        }
+      ]
+    },
+    {
+      "id": "legit-edge",
+      "title": "Fortalecerse sin trampas: talentos, equipo y mapas",
+      "body": "Cada discurso de vendedor de trampas tiene un equivalente en el juego. Estos son los reales y cada uno enlaza a la página con los valores medidos actuales.",
+      "items": [
+        {
+          "title": "'Resistencia infinita' → los nodos de Fisiología y Resistencia marcial",
+          "body": "Chasing and escaping are the same stat. [Country Lungs](/talents/) (Physiology, tier 1) cuts sprint cost, [Deep Breath](/talents/) (tier 3) adds to the pool, [Relentless](/talents/) (Martial, tier 5) adds more, and [Long March](/talents/) (Physiology, tier 7) speeds the final sprint to a dirigible. Values and tier gates are on the [talents page](/talents/)."
+        },
+        {
+          "title": "'Botín gratis' → el equipo adecuado para el contenedor que estás saqueando",
+          "body": "Una [ganzúa](/items/lockpick/) abre los cofres de bronce que otros jugadores dejan atrás; una [Mochila de provisiones](/items/provision-backpack/) convierte la misma caminata en algo más realizado, y un [cuerno de pólvora](/items/powder-horn/) mantiene un arma disparando durante una segunda pelea. La [lista de artículos](/items/) proporciona el peso de cada artículo, la pila y los contenedores de los que cae."
+        },
+        {
+          "title": "'Ver el mapa' → la página de mapas",
+          "body": "Los recuentos de contenedores, claves y plataformas dirigibles región por región se encuentran en la [página de mapas](/maps/), por lo que una ruta con copias de seguridad es algo que usted planifica en el escritorio en lugar de algo que un truco dibuja para usted. Un pad llamado muestra una cuenta regresiva para cada jugador en el mapa, por lo que llegar tarde y desde lejos es la versión legal del \"radar\"."
+        },
+        {
+          "title": "'Equipo instantáneo de alto nivel' → artesanía y profesiones",
+          "body": "La ruta de crear tu propia ruta supera a la de buscar basura, y ese es el objetivo del sistema de profesiones: elige la línea de artesanía que alimenta tu kit y los costosos espacios dejarán de serlo. La [página de profesiones](/professions/) establece qué línea alimenta qué kit."
+        }
+      ],
+      "anchors": [
+        "legit-head-start"
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Fuentes de esta página y fecha de última consulta",
+      "body": "Consultado por última vez **14 de diciembre de 2026**. Cada afirmación anterior se remonta a una de las fuentes siguientes o está marcada como **no verificada**.",
+      "items": [
+        {
+          "title": "Misivas oficiales (a través del servicio de noticias Steam)",
+          "body": "MISSIVE XXIII, November 27, 2026 — free open beta opens on Steam; MISSIVE XXII, November 26, 2026 — beta announcement. Summaries with dates on the [updates page](/updates/)."
+        },
+        {
+          "title": "Steam listado de tiendas",
+          "body": "Página de la tienda de GOOD FUN CORP para HUNGER, revisada nuevamente el 2 de diciembre de 2026 para conocer los requisitos anti-trampas, la plataforma y los datos de lanzamiento."
+        },
+        {
+          "title": "Steam discusiones de la comunidad",
+          "body": "Informes de jugadores sobre prohibiciones y rumores de piratería, leídos durante la verificación del 2 de diciembre de 2026 y tratados como informes, no como veredictos."
+        },
+        {
+          "title": "Paseo de campo propio de este sitio.",
+          "body": "Container, pad and route counts from the November 27–29, 2026 open-beta build, finalised December 1, 2026 — method on the [methodology page](/methodology/)."
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Preguntas que hacen los lectores: trampas del hambre 2026/2027",
+  "faq": [
+    {
+      "question": "¿Hay algún código de trucos HUNGER?",
+      "answer": "No. A partir del **14 de diciembre de 2026**, ninguna misiva de desarrollador, página de tienda o registro de parche nombra una consola, canjea código o comando de depuración en el cliente en vivo, y no existe ningún modo fuera de línea para editar un archivo guardado. Todo lo que se vende como **trucos del hambre** es software de terceros, no un código."
+    },
+    {
+      "question": "¿Serán diferentes los trucos del hambre en 2027?",
+      "answer": "No, a menos que Good Fun Corp anuncie un servidor de prueba o un modo creativo; no se anuncia ninguno. Cada parche se verifica en la [página de actualizaciones](/updates/) y esta página se reescribe el día que aparece."
+    },
+    {
+      "question": "¿Se puede hacer trampa sin conexión con HUNGER?",
+      "answer": "No se ha verificado ninguna ruta fuera de línea a partir del **14 de diciembre de 2026**: las expediciones se ejecutan en servidores conectados y EAC se carga con el cliente, por lo que no hay un modo fuera de línea para hacer trampa, y la progresión se realiza en el lado del servidor, por lo que una edición fuera de línea no llevaría nada a la cuenta de todos modos."
+    },
+    {
+      "question": "¿Las configuraciones de gráficos o audio pueden hacer que te prohíban?",
+      "answer": "No. EAC vigila la memoria, el código y el tráfico de red del juego, no tu configuración. Los bordes basados ​​en configuraciones descritos en esta página se ejecutan completamente dentro de las opciones del juego."
+    },
+    {
+      "question": "¿Cómo denuncio a un tramposo?",
+      "answer": "Anote el nombre, el mapa, la región y la hora, recorte lo que vio e informe al jugador desde su perfil Steam; use la herramienta de informes del juego si la versión actual tiene una (no verificada). Detalles en la sección de informes anterior."
+    }
+  ]
+}

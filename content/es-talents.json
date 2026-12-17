@@ -1,0 +1,292 @@
+{
+  "title": "HUNGER Lista de talentos: efectos y requisitos (no oficial)",
+  "description": "El árbol de talentos del hambre explicó: los 105 nodos en una lista de habilidades del juego del hambre con puertas de nivel, qué talentos tomar primero por estilo de juego, reglas de respeto y estado de verificación beta.",
+  "h1": "HUNGER Lista de talentos",
+  "eyebrow": "Cinco familias de dominio · 105 nodos · beta verificada al nivel 6",
+  "heroText": "¿Buscas la lista de talentos del hambre? El **árbol de talentos del hambre tiene 7 niveles y 105 nodos: 15 nodos por nivel, 3 en cada una de las cinco familias de maestría**. Los niveles se abren en los niveles 1, 8, 16, 24, 32, 45 y 60. Realizamos un seguimiento de lo que realmente cambia cada uno: el efecto en los números cuando el juego muestra un número y la puerta de nivel que lo desbloquea. Las filas verificadas en la beta abierta están marcadas como tales; las filas del nivel 7 todavía son de segunda mano y lo dicen.",
+  "ctas": [
+    {
+      "label": "Busca en la mesa de talentos",
+      "href": "#talent-table",
+      "primary": true
+    },
+    {
+      "label": "Objetos que combinan con talentos",
+      "href": "/items/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "talents-at-a-glance",
+      "title": "Talentos del hambre de un vistazo (niveles, cómo se desbloquean)",
+      "body": "El árbol de talentos del hambre tiene 7 niveles y 105 nodos: 15 por nivel, 3 en cada una de las cinco familias de dominio (Astucia, Marcial, Armas, Fisiología, Supervivencia). Los niveles se abren en los niveles 1, 8, 16, 24, 32, 45 y 60; solo se puede tomar un nodo una vez que su nivel esté abierto.",
+      "items": []
+    },
+    {
+      "id": "talent-list-by-tier",
+      "title": "Lista de habilidades/talentos por nivel (esgrima, etc., se puede buscar)",
+      "body": "La [tabla de talentos completa](#talent-table) a continuación enumera cada nodo con su familia, nivel, puerta de nivel y efecto, y su cuadro de búsqueda filtra por nombre: escriba un arma o una palabra, por ejemplo **esgrima**, para ver los nodos relacionados con el juego con sable.",
+      "items": []
+    },
+    {
+      "id": "talent-tier-gates",
+      "title": "Puertas de niveles de talentos: el nivel en el que se abre cada nivel",
+      "body": "Las [puertas de niveles de talentos](#talent-table) son niveles de personajes simples. Nada más (ni misión ni rango de profesión) se interpone entre un nivel y su nivel en los datos que tenemos. Cada nivel tiene 15 nodos: tres en Astucia, tres en Marcial, tres en Armas, tres en Fisiología y tres en Supervivencia.\n\nLa cantidad de puntos de talento que reparte un nivel está **no confirmada**: el árbol beta muestra las puertas y los nodos, no la curva de puntos por nivel, por lo que no imprimimos uno.\n\n| Nivel | Se abre a nivel | Nodos en el nivel | Estado en nuestra tabla |\n| --- | --- | --- | --- |\n| 1 | 1 | 15 | Verificado |\n| 2 | 8 | 15 | Verificado |\n| 3 | 16 | 15 | Verificado |\n| 4 | 24 | 15 | Verificado |\n| 5 | 32 | 15 | Verificado |\n| 6 | 45 | 15 | Verificado |\n| 7 | 60 | 15 | Sin confirmar",
+      "table": {
+        "columns": [
+          "Nivel",
+          "Se abre al nivel",
+          "Nodos en el nivel",
+          "Estado en nuestra tabla"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "1",
+              "1",
+              "15",
+              "Abierto desde la primera expedición."
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "2",
+              "8",
+              "15",
+              "Primeros nodos de elaboración (Disciplina en polvo, Caminante de hierbas)"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "3",
+              "16",
+              "15",
+              "Field Chemist y los nodos Astutos de Silver-lock"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "4",
+              "24",
+              "15",
+              "Powder Press; Segunda mirada y vigilante"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "5",
+              "32",
+              "15",
+              "Hombre Gris, Dead Air, Paseo Hueco"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "6",
+              "45",
+              "15",
+              "Gunsmith's Hand, Intendente, Maestro Cerrajero"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "7",
+              "60",
+              "15",
+              "Filas del final del juego: Whisper Cut, Shadow Ledger, Into the Dark"
+            ],
+            "status": "unconfirmed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fencing-perk",
+      "title": "El beneficio de esgrimir el hambre",
+      "body": "No existe ningún nodo llamado simplemente \"cercado\". La lista de habilidades del juego del hambre incluye el arte del sable bajo la familia Marcial: **Taladro de esgrima** (nivel 3, se abre en el nivel 16) reduce el costo de resistencia del ataque cargado del sable en un 15 %, y **Duelista** lo sigue un nivel más tarde (nivel 4, nivel 24). Está en la [tabla](#talent-table): busca \"esgrima\".",
+      "items": []
+    },
+    {
+      "id": "class-priority",
+      "title": "Qué talentos elegir primero, por estilo de juego",
+      "body": "No hay clase en HUNGER: tu Living (Gabriel, Eva, Hugo, Marie, Otto o Serine) establece profesiones iniciales y el árbol se comparte. Entonces, para ti, los mejores talentos en el juego del hambre son aquellos que financian tu forma de jugar. Estos son los **juegos del hambre de los mejores talentos** que los jugadores deben abrir primero en cada familia, en orden de desbloqueo, tomados únicamente de la tabla anterior.\n\nQué Living se empareja con qué familia **no está confirmado**: la guía de profesiones enumera la línea de elaboración de cada Living y ninguna misiva vincula a un Living con una familia de talentos.",
+      "items": [
+        {
+          "title": "Pólvora negra y a distancia: Armas",
+          "body": "Nivel 1: toma los nodos de armas de nivel 1 para que se comporte el primer mosquete. Nivel 8: Disciplina de pólvora reduce la neblina de pólvora en un 20% y agrega una carga por nave de pólvora. Nivel 45: La mano de Gunsmith hace que cada receta de Gunsmith cueste un 10% menos de materiales. La [lista de armas del juego del hambre](/items/) muestra lo que come cada receta."
+        },
+        {
+          "title": "Saqueador astuto: astuto",
+          "body": "Nivel 1: Suelas blandas (−10 % de ruido de pasos), Ojos rápidos (los marcadores duran 2 s más), Dedos ligeros (abrir cerraduras un 15 % más rápido). Nivel 24: Second Glance permite buscar una vez más en un contenedor buscado. Nivel 45: Master Locksmith evita que las ganzúas se rompan en las cerraduras de bronce."
+        },
+        {
+          "title": "El recolector y constructor de campamentos: supervivencia",
+          "body": "Nivel 8: Herb Walker otorga +1 por parche de consuelda. Nivel 16: Field Chemist agrega un ungüento por artesanía; consulte la receta [ungüento de consuelda](/items/comfrey-salve/). Nivel 24: Powder Press agrega uno por nave de pólvora. Nivel 45: El intendente le da a las mochilas dos espacios adicionales."
+        },
+        {
+          "title": "Cuerpo a cuerpo y cuerpo: Marcial y Fisiología",
+          "body": "Abra los nodos de Fisiología y Marcial de nivel 1 en el nivel 1 y siga el número que le falte a sus carreras: las filas de recarga y salud del árbol son las que muestran una cifra (-8% de recarga, +10 de salud máxima). Los nombres de las filas marciales restantes y sus valores exactos se encuentran en la tabla de talentos; No clasificamos lo que no hemos leído."
+        }
+      ]
+    },
+    {
+      "id": "respec",
+      "title": "Respetar y restablecer reglas",
+      "body": "Se confirman dos reglas, una no.\n\n**La muerte no es un reinicio.** Los talentos sobreviven a la muerte, al igual que los niveles; el paquete de expedición es lo que pierdes. **No hay ningún borrado programado.** El desarrollador ha anunciado que no se ha borrado ningún progreso en ninguna misiva hasta la fecha, y la [página de actualizaciones](/updates/) registra cualquier reinicio en el momento en que se anuncia.\n\n**Una opción de respeto gratuita o de pago no está confirmada.** Ninguna misiva o texto de la página de la tienda que tenemos describe cómo respetar un punto gastado, por lo que esta página no promete uno ni lo descarta. Planee que los puntos sean permanentes hasta que una misiva diga lo contrario.",
+      "items": [
+        {
+          "title": "¿Qué sobrevive a una muerte?",
+          "body": "Talentos, niveles, progreso Chateau y equipo acumulado. La mochila que llevabas a la expedición se ha perdido."
+        },
+        {
+          "title": "¡Qué limpieza haría falta!",
+          "body": "Un borrado es un reinicio por parte del desarrollador anunciado en una misiva. No se anuncia ninguno. La [borrar entrada](/glossary/#w) del glosario explica el término."
+        }
+      ]
+    },
+    {
+      "id": "crafting",
+      "title": "Creando talentos: la respuesta rápida",
+      "body": "Can you craft instead of loot? Mostly, yes — once a crafting line is open. Professions come from your Living and grow through use; talents then make the same recipes cheaper, faster or stronger. A stronger recipe only shows on the gun you carry, so check the result against the [hunger weapons](/items/) stats before spending a node. The [professions guide](/professions/) lists every role, which Living starts it and how far each line unlocks. The five nodes below are the crafting-relevant ones our testing actually leaned on, listed in the order you unlock them: Powder Discipline first at tier 2, then Field Chemist at tier 3, Powder Press at tier 4, and the two tier-6 nodes. One warning: no cheat, macro or exploit crafts anything faster — and the ones that claim to will cost you the account, as our [cheats page](/cheats/) documents.",
+      "items": [
+        {
+          "title": "Disciplina de pólvora (armas, nivel 2)",
+          "body": "Reduce la neblina de pólvora negra en un veinte por ciento y tu propia nave de pólvora genera una carga adicional: el primer talento de artesanía que encuentra una construcción a distancia."
+        },
+        {
+          "title": "Field Chemist (Supervivencia, nivel 3)",
+          "body": "El ungüento de consuelda produce un ungüento extra. La línea de curación más barata de la versión beta; la receta se encuentra en la página [ungüento de consuelda](/items/comfrey-salve/)."
+        },
+        {
+          "title": "Powder Press (Supervivencia, nivel 4)",
+          "body": "La artesanía en pólvora produce uno extra por artesanía. El salitre es el cuello de botella, y la [página del salitre](/items/saltpeter/) dice dónde vive."
+        },
+        {
+          "title": "Mano de Gunsmith (Brazos, nivel 6)",
+          "body": "Las recetas Gunsmith cuestan un diez por ciento menos de materiales. Es la razón por la que el recuento de lingotes de hierro en cada receta de mosquete deja de doler: combínalo con el circuito de cultivo de lingotes de hierro."
+        },
+        {
+          "title": "Intendente (supervivencia, nivel 6)",
+          "body": "Las mochilas artesanales vienen con dos ranuras adicionales. Aumenta el límite de botín más que cualquier talento de arma del mismo nivel."
+        }
+      ]
+    },
+    {
+      "id": "how-points-work",
+      "title": "Cómo funcionan los puntos y niveles de talento",
+      "body": "Nodes unlock in seven tiers behind level gates — tiers open at level 1, 8, 16, 24, 32, 45 and 60. Points are earned per character and survive death, which is why the beginner guide tells you to die once on purpose: the tree, unlike the pack, is permanent. Points pair with gear, not against it — the [Loadouts Guide](/loadouts/) matches a full kit to every playstyle.",
+      "items": [
+        {
+          "title": "Cinco familias, cinco estilos de juego",
+          "body": "La astucia cubre sigilo y cerraduras, marcial cuerpo a cuerpo y tambaleo, armas de fuego y pólvora, fisiología, salud y hambre, embarcaciones de supervivencia y campamento. Una construcción tiene dos familias de profundidad, no cinco."
+        },
+        {
+          "title": "Los números superan a los adjetivos",
+          "body": "Cuando el juego muestra un número (menos el ocho por ciento de recarga, más el diez de salud máxima), la tabla muestra ese número. Cuando sólo muestra prosa, la fila se queda con la prosa y no se toma ninguna libertad con ella."
+        },
+        {
+          "title": "El nivel 7 es honesto acerca de ser de segunda mano.",
+          "body": "Las puertas de nivel 60 se encuentran por encima de lo que alcanzaron nuestras pruebas beta. Esas filas se marcan como no confirmadas en lugar de disfrazadas: la misma regla que sigue todo el libro mayor."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Relacionado: equipo y mapas",
+      "body": "A talent only pays off with the kit and the route under it. The [hunger game weapons](/items/) list gives every weapon's damage, reload and recipe; the [loadouts page](/loadouts/) matches a kit to each playstyle; and the [maps guide](/maps/) shows where each region's containers and extraction points sit, which is what the Cunning and Survival nodes really feed.",
+      "items": [
+        {
+          "title": "[Lista de armas del juego del hambre](/items/)",
+          "body": "Cada arma de fuego y arma cuerpo a cuerpo con estadísticas, recetas y dónde cae: elige el arma que sirven tus nodos de Armas."
+        },
+        {
+          "title": "[Mapas y puntos de extracción](/maps/)",
+          "body": "Los 1.782 contenedores por tipo y región, además de dónde llamar al dirigible."
+        },
+        {
+          "title": "[Beginner's guide](/beginners-guide/)",
+          "body": "Primero inicia sesión para la primera extracción, incluido el truco del primer día de morir una vez para que la manada deje de asustarte."
+        }
+      ]
+    },
+    {
+      "id": "hand-off-loadouts",
+      "title": "Traspaso a la página de equipamiento",
+      "body": "Los puntos por sí solos no ganan nada; la [página de equipamiento](/loadouts/) los convierte en tres configuraciones que puedes copiar tal como están (cuerpo a cuerpo, pólvora negra y saqueo/supervivencia), cada una con su selección de talentos nombrada.",
+      "items": []
+    },
+    {
+      "id": "sources",
+      "title": "Fuentes de esta página",
+      "body": "Los nombres de los talentos, las familias y los niveles provienen de la versión beta abierta; la página de la tienda indica lo que se envía la versión beta y la fecha de lanzamiento hacia la que crece el árbol.",
+      "table": {
+        "columns": [
+          "Fuente",
+          "Utilizado para",
+          "Comprobado"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Página de la tienda Steam - Good Fun Corp",
+              "Encuadre del sistema de talentos, fecha Early Access",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Nuestras pruebas beta abiertas",
+              "Efectos de nodo, puertas de nivel, estado de verificación",
+              "27 al 29 de noviembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://hungergameguide.com/methodology/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuántos nodos de talento tiene HUNGER?",
+      "answer": "Ciento cinco, en las cinco familias de dominio: Astucia, Marcial, Armas, Fisiología y Supervivencia. Son 7 niveles de 15 nodos, 3 por familia en cada nivel. La lista completa de habilidades del juego del hambre con el efecto de cada nodo y la puerta de nivel se encuentra arriba."
+    },
+    {
+      "question": "¿Cuántos niveles hay en el árbol de talentos HUNGER?",
+      "answer": "Siete. Se abren en los niveles 1, 8, 16, 24, 32, 45 y 60, quince nodos cada uno."
+    },
+    {
+      "question": "¿Los talentos se reinician al morir?",
+      "answer": "No. Los talentos sobreviven a la muerte; el paquete de expedición no. Las puertas de nivel son puertas de nivel y los niveles también persisten."
+    },
+    {
+      "question": "¿Puedes respetar los talentos en HUNGER?",
+      "answer": "Sin confirmar. Ninguna misiva describe una opción de respeto, así que trate los puntos gastados como permanentes hasta que se anuncie una; cualquier cambio de este tipo se registrará en la página de actualizaciones."
+    },
+    {
+      "question": "¿Qué talentos son importantes para la elaboración?",
+      "answer": "Gunsmith's Hand, Powder Discipline, Field Chemist, Powder Press y Quartermaster llevan las líneas de elaboración; la sección de elaboración de arriba muestra cada una con su nivel y lo que salva."
+    },
+    {
+      "question": "¿Están verificados los 105 nodos?",
+      "answer": "Noventa de ellos lo son, desde el nivel 1 hasta el nivel 6 en la beta abierta. Los quince nodos de nivel 7 por encima del nivel 60 se marcan como no confirmados en la tabla hasta que las pruebas los alcancen."
+    }
+  ],
+  "schema": {
+    "type": "SoftwareApplication",
+    "name": "HUNGER Talents List",
+    "applicationCategory": "guía del juego",
+    "about": "HUNGER árbol de talentos: todos los nodos, efectos, puertas de nivel y estado de verificación"
+  }
+}

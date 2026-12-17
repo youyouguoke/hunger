@@ -1,0 +1,189 @@
+{
+  "title": "Cómo verificamos los datos de HUNGER: fuentes, fechas y límites",
+  "description": "Cómo cada dato en esta guía HUNGER obtiene su fuente, su estado y su última fecha verificada, y cómo informar una corrección.",
+  "h1": "Cómo verificamos los datos de HUNGER",
+  "eyebrow": "El método detrás de cada fila",
+  "heroText": "Cada fila de este sitio contiene tres cosas: qué dice, de dónde viene y cuándo se revisó por última vez. Esta página es el método: qué cuenta como fuente, qué significan los estados, cómo funcionan los estudios de campo y dónde termina el método.",
+  "ctas": [
+    {
+      "label": "Informar una corrección",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "Vea el libro mayor en acción",
+      "href": "/#facts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "statuses",
+      "title": "Los tres estados",
+      "body": "Una fila es solo una de tres cosas y el estado está en la fila misma:",
+      "table": {
+        "columns": [
+          "Estado",
+          "lo que significa",
+          "Proporción de filas hoy"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "trabajando",
+              "Verificado en la versión beta abierta actual mediante pruebas propias de este sitio o una fuente oficial, y revisado cada parche.",
+              "Alrededor del 92% de las filas"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Sin confirmar",
+              "Reportado por un canal creíble pero aún no reproducido por este sitio; nombrado como tal, nunca disfrazado.",
+              "Menos del 8% de las filas"
+            ],
+            "status": "unconfirmed"
+          },
+          {
+            "cells": [
+              "Caducado",
+              "Era verdad y un parche lo rompió; se mantiene visible con la fecha en que se rompió para que la diferencia sea legible.",
+              "Ninguno ahora mismo"
+            ],
+            "status": "expired"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sources",
+      "title": "¿Qué cuenta como fuente?",
+      "body": "Los canales oficiales son lo primero, siempre. Nuestras propias pruebas son el segundo pilar y se etiquetan como nuestras cada vez que son la fuente. Los rumores de terceros no son fuentes aquí: un hecho ingresa al libro mayor a través de las dos puertas inferiores o no ingresa.",
+      "table": {
+        "columns": [
+          "Fuente",
+          "Utilizado para",
+          "Comprobado"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Página de la tienda Steam - Good Fun Corp",
+              "Fechas de lanzamiento, datos del sistema, listado anti-trampas",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Steam centro de noticias - aplicación 1752080",
+              "Publicaciones misivas: lo que realmente cambió cada parche",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": [
+              "Sitio oficial: playhunger.com",
+              "Livings, Chateau y encuadre de lanzamiento",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://playhunger.com/"
+          },
+          {
+            "cells": [
+              "Nuestras pruebas beta abiertas y caminatas de campo",
+              "Estadísticas de elementos, recetas, recuentos de regiones, efectos de talentos",
+              "27 al 29 de noviembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://steamcommunity.com/app/1752080/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "survey",
+      "title": "Cómo funcionan las encuestas de campo",
+      "body": "Los recuentos de regiones (contenedores por tipo, plataformas de dirigibles, ubicaciones clave, puntos de generación) provienen de caminatas: dos personas, una región por sesión, contando los contenedores en pie tipo por tipo y verificando los totales al final de cada sesión. Sarlat Farm, el Puente Jacques y el Bosque Sombre fueron recorridos al menos dos veces entre el 27 y el 29 de noviembre de 2026.",
+      "items": [
+        {
+          "title": "Cuenta, nunca posibilidades.",
+          "body": "La encuesta cuenta lo que hay en una región. No mide, ni puede medir, el rendimiento de un contenedor, razón por la cual este sitio publica porcentajes de contenedores y se niega a publicar tasas de entrega."
+        },
+        {
+          "title": "La encuesta tiene una fecha en cada sesión.",
+          "body": "Cada conde lleva la ventana de paseo de la que procede. Cuando una misiva cambia de región, sus conteos caducan hasta que un nuevo paseo los vuelve a sellar."
+        },
+        {
+          "title": "Dos contadores o no aterriza",
+          "body": "Un número que sólo vio una persona permanece fuera del libro mayor. La incómoda consecuencia (actualizaciones más lentas) es más barata que presentar un número incorrecto como contado."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Lo que este método no puede hacer",
+      "body": "Dicho claramente: este sitio no puede verificar lo que la beta abierta no expone. Los talentos de nivel 7 por encima del nivel 60, los legendarios del final del juego como el umbral de receta exacto de Bélier y cualquier cambio misivo XXIV o posterior no están confirmados o están ausentes hasta que las pruebas los alcanzan; ese es el oficio de nunca publicar una suposición.",
+      "items": [
+        {
+          "title": "Sin recuentos de usuarios, sin valoraciones",
+          "body": "Aquí no encontrará contadores de visitantes, calificaciones de estrellas ni citas falsas. La autoridad del libro mayor debe provenir de sus fechas, no de la decoración."
+        },
+        {
+          "title": "Sin promesas por parte del juego.",
+          "body": "Good Fun Corp no ha solicitado ni respaldado este sitio. Cuando el desarrollador no ha dicho nada, el sitio no dice nada: la página Acerca de contiene la nota no oficial completa."
+        }
+      ]
+    },
+    {
+      "id": "corrections",
+      "title": "Informar una corrección",
+      "body": "Cada fila de la tabla nombra lo que necesita una corrección: qué página, qué fila, qué vio y cuándo. Las correcciones pasan por el formulario de contacto y se responden: una corrección cambia la fila, la fecha y, cuando una misiva la provocó, también aparece en el registro de actualizaciones. Las filas incorrectas son lo más barato de arreglar en este sitio, así que envíalas.",
+      "steps": [
+        {
+          "title": "Nombra la página y la fila.",
+          "body": "\"Página de mapas, Puente Jacques, llaves plateadas: contamos 21, usted enumera 21, pero el pad 7 fue eliminado en el parche de esta noche\". Es mejor que \"los mapas están mal\"."
+        },
+        {
+          "title": "di cuando lo viste",
+          "body": "Una fecha convierte un informe en un objetivo de verificación; sin uno tenemos que reproducir desde cero."
+        },
+        {
+          "title": "Mira la tierra diferencial",
+          "body": "Las correcciones aceptadas vuelven a sellar la fila y, para los cambios causados por el parche, aparecen en el registro de misivas en la página de actualizaciones."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Por qué cada hecho tiene una fecha?",
+      "answer": "Porque HUNGER es una versión beta activa y los hechos caducan. Una fecha te indica si la fila era cierta en la compilación que estás jugando esta noche, y la página de actualizaciones muestra qué misiva se movió."
+    },
+    {
+      "question": "¿Quién paga por este sitio?",
+      "answer": "La publicidad gráfica a través de Adsterra es el único ingreso: ubicaciones fijas, cargadas solo después de que un visitante permite los guiones publicitarios, sin nivel pago, sin muro de cuenta."
+    },
+    {
+      "question": "¿Puedo reutilizar las mesas?",
+      "answer": "Sí con atribución y un enlace. Los conteos le costaron a dos personas tres días de caminata, realizados del 27 al 29 de noviembre de 2026; nombrar de dónde vienen es el precio total."
+    },
+    {
+      "question": "¿Qué sucede cuando una corrección es incorrecta?",
+      "answer": "Nada cambia hasta que se reproduce. Un informe que no se puede reproducir mantiene la fila intacta y, si tampoco podemos reproducirlo, la fila pasa a no confirmada en lugar de conservarse o cambiarse silenciosamente."
+    }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "Cómo verificamos los datos de HUNGER",
+    "about": "Metodología: fuentes, estados, método de estudio de campo, flujo de trabajo de corrección."
+  }
+}

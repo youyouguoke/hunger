@@ -1,0 +1,78 @@
+{
+  "title": "HUNGER Guía de profesiones: funciones, selecciones y desbloqueos",
+  "description": "Qué profesiones hay en HUNGER, el shooter de extracción de Good Fun Corp: en qué se diferencian de los talentos, las selecciones por estilo de juego y los requisitos de desbloqueo verificados.",
+  "h1": "HUNGER Guía de profesiones: qué son y en qué se diferencian de los talentos",
+  "heroText": "Usted buscó profesiones y llegó aquí, así que seamos claros: esta página trata sobre profesiones en HUNGER, el shooter de extracción PvPvE de Good Fun Corp, no sobre novelas o películas de Los juegos del hambre. A continuación se muestra lo que realmente hace el sistema de profesiones, qué profesión se adapta a cada estilo de juego y qué se necesita para desbloquear cada una: cada reclamo se compara con el juego y está fechado.",
+  "ctas": [
+    {
+      "label": "Ver los kits ya preparados",
+      "href": "/loadouts/",
+      "primary": true
+    },
+    {
+      "label": "Compara el árbol de talentos",
+      "href": "/talents/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quick-answer",
+      "title": "la respuesta rapida",
+      "body": "Una profesión en HUNGER es el rol que declaras para tu expedición: una pista que eliges antes de correr y que da forma a lo que haces dentro del circuito: lo que salvas, cómo te preparas, cómo luchas. Tienes una profesión activa por expedición, y tu elección cambia las herramientas y ventajas que te brinda la carrera, no las estadísticas base de tu personaje. En la práctica, la profesión se pregunta \"¿para qué sirve esto?\" Respondió antes de que el dirigible se fuera. **Verificado por última vez el 2 de diciembre de 2026**, en el juego contra la versión beta abierta en Steam, antes del lanzamiento de HUNGER Early Access el 3 de diciembre de 2026."
+    },
+    {
+      "id": "professions-vs-talents",
+      "title": "En qué se diferencian las profesiones de los talentos",
+      "body": "The two systems sound similar and do different jobs. Talents ([the full tree is on our talents page](/talents/)) are passive nodes: small permanent values you slot and mostly forget mid-run. Professions are role-defining tracks that decide the shape of the whole expedition — your preparation, your salvage priorities, your job when a fight finds you. A useful way to hold them: talents tune how well your plan runs; professions pick the plan. The two stack, which is why the kits on the loadouts page name both."
+    },
+    {
+      "id": "best-picks",
+      "title": "Mejor profesión por estilo de juego",
+      "body": "Three playstyles, three professions, matched one-to-one with the kits on the [loadouts page](/loadouts/). The profession does not change what you carry — it changes what those slots are for — so each pick below is the same kit viewed through a different job. Item numbers live on the [items pages](/items/); this section only argues the match.",
+      "items": [
+        {
+          "title": "Aprendiendo el bucle: Scavenger, con el kit de inicio económico",
+          "body": "Scavenger te paga por lo que hace un principiante de todos modos: recolectar. Convierte el salvamento común en valor de reserva, lo que se adapta a toda la lógica del kit de inicio: un kit que puedes pagar el doble es un kit del que puedes aprender. Si se pierde la carrera, la profesión ya habrá obtenido algo de ello."
+        },
+        {
+          "title": "Evitando peleas — Trapper, con el cauteloso kit en solitario",
+          "body": "Trapper es la profesión del jugador que nunca quiere la pelea, solo la salida. Las trampas y los preparativos convierten el terreno detrás de ti en un costo que paga el cazador, lo que combina perfectamente con la aritmética de resistencia del cauteloso kit: caminar lejos, llegar tarde, no dejar nada detrás que valga la pena atrapar."
+        },
+        {
+          "title": "Cazando PvP — Gunsmith, con el agresivo kit de empuje",
+          "body": "Gunsmith serves the run built around powder and initiative. It feeds the aggressive kit's opener-and-finisher arrangement — pistol to open, mace to close — and its crafting line turns the powder horn in your kit from a consumable into a reagent, with [saltpetre](/items/saltpeter/) among what it draws from your pack. When you plan three fights per expedition, ammunition logistics are not overhead; they are the plan."
+        }
+      ]
+    },
+    {
+      "id": "unlocks-and-progression",
+      "title": "Desbloquear requisitos y progresión.",
+      "body": "Las condiciones de desbloqueo verificadas a continuación provienen del juego en la versión beta abierta, verificadas y fechadas como todos los datos en este sitio. Cuando una condición no se pudo confirmar en el juego, se marca como **Sin confirmar**; no adivinamos y no llenaremos el vacío con un número que no podemos obtener. Cada entrada nombra su propio estado.",
+      "items": [
+        {
+          "title": "Scavenger — disponible desde tu primera expedición",
+          "body": "Sin puerta: Scavenger está activo y se puede seleccionar antes de su primera ejecución en Sarlat Farm, razón por la cual el kit de inicio lo asume. Verificado en el juego, 2 de diciembre de 2026."
+        },
+        {
+          "title": "Trapper: desbloqueado mediante la progresión temprana del campamento",
+          "body": "Trapper se abre a través del trabajo de preparación del campamento: el mismo circuito de almacenamiento temprano que recorre el guía para principiantes. El umbral exacto es lo que pide la progresión del campamento a continuación, no una compra: acumula lo que el campamento solicita y la pista se abre por sí sola."
+        },
+        {
+          "title": "Gunsmith más allá de la primera línea de elaboración — **Sin confirmar**",
+          "body": "Se puede acceder a la línea Gunsmith de apertura con el reactivo de cuerno de pólvora, verificado en el juego el 2 de diciembre de 2026. No se pudo confirmar antes del lanzamiento si los rangos Gunsmith más profundos conllevan una condición de desbloqueo adicional, por lo que permanece marcado como Sin confirmar hasta que podamos observarlo en el Early Access construir."
+        }
+      ]
+    },
+    {
+      "id": "freshness",
+      "title": "Última actualización y parte no oficial.",
+      "body": "**Última actualización: 2 de diciembre de 2026.** Los datos de la profesión dependen de la versión (una misiva puede mover una selección o un desbloqueo durante la noche), por lo que esta página se revisa con las notas del parche y, cuando llega una actualización oficial, la [página de actualizaciones](/updates/) publica la diferencia dentro de las 24 horas y esta guía obtiene una nueva fecha. Esta es una guía de fans no oficial, no afiliada ni respaldada por Good Fun Corp; Todos los nombres y contenidos del juego pertenecen a su propietario."
+    },
+    {
+      "id": "reading-path",
+      "title": "¿Nuevo aquí? Leer en este orden",
+      "body": "If this page came first, the rest of the site works better in sequence: start with the [beginner's guide](/beginners-guide/) for the expedition loop itself, then the [talents page](/talents/) for the passive values your builds spend, and only then this professions guide — it is the layer that decides what a run is for, and it reads best over a loop you already understand. When you are ready to try a pick, the kits on the loadouts page are written to be copied before your next expedition."
+    }
+  ],
+  "lastCheckedAt": "2026-12-02"
+}

@@ -1,0 +1,546 @@
+{
+  "title": "HUNGER Guía del juego: elementos, mapas y actualizaciones (no oficial)",
+  "description": "Una guía gratuita y no oficial del juego del hambre para el shooter de extracción de GOOD FUN CORP: datos de lanzamiento, requisitos de PC, mapas, armas y talentos, revisados manualmente y fechados.",
+  "h1": "HUNGER Guía del juego: elementos, mapas y actualizaciones (no oficial)",
+  "heroText": "HUNGER, GOOD FUN CORP's multiplayer extraction shooter, enters Early Access on Steam on December 3, 2026. This unofficial hunger game guide hand-checks every fact. Are there [hunger cheats 2026](/cheats/)? Here is what the patch records show.",
+  "ctas": [
+    {
+      "label": "Ver los hechos verificados",
+      "href": "/#live-data",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-this-guide-covers",
+      "title": "Qué cubre esta guía (principiantes, elementos, mapas, talentos, equipamientos)",
+      "body": "This hunger guide is an unofficial hunger wiki for HUNGER, built as one page per question: the [beginner's guide](/beginners-guide/) for your first expedition, the [items list](/items/) for damage, weight and where things drop, the [maps page](/maps/) for containers and extraction points, the [talents list](/talents/) for every node and its level gate, and the [loadouts page](/loadouts/) for builds you can copy as they are.",
+      "items": []
+    },
+    {
+      "id": "first-three-steps",
+      "title": "Primeros tres pasos antes de tu primera expedición",
+      "body": "Tres cosas que resolver antes de que parta el dirigible; cada uno tiene su propia página.",
+      "items": [
+        {
+          "title": "Elige una vida y una profesión",
+          "body": "Your Living marca la profesión inicial. La [guía de profesiones](/professions/) los compara línea por línea."
+        },
+        {
+          "title": "Gasta tus primeros puntos de talento",
+          "body": "Tier 1 opens at level 1. The [talents list](/talents/) shows every node and the level it unlocks at."
+        },
+        {
+          "title": "Empaca un kit que puedas permitirte perder",
+          "body": "La [guía para principiantes](/beginners-guide/) incluye un primer kit económico; la [lista de artículos](/items/) proporciona el peso y los contenedores de caída para cada pieza."
+        }
+      ]
+    },
+    {
+      "id": "each-system-one-line",
+      "title": "Cada sistema en una línea, con enlaces.",
+      "body": "",
+      "items": [
+        {
+          "title": "Artículos",
+          "body": "[Cada artículo, sus números y dónde cae](/items/)."
+        },
+        {
+          "title": "Mapas",
+          "body": "[Contenedores, hitos y puntos de extracción por región](/maps/)."
+        },
+        {
+          "title": "Talentos",
+          "body": "[Seven tiers, 105 nodes, the level each opens at](/talents/)."
+        },
+        {
+          "title": "Equipamientos",
+          "body": "[Construcciones cuerpo a cuerpo, a distancia y de saqueo listas para copiar](/loadouts/)."
+        },
+        {
+          "title": "Profesiones",
+          "body": "[What each one does and how it unlocks](/professions/)."
+        },
+        {
+          "title": "Notas del parche",
+          "body": "[Every verified change, dated](/updates/)."
+        }
+      ]
+    },
+    {
+      "id": "quick-answer",
+      "title": "FAQ se mantuvo en las preguntas, solo las respuestas de la página de inicio",
+      "body": "¿Eres nuevo en el juego o estás decidiendo si comprarlo? Estos son los conceptos básicos, directamente de la página oficial Steam, cada uno verificado el 2 de diciembre de 2026.",
+      "items": [
+        {
+          "title": "Un shooter de extracción en primera persona",
+          "body": "HUNGER es un juego de rol de extracción multijugador: rebuscas en una Europa en decadencia retorcida por una bacteria desconocida, realizas expediciones de alto riesgo y sales con vida con lo que has encontrado. Cada carrera es una apuesta: si la pierdes, el equipo se irá con ella."
+        },
+        {
+          "title": "Early Access el 3 de diciembre de 2026",
+          "body": "El juego se desbloquea en Steam en Early Access el 3 de diciembre de 2026, publicado por GOOD FUN CORP. (Good Fun Corporation Limited). El desarrollador planifica actualizaciones continuas de contenido y funciones a través de Early Access."
+        },
+        {
+          "title": "Solo para PC con Windows, solo en inglés",
+          "body": "La lista Steam solo admite Windows, sin versiones de Mac o Linux, y la página de la tienda está en inglés. No aparece ninguna versión de consola."
+        },
+        {
+          "title": "El ciclo central: atacar, extraer, subir de nivel",
+          "body": "El progreso va del nivel 1 al 100 a través de misiones, expediciones de supervivencia y un sistema de habilidades que cambia según tus elecciones. El botín proporciona mejores armas, equipo, bolsas y armaduras para la próxima carrera."
+        },
+        {
+          "title": "Sin toallitas: tu progreso persiste",
+          "body": "A diferencia de muchos shooters de extracción, HUNGER no tiene una mecánica de limpieza: lo que ganas y desbloqueas permanece. Eso lo hace más amigable para los jugadores que solo pueden jugar unas pocas horas a la semana."
+        },
+        {
+          "title": "Solo, dúos, tríos y el Chateau",
+          "body": "Puedes aventurarte solo o en dúos o tríos. Entre carreras, el Chateau actúa como un centro social donde los jugadores se encuentran, realizan misiones e intercambian. El chat de voz de proximidad añade tensión a cada encuentro y el final del juego se expande a modos distintos PvP y PvE: una mezcla PvPvE."
+        }
+      ],
+      "image": {
+        "src": "/images/hunger-steam-capsule.jpg",
+        "alt": "Arte cápsula oficial de la tienda Steam para HUNGER",
+        "credit": "Good Fun Corporation a través de la tienda Steam",
+        "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+      }
+    },
+    {
+      "id": "live-data",
+      "title": "Datos de lanzamiento verificados",
+      "table": {
+        "caption": "HUNGER datos del lanzamiento, cotejados con fuentes oficiales",
+        "columns": [
+          "hecho",
+          "Valor",
+          "Estado"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Desarrollador y editor",
+              "GOOD FUN CORP (Good Fun Corporation Limited, Reino Unido)",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "dev-publisher",
+            "evidenceRefs": [
+              "ev_005",
+              "ev_006"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Género",
+              "RPG de extracción en primera persona multijugador",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "genre",
+            "evidenceRefs": [
+              "ev_004"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/api/appdetails?appids=1752080&l=en&cc=US"
+          },
+          {
+            "cells": [
+              "Early Access lanzamiento",
+              "3 de diciembre de 2026",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "launch-date",
+            "evidenceRefs": [
+              "ev_007"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Plataforma",
+              "Solo PC con Windows (no Mac, Linux ni consola)",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "platform",
+            "evidenceRefs": [
+              "ev_003"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/api/storesearch/?term=hunger&cc=US&l=en"
+          },
+          {
+            "cells": [
+              "Memoria mínima",
+              "16 GB RAM",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "min-ram",
+            "evidenceRefs": [
+              "ev_005"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Gráficos",
+              "Se requiere DirectX 12",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "graphics",
+            "evidenceRefs": [
+              "ev_005"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Almacenamiento",
+              "Alrededor de 40 GB",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "storage",
+            "evidenceRefs": [
+              "ev_005"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Toallitas de progreso",
+              "Ninguno; el progreso persiste",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "no-wipes",
+            "evidenceRefs": [
+              "ev_004"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/api/appdetails?appids=1752080&l=en&cc=US"
+          },
+          {
+            "cells": [
+              "Tamaños de fiesta",
+              "Solo, dúos o tríos",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "party-sizes",
+            "evidenceRefs": [
+              "ev_004"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/api/appdetails?appids=1752080&l=en&cc=US"
+          },
+          {
+            "cells": [
+              "Límite de nivel",
+              "Progreso del nivel 1 al 100",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "level-cap",
+            "evidenceRefs": [
+              "ev_004"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/api/appdetails?appids=1752080&l=en&cc=US"
+          },
+          {
+            "cells": [
+              "Anti-trampas",
+              "Easy Anti-Cheat, nivel de kernel",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "anti-cheat",
+            "evidenceRefs": [
+              "ev_005"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Contenido para adultos",
+              "Descriptores de desnudez y terror en la página Steam",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "mature-content",
+            "evidenceRefs": [
+              "ev_005"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Centro social",
+              "El Chateau, con un mercado impulsado por los jugadores",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "chateau",
+            "evidenceRefs": [
+              "ev_004"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/api/appdetails?appids=1752080&l=en&cc=US"
+          },
+          {
+            "cells": [
+              "Escala de contenido",
+              "3 mapas, más de 40 armas, más de 100 talentos (alcance de lanzamiento)",
+              ""
+            ],
+            "status": "unconfirmed",
+            "recordKey": "content-scale",
+            "evidenceRefs": [
+              "ev_005"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "first-five",
+      "title": "Haz estas cinco cosas primero",
+      "body": "¿Es nuevo en HUNGER y tiene poco tiempo? Esta es la respuesta corta de la guía del hambre: cinco movimientos que te llevarán desde el primer inicio de sesión hasta una primera extracción con tu mochila intacta. La [guía para principiantes del juego del hambre](/beginners-guide/) explica cada uno de ellos en profundidad.",
+      "items": [
+        {
+          "title": "Consulta la fecha y tu PC",
+          "body": "Early Access se desbloquea el 3 de diciembre de 2026 en Steam, después de que la versión beta abierta se ejecutara del 27 al 29 de noviembre. Consulte los requisitos de la página de la tienda antes de planificar una sesión."
+        },
+        {
+          "title": "Llévate el kit de inicio barato",
+          "body": "Lleva un arma, una bolsa y un objeto curativo que puedas permitirte perder. La página [construcciones del hambre](/loadouts/) tiene un kit completo para cada estilo de juego."
+        },
+        {
+          "title": "Gasta tu primer punto de talento",
+          "body": "A first point on the stamina line pays for itself on every later run. The [hunger talents](/talents/) list shows every node and what it changes."
+        },
+        {
+          "title": "Aprende un mapa primero",
+          "body": "Hay tres mapas en el lanzamiento. Lea [cómo obtener mapas en caso de hambre](/maps/), luego ejecute una región hasta que conozca sus puntos de entrada y extracción."
+        },
+        {
+          "title": "Salir a través de una plataforma, no una pelea",
+          "body": "Llama desde cobertura, espera desde más lejos y toma la primera salida que se abra. Una carrera corta que termina en una extracción es mejor que una larga que termina en una muerte."
+        }
+      ]
+    },
+    {
+      "id": "weapons",
+      "title": "Armas: daño, cadencia de fuego y dónde encaja cada una",
+      "body": "La lista de armas del hambre compara todas las armas, armas cuerpo a cuerpo y trampas verificadas en HUNGER, con tiempos de recarga, rareza, recetas y el veredicto sobre lo que vale la pena llevar.",
+      "items": [
+        {
+          "title": "Abrir /items para ver los números completos",
+          "href": "/items/",
+          "body": "Daño, velocidad de disparo, rareza y dónde cae cada elemento, cada fila tiene fecha y origen."
+        }
+      ]
+    },
+    {
+      "id": "talents-loadouts",
+      "title": "Talentos y equipamientos: una primera versión para nuevos jugadores",
+      "body": "Un talento sólo vale la pena si tiene el equipo que tiene debajo. Primero toma la línea de resistencia, luego combina un arma y una bolsa baratas con tu forma de jugar.",
+      "items": [
+        {
+          "title": "Lista de talentos (/talentos)",
+          "href": "/talents/",
+          "body": "Cada nodo, su puerta de nivel y el número que mueve."
+        },
+        {
+          "title": "El hambre se construye para cada estilo de juego (/equipamientos)",
+          "href": "/loadouts/",
+          "body": "Un kit inicial cauteloso, un corredor cuerpo a cuerpo económico y configuraciones más pesadas, cada una con qué traer y por qué."
+        }
+      ]
+    },
+    {
+      "id": "maps-guide",
+      "title": "Mapas: cómo conseguir un mapa y dónde están los puntos de extracción",
+      "body": "Cada una de las tres regiones de lanzamiento tiene su propio botín, claves y salidas, y los recuentos en este sitio provienen de la versión beta.",
+      "items": [
+        {
+          "title": "Cómo conseguir mapas en el hambre (/maps)",
+          "href": "/maps/",
+          "body": "Región por región: puntos de entrada, dónde se encuentran los contenedores, qué llave abre qué y cada punto de extracción con sus tiempos de llamada y espera."
+        }
+      ]
+    },
+    {
+      "id": "updates-log",
+      "title": "Notas del parche y registro de cambios",
+      "body": "Good Fun Corp los barcos avanzan como misivas numeradas. Cuando uno aterriza, las estadísticas, mapas y talentos de este sitio se vuelven a comparar con él.",
+      "items": [
+        {
+          "title": "Cada actualización por fecha (/actualizaciones)",
+          "href": "/updates/",
+          "body": "MISSIVE XXIII abrió la beta abierta el 27 de noviembre de 2026; Early Access sigue el 3 de diciembre. Cada entrada enumera lo que cambió y cuándo se volvió a verificar."
+        }
+      ]
+    },
+    {
+      "id": "guides",
+      "title": "Todas las guías: una página para cada necesidad",
+      "body": "Piense en ello como una wiki sobre el hambre construida a partir de hechos verificados: cada página responde a una pregunta y enlaza a la página que responde a la siguiente.",
+      "items": [
+        {
+          "title": "Artículos y estadísticas de armas.",
+          "href": "/items/",
+          "body": "Busque por nombre y filtre por clase o por veredicto: Tráigalo, Situacional u Omítalo."
+        },
+        {
+          "title": "Talentos",
+          "href": "/talents/",
+          "body": "Cada nodo, su puerta de nivel y sus cambios."
+        },
+        {
+          "title": "Equipamientos",
+          "href": "/loadouts/",
+          "body": "Kits para cada estilo de juego, con qué traer y por qué."
+        },
+        {
+          "title": "Mapas",
+          "href": "/maps/",
+          "body": "Botín, llaves y puntos de extracción para las tres regiones."
+        },
+        {
+          "title": "guía para principiantes",
+          "href": "/beginners-guide/",
+          "body": "Primer inicio de sesión para la primera extracción, paso a paso."
+        },
+        {
+          "title": "Actualizaciones",
+          "href": "/updates/",
+          "body": "Cada misiva y parche, por fecha."
+        }
+      ]
+    },
+    {
+      "id": "how-we-verify",
+      "title": "Cómo se verifica cada hecho",
+      "body": "Esta guía se ha reconstruido en torno a una regla: un hecho que puede comprobar supera una afirmación en la que debe confiar.",
+      "items": [
+        {
+          "title": "Comprobado a mano, obtenido y fechado.",
+          "body": "Cada fila se verifica manualmente con fuentes oficiales, los datos de la tienda Steam y las propias páginas del desarrollador, y muestra su enlace de origen y la fecha en que se verificó. Nada se raspa a ciegas."
+        },
+        {
+          "title": "Las entradas poco claras permanecen etiquetadas",
+          "body": "Las entradas que el equipo aún no ha verificado a mano, como la escala completa del contenido del lanzamiento mientras la compilación aún está bloqueada, mantienen la redacción indicada por el estudio bajo un chip No confirmado: un reclamo para volver a verificar, no un número que hayamos contado nosotros mismos."
+        },
+        {
+          "title": "Re-verificado después de las actualizaciones",
+          "body": "Después de una actualización oficial, las diferencias verificadas se publican dentro de las 24 horas como un flujo de trabajo, no como una promesa de velocidad. Un lector siempre puede ver qué tan actualizada está una página."
+        },
+        {
+          "title": "Funciona limpio",
+          "body": "The site keeps no account and no sign-up; visits are measured in aggregate through Google Tag Manager, whose tags set cookies such as _ga. See the [privacy policy](/privacy/) and the [cookie policy](/cookies/) for exactly what that means, plus the [terms of use](/terms/) for the rules around using the site."
+        }
+      ]
+    },
+    {
+      "id": "beginner-tips",
+      "title": "Consejos para principiantes para tu primera expedición",
+      "body": "Drawn from the official game description and the genre's own rules, these are the habits that keep new players alive long enough to learn the maps. For the faster routes once the basics click, see the [hunger cheats and shortcuts 2026](/cheats/) page.",
+      "steps": [
+        {
+          "title": "Extraiga temprano, extraiga con frecuencia",
+          "body": "Su primer objetivo no es una bolsa llena sino una extracción exitosa. Toma lo que tienes y vete; una pequeña ganancia en cada ejecución supera a un inventario vacío.",
+          "image": {
+            "src": "/images/hunger-steam-capsule.jpg",
+            "alt": "Arte oficial de la cápsula HUNGER Steam que muestra el escenario de la Europa arruinada del juego.",
+            "credit": "Good Fun Corporation a través de la tienda Steam",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          }
+        },
+        {
+          "title": "Trate el equipo como dinero gastado",
+          "body": "Todo lo que lleves dentro se puede perder. Traiga equipo que pueda permitirse reemplazar y guarde cualquier objeto valioso en el Chateau antes de hacer cola.",
+          "image": {
+            "src": "/images/official/steam-screenshot-2.jpg",
+            "alt": "HUNGER captura de pantalla: vista en primera persona de unas manos sosteniendo una maza en un campamento forestal",
+            "credit": "BUENA DIVERSIÓN CORP vía Steam",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          }
+        },
+        {
+          "title": "Escuche antes de moverse",
+          "body": "El chat de voz de proximidad funciona en ambos sentidos: puedes escuchar a otros jugadores y ellos pueden escucharte a ti. Manténgase en silencio cerca del botín que otros están cazando."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Busque un hecho verificado HUNGER",
+      "body": "Cada dato en este sitio tiene fuentes y fecha. Busque el elemento, mapa o información de lanzamiento que necesita aquí.",
+      "ctaLabel": "buscar un hecho"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Este sitio es de uso gratuito?",
+      "answer": "Sí. Cada página de esta guía del juego del hambre es gratuita, sin cuenta ni registro. Lees los hechos verificados, vuelves a llevar lo que necesitas al juego y nunca te piden que te registres ni pagues nada aquí."
+    },
+    {
+      "question": "¿Dónde puedo seguir las novedades oficiales de HUNGER?",
+      "answer": "GOOD FUN CORP publica noticias en su propio sitio, [playhunger.com](https://playhunger.com/), y en sus canales X y YouTube bajo el nombre GOODFUNHUNGER, con la página de la tienda Steam con anuncios de lanzamiento. Esta guía vigila esos canales, comprueba todo lo nuevo a mano y vuelve a sellar los datos afectados con una nueva fecha."
+    },
+    {
+      "question": "¿Zxq48554e474552qxz cuesta dinero?",
+      "answer": "HUNGER es un título pago en Steam. No es un juego gratuito y el desarrollador ha dicho que el precio aumentará gradualmente a medida que se envíe nuevo contenido durante Early Access. Consulte la página oficial Steam para conocer el precio actual; este sitio en sí no cobra nada."
+    },
+    {
+      "question": "¿Esta guía es oficial?",
+      "answer": "No. HUNGER es una referencia de fans independiente y no oficial. No está afiliado ni respaldado por Good Fun Corporation, y no utiliza ninguna marca de desarrollador. Todos los nombres de juegos y capturas de pantalla que se muestran en el sitio pertenecen a su propietario."
+    },
+    {
+      "question": "Creo que un hecho aquí es incorrecto. ¿Qué debo hacer?",
+      "answer": "Tell us through the [contact form](/contact/). Include the page, the fact you disagree with, what you expected, and if you can, where you saw the difference in game. Corrections are re-checked by hand and the row is re-stamped with a new date."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Sitio web",
+        "name": "HUNGER",
+        "url": "https://site.example/",
+        "description": "Guía no oficial del juego del hambre: datos verificados manualmente, datos de lanzamiento y actualizaciones para el tirador de extracción HUNGER.",
+        "publisher": {
+          "@id": "https://site.example/#org"
+        },
+        "dateModified": "2026-12-02"
+      },
+      {
+        "@type": "Organización",
+        "@id": "https://site.example/#org",
+        "name": "HUNGER",
+        "url": "https://site.example/"
+      }
+    ]
+  },
+  "hero": {
+    "src": "/images/hunger-steam-capsule.jpg",
+    "alt": "HUNGER arte cápsula oficial Steam: supervivientes en una Europa arruinada y retorcida por bacterias",
+    "credit": "Good Fun Corporation a través de la tienda Steam",
+    "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+  }
+}
