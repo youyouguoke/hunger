@@ -5,6 +5,7 @@ import { loadPageContent } from "@/lib/content-loader";
 import { PageRenderer } from "@/components/PageRenderer";
 import { ITEMS, itemBySlug } from "@/lib/data/items";
 import type { PageContent } from "@/lib/content";
+import type { Item } from "@/lib/data/items";
 import type { Route } from "@/lib/site-config";
 
 type Params = { path: string[] };
@@ -34,14 +35,28 @@ export async function generateStaticParams() {
   return [...primary, ...items, ...locales];
 }
 
+/** The name as searchers type it: the item's own name, with a second spelling in brackets when it has one. */
+function itemSeoName(item: Item): string {
+  return item.alsoSpelled ? `${item.name} (${item.alsoSpelled})` : item.name;
+}
+
+/** The one-liner with that second spelling in its first sentence, then the standing description tail. */
+function itemSeoDescription(item: Item): string {
+  let opening = item.oneLiner;
+  if (item.alsoSpelled) {
+    opening = opening.replace(item.name, `${item.name} (${item.alsoSpelled.toLowerCase()})`);
+  }
+  return `${opening} Stats, crafting recipe, where to find it, and a worth-carrying verdict — checked in the open-beta build on ${formatDate(item.observedAt)}.`.slice(0, 300);
+}
+
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { path } = await params;
   const item = itemDetailPath(path);
   if (item) {
     const canonical = `/items/${item.slug}/`;
     return {
-      title: `${item.name} — HUNGER Item Stats, Recipe & Where to Find`,
-      description: `${item.oneLiner} Stats, crafting recipe, where to find it, and a worth-carrying verdict — checked in the open-beta build on ${formatDate(item.observedAt)}.`.slice(0, 300),
+      title: itemSeoName(item),
+      description: itemSeoDescription(item),
       alternates: { canonical },
       robots: isPreviewDeployment()
         ? { index: false, follow: false }
@@ -71,8 +86,8 @@ export default async function CatchAllPage({ params }: { params: Promise<Params>
     const route: Route = {
       path: `/items/${item.slug}/`,
       contentKey: "item-detail",
-      title: `${item.name} — HUNGER Item Stats, Recipe & Where to Find`,
-      description: `${item.oneLiner} Stats, crafting recipe, where to find it, and a worth-carrying verdict — checked in the open-beta build on ${formatDate(item.observedAt)}.`.slice(0, 300),
+      title: itemSeoName(item),
+      description: itemSeoDescription(item),
       index: true,
       canonical: `/items/${item.slug}/`,
       navLabel: item.name,

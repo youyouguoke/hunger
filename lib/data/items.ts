@@ -38,6 +38,8 @@ export type Item = {
   oneLiner: string;
   /** Own h1 for pages written around one question; default is "name — stats, recipe & where to find". */
   title?: string;
+  /** A second spelling players also search for; carried once in the page title, H1 and meta description. */
+  alsoSpelled?: string;
   /** Own sections in their own order; replaces the shared stats/recipe/where layout. */
   sections?: PageSection[];
   stats: ItemStat[];
@@ -1199,7 +1201,8 @@ export const ITEMS: Item[] = [
     rarity: "Common",
     oneLiner:
       "Saltpeter drops from troughs and barrels on Sarlat Farm and at the Sombre Forest charcoal camp, and it is the crafting material the powder trades spend: two go into every Fougasse Charge.",
-    title: "Saltpeter in HUNGER: where it drops and what it is for",
+    alsoSpelled: "Saltpetre",
+    title: "Saltpeter (Saltpetre) in HUNGER: where it drops and what it is for",
     sections: [
       {
         id: "what",
