@@ -14,7 +14,7 @@
     {
       "id": "hunger-guide-direct-answer",
       "title": "What HUNGER is: the direct answer",
-      "body": "HUNGER is GOOD FUN CORP's multiplayer first-person extraction shooter RPG. It enters Early Access on Steam on December 3, 2026, and the Steam listing supports Windows only. Progress runs from level 1 to 100, and you can venture alone or in duos or trios. Source: the Steam store page, checked December 2, 2026.\n\nAn example first expedition (an illustration, not a recorded run): take a mace, two field bandages, one lockpick and a powder horn, deploy into Sarlat Farm, loot the troughs and cupboards along the main road, and call a dirigible to extract before your pack is half full. The [beginner's guide](beginners-guide/) walks through the first ten minutes step by step, and the [items list](items/) gives every item's weight and where it drops."
+      "body": "HUNGER is GOOD FUN CORP's multiplayer first-person extraction shooter RPG. It enters Early Access on Steam on December 3, 2026, and the Steam listing supports Windows only. Progress runs from level 1 to 100, and you can venture alone or in duos or trios.\n\nSource: the Steam store page, checked December 2, 2026.\n\nAn example first expedition (an illustration, not a recorded run): take a mace, two field bandages, one lockpick and a powder horn, deploy into Sarlat Farm, loot the troughs and cupboards along the main road, and call a dirigible to extract before your pack is half full. The [beginner's guide](beginners-guide/) walks through the first ten minutes step by step, and the [items list](items/) gives every item's weight and where it drops."
     },
     {
       "id": "what-this-guide-covers",
@@ -445,7 +445,7 @@
       "items": [
         {
           "title": "Hand-checked, sourced, dated",
-          "body": "Each row is checked by hand against official sources, the Steam store data and the developer's own pages, and shows its source link and the date it was checked. Nothing is scraped blind."
+          "body": "Each row shows its source link and the date it was checked. Nothing is scraped blind."
         },
         {
           "title": "Unclear entries stay labeled",

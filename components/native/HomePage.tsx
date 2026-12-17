@@ -91,6 +91,17 @@ const rowMedia: Record<string, { src: string; alt: string }> = {
   },
 };
 
+function SectionLede({ text }: { text: string }) {
+  const paragraphs = text.split(/\s{2,}/).filter(Boolean);
+  return (
+    <div className="section-lede">
+      {paragraphs.map((part, index) => (
+        <p key={index}>{renderCopy(part)}</p>
+      ))}
+    </div>
+  );
+}
+
 export function HomePage({ route, content, config }: NativeRouteProps) {
   const home = content as unknown as HomeContent;
   const strings = uiStringsFor(config.language);
@@ -226,7 +237,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                 strings={strings.ledger}
                 toolTitle={section.title}
               />
-              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
+              {section.body ? <SectionLede text={section.body} /> : null}
               {section.table?.tableFootnote ? (
                 <p className="toolfoot">{renderCopy(section.table.tableFootnote)}</p>
               ) : null}
@@ -239,7 +250,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
             <section className="section" id="quick-answer" aria-labelledby="heading-quick">
               <div className="container">
                 <h2 id="heading-quick">{section.title}</h2>
-                {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
+                {section.body ? <SectionLede text={section.body} /> : null}
                 <div className="quick-grid">
                   {(section.items ?? []).map((item) => (
                     <div className="quick-card" key={item.title}>
@@ -268,7 +279,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           <section className="section" id="first-five" key={section.id} aria-labelledby="heading-first-five">
             <div className="container">
               <h2 id="heading-first-five">{section.title}</h2>
-              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
+              {section.body ? <SectionLede text={section.body} /> : null}
               <div className="table-wrap ss-scroll" tabIndex={0} role="region" aria-label={section.title}>
                 <table className="data-table scan-table first-five-steps">
                   <thead>
@@ -317,7 +328,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                   </ul>
                 </nav>
               ) : null}>
-              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
+              {section.body ? <SectionLede text={section.body} /> : null}
               <div className="table-wrap ss-scroll" tabIndex={0} role="region" aria-label={section.title}>
                 <table className="data-table scan-table">
                   <thead>
@@ -343,7 +354,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           <section className="section" id={section.id} key={section.id} aria-labelledby={`heading-${section.id}`}>
             <div className="container">
               <h2 id={`heading-${section.id}`}>{section.title}</h2>
-              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
+              {section.body ? <SectionLede text={section.body} /> : null}
               <div className="table-wrap ss-scroll" tabIndex={0} role="region" aria-label={section.title}>
                 <table className="data-table scan-table">
                   <thead>
@@ -390,7 +401,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
             <div className="tips-col">
                 {tips ? (
                   <>
-                    {tips.body ? <p className="section-lede">{renderCopy(tips.body)}</p> : null}
+                    {tips.body ? <SectionLede text={tips.body} /> : null}
                     <div className="steps">
                       {(tips.steps ?? []).map((step, stepIndex) => (
                         <div className="step" key={step.title}>
@@ -432,7 +443,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           <section className="section" key={section.id} aria-labelledby="heading-tips">
             <div className="container">
               <h2 id="heading-tips">{section.title}</h2>
-              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
+              {section.body ? <SectionLede text={section.body} /> : null}
               <div className="steps">
                 {(section.steps ?? []).map((step, stepIndex) => (
                   <div className="step" key={step.title}>
@@ -454,7 +465,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           <section className="section" id={section.id} key={section.id} aria-labelledby={`heading-${section.id}`}>
             <div className="container">
               <h2 id={`heading-${section.id}`}>{section.title}</h2>
-              {section.body ? <p className="section-lede">{renderCopy(section.body)}</p> : null}
+              {section.body ? <SectionLede text={section.body} /> : null}
             </div>
           </section>
         );

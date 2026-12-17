@@ -57,7 +57,7 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
 /* Sections: separated by space and tone steps, never by drawn divider lines. */
 .section{padding-block:var(--space-7) var(--space-6)}
 .section h2{font-size:clamp(1.45rem,1.15rem + .9vw,1.8rem);margin:0 0 var(--space-3)}
-.section-lede{color:var(--text-quiet);max-width:var(--measure);margin:0 0 var(--space-5)}
+.section-lede p{margin:0}.section-lede p+p{margin-top:var(--space-3)}.section-lede{color:var(--text-quiet);max-width:var(--measure);margin:0 0 var(--space-5)}
 h1,h2,h3,.lede,.section-lede{text-wrap:balance}p,li{text-wrap:pretty}
 .gallery-band{background:var(--band)}
 
