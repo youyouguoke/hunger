@@ -1,0 +1,189 @@
+{
+  "title": "HUNGER Mapas: cómo obtener mapas y dónde cae cada uno",
+  "description": "Cómo obtener mapas en HUNGER, qué región cubre cada mapa y dónde cae, comparado con la versión beta abierta. Respuestas claras antes de tu próxima incursión.",
+  "h1": "HUNGER Mapas: botín, llaves y puntos de extracción",
+  "eyebrow": "Regiones beta abiertas · caminadas del 27 al 29 de noviembre de 2026",
+  "heroText": "Se enviaron tres regiones y tres mazmorras en la beta abierta, y las recorrimos durante los tres días de la beta, del 27 al 29 de noviembre: cada plataforma dirigible, cada nivel clave y cada uno de los 4,427 contenedores de botín que contamos, por tipo de contenedor. Filtre el tablero, lea los conteos y verifique la fecha; esta página dice cuándo se contó cada número.",
+  "ctas": [
+    {
+      "label": "Abrir el tablero de la región",
+      "href": "#explorer",
+      "primary": true
+    },
+    {
+      "label": "Artículos que se adaptan a cada región",
+      "href": "/items/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "explorer",
+      "title": "la junta regional",
+      "body": ""
+    },
+    {
+      "id": "how-to-read",
+      "title": "Cómo leer estos números",
+      "body": "Los recuentos de contenedores son recuentos, no posibilidades de caída. Cuando una región enumera 268 cofres y baúles, esa es la cantidad de esos contenedores que nuestra encuesta encontró en la región; dice dónde reside el volumen del botín, nunca que un cofre determinado contendrá un artículo determinado. Los niveles de claves son los mismos: los recuentos son las claves que confirmamos colocadas en la región durante la caminata.",
+      "items": [
+        {
+          "title": "Dregs son la amenaza de volumen",
+          "body": "Reaparecen en manadas y sostienen rampas y puentes. Los Waifs castigan el ruido y la oscuridad, y los Brutes son pocos, ruidosos y siempre merecen un plan: el recuento de enemigos por región está en el tablero."
+        },
+        {
+          "title": "Las llaves de bronce abren la mayor parte de lo que encuentran los principiantes.",
+          "body": "Quince llaves de bronce se encuentran en las tres regiones, frente a cincuenta y cuatro de plata y cuatro de oro. Una ganzúa cubre bronce sin necesidad de llave."
+        },
+        {
+          "title": "Las mazmorras son capas separadas.",
+          "body": "Undercroft, Jacques Folly y The Pit se cargan cada uno como su propia capa debajo de su región. Sus marcadores también están en el tablero."
+        }
+      ]
+    },
+    {
+      "id": "first-extraction",
+      "title": "Primera extracción en cada región.",
+      "body": "Cada región tiene más de una plataforma, y ese hecho es la respuesta completa al campamento de extracción: la plataforma que estás viendo es opcional. Llame desde la cobertura, mire la cuenta regresiva desde treinta o cuarenta metros de distancia y avance tarde: la [guía para principiantes del juego del hambre](/beginners-guide/) lo explica paso a paso. Lo que lleve debe coincidir con la región en la que ingresa; la [Guía de equipamiento](/loadouts/) desglosa un kit para cada estilo de juego.",
+      "items": [
+        {
+          "title": "Sarlat Farm — aprende aquí",
+          "body": "Once plataformas, reaparición lenta de Dreg y el Undercroft debajo de la mansión. La mejor región para la primera extracción: recorridos cortos entre los terrenos señoriales y el estanque del molino, y cualquiera de las praderas levanta el campamento."
+        },
+        {
+          "title": "Puente Jacques: tenga cuidado con las líneas de visión",
+          "body": "Once plataformas a lo largo de un puente y sus peajes. Las líneas de visión largas hacen que las plataformas sean observables desde lejos, por lo que un catalejo gana su lugar aquí; los patios de barcazas son los más silenciosos."
+        },
+        {
+          "title": "Bosque sombrío: trae luz",
+          "body": "Doce plataformas bajo dosel. La linterna de tormenta es casi imprescindible en las atracciones principales, y The Pit es la mazmorra de la región: profunda, oscura y donde se encuentran sus contenedores más raros."
+        }
+      ]
+    },
+    {
+      "id": "how-to-get-maps",
+      "title": "Cómo obtener mapas en HUNGER: la respuesta corta",
+      "body": "Three questions cover it, and each has its own section below. How maps are obtained: [every expedition starts with one](#start-with-map), and a [second one is unconfirmed](#where-maps-come-from). How to read them: [the dirigible pads are the marks that matter](#read-the-map). What to bring: [a kit that matches the region](#what-to-bring). The [beginner guide](/beginners-guide/) walks the first expedition that uses all three, and the [items list](/items/) gives every tool named here its stats."
+    },
+    {
+      "id": "start-with-map",
+      "title": "¿Empiezas con un mapa?",
+      "body": "Sí. Cada expedición en HUNGER comienza con un mapa de la región en la que ingresaste; el talento Scrolled Charts se refiere a él como \"tu mapa inicial\", y esa es la confirmación del sitio. Si está buscando cómo conseguir mapas cuando tiene hambre, la respuesta corta es que ya tiene uno en el momento en que aterriza; la pregunta abierta es solo si se pueden recoger más, y eso no está confirmado.\n\nEl mapa inicial es el que marca el terreno que puedes ver, y nada más. No enumera los puntos de extracción por sí solo; la [guía para principiantes](/beginners-guide/) le explica cómo llamar a su primer dirigible."
+    },
+    {
+      "id": "where-maps-come-from",
+      "title": "De dónde vienen los mapas: botín mundial y cajas",
+      "body": "El estudio del sitio contabilizó 1.782 contenedores en pie en las tres regiones, clasificados en diez tipos. Ninguno de los elementos que confirmó en esos contenedores es un mapa, y ningún proveedor en los datos del sitio vende uno. Entonces, por hambre de cómo obtener mapas más allá del inicial, el estado honesto no está confirmado: no hemos verificado una entrega de mapas, una receta de mapas o un proveedor de mapas en la beta abierta.\n\nLo que sí confirma la encuesta es dónde se concentra el botín de todo tipo: cofres y estantes en los terrenos señoriales de Sarlat Farm, el patio de barcazas en el puente Jacques, el Fuerte Estelar en el Bosque Sombre. Si una compilación posterior agrega mapas como botín, esos son los contenedores a tener en cuenta, y esta sección incluirá la fecha de verificación cuando lo haga."
+    },
+    {
+      "id": "scrolled-charts",
+      "title": "El talento Scrolled Charts te inicia con un mapa del tesoro adicional.",
+      "body": "Scrolled Charts is a tier 6 talent in the site's talent list, and its wording is exact: \"Your starting map shows one Silver chest you have not opened.\"\n\nRead that carefully, because it is narrower than the heading above suggests: the talent does not hand out a second map and does not loot one for you. It changes the map you start with, so one Silver chest is marked on it from the first second. Whether a treasure map exists as a separate item in HUNGER is unconfirmed on this site; if you have seen one, it is not in the data we verified. The full list, with every tier gate, is on the [talents page](/talents/)."
+    },
+    {
+      "id": "read-the-map",
+      "title": "Cómo leer el mapa: puntos de extracción y uso compartido de escuadrones",
+      "body": "Las marcas más importantes del mapa son los puntos de extracción: las plataformas de dirigibles. Sarlat Farm y Jacques Bridge tienen once cada uno, Sombre Forest doce, contabilizados en la encuesta de noviembre. Un teclado al que llamas muestra una cuenta regresiva para cada jugador en la región, por lo que la marca en tu mapa también es una marca en el de ellos: llama desde la cobertura y llega tarde.\n\nSobre compartir escuadrón: cada jugador lee su propio mapa inicial y el sitio no tiene una mecánica confirmada que copie el mapa de un jugador o las marcas del cofre a un compañero de equipo. Trate todo lo que lea sobre marcadores de mapas compartidos como no confirmado hasta que aparezca aquí con una fecha. Para los mapas del juego del hambre, la [tabla de búsqueda de mapas](/maps/#explorer) proporciona las plataformas y el botín de cada región, luego abre la guía de la región correspondiente."
+    },
+    {
+      "id": "what-to-bring",
+      "title": "Qué llevar para leer el mapa y salir",
+      "body": "El mapa te dice por dónde caminar; lo que llevas decide si llegas allí. El siguiente kit es con el que se abre la [guía para principiantes](/beginners-guide/), comparado con las páginas de elementos el 1 de diciembre de 2026: cada pieza tiene sus estadísticas completas en la [lista de elementos](/items/).",
+      "items": [
+        {
+          "title": "una ganzúa",
+          "body": "Las cerraduras de bronce cubren la mayor parte de las habitaciones laterales del Undercroft, y una [ganzúa](/items/lockpick/) abre aproximadamente diez de ellas antes de romperse. Sin él, las habitaciones hacia las que te indica el mapa permanecen cerradas."
+        },
+        {
+          "title": "Un catalejo en el puente Jacques",
+          "body": "Las largas líneas de visión del puente permiten que otros jugadores observen una plataforma desde lejos. El [catalejo](/items/spyglass/) proporciona un zoom de ocho aumentos y marca a los hostiles hasta 120 metros, por lo que revisas la plataforma desde la cobertura antes de comprometerte."
+        },
+        {
+          "title": "Una linterna de tormenta en el Bosque Sombrío",
+          "body": "Doce plataformas bajo un dosel, y The Pit es profundo y oscuro. La [linterna de tormenta](/items/storm-lantern/) arroja 6 m de luz y es casi necesaria en las atracciones principales."
+        },
+        {
+          "title": "Dos vendas de campaña y un arma.",
+          "body": "Cada [vendaje de campo](/items/field-bandage/) restaura 35 de salud en 4 segundos y detiene un sangrado leve. Una [maza](/items/mace/) no necesita pólvora, lo que deja el [cuerno de pólvora](/items/powder-horn/) y sus veinte cargas para una carrera que lleva un arma de fuego."
+        }
+      ]
+    },
+    {
+      "id": "key-spots",
+      "title": "Puntos clave en cada mapa de un vistazo",
+      "body": "Una fila por región, de la misma encuesta que el tablero de arriba. Para obtener el recuento completo de cada tipo de contenedor en una región, utilice la [tabla de búsqueda de mapas](/maps/#explorer) y seleccione esa región."
+    },
+    {
+      "id": "faq-teammate-map",
+      "title": "FAQ: por qué mi compañero de equipo tiene un mapa y yo no",
+      "body": "En una palabra: es posible que ellos tengan gráficos desplazados y usted no. Un compañero de equipo con ese talento comienza con un cofre plateado marcado en su mapa, que visto por encima del hombro parece un mapa diferente y más rico.\n\nSi la diferencia es mayor que una marca (su mapa muestra una capa de mazmorra o más de la región que el tuyo), la causa no está confirmada en este sitio. Lo que está confirmado: todos comienzan con un mapa, el talento le agrega una marca de cofre y no se verificó ningún elemento del mapa en el botín mundial. Pregúntale a tu compañero de equipo qué talento tomó antes de asumir que el juego le dio algo que a ti no te dio."
+    },
+    {
+      "id": "sources",
+      "title": "Fuentes y método para esta página.",
+      "body": "Los nombres de las regiones, la existencia de las tres regiones y los nombres de las mazmorras provienen de los canales oficiales del juego. Los recuentos son nuestros: dos de nosotros caminamos por cada región en la beta abierta entre el 27 y el 29 de noviembre, contando los contenedores en pie por tipo, llamados plataformas dirigibles, ubicaciones clave y engendros enemigos. El método completo y lo que nos negamos a afirmar se encuentra en la página de metodología.",
+      "table": {
+        "columns": [
+          "Fuente",
+          "Utilizado para",
+          "Comprobado"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Página de la tienda Steam - Good Fun Corp",
+              "Datos de región y juego, Easy Anti-Cheat",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Steam noticias — MISSIVE XXIII",
+              "Alcance de la beta abierta y fecha de lanzamiento",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": [
+              "Nuestra caminata de campo en beta abierta",
+              "Todos los contenedores, llaves, plataformas y enemigos cuentan en el tablero.",
+              "27 al 29 de noviembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://hungergameguide.com/methodology/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué mapa HUNGER debería extraer un principiante?",
+      "answer": "Sarlat Farm. Tiene once plataformas dirigibles, la reaparición de Dreg más lenta de las tres regiones, y sus contenedores son los que las recetas para principiantes realmente necesitan."
+    },
+    {
+      "question": "¿Cuántos puntos de extracción hay en HUNGER?",
+      "answer": "Treinta y cuatro plataformas dirigibles en las tres regiones beta abierta: once en Sarlat Farm, once en Jacques Bridge y doce en Sombre Forest. Los treinta y cuatro se cuentan en el tablero de arriba."
+    },
+    {
+      "question": "¿Necesitas llaves o funcionan las ganzúas?",
+      "answer": "Las cerraduras de bronce se abren con una ganzúa, razón por la cual la ganzúa está en la lista de principiantes. Las cerraduras de plata y oro necesitan sus llaves: cincuenta y cuatro de plata y cuatro de oro están ubicadas en todas las regiones."
+    },
+    {
+      "question": "¿Cambiarán estos recuentos?",
+      "answer": "Cambian cuando una misiva cambia de región. El tablero estampa las fechas de la caminata en cada número y la página de actualizaciones enumera qué parche se vuelve a abrir."
+    }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "HUNGER Mapas: botín, llaves y puntos de extracción",
+    "about": "Guía de mapas HUNGER: puntos de extracción, niveles clave, recuento de contenedores y recuento de enemigos por región"
+  }
+}

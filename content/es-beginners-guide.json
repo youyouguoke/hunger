@@ -1,0 +1,369 @@
+{
+  "title": "HUNGER Guía para principiantes: iniciar, saquear y extraer",
+  "description": "Desde el primer inicio de sesión hasta la primera extracción en cinco pasos: qué llevar, cómo funcionan los dirigibles y juego limpio en la versión beta abierta de HUNGER, todo verificado y fechado.",
+  "h1": "HUNGER Guía para principiantes",
+  "eyebrow": "Versión beta abierta · consultado por última vez el 2 de diciembre de 2026",
+  "heroText": "Comienza aquí: toma una maza, dos vendas de campaña, una ganzúa y un cuerno de pólvora en Sarlat Farm, saquea los comederos y armarios a lo largo de la carretera principal y llama a un dirigible antes de que tu mochila esté medio llena. Esta es una primera extracción completa, y el resto de esta guía para principiantes del juego del hambre explica cada paso con los recuentos de la encuesta del sitio del 27 al 29 de noviembre de 2026.",
+  "ctas": [
+    {
+      "label": "Explorar la lista de artículos",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Planifique alrededor de los mapas",
+      "href": "/maps/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "first-ten-minutes",
+      "title": "Primeros diez minutos, paso a paso",
+      "body": "La versión beta te lleva al Chateau sin guía de tutorial, así que aquí está la apertura en orden. Cada paso utiliza solo lo que registró la encuesta del sitio sobre la versión beta abierta (del 27 al 29 de noviembre de 2026).",
+      "steps": [
+        {
+          "title": "Elige cualquier vida (minuto 0-1)",
+          "body": "The six Livings — Gabriel, Eva, Hugo, Marie, Otto and Serine — set your starting professions and voice. For a first run the choice barely matters; the [professions guide](/professions/) compares them for later."
+        },
+        {
+          "title": "Llévate el kit barato (minuto 1-2)",
+          "body": "Maza, dos vendas de campo, una ganzúa, un [cuerno de pólvora](/items/powder-horn/). La sección del kit a continuación dice lo que hace cada uno."
+        },
+        {
+          "title": "Elija Sarlat Farm (minuto 2-3)",
+          "body": "Es el mapa que mejor conocen los recuentos del sitio: 1.782 contenedores y 11 plataformas de dirigibles. Cógelo, impleméntalo y no te detengas a leer menús."
+        },
+        {
+          "title": "Saquea los bordes primero (minutos 3 a 6)",
+          "body": "Troughs, sacks and cupboards along the main road hold iron, [hunger saltpetre](/items/saltpeter/) and comfrey. Loot the edges and leave the manor and the barn for a later run."
+        },
+        {
+          "title": "Come y luego muévete (minuto 6 a 8)",
+          "body": "El hambre agota la resistencia antes que la salud. Come antes de correr por terreno abierto, no después de que un Waif te vea."
+        },
+        {
+          "title": "Llama al dirigible (minuto 8-10)",
+          "body": "Con una mochila llena en un tercio, llame a una plataforma alejada de la carretera principal y aborde. Su primera extracción está almacenada; la siguiente sección lo explica en detalle."
+        }
+      ]
+    },
+    {
+      "id": "landing-to-boarding",
+      "title": "Tu primera extracción: desde el aterrizaje hasta el embarque en el dirigible",
+      "body": "El objetivo es extraer, no matar: una carrera con tres muertes y sin bancos de extracción, nada. Aquí está todo el viaje, ya que un principiante debería jugarlo.",
+      "items": [
+        {
+          "title": "Aterrizaje: mira el mapa, no el botín",
+          "body": "Antes de abrir un solo contenedor, elija la plataforma del dirigible desde la que saldrá. La sección Sarlat Farm a continuación indica dónde se ubican sus once almohadillas y cuáles se llenan primero."
+        },
+        {
+          "title": "Saquea un bucle, no una línea recta",
+          "body": "Camine un pequeño círculo de regreso a su plataforma. Cada paso que te alejas de él es un paso por el que debes luchar para volver."
+        },
+        {
+          "title": "Llame temprano",
+          "body": "Un panel llamado muestra una cuenta regresiva para cada jugador en el mapa, lo que lo convierte en el lugar más peligroso durante aproximadamente un minuto antes del aterrizaje. Llame cuando valga la pena perder su paquete, no cuando esté lleno: una extracción anticipada al cuarenta por ciento de su capacidad supera a un paquete lleno que nunca deposita."
+        },
+        {
+          "title": "Embarque: mire el cielo, no la plataforma",
+          "body": "Los abandonados flotan a la altura de la cabeza y hacen señales a una manada antes de sumergirse; rompe la línea de visión y luego corre hacia la escalera. Dregs se arrastran en grupos sueltos de tres a cinco y son fáciles de superar."
+        },
+        {
+          "title": "si mueres",
+          "body": "La muerte guarda tus talentos y Chateau progreso; pierdes el paquete de expedición. La siguiente carrera comienza con todo lo que aprendiste."
+        }
+      ]
+    },
+    {
+      "id": "cheap-kit",
+      "title": "Qué llevar: un kit económico que sea suficiente",
+      "body": "Lo que se debe llevar en la primera expedición son cinco espacios de equipo común o poco común. Un kit que te puedes permitir el doble es un kit del que realmente puedes aprender. Cada figura a continuación proviene de las páginas del artículo, revisadas el 1 de diciembre de 2026.",
+      "items": [
+        {
+          "title": "Una maza o una pistola de chispa.",
+          "body": "Un arma es suficiente en Sarlat, y la [maza](/items/mace/) nunca se queda sin pólvora. La [pistola de chispa](/items/flintlock-pistol/) es la alternativa; Ambas páginas contienen estadísticas completas."
+        },
+        {
+          "title": "dos vendas",
+          "body": "Un [vendaje de campo](/items/field-bandage/) restaura 35 de salud en 4 segundos, detiene el sangrado leve y pesa 0,1 kg. Los sangrados ligeros son lo que trata Dregs."
+        },
+        {
+          "title": "una ganzúa",
+          "body": "Las cerraduras de bronce son la mayor parte de lo que encuentra un principiante; una púa maneja aproximadamente diez antes de romperse."
+        },
+        {
+          "title": "Un cuerno de pólvora",
+          "body": "Veinte cargas y un reactivo de elaboración una vez que abres una línea Gunsmith."
+        },
+        {
+          "title": "comida",
+          "body": "Los ritmos de cocina del campamento llevaban raciones según el precio. El sitio no tiene una cifra medida de hambre por minuto; ese valor está siendo verificado."
+        },
+        {
+          "title": "Suministros curativos",
+          "body": "Añade un [ungüento de consuelda](/items/comfrey-salve/) para las heridas que el vendaje no cierra; su página da peso y dónde cae."
+        }
+      ]
+    },
+    {
+      "id": "sarlat-farm-walk",
+      "title": "Sarlat Farm: cómo recorrer tu primer mapa",
+      "body": "Sarlat Farm is a walled estate and its working farmland: the densest loot and the densest traffic of the three regions. The counts here are the site's own hand walk of the open-beta build, November 27–29, 2026, finalized December 1, 2026; the [methodology](/methodology/) explains how they were made.",
+      "items": [
+        {
+          "title": "1.782 contenedores",
+          "body": "Barriles y cántaros (456), sacos y cestos (304), cofres y baúles (268), cajones y cajas (168), escritorios y armarios (142), armarios y despensas (121), estantes y estanterías (104), carros y carretillas (83), bebederos y papeleras (76), carteras y fardos (60), más 138 recursos terrestres y 42 artículos terrestres."
+        },
+        {
+          "title": "11 plataformas dirigibles",
+          "body": "Rodean el patio señorial y el estanque del molino. Los dos más cercanos a la carretera principal se llenan primero."
+        },
+        {
+          "title": "128 Dregs, 96 abandonados, 4 brutos",
+          "body": "Dregs se mueven en grupos de tres a cinco y reaparecen lo suficientemente lentamente como para dejarlos atrás. Los abandonados son el enemigo que te atrapa en la escalera, así que sigue moviéndote hacia el dirigible en lugar de batirte en duelo allí. Cuatro Brutes patrullan la mansión y el granero; Nadie puede seguirte a través de las puertas bajas del Undercroft."
+        },
+        {
+          "title": "El Undercroft",
+          "body": "Sótanos debajo de la mansión con cerraduras de bronce en la mayoría de las puertas: para eso está la ganzúa. El desglose completo se encuentra en la [guía de mapas](/maps/)."
+        }
+      ]
+    },
+    {
+      "id": "five-mistakes",
+      "title": "Los cinco errores que más cometen los nuevos jugadores",
+      "body": "Cada uno de estos cuesta una primera extracción con más frecuencia que cualquier enemigo.",
+      "steps": [
+        {
+          "title": "Correr con el estómago vacío",
+          "body": "El hambre agota primero la resistencia. Come antes del sprint, no después."
+        },
+        {
+          "title": "Saqueo hacia el peligro",
+          "body": "Caminar primero hacia la mansión pone a cuatro Brutes entre tú y cada plataforma. En su lugar, saque un bucle alrededor de su plataforma."
+        },
+        {
+          "title": "Llamar al dirigible demasiado tarde",
+          "body": "Un paquete completo que nunca guardas no vale nada. Llame al cuarenta por ciento."
+        },
+        {
+          "title": "De pie sobre la plataforma durante la cuenta regresiva",
+          "body": "Todos en el mapa pueden ver un pad llamado. Espera detrás de una cobertura cercana y corre hacia el aterrizaje."
+        },
+        {
+          "title": "Llevar equipo que no puedes reemplazar",
+          "body": "Un primer kit debe ser común o poco común. Guarde las piezas raras para una ejecución de la que sepa que puede extraerlas."
+        }
+      ]
+    },
+    {
+      "id": "where-to-go-next",
+      "title": "Dónde ir a continuación: elementos, talentos, mapas, equipamientos",
+      "body": "Una vez que se deposita su primera extracción, el resto del sitio se hace cargo:",
+      "items": [
+        {
+          "title": "Artículos",
+          "body": "La [lista de elementos](/items/) proporciona a cada arma, carga de munición y reactivo de fabricación sus estadísticas, receta y un veredicto que vale la pena llevar."
+        },
+        {
+          "title": "Talentos",
+          "body": "La [guía de talentos](/talents/) explica el árbol, nivel por nivel, y qué cambia cada nodo en el arma que tienes."
+        },
+        {
+          "title": "Mapas",
+          "body": "La [guía de mapas](/maps/) cuenta cada tipo de contenedor, plataforma de dirigible y enemigo en las tres regiones."
+        },
+        {
+          "title": "Equipamientos",
+          "body": "The [loadouts guide](/loadouts/) builds a full kit for every playstyle once you outgrow the starter kit."
+        },
+        {
+          "title": "Glosario",
+          "body": "If a term is new — fougasse, wipe, missive — the [glossary](/glossary/) defines it."
+        }
+      ]
+    },
+    {
+      "id": "day-one",
+      "title": "El primer día, en cinco pasos",
+      "body": "Si aún no has jugado, [Good Fun Corp: the HUNGER desarrollador y sus canales oficiales](/hunger-good-funcorp/) nombra al desarrollador y sus canales oficiales; los cinco pasos siguientes suponen que tienes el juego instalado. Son toda la primera noche, en orden:",
+      "steps": [
+        {
+          "title": "Elige una vida, no una construcción",
+          "body": "Tu construcción viene más tarde, a partir de talentos y equipo; La elección de Living realmente se trata de qué línea de artesanía puedes permitirte abrir primero. La [guía de profesiones](/professions/) compara las seis y enumera cada desbloqueo."
+        },
+        {
+          "title": "Camina Sarlat Farm desarmado primero",
+          "body": "Haga de su primera expedición una carrera de recolección. El hierro, el salitre y la consuelda se encuentran en los comederos y armarios de la granja, y el Dregs en Sarlat reaparece lo suficientemente lento como para que puedas simplemente superarlos."
+        },
+        {
+          "title": "Aprende el reloj del hambre",
+          "body": "El hambre agota la resistencia antes de agotar la salud, y un sprint mortal con el estómago vacío termina en el peor momento. Coma antes del sprint, no después: los ritmos de cocina del campamento tenían raciones según el costo."
+        },
+        {
+          "title": "Extraer temprano y feo",
+          "body": "Llama al dirigible en el momento en que valga la pena perder tu mochila. Una primera carrera corta también es la forma de aprender dónde se ubican dos o tres almohadillas, que es lo que permite que la siguiente carrera avance más."
+        },
+        {
+          "title": "Morir una vez a propósito",
+          "body": "La pantalla de pérdida le cuesta menos de lo que parece, como lo explica la tarjeta Si muere arriba. Una vez que lo has visto, el riesgo deja de dar miedo y pasa a ser aritmético."
+        }
+      ]
+    },
+    {
+      "id": "bring",
+      "title": "Qué llevar en la primera expedición.",
+      "body": "Esto es lo que hay en cada ranura del kit económico y por qué.",
+      "items": [
+        {
+          "title": "Una maza o una pistola de chispa",
+          "body": "Elige uno y apréndelo bien; su página contiene estadísticas y recetas: la pistola de chispa y la maza."
+        },
+        {
+          "title": "Dos vendajes de campo.",
+          "body": "Treinta y cinco de salud durante cuatro segundos cada uno. Detienen las hemorragias leves, que es lo que realmente trata Dregs."
+        },
+        {
+          "title": "una ganzúa",
+          "body": "Lleve consigo algunos: los picos rompen las cerraduras de bronce de la región."
+        },
+        {
+          "title": "Un cuerno de pólvora",
+          "body": "Veinte cargas y funciona como reactivo de elaboración en el momento en que abres una línea Gunsmith."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Donde se explica cada pieza",
+          "body": "Estadísticas completas, recetas y un veredicto que vale la pena publicar para cada asiento en la página de artículos; la página [cómo obtener mapas en el hambre](/maps/) explica el mapa con el que comienzas y dónde están los puntos de extracción, y la página [armas del juego del hambre](/items/) compara el daño, la velocidad de disparo y el alcance de cada arma."
+        },
+        {
+          "title": "Cuando se te queda pequeño un kit de inicio",
+          "body": "Once you outgrow a starter kit, the [hunger builds](/loadouts/) page builds a full kit for every playstyle. If a term on this page is new to you — fougasse, wipe, missive — the [glossary](/glossary/) gives each one in plain words."
+        }
+      ]
+    },
+    {
+      "id": "first-extraction",
+      "title": "Tu primera extracción, sin acampar",
+      "body": "El error que cometen casi todas las primeras expediciones es tratar la plataforma del dirigible como una salida segura. Los dos pasos siguientes ordenan la llamada, la espera y el paso para que el pad funcione para usted y no para quien ya lo esté mirando.",
+      "items": [
+        {
+          "title": "Llama desde la cobertura, espera desde más lejos.",
+          "body": "Llama al dirigible desde al lado de la plataforma y luego observa cómo termina la cuenta atrás desde treinta o cuarenta metros de distancia, en una entrada o en la línea de árboles."
+        },
+        {
+          "title": "Llega tarde, aterriza corriendo",
+          "body": "Sube a la plataforma en los últimos segundos de la cuenta regresiva. Cualquiera que esté esperando ya se ha comprometido con un puesto; no lo has hecho."
+        },
+        {
+          "title": "Deposita la carrera, no el orgullo",
+          "body": "Si alguien vigila una plataforma, camine hacia otra diferente. Cada región tiene varias plataformas dirigibles; los recuentos por región se encuentran en la página de mapas."
+        }
+      ]
+    },
+    {
+      "id": "fair-play",
+      "title": "Juego limpio en la beta abierta",
+      "body": "HUNGER ships Easy Anti-Cheat, and it ran at kernel level through the open beta's November 27–29 sessions. We re-check the anti-cheat status after every missive — the updates page carries the live check. For the full picture — what actually works, and what gets you banned — see our [hunger cheats](/cheats/) page. What follows is the whole of this guide's stance on play:",
+      "items": [
+        {
+          "title": "Sin trampas, sin hazañas",
+          "body": "Los radares, los trucos de texturas y los objetos engañados terminan en una prohibición que ningún guía puede revertir. Esta guía cubre el juego tal como se envía, no el juego que anuncia un proveedor de trampas."
+        },
+        {
+          "title": "Denuncia, no tomes represalias",
+          "body": "Informa sobre trampas sospechosas a través del informe del cliente de Steam y los canales oficiales del juego, ambos vinculados en las fuentes a continuación. Perseguir a un tramposo en busca de venganza te costará la manada por segunda vez."
+        },
+        {
+          "title": "Acampar es legal; el contador está sincronizando",
+          "body": "El campamento de extracción es una estrategia legal con un contraataque legal, descrito en la sección de extracción anterior. Nada en esta página te ayuda a enojar a otro jugador, y nada es necesario."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Fuentes de esta página",
+      "body": "Cada reclamo anterior se remonta a uno de estos, cada uno con su propia fecha de verificación.",
+      "table": {
+        "columns": [
+          "Fuente",
+          "Utilizado para",
+          "Comprobado"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Página de la tienda Steam - Good Fun Corp",
+              "Descripción del juego, fecha Early Access, listado Easy Anti-Cheat",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Sitio oficial: playhunger.com",
+              "Los Livings y el encuadre Chateau",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://playhunger.com/"
+          },
+          {
+            "cells": [
+              "centro comunitario Steam",
+              "Noticias sobre el lanzamiento de la beta e informes de jugadores",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://steamcommunity.com/app/1752080/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "last-checked",
+      "title": "Cuándo se revisó esta guía por última vez",
+      "body": "Map, container and item counts come from the site's survey of November 27–29, 2026, finalized December 1, 2026. Early Access unlocks on Steam on December 3, 2026; when a missive changes a number, the [updates page](/updates/) names the change and this page gets a new check date."
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Puedo jugar HUNGER solo o solo en grupos?",
+      "answer": "Trabajos en solitario. La voz de proximidad existe y los escuadrones son más fuertes, pero todas las recomendaciones en esta página (reunirse primero, extracción temprana, llegar tarde a la plataforma) están escritas para una expedición en solitario."
+    },
+    {
+      "question": "¿Lo pierdo todo cuando muero?",
+      "answer": "Pierdes la mochila que llevabas en esa expedición. Los talentos, el progreso Chateau y el equipo almacenado sobreviven, por lo que morir temprano una vez a propósito está en la lista del primer día."
+    },
+    {
+      "question": "¿La guía para principiantes es válida después de un parche?",
+      "answer": "Los escalones sobreviven a los parches; los números pueden no hacerlo. Cuando una misiva cambia los datos de botín, extracción o antitrampas, la página de actualizaciones enumera las diferencias y las páginas afectadas obtienen una nueva fecha de verificación."
+    },
+    {
+      "question": "¿Cuesta dinero probar el juego?",
+      "answer": "HUNGER ingresa Early Access en Steam el 3 de diciembre de 2026; la beta abierta se ejecutó gratuitamente en Steam del 27 al 29 de noviembre de 2026 y se cerró. Esta guía es gratuita y no tiene ningún nivel de pago."
+    },
+    {
+      "q": "¿Qué es lo primero que debo hacer en HUNGER?",
+      "a": "Elija cualquier Living, tome un kit barato de equipo común y despliéguelo en Sarlat Farm en una carrera de recolección. No luches en tu primera expedición: saquea los bordes y llama a un dirigible temprano."
+    },
+    {
+      "q": "¿Cuánto tiempo dura una primera extracción?",
+      "a": "Aproximadamente diez minutos si saqueas un pequeño circuito y llamas al dirigible cuando tu mochila esté llena en un tercio. El sitio no tiene una cifra medida de la duración de las incursiones a partir de su estudio; ese valor está siendo verificado."
+    },
+    {
+      "q": "¿Zxq5361726c6174204661726dqxz es bueno para principiantes?",
+      "a": "Sí. Su Dregs reaparece lo suficientemente lento como para caminar, y su botín se encuentra en comederos y armarios a lo largo de la carretera principal. Evita la mansión y el granero, donde patrullan cuatro Brutes."
+    }
+  ],
+  "schema": {
+    "type": "Article",
+    "headline": "HUNGER Guía para principiantes",
+    "about": "HUNGER guía para principiantes: pasos del primer día, primera extracción, juego limpio"
+  }
+}

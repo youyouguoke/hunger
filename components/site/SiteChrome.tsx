@@ -10,18 +10,49 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useRef } from "react";
 import { NavToggle } from "./NavToggle";
 import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 function normalizePath(href: string): string {
-  return href.endsWith("/") && href !== "/" ? href.slice(0, -1) : href;
+  return href.endsWith("/") && href !== "/" ? href.slice(0, -1) : "/";
 }
 
 export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
   const pathname = usePathname();
   const strings = uiStringsFor(config.language);
   const current = normalizePath(currentPath ?? pathname ?? "/");
+  const switchRef = useRef<HTMLDetailsElement>(null);
+  // One dropdown for every other language: closes on Escape and on a click
+  // outside, and closes itself after a language is chosen (same page loads
+  // in the new language).
+  useEffect(() => {
+    const el = switchRef.current;
+    if (!el) return;
+    const close = () => {
+      if (el.open) el.open = false;
+    };
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        close();
+        (el.querySelector("summary") as HTMLElement | null)?.focus();
+      }
+    };
+    const onClick = (event: MouseEvent) => {
+      if (el.open && !el.contains(event.target as Node)) close();
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("click", onClick);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("click", onClick);
+    };
+  }, []);
+  const switches = config.languageSwitches ?? (config.languageSwitch ? [config.languageSwitch] : []);
+  const currentLanguage = config.language ?? "en";
+  const currentLabel =
+    config.locales?.find((locale) => locale.code === currentLanguage)?.label ?? "English";
   return (
     <header className="site">
       <div className="container site-inner">
@@ -44,11 +75,27 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
           ))}
         </nav>
         </NavToggle>
-        {(config.languageSwitches ?? (config.languageSwitch ? [config.languageSwitch] : [])).map((item) => (
-          <Link key={item.href} className="brand lang-switch" href={item.href} lang={item.hreflang} aria-label={`${strings.langSwitch}: ${item.label}`}>
-            {item.label}
-          </Link>
-        ))}
+        {switches.length > 0 ? (
+          <details className="brand lang-switch" ref={switchRef}>
+            <summary aria-label={`${strings.langSwitch}: ${currentLabel}`} title={strings.langSwitch}>
+              <span>{currentLabel}</span>
+              <svg className="lang-switch-chevron" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true" focusable="false">
+                <path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </summary>
+            <nav className="lang-switch-menu" aria-label={strings.langSwitch}>
+              <ul>
+                {switches.map((item) => (
+                  <li key={item.href}>
+                    <Link href={item.href} lang={item.hreflang} hrefLang={item.hreflang} aria-label={`${strings.langSwitch}: ${item.label}`}>
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </details>
+        ) : null}
       </div>
     </header>
   );

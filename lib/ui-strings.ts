@@ -241,6 +241,92 @@ const fr: Deep<typeof en> & Partial<UiStrings> = {
   },
 };
 
+const es: Deep<typeof en> & Partial<UiStrings> = {
+  skipToContent: "Saltar al contenido",
+  brandHome: "portada de la guía",
+  introLabel: "Sobre esta guía",
+  navAria: "Navegación principal",
+  menuOpen: "Menú",
+  menuClose: "Cerrar",
+  langSwitch: "Cambiar de idioma",
+  ledger: {
+    stampTemplate: "ÚLTIMA VERIFICACIÓN · {date}",
+    searchLabel: "Buscar un dato",
+    searchPlaceholder: "Prueba «wipe», «RAM» o «maps»",
+    hint: "Pulsa «/» para venir aquí. Los sinónimos funcionan («specs» encuentra RAM). Nada sale de tu navegador.",
+    emptyQuery: "Escribe primero un término — prueba «wipe», «RAM» o «maps» — y la tabla se filtra en esta página. Todavía no hay nada filtrado.",
+    bareRunNote: "La búsqueda se ejecutó sin términos, así que se muestran todos los datos. Escribe un término arriba para reducir la lista.",
+    countTemplate: "{shown} de {total} filas mostradas",
+    noMatchTemplate: "Ninguna fila coincide con esa búsqueda — borra el campo para volver a ver los {total} datos.",
+    clearSearch: "Borrar la búsqueda",
+    validation: "Mantén la búsqueda por debajo de 60 caracteres",
+    verified: "Verificado",
+    unconfirmed: "Sin confirmar",
+    expired: "Caducado",
+    sourceFallback: "Fuente oficial",
+    caption: "Datos verificados del lanzamiento de HUNGER, cada uno con su fuente y la fecha en que se comprobó",
+    copyResults: "Copiar resultados",
+    copied: "Copiado",
+    copyFailed: "No se pudo copiar",
+  },
+  returnPath: {
+    ariaLabel: "Bienvenido de nuevo",
+    greeting: "Bienvenido de nuevo — la guía está donde la dejaste.",
+    linkTemplate: "Volver a {tool}",
+  },
+  galleryTitle: "Capturas oficiales",
+  galleryLede: "La primera fila viene de la página oficial de Steam; la segunda muestra la ambientación de época en la que se inspira el juego. Los pies de foto dicen qué es cada cosa.",
+  faqTitle: "Preguntas de los lectores",
+  contact: {
+    nameLabel: "Nombre",
+    nameHint: "Opcional — añádelo solo si quieres una respuesta personal.",
+    emailLabel: "Correo electrónico",
+    emailHint: "Solo lo usamos para responder a este mensaje.",
+    topicLabel: "¿De qué se trata?",
+    topicCorrection: "Informar de un dato incorrecto",
+    topicQuestion: "Una pregunta sobre la guía",
+    topicPrivacy: "Consulta sobre privacidad",
+    messageLabel: "Mensaje",
+    messageHint: "Para una corrección: cita el dato, la página donde lo viste y tu fuente.",
+    send: "Enviar el mensaje",
+    sending: "Enviando…",
+    successTemplate: "Gracias — tu mensaje está guardado. Leemos cada aviso y respondemos a {email}.",
+    sendError: "El mensaje no se pudo enviar por ahora. Vuelve a intentarlo en un momento.",
+    rateLimited: "Has enviado varios mensajes últimamente. Espera unos diez minutos y vuelve a intentarlo.",
+    invalidFields: "Revisa los campos señalados y vuelve a enviar.",
+    required: "Este campo es obligatorio.",
+    emailInvalid: "Escribe una dirección de correo válida.",
+    nameTooLong: "Mantén el nombre por debajo de 100 caracteres.",
+    messageTooLong: "Mantén el mensaje por debajo de 4000 caracteres.",
+  },
+  footContact: "Contacto:",
+  footCopy: "Referencia no oficial de fans.",
+  footNote: "HUNGER es una referencia no oficial de fans, sin relación con Good Fun Corporation ni aprobada por ella; el juego es una marca de Good Fun Corporation Limited. Este sitio nunca pide tus credenciales del juego o de Steam, y cada dato indica su fuente y la fecha de su última verificación.",
+  footTitles: { Guide: "Guía", Site: "Sitio", Legal: "Aviso legal" } as Record<string, string>,
+  footLabels: {
+    "Verified facts": "Datos verificados",
+    "Items & weapons": "Objetos y armas",
+    Maps: "Mapas",
+    Talents: "Talentos",
+    Updates: "Actualizaciones",
+    "Beginner's guide": "Guía para principiantes",
+    Loadouts: "Loadouts",
+    "Cheats & Shortcuts": "Trucos y atajos",
+    "How we verify": "Cómo verificamos",
+    Glossary: "Glosario",
+    "HUNGER Overview": "Presentación de HUNGER",
+    About: "Acerca de",
+    Contact: "Contacto",
+    Privacy: "Privacidad",
+    Terms: "Términos de uso",
+    Cookies: "Cookies",
+  } as Record<string, string>,
+  doc: {
+    updatedTemplate: "Última actualización {date}",
+    backToGuide: "Volver a los datos verificados de la guía",
+  },
+};
+
 const enStrings = {
   ...en,
   langSwitch: "Switch language",
@@ -255,8 +341,9 @@ export type UiStrings = typeof enStrings;
 
 const deStrings: UiStrings = { ...enStrings, ...(de as Partial<UiStrings>) };
 const frStrings: UiStrings = { ...enStrings, ...(fr as Partial<UiStrings>) };
+const esStrings: UiStrings = { ...enStrings, ...(es as Partial<UiStrings>) };
 
 export function uiStringsFor(language?: string): UiStrings {
   const code = language?.toLowerCase() ?? "en";
-  return code.startsWith("de") ? deStrings : code.startsWith("fr") ? frStrings : enStrings;
+  return code.startsWith("de") ? deStrings : code.startsWith("fr") ? frStrings : code.startsWith("es") ? esStrings : enStrings;
 }

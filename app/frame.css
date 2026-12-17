@@ -456,3 +456,17 @@
    navy header, unreadable). Two element names: above a bare `a {}` rule, below any class rule of the site's. The menus
    that open on their own surface keep the site's link colour. */
 header:where(.ss-header) a:where(:not(.ss-primary, .ss-secondary, .ss-header-drop a, .ss-header-drawer a)) { color: inherit; text-decoration: none; }
+
+/* Language switch: one <details> dropdown in the header. The trigger keeps the quiet bordered look of the old link. */
+details.brand.lang-switch { position: relative; display: inline-block; min-height: 44px; padding: 0; background: transparent; }
+details.brand.lang-switch > summary { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 var(--space-3, 12px); cursor: pointer; list-style: none; white-space: nowrap; color: inherit; font: inherit; text-transform: inherit; letter-spacing: inherit; }
+details.brand.lang-switch > summary::-webkit-details-marker { display: none; }
+details.brand.lang-switch > summary:focus-visible { outline: 2px solid var(--secondary, #c9433a); outline-offset: 2px; }
+details.brand.lang-switch > summary .lang-chevron { width: 10px; height: 10px; flex: none; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); }
+details.brand.lang-switch[open] > summary .lang-chevron { transform: rotate(225deg) translateY(-1px); }
+details.brand.lang-switch > nav { position: absolute; top: calc(100% + 6px); right: 0; z-index: 50; min-width: 100%; max-width: calc(100vw - 32px); padding: 6px; border: 1px solid var(--edge, #3a332c); border-radius: var(--radius, 14px); background: var(--surface, #1f1a15); box-shadow: 0 10px 24px rgba(0,0,0,.28); }
+details.brand.lang-switch > nav ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+details.brand.lang-switch > nav a { display: block; min-height: 40px; line-height: 40px; padding: 0 12px; border-radius: var(--radius-control, 10px); color: var(--text, #f0e9dc); text-decoration: none; font-size: 0.9rem; font-weight: 600; white-space: nowrap; }
+details.brand.lang-switch > nav a:hover, details.brand.lang-switch > nav a:focus-visible { background: rgba(255,255,255,.07); color: var(--text, #f0e9dc); }
+details.brand.lang-switch > nav a[aria-current="true"] { color: var(--text-quiet, #a39a8a); }
+@media (max-width: 480px) { details.brand.lang-switch > nav { right: auto; left: 0; } }

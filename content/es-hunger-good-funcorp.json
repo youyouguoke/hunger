@@ -1,0 +1,168 @@
+{
+  "title": "Good Fun Corp - HUNGER Desarrollador: canales oficiales y contenido de esta guía",
+  "description": "Quién es Good Fun Corp (el desarrollador del hambre), dónde aparecen sus canales y anuncios oficiales, qué hace el sitio oficial en comparación con esta guía y dónde leer las notas del parche.",
+  "h1": "Good Fun Corp: El desarrollador HUNGER, sus canales oficiales y esta guía",
+  "heroText": "Good Fun Corp es el desarrollador del hambre: el estudio detrás de HUNGER, un shooter de extracción PvPvE multijugador en acceso anticipado en Windows desde el 3 de diciembre de 2026. Esta página dice quién es el estudio, dónde publican anuncios sus canales oficiales, qué hace el sitio oficial que esta guía no hace y dónde lee cada actualización. Es una guía para fans no oficial y gratuita, escrita en inglés, y nunca solicita una cuenta.",
+  "ctas": [
+    {
+      "label": "Lea el registro de actualizaciones sobre el hambre",
+      "href": "/updates/",
+      "primary": true
+    },
+    {
+      "label": "Volver a la guía",
+      "href": "/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "who-is-good-fun-corp",
+      "title": "Good Fun Corp: quién es el desarrollador del hambre",
+      "body": "Good Fun Corp — listado en Steam como editor GOOD FUN CORP (Good Fun Corporation Limited): desarrolla y publica HUNGER, que se desbloquea en Steam en Early Access el 3 de diciembre de 2026. La lista Steam solo admite Windows, sin compilación de Mac o Linux, y la página de la tienda está en inglés; no hay ninguna versión de consola en la lista. El desarrollador planifica actualizaciones continuas de contenido y funciones a través de Early Access, razón por la cual este sitio fecha cada dato que publica. Estos conceptos básicos provienen directamente de la página oficial Steam y se verificaron el 2 de diciembre de 2026.",
+      "items": [
+        {
+          "title": "El juego que hace",
+          "body": "HUNGER is a multiplayer extraction RPG: you scavenge a decaying Europe twisted by an unknown Bacterium, run high-risk expeditions, and get out alive with what you found. You can venture alone or in duos or trios, and the Chateau acts as a social hub between runs. PvPvE means two kinds of danger share one map — other player expeditions and the map's own creatures, the Dregs. The [glossary](/glossary/) defines those terms."
+        },
+        {
+          "title": "Cómo les habla a los jugadores",
+          "body": "Good Fun Corp publica el progreso como misivas numeradas. MISSIVE XXII anunció una versión beta abierta gratuita y MISSIVE XXIII, publicado el 27 de noviembre de 2026, lo ejecutó del 27 al 29 de noviembre de 2026 en Steam a través de Solicitud Acceso. Early Access siguió el 3 de diciembre de 2026. La [página de actualizaciones](/updates/) enumera todas las misivas que este sitio ha verificado."
+        },
+        {
+          "title": "Su plan para Early Access",
+          "body": "HUNGER no tiene una mecánica de borrado: lo que ganas y desbloqueas permanece. El progreso va del nivel 1 al 100 a través de misiones, expediciones de supervivencia y un sistema de habilidades. El final del juego se expande en modos distintos PvP y PvE. Todo esto es el marco indicado por el desarrollador y se puede mover con un parche."
+        }
+      ]
+    },
+    {
+      "id": "official-channels",
+      "title": "Canales oficiales de Good Fun Corp y donde aparecen los anuncios.",
+      "body": "Hay tres lugares oficiales de donde puede provenir un anuncio HUNGER, y este sitio observa exactamente esos tres. Ninguna fuente de filtración de terceros está en la lista, a propósito: un rumor que no haya llegado a uno de estos canales aún no es un hecho.",
+      "items": [
+        {
+          "title": "Steam news hub: misivas y notas de parche primero",
+          "body": "[El centro de noticias de Steam para HUNGER](https://store.steampowered.com/news/app/1752080) es donde todas las misivas hasta ahora han aterrizado primero y donde aparecerán las notas del parche Early Access. Si sigues un canal, sigue este."
+        },
+        {
+          "title": "Página de la tienda Steam: marco de lanzamiento y anuncios de lanzamiento",
+          "body": "The [official Steam store page](https://store.steampowered.com/app/1752080/HUNGER/) carries the developer's description of the game, the beta scope and launch announcements. It is the source for the basics in the section above."
+        },
+        {
+          "title": "El propio sitio del desarrollador: playhunger.com",
+          "body": "[playhunger.com](https://playhunger.com/) es el sitio web de Good Fun Corp y contiene un marco de lanzamiento con las palabras del estudio. Completa los tres; no es donde van las notas del parche artículo por artículo."
+        },
+        {
+          "title": "Que no es un canal oficial",
+          "body": "Este sitio. Es una guía de fans no oficial sin afiliación a Good Fun Corp, y tampoco lo son las wikis, videos y foros que la citan. Cuando uno de ellos no está de acuerdo con una misiva en Steam, la misiva gana."
+        }
+      ]
+    },
+    {
+      "id": "official-site-vs-guide",
+      "title": "Qué hace el sitio oficial y qué hace esta guía",
+      "body": "Los dos responden preguntas diferentes. Los canales oficiales te dicen qué está haciendo Good Fun Corp y qué dice que contiene el juego; Esta guía le indica lo que realmente midió el juego cuando se jugó. Utilice el primero para anuncios y el segundo para números.",
+      "table": {
+        "caption": "Canales oficiales versus esta guía",
+        "columns": [
+          "Pregunta",
+          "Canales oficiales (Good Fun Corp)",
+          "esta guía"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "¿Qué cambió en la última actualización?",
+              "La misiva en sí, en el centro de noticias de Steam.",
+              "Una diferencia fechada dentro de las 24 horas, en la [página de actualizaciones](/updates/)"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "¿Cuánto daño hace un arma?",
+              "Sólo encuadre: \"40+ armas\"",
+              "Estadísticas medidas por arma en la [lista de elementos](/items/)"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "¿Qué hace un talento en cada nivel?",
+              "Sólo encuadre: \"Más de 100 talentos\"",
+              "Puertas de nivel y valores actuales en la [página de talentos](/talents/)"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "¿Dónde saqueo y extraigo?",
+              "Se nombran tres mapas.",
+              "Rutas, recuentos de plataformas y 1.782 contenedores contados en la [página de mapas](/maps/)"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "¿Cómo empiezo?",
+              "El tono de la página de la tienda",
+              "The first ten minutes, step by step, in the [beginner's guide](/beginners-guide/)"
+            ],
+            "status": "working"
+          }
+        ]
+      },
+      "items": [
+        {
+          "title": "El estado de lanzamiento, tal como lo plantea el desarrollador.",
+          "body": "Barcos de acceso temprano con 3 mapas, más de 40 armas cuerpo a cuerpo y pólvora negra, más de 100 talentos y el centro social Chateau. Trátelo como una instantánea: cuando una actualización oficial cambia un recuento, la [página de actualizaciones](/updates/) publica la diferencia dentro de las 24 horas."
+        },
+        {
+          "title": "Cómo se verifica esta guía",
+          "body": "Facts are checked by hand against the game and the official channels, each entry carries its source and the date it was observed, and anything not yet checked is marked unconfirmed rather than guessed. The figures on this page were last verified on **December 2, 2026**, against the open-beta build ahead of early access; the [methodology](/methodology/) page shows how every fact is verified."
+        }
+      ]
+    },
+    {
+      "id": "where-to-read-updates",
+      "title": "Dónde leer las notas del parche contra el hambre",
+      "body": "Lea la misiva en el centro de noticias de Steam, luego lea la diferencia aquí. Una misiva le dice lo que pretendía Good Fun Corp; la diferencia le indica qué filas de este sitio se movieron debido a ello.",
+      "items": [
+        {
+          "title": "Paso 1: la misiva, en Steam",
+          "body": "El [centro de noticias Steam](https://store.steampowered.com/news/app/1752080) es la fuente principal y el único lugar donde un cambio es oficial. Una nota de parche publicada en cualquier otro lugar es un rumor hasta que aparece allí."
+        },
+        {
+          "title": "Paso 2: la diferencia fechada, en este sitio",
+          "body": "The [hunger patch notes](/updates/) page lists each missive with what changed, who it affects and when this site re-verified it. A missive that touches loot, regions or anti-cheat re-opens facts here: the row changes, the check date moves, and the diff lands within 24 hours of verification."
+        },
+        {
+          "title": "Qué hacer cuando un número no está de acuerdo",
+          "body": "Trust the diff page over your memory of any guide, this one included. If a page reads strangely after a patch, the [updates page](/updates/) says which facts were re-checked and when."
+        }
+      ]
+    },
+    {
+      "id": "back-to-the-guide",
+      "title": "Volver a la guía",
+      "body": "Ésa es la imagen completa de Good Fun Corp: el desarrollador del hambre, sus tres canales oficiales y la línea entre lo que publica y lo que mide este sitio. A partir de aquí el guía se hace cargo.",
+      "items": [
+        {
+          "title": "[guía HUNGER y libro de hechos](/)",
+          "body": "La página de inicio: conceptos básicos, revisados y fechados, con enlaces a todas las guías del sitio."
+        },
+        {
+          "title": "[Beginner's guide](/beginners-guide/)",
+          "body": "Tus primeros diez minutos en una expedición, paso a paso, con un primer kit barato."
+        },
+        {
+          "title": "[Loadouts](/loadouts/), [talents](/talents/), [items](/items/) and [maps](/maps/)",
+          "body": "Construcciones de hambre listas para copiar, los valores de talento detrás de ellas, estadísticas de elementos medidas y rutas con salidas al alcance."
+        },
+        {
+          "title": "[Hunger updates](/updates/)",
+          "body": "Cada misiva de Good Fun Corp con su diferencia fechada, para que su guía nunca se quede atrás."
+        }
+      ]
+    }
+  ]
+}
