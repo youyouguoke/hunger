@@ -197,7 +197,7 @@
         },
         {
           "title": "Aprende el reloj del hambre",
-          "body": "El hambre agota la resistencia antes de agotar la salud, y un sprint mortal con el estómago vacío termina en el peor momento. Coma antes del sprint, no después: los ritmos de cocina del campamento tenían raciones según el costo."
+          "body": "El hambre agota la resistencia antes de agotar la salud, y un sprint mortal con el estómago vacío termina en el peor momento. Coma antes del sprint, no después."
         },
         {
           "title": "Extraer temprano y feo",
@@ -225,10 +225,6 @@
         {
           "title": "una ganzúa",
           "body": "Lleve consigo algunos: los picos rompen las cerraduras de bronce de la región."
-        },
-        {
-          "title": "Un cuerno de pólvora",
-          "body": "Veinte cargas y funciona como reactivo de elaboración en el momento en que abres una línea Gunsmith."
         }
       ],
       "steps": [

@@ -193,7 +193,7 @@
         },
         {
           "title": "Apprenez l'horloge de la faim",
-          "body": "La faim draine l’endurance avant d’épuiser la santé, et un sprint mort avec un estomac vide se termine au pire moment. Mangez avant le sprint, pas après – la cuisine du camp bat les rations transportées au prix coûtant."
+          "body": "La faim draine l’endurance avant d’épuiser la santé, et un sprint mort avec un estomac vide se termine au pire moment. Mangez avant le sprint, pas après."
         },
         {
           "title": "Extraire tôt et moche",
@@ -221,10 +221,6 @@
         {
           "title": "Un crochetage",
           "body": "Les serrures en bronze sont la plupart de ce qu'un débutant rencontre ; un choix en gère environ dix avant de se casser."
-        },
-        {
-          "title": "Une corne à poudre",
-          "body": "Vingt charges, et il sert également de réactif de fabrication dès que vous ouvrez une ligne Gunsmith."
         }
       ],
       "steps": [

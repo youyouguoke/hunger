@@ -193,7 +193,7 @@
         },
         {
           "title": "Lerne die Hungeruhr",
-          "body": "Hunger zehrt an der Ausdauer, bevor er die Gesundheit raubt, und ein toter Sprint mit leerem Magen endet im schlimmsten Moment. Essen Sie vor dem Sprint, nicht danach – beim Kochen im Camp werden die Rationen nach Kostenvoranschlag berechnet."
+          "body": "Hunger zehrt an der Ausdauer, bevor er die Gesundheit raubt, und ein toter Sprint mit leerem Magen endet im schlimmsten Moment. Essen Sie vor dem Sprint, nicht danach."
         },
         {
           "title": "Früh und hässlich extrahieren",
@@ -221,10 +221,6 @@
         {
           "title": "Ein Dietrich",
           "body": "Bronzeschlösser sind das meiste, was einem Anfänger begegnet; Eine Spitzhacke bearbeitet ungefähr zehn davon, bevor sie zerbricht."
-        },
-        {
-          "title": "Ein Pulverhorn",
-          "body": "Zwanzig Ladungen und es dient gleichzeitig als Herstellungsreagenz, sobald Sie eine Büchsenmacherlinie öffnen."
         }
       ],
       "steps": [

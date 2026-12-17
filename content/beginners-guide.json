@@ -197,7 +197,7 @@
         },
         {
           "title": "Learn the hunger clock",
-          "body": "Hunger drains stamina before it drains health, and a dead sprint on an empty stomach ends at the worst moment. Eat before the sprint, not after it — camp cooking beats carried rations on cost."
+          "body": "Hunger drains stamina before it drains health, and a dead sprint on an empty stomach ends at the worst moment. Eat before the sprint, not after it."
         },
         {
           "title": "Extract early and ugly",
@@ -225,10 +225,6 @@
         {
           "title": "A lockpick",
           "body": "Carry a few: picks break fast on the region's bronze locks."
-        },
-        {
-          "title": "A powder horn",
-          "body": "Twenty charges, and it doubles as a crafting reagent the moment you open a Gunsmith line."
         }
       ],
       "steps": [
