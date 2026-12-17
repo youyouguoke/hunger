@@ -45,7 +45,7 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
 /* Sections: separated by space and tone steps, never by drawn divider lines. */
 .section{padding-block:var(--space-7) var(--space-6)}
 .section h2{font-size:clamp(1.45rem,1.15rem + .9vw,1.8rem);margin:0 0 var(--space-3)}
-.section-lede{color:var(--text-quiet);max-width:var(--measure);margin:0 0 var(--space-5)}
+.section-lede p{margin:0}.section-lede p+p{margin-top:var(--space-3)}.section-lede{color:var(--text-quiet);max-width:var(--measure);margin:0 0 var(--space-5)}
 h1,h2,h3,.lede,.section-lede{text-wrap:balance}p,li{text-wrap:pretty}
 .gallery-band{background:var(--band)}
 
@@ -126,7 +126,6 @@ table.ledger{font-variant-numeric:tabular-nums}
 ul.item-points{margin:var(--space-2) 0 0;padding-left:18px;display:grid;gap:var(--space-1)}
 ul.item-points li{color:var(--text-quiet)}
 .verify-item .item-conclusion{font-weight:400;color:var(--text-quiet);font-size:.95rem}
-.tips-row > .ss-container{padding-inline:clamp(16px,4vw,32px)}
 #main li.marker-row,#main .marker-row span{line-height:1.5}
 .tips-row .section-lede{max-width:none}
 .verify-list p{margin:0;color:var(--text-quiet);font-size:.95rem}
@@ -217,6 +216,8 @@ ul.item-points li{color:var(--text-quiet)}
   .section{padding-block:var(--space-section)}
   .section h2{margin-bottom:var(--space-2)}
   .section-lede{margin-bottom:var(--space-3)}
+ .section-lede p + p{margin-top:var(--space-3)}
+ .section-lede .section-source{font-size:var(--text-sm);color:var(--muted);margin-top:var(--space-2)}
   .toolcard{padding:14px}
   .toolhead{margin-bottom:10px}
 }

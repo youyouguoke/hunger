@@ -14,7 +14,7 @@
     {
       "id": "hunger-guide-direct-answer",
       "title": "Was HUNGER ist: die direkte Antwort",
-      "body": "HUNGER ist GOOD FUN CORPs Multiplayer-Extraktions-Shooter-Rollenspiel aus der Ego-Perspektive. Es erscheint am 3. Dezember 2026 im Early Access auf Steam, und die Steam-Seite unterstützt nur Windows. Der Fortschritt läuft von Stufe 1 bis 100, und du kannst allein, im Duo oder im Trio unterwegs sein.\n\nQuelle: die Steam-Store-Seite, geprüft am 2. Dezember 2026.\n\nEin Beispiel für eine erste Expedition (eine Illustration, kein aufgezeichneter Lauf): Nimm einen Streitkolben, zwei Feldverbände, einen Dietrich und ein Pulverhorn, setze dich in Sarlat Farm ab, plündere die Tröge und Schränke entlang der Hauptstraße und rufe ein Luftschiff, um zu extrahieren, bevor dein Rucksack halb voll ist. Der [Anfängerleitfaden](/beginners-guide/) erklärt die ersten zehn Minuten Schritt für Schritt, und die [Gegenstandsliste](/items/) zeigt für jeden Gegenstand Gewicht und Fundort."
+      "body": "HUNGER ist GOOD FUN CORPs Multiplayer-Extraktions-Shooter-Rollenspiel aus der Ego-Perspektive.\n\nEs erscheint am 3. Dezember 2026 im Early Access auf Steam, und die Steam-Seite unterstützt nur Windows. Der Fortschritt läuft von Stufe 1 bis 100, und du kannst allein, im Duo oder im Trio unterwegs sein.\n\nQuelle: die Steam-Store-Seite, geprüft am 2. Dezember 2026.\n\nEin Beispiel für eine erste Expedition (eine Illustration, kein aufgezeichneter Lauf): Nimm einen Streitkolben, zwei Feldverbände, einen Dietrich und ein Pulverhorn, setze dich in Sarlat Farm ab, plündere die Tröge und Schränke entlang der Hauptstraße und rufe ein Luftschiff, um zu extrahieren, bevor dein Rucksack halb voll ist.\n\nDer [Anfängerleitfaden](/beginners-guide/) erklärt die ersten zehn Minuten Schritt für Schritt, und die [Gegenstandsliste](/items/) zeigt für jeden Gegenstand Gewicht und Fundort."
     },
     {
       "id": "quick-answer",
@@ -389,7 +389,7 @@
       "items": [
         {
           "title": "Handgeprüft, beschafft, datiert",
-          "body": "Jede Zeile wird manuell mit offiziellen Quellen, den Steam-Store-Daten und den eigenen Seiten des Entwicklers verglichen und zeigt den Quelllink und das Datum der Überprüfung an. Nichts wird blind gekratzt."
+          "body": "Jede Zeile wird vor der Veröffentlichung von Hand anhand der Beschreibungen des Spiels geprüft. Nichts wird blind übernommen."
         },
         {
           "title": "Unklare Einträge bleiben gekennzeichnet",
@@ -426,7 +426,6 @@
           "image": {
             "src": "/images/official/steam-screenshot-2.jpg",
             "alt": "HUNGER-Screenshot: Ich-Perspektive von Händen, die einen Streitkolben in einem Waldlager halten",
-            "credit": "GOOD FUN CORP über Steam",
             "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
           }
         },

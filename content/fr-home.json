@@ -14,7 +14,7 @@
     {
       "id": "hunger-guide-direct-answer",
       "title": "Ce qu'est HUNGER : la réponse directe",
-      "body": "HUNGER est le RPG de tir d'extraction multijoueur en vue subjective de GOOD FUN CORP. Il entre en accès anticipé sur Steam le 3 décembre 2026, et la page Steam ne propose que Windows. La progression va du niveau 1 au niveau 100, et vous pouvez partir seul, en duo ou en trio\n\nSource : la page Steam du jeu, vérifiée le 2 décembre 2026.\n\nExemple de première expédition (une illustration, pas une partie enregistrée) : prenez une masse, deux bandages de campagne, un crochet à serrure et une corne à poudre, déployez-vous à Sarlat Farm, fouillez les auges et les placards le long de la route principale et appelez un dirigeable pour extraire avant que votre sac soit à moitié plein. Le [guide du débutant](/beginners-guide/) détaille les dix premières minutes étape par étape, et la [liste des objets](/items/) donne le poids de chaque objet et l'endroit où il tombe."
+      "body": "HUNGER est le RPG de tir d'extraction multijoueur en vue subjective de GOOD FUN CORP.\n\nIl entre en accès anticipé sur Steam le 3 décembre 2026, et la page Steam ne propose que Windows. La progression va du niveau 1 au niveau 100, et vous pouvez partir seul, en duo ou en trio\n\nSource : la page Steam du jeu, vérifiée le 2 décembre 2026.\n\nExemple de première expédition (une illustration, pas une partie enregistrée) : prenez une masse, deux bandages de campagne, un crochet à serrure et une corne à poudre, déployez-vous à Sarlat Farm, fouillez les auges et les placards le long de la route principale et appelez un dirigeable pour extraire avant que votre sac soit à moitié plein.\n\nLe [guide du débutant](/beginners-guide/) détaille les dix premières minutes étape par étape, et la [liste des objets](/items/) donne le poids de chaque objet et l'endroit où il tombe."
     },
     {
       "id": "quick-answer",
@@ -389,7 +389,7 @@
       "items": [
         {
           "title": "Vérifié à la main, sourcé, daté",
-          "body": "Chaque ligne est vérifiée manuellement par rapport aux sources officielles, aux données du magasin Steam et aux propres pages du développeur, et affiche son lien source et la date à laquelle elle a été vérifiée. Rien n'est gratté à l'aveugle."
+          "body": "Chaque ligne est vérifiée à la main à partir des descriptions du jeu avant sa publication. Rien n'est extrait à l'aveugle."
         },
         {
           "title": "Les entrées peu claires restent étiquetées",
@@ -426,7 +426,6 @@
           "image": {
             "src": "/images/official/steam-screenshot-2.jpg",
             "alt": "Capture d'écran HUNGER : vue à la première personne de mains tenant une masse dans un camp forestier",
-            "credit": "GOOD FUN CORP via Steam",
             "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
           }
         },

@@ -96,7 +96,9 @@ function SectionLede({ text }: { text: string }) {
   return (
     <div className="section-lede">
       {paragraphs.map((part, index) => (
-        <p key={index}>{renderCopy(part)}</p>
+        <p key={index} className={/^(Source|Fuente|Quelle)\s*:/.test(part) ? "section-source" : undefined}>
+          {renderCopy(part)}
+        </p>
       ))}
     </div>
   );
