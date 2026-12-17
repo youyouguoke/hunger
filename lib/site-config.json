@@ -52,7 +52,7 @@
           "navLabel": "Updates",
           "translates": "/updates/",
           "lastModified": "2026-12-13",
-          "sourceHash": "0a6237c465062518"
+          "sourceHash": "06ecdd6fa3250c64"
         },
         {
           "path": "/maps/",
@@ -202,7 +202,7 @@
           "navLabel": "Mises à jour",
           "translates": "/updates/",
           "lastModified": "2026-12-14",
-          "sourceHash": "0a6237c465062518"
+          "sourceHash": "06ecdd6fa3250c64"
         },
         {
           "path": "/maps/",
@@ -348,7 +348,8 @@
           "index": true,
           "navLabel": "Actualizaciones",
           "translates": "/updates/",
-          "lastModified": "2026-12-17"
+          "lastModified": "2026-12-17",
+          "sourceHash": "06ecdd6fa3250c64"
         },
         {
           "path": "/maps/",

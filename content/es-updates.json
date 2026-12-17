@@ -83,7 +83,7 @@
     {
       "id": "how-missives-work",
       "title": "Cómo leer una entrada de versión y cómo este sitio la vuelve a verificar",
-      "body": "Each entry in the hunger patch notes below says what changed, who it affects, and when we re-verified it. Good Fun Corp publishes progress as numbered missives; a missive that touches loot, regions or anti-cheat re-opens facts on this site: the row changes, the check date moves, and the diff lands in this log the same day we can verify it. Rumoured changes wait until they are true in the build, and the home page's fact ledger moves with it, because both read the same data.\n\nThe Early Access hunger update on December 3, 2026 is the next dated entry. What it changes beyond the release state is **unconfirmed** until the developer posts it.\n\nGood Fun Corp publishes progress as numbered missives; MISSIVE XXIII ran the open beta from November 27 to 29, 2026 — free on Steam through request access — and Early Access follows on December 3, 2026. A missive that touches loot, regions or anti-cheat re-opens facts on this site: the row changes, the check date moves, and the diff lands in the log above the same day we can verify it. When a so-called shortcut would touch loot or anti-cheat, our [cheats & shortcuts page](/cheats/) sorts what actually works from what gets you banned. For everything else players try — the settings, routes and console questions — our [hunger cheats](/cheats/) page keeps the working ones apart from the bannable ones.",
+      "body": "Each entry in the hunger patch notes below says what changed, who it affects, and when we re-verified it. Good Fun Corp publishes progress as numbered missives; a missive that touches loot, regions or anti-cheat re-opens facts on this site: the row changes, the check date moves, and the diff lands in this log the same day we can verify it. Rumoured changes wait until they are true in the build, and the home page's fact ledger moves with it, because both read the same data.\n\nThe Early Access hunger update on December 3, 2026 is the next dated entry. What it changes beyond the release state is **unconfirmed** until the developer posts it.\n\nGood Fun Corp publishes progress as numbered missives; MISSIVE XXIII ran the open beta from November 27 to 29, 2026 — free on Steam through request access — and Early Access follows on December 3, 2026. A missive that touches loot, regions or anti-cheat re-opens facts on this site: the row changes, the check date moves, and the diff lands in the log above the same day we can verify it. When a so-called shortcut would touch loot or anti-cheat, our [cheats & shortcuts page](/es/cheats/) sorts what actually works from what gets you banned. For everything else players try — the settings, routes and console questions — our [hunger cheats](/cheats/) page keeps the working ones apart from the bannable ones.",
       "items": [
         {
           "title": "Aquí solo llegan las diferencias verificadas",
@@ -117,6 +117,11 @@
           "body": "Contenedores y puntos de extracción por región, como se indicó en la versión beta."
         }
       ]
+    },
+    {
+      "id": "other-names-for-this-page",
+      "title": "Otros nombres para esta página",
+      "body": "Los jugadores también buscan «hunger update», «hunger patch notes» y «hunger changelog»: esta página es el índice de notas de parche versión por versión, con la más reciente primero. Para preguntas sobre trucos, consulta la [página de trucos de HUNGER](/es/cheats/)."
     }
   ],
   "faq": [

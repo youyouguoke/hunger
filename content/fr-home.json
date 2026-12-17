@@ -12,6 +12,11 @@
   ],
   "sections": [
     {
+      "id": "hunger-guide-direct-answer",
+      "title": "Ce qu'est HUNGER : la réponse directe",
+      "body": "HUNGER est le RPG de tir d'extraction multijoueur en vue subjective de GOOD FUN CORP. Il entre en accès anticipé sur Steam le 3 décembre 2026, et la page Steam ne propose que Windows. La progression va du niveau 1 au niveau 100, et vous pouvez partir seul, en duo ou en trio. Source : la page Steam du jeu, vérifiée le 2 décembre 2026.\n\nExemple de première expédition (une illustration, pas une partie enregistrée) : prenez une masse, deux bandages de campagne, un crochet à serrure et une corne à poudre, déployez-vous à Sarlat Farm, fouillez les auges et les placards le long de la route principale et appelez un dirigeable pour extraire avant que votre sac soit à moitié plein. Le [guide du débutant](/beginners-guide/) détaille les dix premières minutes étape par étape, et la [liste des objets](/items/) donne le poids de chaque objet et l'endroit où il tombe."
+    },
+    {
       "id": "quick-answer",
       "title": "Réponses rapides sur HUNGER",
       "body": "Vous êtes nouveau dans le jeu ou vous décidez d'acheter ? Ce sont les bases, directement issues de la page officielle Steam, chacune vérifiée le 2 décembre 2026.",
