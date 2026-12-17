@@ -1,0 +1,142 @@
+{
+  "title": "Glosario HUNGER: todos los términos en palabras sencillas (no oficial)",
+  "description": "Definiciones sencillas de cada término HUNGER que encontrará en guías y notas de parches: extracción, borrado, niveles, recarga y más. Guía de fans no oficial, con fecha de consulta.",
+  "h1": "Glosario HUNGER: cada término, en palabras sencillas",
+  "heroText": "Cada término que utilizan las guías de este sitio, definido en una oración simple cada uno, en orden alfabético. Cada entrada enlaza con la página que cubre el término en profundidad, y cualquier cambio en una misiva reciente se marca para que nunca aprenda una definición obsoleta. Consultado por última vez el 2 de diciembre de 2026.",
+  "ctas": [
+    {
+      "label": "Explorar la lista de artículos",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Lea la guía para principiantes",
+      "href": "/beginners-guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-use",
+      "title": "Cómo utilizar este glosario",
+      "body": "Las entradas se encuentran en orden alfabético, agrupadas por letra para que pueda escanearlas o saltar directamente a una letra a mitad de la sesión. Cada entrada es una definición simple más un único enlace a la página que cubre el término en profundidad: los términos de extracción y mapas conducen a la página de mapas, los términos de elementos y armas a la lista de elementos, los términos de talentos a la página de talentos, los términos de juego principales a la guía para principiantes y los términos de notas de parche a la página de actualizaciones. Si una definición depende de números que cambiaron en un parche reciente, la entrada lo dice y señala la entrada de actualizaciones en lugar de citar números que pueden ser ya antiguos. Si eres completamente nuevo en el juego, [Good Fun Corp: the HUNGER desarrollador y sus canales oficiales](/hunger-good-funcorp/) nombra al desarrollador, sus canales oficiales y dónde aparecen las notas del parche, antes de sumergirte en términos individuales."
+    },
+    {
+      "id": "a-c",
+      "title": "A–C",
+      "body": "",
+      "items": [
+        {
+          "title": "Dólar y pelota",
+          "body": "Una carga de avancarga que dispara una bola grande junto con un puñado de perdigones, intercambiando precisión por una dispersión que perdona una puntería inestable. Las armas que lo usan y lo que cuesta por disparo se encuentran en la página de elementos."
+        },
+        {
+          "title": "Chateau",
+          "body": "Tu base de operaciones entre expediciones, donde viven el equipo almacenado, las líneas de elaboración y el progreso. Nada de lo que construyas allí se irá contigo en una incursión, y nada de lo que pierdas en una incursión lo tocará. El tutorial del primer día lo cubre en la guía para principiantes."
+        }
+      ]
+    },
+    {
+      "id": "d-e",
+      "title": "D–E",
+      "body": "",
+      "items": [
+        {
+          "title": "dirigible",
+          "body": "La aeronave que llamas para extraerla. Al llamar a uno, se inicia una cuenta regresiva que todos los jugadores en el mapa pueden ver, lo que hace que la plataforma de aterrizaje sea el lugar más disputado en cualquier región. Las ubicaciones de los pads y los recuentos por región se encuentran en la página de mapas."
+        },
+        {
+          "title": "Dregs",
+          "body": "Los enemigos comunes del mapa: lentos, débiles solos, peligrosos en grupo y propensos a provocar hemorragias leves. Las regiones que frecuentan y la rapidez con la que reaparecen se encuentran en la página de mapas."
+        },
+        {
+          "title": "Alcance efectivo",
+          "body": "Hasta qué punto un arma todavía causa todo el daño antes de que los números bajen. Más allá de eso, estás gastando pólvora en plink. Modificado en una misiva reciente: las distancias actuales por arma están en la entrada de actualizaciones y las tablas por arma están en la página de elementos."
+        },
+        {
+          "title": "Extracción",
+          "body": "Dejar con vida una expedición con tu mochila, llamando a un dirigible en una plataforma. Muere primero y la manada desaparecerá; extrae primero y se banca. La ubicación de las almohadillas se encuentra en la página de mapas, y el hábito de extraerlas temprano se trata en la guía para principiantes."
+        }
+      ]
+    },
+    {
+      "id": "f-l",
+      "title": "F–L",
+      "body": "",
+      "items": [
+        {
+          "title": "Fougasse",
+          "body": "Una trampa explosiva improvisada enterrada en el suelo: colócala en un camino y te preparará la emboscada. La receta y el daño se encuentran en la página de artículos."
+        },
+        {
+          "title": "Viviendo",
+          "body": "Uno de los seis personajes jugables, cada uno con profesiones iniciales y voz. The Living establece tu primera línea de elaboración más que tu estilo de combate; La elección se explica en la guía para principiantes."
+        }
+      ]
+    },
+    {
+      "id": "m-p",
+      "title": "M–P",
+      "body": "",
+      "items": [
+        {
+          "title": "misiva",
+          "body": "El propio nombre del juego para una nota oficial del parche. Cuando llega una misiva, este sitio vuelve a verificar las páginas afectadas y publica la diferencia dentro de un día; ese registro se encuentra en la página de actualizaciones."
+        },
+        {
+          "title": "Cuerno de pólvora",
+          "body": "Un contenedor de cargas de pólvora que alimenta tus armas de fuego y funciona como reactivo de elaboración una vez que abres una línea Gunsmith. Las estadísticas y usos están en la página de elementos."
+        }
+      ]
+    },
+    {
+      "id": "r-t",
+      "title": "R–T",
+      "body": "",
+      "items": [
+        {
+          "title": "rareza",
+          "body": "La cualidad con bandas de color de un artículo, desde lo común hacia arriba. La rareza indica lo difícil que es encontrar un artículo, no si vale la pena llevarlo consigo; ese veredicto está en la página de artículos."
+        },
+        {
+          "title": "recargar",
+          "body": "El tiempo y la animación que se necesitan para tener un arma de fuego lista para disparar nuevamente. Modificado en una misiva reciente: los tiempos actualizados se encuentran en la entrada de actualizaciones y las cifras por arma se encuentran en la página de elementos."
+        },
+        {
+          "title": "Talento",
+          "body": "Una mejora permanente del personaje que sobrevive a la muerte y que se obtiene jugando. Lo que sobrevive a una limpieza y lo que no se detalla en la página de talentos."
+        },
+        {
+          "title": "Nivel",
+          "body": "El rango de un artículo o receta dentro de su rango de rareza: una forma de decir \"mejor común\" o \"mejor poco común\" sin enumerar todas las estadísticas. Las tablas de estadísticas completas por nivel se encuentran en la página de elementos."
+        }
+      ]
+    },
+    {
+      "id": "u-w",
+      "title": "U–W",
+      "body": "",
+      "items": [
+        {
+          "title": "limpiar",
+          "body": "Un reinicio, anunciado en una misiva, que borra parte o todo el progreso del jugador cuando aterriza. Lo que toma y lo que ahorra una limpieza se registra en la página de actualizaciones, y lo que sobrevive a una muerte normal está en la página de talentos."
+        }
+      ]
+    },
+    {
+      "id": "checked",
+      "title": "Última revisión y dónde se encuentra esta guía",
+      "body": "Cada definición de esta página se verificó con la versión actual y las misivas oficiales del 2 de diciembre de 2026, y la página obtiene una nueva fecha de verificación después de cada parche que toca un término. HUNGER es una marca comercial de su desarrollador; Esta es una guía no oficial para fanáticos sin afiliación, respaldo o participación por parte de ellos."
+    },
+    {
+      "id": "corrections",
+      "title": "¿Te falta un término?",
+      "body": "Las notas de parche se mueven más rápido que los diccionarios. Si una misiva utiliza una palabra que este glosario no define, envíela a través de la página de contacto y será definida y revisada en la siguiente pasada."
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Por qué algunas entradas dicen \"cambiado en una misiva reciente\" en lugar de dar los números?",
+      "answer": "Porque citar un número en un glosario garantiza que quede obsoleto. La entrada enlaza con la página de actualizaciones, donde se verificó la diferencia un día después del parche, y la página profunda contiene las cifras actuales con su propia fecha de verificación."
+    }
+  ]
+}

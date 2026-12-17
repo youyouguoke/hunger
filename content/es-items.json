@@ -1,0 +1,142 @@
+{
+  "title": "HUNGER Lista de armas y artículos: estadísticas, valor y ubicaciones",
+  "description": "Cada arma y artículo HUNGER con daño, velocidad de disparo, rareza y dónde cae, además de un veredicto de \"tráelo o déjalo\" para 25 artículos verificados en beta abierta.",
+  "h1": "HUNGER Lista de artículos y armas",
+  "eyebrow": "Versión beta abierta · 25 artículos verificados · última revisión el 1 de diciembre de 2026",
+  "heroText": "Veinticinco elementos de la versión beta abierta, cada uno con sus estadísticas, su receta de elaboración, los contenedores y puntos de referencia de donde proviene, y un veredicto honesto: tráelo o déjalo. La versión beta incluye más de cuarenta armas; el resto sube aquí mientras las verificamos, no antes.",
+  "ctas": [
+    {
+      "label": "buscar en la mesa",
+      "href": "#explorer",
+      "primary": true
+    },
+    {
+      "label": "Cómo verificamos un artículo",
+      "href": "/methodology/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "verdicts",
+      "title": "Cómo funciona el veredicto de permanencia",
+      "body": "One of three words per item: Bring it, Situational, or Skip it — judged for a solo expedition in the current build, not for a squad or a loadout simulator. The verdict is opinion and is written as one; the stats, recipes and container counts beside it are measurements. Once a verdict tells you what is worth carrying, the [HUNGER Loadouts Guide](/loadouts/) assembles those verdicts into full kits for every playstyle. Terms the verdicts lean on, such as [fougasse](/items/fougasse/) and wipe, are each explained in plain words on the [glossary](/glossary/). The crafting side of the same question — what each Living's professions unlock and when the line pays for itself — is the [professions guide](/professions/)'s subject.",
+      "items": [
+        {
+          "title": "Tráelo",
+          "body": "Gana un espacio en una ejecución normal en esta versión. No es el mejor artículo posible: el que paga por su espacio."
+        },
+        {
+          "title": "situacional",
+          "body": "Fuerte en condiciones determinadas (una región, una mazmorra, un plan Bruto) y peso muerto fuera de ellas. La condición siempre está escrita."
+        },
+        {
+          "title": "Saltarlo",
+          "body": "Superado por algo más barato o más ligero en el mismo espacio. Cuando una misiva cambia eso, el veredicto del artículo cambia con una nueva fecha de verificación."
+        }
+      ]
+    },
+    {
+      "id": "container-share",
+      "title": "Qué significa la proporción por región",
+      "body": "Each item page lists the container kinds it can appear in and counts how many stand in each region: a flintlock pistol eligible in chests, racks and desks is eligible in 631 of Sarlat Farm's 1,782 containers — where loot volume lives, never a drop chance. Racks and chests lean hardware such as an [armour plate](/items/armour-plate/), cupboards and desks lean medicine such as [comfrey salve](/items/comfrey-salve/), troughs and crates lean materials such as the [iron ingot](/items/iron-ingot/); the ten-kind counts per region are on the [maps page](/maps/), and [the methodology](/methodology/) holds the no-percentages rule."
+    },
+    {
+      "id": "item-stats",
+      "title": "Leyendo las estadísticas del artículo",
+      "body": "Every weapon page shows the same stat rows so the numbers compare across the table. Damage is the base hit of one shot. Effective range is the distance at which the ball still lands as written — measured on our test runs, not copied from a tooltip. Reload is the full reload from empty. All three come from the open-beta test sessions of November 27–29, 2026; a number we could only confirm second-hand stays marked unconfirmed in the table. A [fougasse charge](/items/fougasse/) is read by its blast radius, an [armour plate](/items/armour-plate/) by its protection rows — the same rows that decide whether a [buff coat](/items/buff-coat/) is the lighter pick. We never use trainers or memory editors to fill in a stat: the [cheats & shortcuts page](/cheats/) explains why, and what EAC actually watches for."
+    },
+    {
+      "id": "weapon-families",
+      "title": "Familias de armas de un vistazo",
+      "body": "The hunger game weapons on this site fall into five families, and the family tells you which stats are worth comparing: reload and rate of fire for guns, swing time for melee, blast radius for traps. Every name in the table opens that weapon's own page. Once you have picked a gun, the [hunger talents](/talents/) show which nodes feed it, and the [hunger builds](/loadouts/) pair it with a full kit."
+    },
+    {
+      "id": "stat-comparison",
+      "title": "Tabla comparativa de daños, cadencia de fuego y alcance.",
+      "body": "Esta es la tabla completa de estadísticas de armas del hambre, creada a partir del mismo compendio que busca el filtro anterior, por lo que un número corregido mueve ambas a la vez. La velocidad de disparo es de disparos sostenidos por minuto con recargas contadas; El alcance es el alcance efectivo para armas de fuego y el alcance para cuerpo a cuerpo."
+    },
+    {
+      "id": "ammo-reloading",
+      "title": "Munición y recarga",
+      "body": "Todas las armas de fuego aquí son de avancarga, excepto la Bélier, por lo que la recarga es la estadística que decide las peleas: la pistola de chispa se recarga en 6,5 segundos, el mosquete Charleville en 8,2. Una [Bolsa de perdigones redondos](/items/round-shot/) contiene doce bolas para cualquier ánima lisa de 0,4 kg; [Buck & Ball](/items/buck-and-ball/) carga una bola más tres perdigones y amortiza en un radio de seis metros. Un [Cuerno de pólvora](/items/powder-horn/) es a la vez la carga y un reactivo de elaboración, por lo que aparece en casi todas las recetas de armas. La lista de armas del juego del hambre indica que las cifras de Bélier no están confirmadas; su cargador de 60 rondas y 706 disparos por minuto provienen de informes beta del final del juego, no de nuestras propias pruebas."
+    },
+    {
+      "id": "first-raid-weapons",
+      "title": "Qué armas llevar en tu primera incursión",
+      "body": "Take a [Flintlock Pistol](/items/flintlock-pistol/) and a [Mace](/items/mace/), both Common and both marked Bring it. The mace needs no powder and staggers a Dreg out of its lunge; the pistol answers a lone enemy at close range. Two round shot pouches cover a full extraction loop. Leave the [Blunderbuss](/items/blunderbuss/) and the [Charleville Musket](/items/charleville-musket/) for later raids: the first is useless past six metres, the second needs a Gunsmith at level 120. The [hunger game beginners guide](/beginners-guide/) lays out the rest of the five slots."
+    },
+    {
+      "id": "drops-vs-loot",
+      "title": "Gotas enemigas vs botín mundial",
+      "body": "Las columnas de contenedores en cada página de artículos son botines mundiales: cofres, estantes, escritorios y los otros siete tipos que contó la encuesta, región por región. Son recuentos de contenedores que pueden contener un artículo, nunca una posibilidad de caída: el juego no publica tarifas. Lo que un enemigo arroja cuando cae es una cuestión aparte, y el sitio no tiene una tabla de caída por enemigo confirmada; Qué armas llevan Dregs, Waifs o Brutes no están confirmadas aquí.\n\nLa regla práctica que respaldan los datos: el hardware se inclina hacia estantes y cofres, las municiones hacia cajas y carteras. Entonces, el arma que deseas es un tipo de contenedor al que dirigirte, y las filas de dónde encontrarla en su propia página nombran los lugares."
+    },
+    {
+      "id": "weapon-pages",
+      "title": "Páginas de armas individuales",
+      "body": "Each hunger game weapon has its own page with its stats, recipe, the regions and named places it was found, and a worth-carrying verdict. Two are written as guides in their own right: the [Charleville Musket](/items/charleville-musket/) against the flintlock pistol, the [Fougasse Charge](/items/fougasse/) against round shot, and the [buff coat](/items/buff-coat/) against other armour. To reach any of them, filter the [item table](/items/#explorer) by weapon family, compare the stats, and open the row."
+    },
+    {
+      "id": "sources",
+      "title": "Fuentes de esta página",
+      "body": "El comportamiento de los elementos se mide en la versión beta abierta durante su ejecución del 27 al 29 de noviembre; La página de la tienda es la fuente de lo que se envía en la versión beta.",
+      "table": {
+        "columns": [
+          "Fuente",
+          "Utilizado para",
+          "Comprobado"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Página de la tienda Steam - Good Fun Corp",
+              "Alcance beta, arma y encuadre de profesión.",
+              "2 de diciembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
+          },
+          {
+            "cells": [
+              "Nuestras pruebas beta abiertas",
+              "Todas las estadísticas, recetas y hallazgos de contenedores en la tabla",
+              "27 al 29 de noviembre de 2026"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://hungergameguide.com/methodology/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuántos artículos hay en HUNGER en el momento del lanzamiento?",
+      "answer": "El lanzamiento Early Access el 3 de diciembre de 2026 envía más de cuarenta armas junto con herramientas, medicinas y materiales. Este compendio contiene los veinticinco que hemos verificado en la beta abierta; el resto llega medido, no como marcadores de posición."
+    },
+    {
+      "question": "¿Vale la pena llevarse la pistola de chispa?",
+      "answer": "Al principio, sí: es daño gratuito sin inversión en pólvora, y la respuesta completa con sus estadísticas, recetas y recuentos de contenedores por región está en su página."
+    },
+    {
+      "question": "¿Puedo crear en lugar de botín?",
+      "answer": "En su mayoría, sí, una vez que se abre una línea Gunsmith o Artificer: cada receta en el compendio enumera su estación, su nivel de habilidad y sus materiales con enlaces."
+    },
+    {
+      "question": "¿Dónde puedo consultar las estadísticas de un artículo?",
+      "answer": "Cada página de elemento en la tabla contiene sus filas de estadísticas completas junto con su receta de elaboración y el recuento de contenedores por región, cada uno con la fecha en que lo medimos por última vez."
+    },
+    {
+      "question": "¿Qué estadísticas de elementos son más importantes?",
+      "answer": "El daño primero, la recarga en segundo lugar, el alcance efectivo en tercer lugar: un arma de alto daño que pasas la mayor parte de una pelea recargando pierde frente a una de daño medio que vuelve a estar lista rápidamente. El veredicto sobre el valor de cada página compara los tres con el costo de la pólvora y el peso de transporte."
+    }
+  ],
+  "schema": {
+    "type": "SoftwareApplication",
+    "name": "HUNGER Items & Weapons List",
+    "applicationCategory": "guía del juego",
+    "about": "HUNGER compendio de artículos: estadísticas, recetas, dónde encontrar cada artículo, veredictos que vale la pena llevar"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "title": "Equipamiento HUNGER: kits de armas y talentos por estilo de juego",
+  "description": "Explicación de las configuraciones del hambre: tres configuraciones del hambre listas para copiar, las opciones de construcción del hambre cuerpo a cuerpo, a distancia, de saqueo y de supervivencia con selecciones de talentos y elementos, y cómo cada uno se combina con profesiones y mapas.",
+  "h1": "HUNGER Guía de equipamiento: kits para cada estilo de juego",
+  "lastCheckedAt": "2026-12-02",
+  "heroText": "Una acumulación de hambre consta de cuatro decisiones: origen, talentos, equipo y mochila. Las cuatro compilaciones a continuación nombran los nodos de talentos reales y los elementos reales de cada uno, y los tres kits posteriores están listos para copiar. Todo está verificado y fechado con respecto a la versión beta abierta; cuando una misiva cambia los números, la página de actualizaciones nombra la diferencia y estas versiones del juego del hambre se vuelven a seleccionar.",
+  "ctas": [
+    {
+      "label": "Abrir la lista de artículos",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "Consultar valores de talento",
+      "href": "/talents/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "direct-answer",
+      "anchors": [
+        "kits-at-a-glance"
+      ],
+      "title": "La respuesta directa: tres construcciones de hambre que puedes copiar tal como están",
+      "body": "Estas son las tres cargas de hambre que respalda esta página. Cada una es una configuración completa del hambre (arma, curación, utilidad y línea de talentos para gastar) escrita para que puedas copiarla antes de tu próxima expedición y leer el razonamiento después. Las cuatro configuraciones de hambre detalladas más abajo (cuerpo a cuerpo, a distancia, saqueo y supervivencia) explican cómo se hacen esas elecciones.",
+      "table": {
+        "columns": [
+          "construir",
+          "arma",
+          "Curación",
+          "Utilidad",
+          "Talentos",
+          "Hecho para"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Kit de inicio barato",
+              "maza",
+              "Dos vendajes de campo.",
+              "Ganzúa, cuerno de pólvora",
+              "Primera elección en la línea de resistencia.",
+              "Una primera extracción en Sarlat Farm"
+            ]
+          },
+          {
+            "cells": [
+              "Solo cauteloso",
+              "pistola de chispa",
+              "Vendajes de campo",
+              "Comidas de campamento cocinadas",
+              "La línea de resistencia",
+              "Llegar vivo a una plataforma de dirigible lejana"
+            ]
+          },
+          {
+            "cells": [
+              "Empuje agresivo",
+              "Pistola de chispa, luego maza",
+              "Vendajes de campo",
+              "—",
+              "Talentos de resistencia",
+              "Cazando PvP en tus propios términos"
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "title": "El kit de inicio barato",
+          "body": "Este es el kit para la expedición uno en Sarlat Farm. Si la carrera en sí es nueva para usted, la [guía para principiantes](/beginners-guide/) recorre la noche paso a paso; Esta sección sólo discute la lista de compras. Si es tu primera vez, sigue la [guía para principiantes del juego del hambre](/beginners-guide/) paso a paso y mantén un [vendaje de campo](/items/field-bandage/) a mano para los sangrados leves Dregs. Cada artículo aquí es equipo común o poco común, que es el punto: un kit que puedes pagar el doble es un kit del que realmente puedes aprender. ¿Quieres una primaria diferente antes de copiarla? La lista de [armas del juego del hambre](/items/) compara cada arma de fuego y arma cuerpo a cuerpo con sus estadísticas, y cada entrada de munición en la descripción general de [armas del hambre](/items/) dice qué arma soporta qué carga.\n\n**Arma: la [maza](/items/mace/)** — Nunca se queda sin pólvora, lo que significa que tu única arma nunca es un espacio gastado. En Sarlat, donde el Dregs reaparece lo suficientemente lento como para caminar, todo lo que necesita una primera extracción es un arma cuerpo a cuerpo confiable.\n\n**Curación: dos [vendas de campo](/items/field-bandage/)**: Treinta y cinco de salud en cuatro segundos cada uno, y detienen hemorragias leves, que es lo que realmente hace el Dregs. Dos es el piso para correr donde planeas que te toquen.\n\n**Utilidad: una [ganzúa](/items/lockpick/) y un [bocina de pólvora](/items/powder-horn/)** — Las cerraduras de bronce son la mayor parte de lo que un principiante encuentra, y una ganzúa maneja aproximadamente diez de ellas antes de que se rompan. La bocina lleva veinte cargas y funciona como reactivo en el momento en que abres una línea Gunsmith: utilidad ahora, progreso después.\n\n**Talento: la primera elección en la línea de resistencia ([talentos del hambre](/talents/))** — Tu plan de supervivencia en una primera carrera se aleja, y alejarse es una factura de resistencia. Tome el talento inicial de la línea de resistencia antes que nada más inteligente: su valor actual aparece en su página."
+        },
+        {
+          "title": "La cautelosa carga de extracción en solitario",
+          "body": "This kit is for the player who never wants the fight — only the exit. Its logic is borrowed straight from the beginner's guide: extract early, bank the run, and treat every confrontation as a cost. A called dirigible pad shows a countdown to every player on the map, so the pad is the most dangerous spot for about a minute before touchdown — which means your real weapon is the legs to arrive from far away, late.\n\n**Weapon: the [flintlock pistol](/items/flintlock-pistol/)** — You carry it hoping never to fire it. A single shot toward a fight you are declining is often the entire argument, and range is the one thing that lets an argument end before it becomes a fight. Nothing else in a cautious kit does that job.\n\n**Healing: field bandages** — The same bandages as the starter kit, carried in the same spirit — for the Dregs you failed to out-walk. A cautious player meets fewer fights, so the bandages are insurance, not a plan.\n\n**Food: cooked camp meals** — Hunger drains stamina before it drains health, and a dead sprint on an empty stomach ends at the worst moment. Cook at camp before you set out: camp cooking beats carried rations on cost, and a cautious run is mostly running.\n\n**Talents: the stamina line ([hunger talents](/talents/))** — The entire kit is arithmetic about distance — how far the next pad is, how much sprint you have left. Stamina talents raise the budget every other decision spends from. Region-by-region pad counts, so you can plan a route with backups, sit on the [maps page](/maps/)."
+        },
+        {
+          "title": "La carga de empuje agresiva",
+          "body": "This kit is for the player who treats other expeditions as loot with legs. The difference from the cautious kit is not more firepower — it is the same two weapons arranged as an opening and a finish, and talents that serve the chase.\n\n**Opener: the [flintlock pistol](/items/flintlock-pistol/)** — The hunter chooses when the fight starts, and starting it at range is what lets you choose. The pistol is your initiative: fire first, from the distance you want, before the other pack is arranged.\n\n**Finisher: the [mace](/items/mace/)** — Fights close to melee, and the mace is already in your hands when they do. It finishes what the pistol starts without asking your powder supply for permission — which matters on the third fight of a run, not the first.\n\n**Healing: field bandages** — A pusher meets more fights, so the bandages stop being insurance and become a consumable. Pack them the way a cautious player packs lockpicks: expecting to use them all.\n\n**Talents: the [hunger talents](/talents/) that fund a sprint, not a longer one** — Before you add a point to the pool, check what one dive costs you in a real fight. If a sprint to the next pad leaves you too winded to swing, the pool is the wrong place to spend; if you arrive with half of it left, the stamina line is not where your next point goes. Whether the fight goes your way or badly, the stamina line decides whether you finish it or watch it walk away — current values on each talent's page."
+        },
+        {
+          "title": "Kit de inicio económico: para una primera extracción",
+          "body": "Maza, dos vendas de campo, ganzúa, cuerno de pólvora y un talento de la línea de resistencia. Construido para costar casi nada y perder casi nada."
+        },
+        {
+          "title": "Solo cauteloso: para jugadores que evitan las peleas",
+          "body": "Pistola de chispa, vendas de campaña, comida de campamento cocinada y talentos que estiran las piernas. Todo el kit consiste en llegar con vida a una plataforma de dirigible lejana."
+        },
+        {
+          "title": "Empuje agresivo: para jugadores que cazan PvP",
+          "body": "Pistola de chispa para abrir, maza para cerrar, vendas de campo y talentos de resistencia. Creado para iniciar peleas en tus términos y terminarlas a pie."
+        }
+      ]
+    },
+    {
+      "id": "melee-brawler-build",
+      "anchors": [
+        "starter-kit"
+      ],
+      "title": "Creación de hambre cuerpo a cuerpo: selecciones de talentos y elementos",
+      "body": "Para el jugador que quiere que las peleas terminen en un solo intercambio. Rama principal Marcial, sumérgete en Fisiología para que el intercambio no te acabe.",
+      "items": [
+        {
+          "title": "Points: Martial — [Heavy Hand](/talents/), [Butcher's Rhythm](/talents/), [Skull Cracker](/talents/), [Boot Knife](/talents/)",
+          "body": "Heavy Hand (nivel 1, daño cuerpo a cuerpo +6%) abre la cadena; Butcher's Rhythm (nivel 2) hace el tercer swing +15%; Skull Cracker (nivel 3) agrega +10% de escalonamiento a la maza; Boot Knife (nivel 3) agrega +25 de daño a los enemigos escalonados. La maza ya se tambalea en 40, por lo que Skull Cracker y Boot Knife se compensan mutuamente. Niveles más profundos: Implacable (nivel 5, grupo de resistencia +20) y Killing Word (nivel 7, una muerte cuerpo a cuerpo reembolsa su costo de resistencia)."
+        },
+        {
+          "title": "Puntos: Fisiología: sangre espesa, comida abundante, firmeza en el campo",
+          "body": "Thick Blood (nivel 1) reduce el sangrado de las garrapatas en un 10%, Hearty Meal (nivel 1) agrega 10 de salud máxima y Field Staunch (nivel 2) hace que los vendajes actúen 1 s más rápido. Un luchador se toca más que nadie, por lo que los primeros tres nodos de Fisiología son el seguro más barato del árbol."
+        },
+        {
+          "title": "Armas: la maza, el hacha de abordaje, el sable",
+          "body": "La [maza](/items/mace/) es el núcleo de la construcción (30 de daño, 40 de tambaleo, 1,3 s de swing). El [hacha de abordaje](/items/boarding-axe/) es la opción pesada (42 de daño) y astilla una puerta en 3 golpes; El [sable de caballería](/items/cavalry-sabre/) intercambia tambaleo por velocidad (38 de daño, 1,1 s de movimiento) y se combina con Fencing Drill, que reduce el coste de resistencia de su ataque cargado en un 15 %."
+        },
+        {
+          "title": "Equipo y paquete",
+          "body": "Los vendajes de campo son un consumible aquí, no un seguro: [los vendajes de campo](/items/field-bandage/) curan 35 HP en 4 s y detienen hemorragias leves. Lleva la maza como única arma y el resto del paquete es espacio para botín."
+        }
+      ]
+    },
+    {
+      "id": "black-powder-build",
+      "anchors": [
+        "aggressive-push"
+      ],
+      "title": "Construcción de hambre a distancia: selecciones de talentos y elementos",
+      "body": "Para el jugador que inicia peleas a distancia. Armas de la rama principal; La cuestión del equipo es principalmente cuánta pólvora puedes llevar.",
+      "items": [
+        {
+          "title": "Points: Arms — [Oiled Lock](/talents/), [Powder Discipline](/talents/), [Fast Ram](/talents/), [Buckshot Placement](/talents/)",
+          "body": "Oiled Lock (nivel 1, recarga +8%) y Fast Ram (nivel 2, recarga de mosquete −10%) acortan las recargas largas; Powder Discipline (nivel 2) corta la neblina de pólvora negra en un 20% para que tu propio disparo no te cegue en el interior; La colocación de perdigones (nivel 4) ajusta la dispersión de los perdigones en un 15% para el trabuco. Más profundo: Ramrod Speed ​​(nivel 5, todas las recargas +15%), Nock Full (nivel 6, las bolsas de munición contienen +4 disparos) y Gunsmith's Hand (nivel 6, las recetas de armero cuestan un 10% menos)."
+        },
+        {
+          "title": "Puntos: Supervivencia - Powder Press y Field Chemist",
+          "body": "Powder Press (tier 4, powder crafting +1 yield) stretches a [saltpeter](/items/saltpeter/) supply into more charges; Field Chemist (tier 3, salve crafting +1 yield) keeps the healing coming from gathered comfrey. Both are on the [talents page](/talents/)."
+        },
+        {
+          "title": "Pólvora y armas de fuego",
+          "body": "La [pistola de chispa](/items/flintlock-pistol/) (22 de daño, 15 m de alcance efectivo, 6,5 s de recarga) es la opción más barata; el trabuco (4 × 9 perdigones, alcance máximo de 6 m) es el arma de corto alcance; el mosquete es el cañón largo. Un [cuerno de pólvora](/items/powder-horn/) lleva 20 cargas de 0,6 kg. Qué arma lleva qué carga está en cada entrada de munición de la [lista de artículos](/items/)."
+        },
+        {
+          "title": "Equipo y paquete",
+          "body": "One firearm, one pouch of its ammunition, one [powder horn](/items/powder-horn/), bandages. A second gun is a second ammunition type, and a build that carries two kinds of shot runs out of both."
+        }
+      ]
+    },
+    {
+      "id": "looting-survival",
+      "anchors": [
+        "cautious-solo"
+      ],
+      "title": "Saqueo y hambre de supervivencia: selección de talentos y elementos",
+      "body": "Dos equipamientos de hambre que acumulan botín en lugar de peleas. La primera es una ruta entre contenedores (Cunning); el segundo es un campamento que se amortiza solo (Survival). Ambos terminan en el mismo paquete.",
+      "items": [
+        {
+          "title": "Acumulación de hambre de búsqueda sigilosa",
+          "body": "Para el jugador cuyo recorrido es una ruta entre contenedores. Rama principal Astucia; El objetivo es atravesar la cerradura y salir antes de que la cuenta regresiva atraiga a una multitud."
+        },
+        {
+          "title": "Points: Cunning — [Soft Soles](/talents/), [Light Fingers](/talents/), [Quiet Takedown](/talents/), [Ghost Weight](/talents/)",
+          "body": "Soft Soles cuts footstep noise, Light Fingers speeds lockpicking, Quiet Takedown removes the sound of the one fight you cannot walk around and Ghost Weight quiets the sprint that leaves it. Tiers and current values are on the [talents page](/talents/). Night Blur is the later pick if your route runs after dark."
+        },
+        {
+          "title": "Equipo para abrir cerraduras y movimiento silencioso",
+          "body": "Una [ganzúa](/items/lockpick/) abre cerraduras de bronce, necesita 3 ganzúas para una cerradura de plata y dura aproximadamente 10 usos; llévala por cerradura que planees, no por ejecución. Un [catalejo](/items/spyglass/) marca hasta 120 m con un zoom de 8×, por lo que puedes leer un bloc desde fuera de sus líneas de visión. El movimiento silencioso es una cuestión astuta; el equipo sólo evita que tengas que luchar."
+        },
+        {
+          "title": "Puntos: Fisiología – Pulmones rurales y larga marcha",
+          "body": "Country Lungs (nivel 1, costo de sprint −8%) y Long March (nivel 7, sprint final hacia un dirigible +20% de velocidad) son la salida de la construcción silenciosa. Agregue Farmhand's Back (nivel 6, capacidad de carga +10) cuando la ruta pague."
+        },
+        {
+          "title": "Mochila",
+          "body": "La [Mochila de provisiones](/items/provision-backpack/) (8 ranuras, +24 de capacidad). La ganancia de un carroñero es el paquete, por lo que esta es la ranura que una construcción silenciosa actualiza primero."
+        },
+        {
+          "title": "Reunir y construir hambre construir",
+          "body": "Para el jugador que acumula materiales en lugar de peleas. Rama principal Supervivencia, con Astucia abriendo cerraduras para que no se salte ningún cofre."
+        },
+        {
+          "title": "Points: Survival — [Woodcraft](/talents/), [Tinder Sense](/talents/), [Field Cook](/talents/), [Quarry Eye](/talents/)",
+          "body": "Woodcraft (nivel 1, recolección de madera +1 rendimiento), Tinder Sense (nivel 1, las fogatas cuestan -1 recurso) y Field Cook (nivel 1, comida cocinada +1 rendimiento) hacen que el campamento se pague solo; Quarry Eye (nivel 3) coloca nodos de mineral en la brújula. Herb Walker (nivel 2, parches de consuelda +1) y Hide Runner (nivel 5, cuero +1) son la segunda ola."
+        },
+        {
+          "title": "Suministros de campamento",
+          "body": "The site's item table has no separate camp-supply entries yet — wood, stone, tallow and leather are named by the talents that use them, and their drop weights are **unverified** on this site. What is verified is the gear: a [storm lantern](/items/storm-lantern/) (6 m light, 45 min burn) and an [entrenching spade](/items/entrenching-spade/) (15 s dig time)."
+        },
+        {
+          "title": "Mochila y los talentos de artesanía.",
+          "body": "El intendente (nivel 6, mochilas fabricadas +2 espacios) se acumula con una [Mochila de provisiones](/items/provision-backpack/); Grand Alchemist (nivel 7, todas las estaciones de artesanía +10 % de producción) es el nodo final de un constructor. Un [lingote de hierro](/items/iron-ingot/) se funde a partir de 3 minerales de hierro y se acumula hasta 10 con 2,0 kg: lo más pesado que lleva un recolector, así que huele antes de caminar."
+        }
+      ]
+    },
+    {
+      "id": "builds-professions-maps",
+      "anchors": [
+        "budget-swaps"
+      ],
+      "title": "Cómo el hambre se combina con profesiones y mapas",
+      "body": "Una construcción de hambre consta de cuatro decisiones (origen, talentos, equipo y mochila) y dos de ellas se deciden mediante páginas propias: la [guía de profesiones](/professions/) para la línea de elaboración que abre tu Living, y la [página de mapas](/maps/) para la región en la que ingresas y la plataforma por la que sales.",
+      "items": [
+        {
+          "title": "Origen (tu vida)",
+          "body": "Your Living establece las profesiones iniciales, que deciden qué línea de artesanía abres primero. Los seis funcionan con cada construcción aquí; la [guía de profesiones](/professions/) los compara línea por línea."
+        },
+        {
+          "title": "Talentos",
+          "body": "Five branches — Martial, Physiology, Arms, Cunning and Survival — each with 21 nodes unlocked by tier. A build spends its points on one main branch and dips into a second. Every node named below is listed with its value on the [talents page](/talents/)."
+        },
+        {
+          "title": "engranaje",
+          "body": "Armas, curación y utilidad, elegidas para coincidir con los talentos y no al revés. Cada elemento nombrado a continuación tiene su propia página con el peso, la pila y los contenedores desde los que cae, desde la [lista de elementos](/items/)."
+        },
+        {
+          "title": "Mochila",
+          "body": "El paquete establece la cantidad de carrera que llevas a casa. Una [Mochila de provisiones](/items/provision-backpack/) tiene capacidad para 24 personas en 8 ranuras para 1,8 kg. Lo que dejas espacio para es una decisión de construcción, no una ocurrencia tardía."
+        },
+        {
+          "title": "tu salida",
+          "body": "Qué plataforma de dirigible y cuál es la de respaldo si se llama al primero antes de tiempo. Los recuentos de pads por región se encuentran en la [página de mapas](/maps/)."
+        },
+        {
+          "title": "Tu presupuesto para la carrera",
+          "body": "Lo que puedes permitirte perder. Los cambios de presupuesto a continuación mantienen la lógica de un kit a un precio más bajo; nada más en esta página lo hace."
+        },
+        {
+          "title": "Tus primeros diez minutos",
+          "body": "Dónde aterrizas, qué saqueas primero y cuándo dejas de saquear. La [guía para principiantes](/beginners-guide/) recorre los primeros diez minutos paso a paso y es la página que debe leer antes de ejecutar por primera vez cualquier compilación anterior."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "FAQ",
+      "insertFaq": true
+    },
+    {
+      "id": "verify-talents-items",
+      "anchors": [
+        "freshness",
+        "unofficial"
+      ],
+      "title": "Verifica cada elección en las páginas de talentos y elementos.",
+      "body": "Esta página nombra las selecciones; no vuelve a enumerar los números. Verifique cada uno de los lugares donde se encuentra la figura y su fuente: la [página de talentos](/talents/) para puertas de nivel y valores actuales, y la [lista de elementos](/items/) para peso, tamaño de pila y contenedores de entrega. Estos kits se verificaron por última vez el **2 de diciembre de 2026**, con la versión beta abierta en Steam, antes del lanzamiento de Early Access de HUNGER el 3 de diciembre de 2026. Las selecciones pueden cambiar después de cualquier parche o Misiva: cuando una actualización oficial mueve un número del que depende esta página, la [página de actualizaciones](/updates/) publica la diferencia dentro de las 24 horas posteriores a la actualización, y los kits afectados aquí se vuelven a seleccionar y se les asigna una nueva fecha de verificación. Si un kit se lee de manera extraña después de un parche, confíe en la página de diferencias sobre su memoria de este.",
+      "items": [
+        {
+          "id": "unofficial",
+          "title": "Una guía no oficial para fans.",
+          "body": "Esta página es una guía no oficial para fans. No está afiliado, respaldado ni producido por Good Fun Corp, y nada aquí implica aprobación oficial. Cada número que aparece se midió a partir de los materiales públicos del juego y se fecharon; consulte las páginas de elementos y talentos para conocer las fuentes por entrada."
+        },
+        {
+          "title": "Adónde ir a continuación",
+          "body": "¿Nuevo en la carrera? La [guía para principiantes](/beginners-guide/) recorre los primeros diez minutos, y la [página de actualizaciones](/updates/) nombra cada cambio que podría mover una selección en esta página."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué Living debería elegir para estos kits?",
+      "answer": "Any of them. The six Livings — Gabriel, Eva, Hugo, Marie, Otto and Serine — set your starting professions and voice; the kits above work across all six, and your Living choice is really about which crafting line you open first — the [professions guide](/professions/) compares all six line by line."
+    },
+    {
+      "question": "¿Qué pasará con estos kits cuando muera?",
+      "answer": "Conservas tus talentos y Chateau progresas y pierdes el paquete que llevabas, por lo que una muerte cuesta el equipo, nunca las púas. Vuelva a equiparse del banco y ejecute el mismo equipamiento."
+    },
+    {
+      "question": "¿Tienes versiones de escuadrón de estas configuraciones?",
+      "answer": "Todavía no: esta página está escrita para expediciones en solitario, como el resto de guías. La voz de proximidad existe y los escuadrones son más fuertes, así que trata estos kits como la base individual a partir de la cual se construiría una versión de escuadrón."
+    }
+  ],
+  "faqTitle": "FAQ"
+}
