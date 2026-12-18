@@ -41,7 +41,7 @@
           "body": "Tier 1 opens at level 1. The [talents list](/talents/) shows every node and the level it unlocks at."
         },
         {
-          "title": "Pack a kit you can afford to lose",
+          "title": "Pack a cheap first kit",
           "body": "The [beginner's guide](/beginners-guide/) lists a cheap first kit; the [items list](/items/) gives weight and drop containers for each piece."
         }
       ]
@@ -337,7 +337,7 @@
         },
         {
           "title": "Take the cheap starter kit",
-          "body": "Bring a weapon, a bag and a healing item you can afford to lose. The [hunger builds](/loadouts/) page has a full kit for each playstyle."
+          "body": "Start from a weapon, a bag and a healing item. The [hunger builds](/loadouts/) page has a full kit for each playstyle."
         },
         {
           "title": "Spend your first talent point",
@@ -483,7 +483,7 @@
         },
         {
           "title": "Treat gear as spent money",
-          "body": "Anything you carry in can be lost. Bring gear you can afford to replace, and bank anything precious in the Chateau before you queue.",
+          "body": "Bank anything precious in the Chateau before you queue — one slot at a time is the whole upgrade plan.",
           "image": {
             "src": "/images/official/steam-screenshot-2.jpg",
             "alt": "HUNGER screenshot: first-person view of hands holding a mace in a forest camp",

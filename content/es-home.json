@@ -36,7 +36,7 @@
           "body": "Tier 1 opens at level 1. The [talents list](/talents/) shows every node and the level it unlocks at."
         },
         {
-          "title": "Empaca un kit que puedas permitirte perder",
+          "title": "Empaca un primer kit barato",
           "body": "La [guía para principiantes](/beginners-guide/) incluye un primer kit económico; la [lista de artículos](/items/) proporciona el peso y los contenedores de caída para cada pieza."
         }
       ]
@@ -332,7 +332,7 @@
         },
         {
           "title": "Llévate el kit de inicio barato",
-          "body": "Lleva un arma, una bolsa y un objeto curativo que puedas permitirte perder. La página [construcciones del hambre](/loadouts/) tiene un kit completo para cada estilo de juego."
+          "body": "Empieza con un arma, una bolsa y un objeto curativo. La página [construcciones del hambre](/loadouts/) tiene un kit completo para cada estilo de juego."
         },
         {
           "title": "Gasta tu primer punto de talento",
@@ -478,7 +478,7 @@
         },
         {
           "title": "Trate el equipo como dinero gastado",
-          "body": "Todo lo que lleves dentro se puede perder. Traiga equipo que pueda permitirse reemplazar y guarde cualquier objeto valioso en el Chateau antes de hacer cola.",
+          "body": "Guarde cualquier objeto valioso en el Chateau antes de hacer cola: una mejora por partida es todo el plan.",
           "image": {
             "src": "/images/official/steam-screenshot-2.jpg",
             "alt": "HUNGER captura de pantalla: vista en primera persona de unas manos sosteniendo una maza en un campamento forestal",
