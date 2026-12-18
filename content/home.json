@@ -2,7 +2,7 @@
   "title": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
   "description": "A free unofficial hunger game guide for GOOD FUN CORP's extraction shooter: launch facts, PC requirements, maps, weapons and talents, hand-checked and dated.",
   "h1": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
-  "heroText": "HUNGER, GOOD FUN CORP's multiplayer extraction shooter, enters Early Access on Steam on December 3, 2026. This unofficial hunger game guide hand-checks every fact. Are there [hunger cheats 2026](/cheats/)? Here is what the patch records show.",
+  "heroText": "The practical HUNGER guide: what HUNGER is, how a first extraction works, and where to find everything — beginner's guide, items, maps, talents and patch notes, checked against the current build.",
   "ctas": [
     {
       "label": "See the verified facts",
@@ -13,13 +13,18 @@
   "sections": [
     {
       "id": "hunger-guide-direct-answer",
-      "title": "What HUNGER is: the direct answer",
-      "body": "HUNGER is GOOD FUN CORP's multiplayer first-person extraction shooter RPG.\n\n It enters Early Access on Steam on December 3, 2026, and the Steam listing supports Windows only. Progress runs from level 1 to 100, and you can venture alone or in duos or trios.\n\nSource: the Steam store page, checked December 2, 2026.\n\nAn example first expedition (an illustration, not a recorded run): take a mace, two field bandages, one lockpick and a powder horn, deploy into Sarlat Farm, loot the troughs and cupboards along the main road, and call a dirigible to extract before your pack is half full.\n\n The [beginner's guide](beginners-guide/) walks through the first ten minutes step by step, and the [items list](items/) gives every item's weight and where it drops."
+      "title": "What is HUNGER and how do you start?",
+      "body": "**Answer first:** HUNGER is a hardcore extraction survival game. You gear up, drop into a hostile map, hunt, gather and fight, and extract alive to keep everything you looted — die and you lose what you carried in. To start: read the [beginner's guide](/beginners-guide), take one cheap weapon and one healing item, land at the map edge, and reach an extraction point within your first 15 minutes."
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example: your first extraction",
+      "body": "**Worked example — a first extraction:** bring a Cavalry Sabre or a cheap pistol, a bandage, and nothing you can't afford to lose. Land at the map edge, loot two small camps for an iron ingot and rope, avoid gunfire, and reach an extraction point within 15 minutes. Sell the loot, bank the coins, upgrade one slot at a time. The [items table](/items) tells you what each find is worth and whether to carry it."
     },
     {
       "id": "what-this-guide-covers",
-      "title": "What this guide covers (beginners, items, maps, talents, loadouts)",
-      "body": "This hunger guide is an unofficial hunger wiki for HUNGER, built as one page per question: the [beginner's guide](/beginners-guide/) for your first expedition, the [items list](/items/) for damage, weight and where things drop, the [maps page](/maps/) for containers and extraction points, the [talents list](/talents/) for every node and its level gate, and the [loadouts page](/loadouts/) for builds you can copy as they are.",
+      "title": "Guide map: where to find everything",
+      "body": "**Guide map:** everything on this site is reachable from here — the [beginner's guide](/beginners-guide) for first runs, the [items table](/items) with stats and verdicts, [maps](/maps) with loot regions and routes, [talents](/talents) with every node and its level gate, [loadouts](/loadouts) with kits you can copy as they are, and [patch notes](/updates) with every verified change — each linked above and checked against the current build.",
       "items": []
     },
     {
@@ -500,24 +505,16 @@
   ],
   "faq": [
     {
-      "question": "Is this site free to use?",
-      "answer": "Yes. Every page of this hunger game guide is free, with no account and no sign-up. You read the verified facts, take what you need back into the game, and you are never asked to register or pay for anything here."
+      "question": "What is HUNGER and how do you start?",
+      "answer": "HUNGER is a hardcore extraction survival game: enter a raid with gear, loot and fight, and extract alive to keep everything. If you die, you lose what you carried in."
     },
     {
-      "question": "Where can I follow official HUNGER news?",
-      "answer": "GOOD FUN CORP posts news on its own site, [playhunger.com](https://playhunger.com/), and on its X and YouTube channels under the GOODFUNHUNGER name, with the Steam store page carrying launch announcements. This guide watches those channels, checks anything new by hand, and re-stamps the affected facts with a fresh date."
+      "question": "What should I bring on my first extraction?",
+      "answer": "Start cheap: one primary weapon, one healing item, a map-edge landing, and an extraction within the first 15 minutes. Bring nothing you can't afford to lose. The [beginner's guide](/beginners-guide) walks through the full first run."
     },
     {
-      "question": "Does HUNGER cost money?",
-      "answer": "HUNGER is a paid title on Steam. It is not free to play, and the developer has said the price will rise gradually as new content ships during Early Access. Check the official Steam page for the current price; this site itself charges nothing."
-    },
-    {
-      "question": "Is this guide official?",
-      "answer": "No. HUNGER is an independent, unofficial fan reference. It is not affiliated with or endorsed by Good Fun Corporation, and it uses no developer branding. All game names and screenshots shown on the site belong to their owner."
-    },
-    {
-      "question": "I think a fact here is wrong. What do I do?",
-      "answer": "Tell us through the [contact form](/contact/). Include the page, the fact you disagree with, what you expected, and if you can, where you saw the difference in game. Corrections are re-checked by hand and the row is re-stamped with a new date."
+      "question": "Where do I find guides for weapons, maps and talents?",
+      "answer": "This guide covers beginners, items, maps, talents, loadouts, quests and patch notes — each linked above and checked against the current build."
     }
   ],
   "schema": {

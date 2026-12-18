@@ -512,8 +512,8 @@
     {
       "path": "/updates/",
       "contentKey": "updates",
-      "title": "Hunger Patch Notes: Every Update & Change | HUNGER Guide",
-      "description": "Every HUNGER patch with its date and what changed — weapons, loot, talents and maps. Updated as each patch ships, with the official notes linked.",
+      "title": "HUNGER Patch Notes & Updates (December 2026)",
+      "description": "Every HUNGER update and patch note in one place: balance changes, new items, map changes and what they mean for your runs.",
       "index": true,
       "canonical": "/updates/",
       "navLabel": "Updates",

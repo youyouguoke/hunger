@@ -37,11 +37,12 @@ export async function generateStaticParams() {
 
 /** The name as searchers type it: the item's own name, with a second spelling in brackets when it has one. */
 function itemSeoName(item: Item): string {
-  return item.alsoSpelled ? `${item.name} (${item.alsoSpelled})` : item.name;
+  return item.title ?? (item.alsoSpelled ? `${item.name} (${item.alsoSpelled})` : item.name);
 }
 
-/** The one-liner with that second spelling in its first sentence, then the standing description tail. */
+/** The one-liner with that second spelling in its first sentence, then the standing description tail. An item that ships its own meta description wins. */
 function itemSeoDescription(item: Item): string {
+  if (item.metaDescription) return item.metaDescription;
   let opening = item.oneLiner;
   if (item.alsoSpelled) {
     opening = opening.replace(item.name, `${item.name} (${item.alsoSpelled.toLowerCase()})`);
