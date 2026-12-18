@@ -151,7 +151,7 @@
           "navLabel": "Cheats & Kurzbefehle",
           "translates": "/cheats/",
           "lastModified": "2026-12-14",
-          "sourceHash": "5a347841b48955d3"
+          "sourceHash": "11ecfbc7aafd08a2"
         }
       ]
     },
@@ -301,7 +301,7 @@
           "navLabel": "Cheats et raccourcis",
           "translates": "/cheats/",
           "lastModified": "2026-12-14",
-          "sourceHash": "5a347841b48955d3"
+          "sourceHash": "11ecfbc7aafd08a2"
         }
       ]
     },
@@ -439,7 +439,8 @@
           "index": true,
           "navLabel": "Trucos y atajos",
           "translates": "/cheats/",
-          "lastModified": "2026-12-17"
+          "lastModified": "2026-12-17",
+          "sourceHash": "11ecfbc7aafd08a2"
         }
       ]
     }
