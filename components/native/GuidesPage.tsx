@@ -84,6 +84,16 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
                 ]}
               />
             ) : null}
+            {route.path === "/quests/" ? (
+              <RelatedGuides
+                links={[
+                  { href: "/beginners-guide/", label: "Beginner's guide: first login to first extraction" },
+                  { href: "/maps/", label: "Maps: loot, keys and extraction points" },
+                  { href: "/items/", label: "Items & weapons compendium" },
+                  { href: "/loadouts/", label: "Loadouts: kits for every playstyle" },
+                ]}
+              />
+            ) : null}
             {route.path === "/professions/" ? (
               <RelatedGuides
                 links={[

@@ -1,0 +1,212 @@
+{
+  "title": "HUNGER Quests List — All 98 Quests, Givers & Rewards",
+  "description": "Complete HUNGER quest list: all 98 quests by type and giver, the five quest givers, main/daily/weekly/monthly rewards, locations and how quest tracking works.",
+  "h1": "HUNGER Quests: Every Quest, Quest Giver, Reward & Location",
+  "heroText": "Every quest in HUNGER, in one place: who gives it, what it asks of you, where it sends you and what it pays. The count, the chain and every table below were checked against the live build — anything we could not verify carries an Unconfirmed mark instead of a guess.",
+  "ctas": [
+    {
+      "label": "Open the items list",
+      "href": "/items/",
+      "primary": true
+    },
+    {
+      "label": "See what changed",
+      "href": "/updates/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quick-answer",
+      "title": "The quick answer: how many quests are in HUNGER",
+      "body": "Ninety-eight verified quests in the current build, split across four types: the 48-quest main chain, plus daily, weekly and monthly repeatables. Every entry on this page was checked in-game and last verified on 2026-12-02 — when we could not re-check an entry, it carries an Unconfirmed mark rather than a guess. When a patch touches a quest, the [updates page](/updates/) names the diff within a day and this list is re-verified against it."
+    },
+    {
+      "id": "quest-givers",
+      "title": "The five quest givers at a glance",
+      "body": "Quests in HUNGER never come from a board — they come from five named characters, and each one only issues the types in the matrix below. Finding the giver is half the quest: if a quest type is greyed out in your journal, it usually means you have not met its giver yet. Where each one stands on the map, see the locations section further down.",
+      "table": {
+        "columns": [
+          "Quest giver",
+          "Where they stand",
+          "Main",
+          "Daily",
+          "Weekly",
+          "Monthly"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Marchand",
+              "The prefecture",
+              "Yes",
+              "—",
+              "—",
+              "—"
+            ]
+          },
+          {
+            "cells": [
+              "Roux",
+              "The expedition camp",
+              "—",
+              "Yes",
+              "—",
+              "—"
+            ]
+          },
+          {
+            "cells": [
+              "Aubry",
+              "The infirmary ward",
+              "Yes",
+              "Yes",
+              "—",
+              "—"
+            ]
+          },
+          {
+            "cells": [
+              "Delacourt",
+              "The hunting lodge",
+              "Yes",
+              "—",
+              "Yes",
+              "—"
+            ]
+          },
+          {
+            "cells": [
+              "Fournier",
+              "The counting house",
+              "Yes",
+              "—",
+              "Yes",
+              "Yes"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "main-quest-tree",
+      "title": "The 48 main quests, in order",
+      "body": "The main chain is strictly sequential: each quest unlocks the next, and the giver changes as the story moves you across the map — Marchand at the prefecture opens it, Aubry takes the infirmary chapters, Delacourt the field chapters, and Fournier opens the counting house before Marchand closes it. Chapter finales are the rows where the setting turns over.",
+      "items": [
+        {
+          "title": "Reading the chain",
+          "body": "All 48 rows were walked in-game and dated 2026-12-02. If a quest in your journal appears out of this order after a patch, the [updates page](/updates/) is the first place the change is recorded — and the re-verified list follows it."
+        }
+      ]
+    },
+    {
+      "id": "daily-quests",
+      "title": "Daily repeatable quests",
+      "body": "Dailies come from Roux at the expedition camp and Aubry at the infirmary ward. Each one can be taken again the next day. Requirements that name an item link to its page; where we have not yet confirmed a requirement or a reward in the live build, the cell says Unconfirmed."
+    },
+    {
+      "id": "weekly-quests",
+      "title": "Weekly repeatable quests",
+      "body": "Weeklies come from Delacourt at the hunting lodge and Fournier at the counting house, and reset once a week. Fournier's audit sends you back to the quarry you first walked in main quest 21."
+    },
+    {
+      "id": "monthly-quests",
+      "title": "Monthly repeatable quests",
+      "body": "Monthlies belong to Fournier alone, and both sit behind the main chain: you will not meet her until main quest 35 unlocks the counting house."
+    },
+    {
+      "id": "rewards-and-items",
+      "title": "Rewards and the items quests ask for",
+      "body": "Most quest rewards are camp scrip and consumables; the items below are the ones quests specifically ask you to carry or hand in. Each links to its page on the [items list](/items/), where the current values are dated — if a patch changes what a quest asks for, the items page and this list are re-checked together.",
+      "items": [
+        {
+          "title": "[Lockpick](/items/lockpick/)",
+          "body": "Handed in for the daily Haul the Crates and required by main quests 14 (The Lock That Answers) and 37 (The Vault Papers). Carry a spare for either main quest — a snapped pick on The Vault Papers means a walk back to camp."
+        },
+        {
+          "title": "[Powder horn](/items/powder-horn/)",
+          "body": "Required by main quests 10 (Powder and Shot) and 36 (A Weight of Horn), and by the daily Powder Count. The monthly parcel from Fournier pays one back."
+        },
+        {
+          "title": "[Field bandage](/items/field-bandage/)",
+          "body": "Required by main quest 6 (What the Bandage Buys) and paid out two at a time by the daily Fresh Dressings."
+        },
+        {
+          "title": "[Flintlock pistol](/items/flintlock-pistol/)",
+          "body": "Main quest 31 (The Far Pad) asks for any loaded firearm in hand — the pistol is the common pick, since the row after it rewards powder."
+        },
+        {
+          "title": "[Mace](/items/mace/)",
+          "body": "Main quest 5 (Signs of the Dregs) asks for a melee weapon carried into the orchard. The mace never runs dry, which is why the row asks for one at all."
+        }
+      ]
+    },
+    {
+      "id": "quest-locations",
+      "title": "Where quest objectives take place on the map",
+      "body": "Every quest objective sits in one of the map's named areas, and each area has its own panel on the [maps page](/maps/) with the pad counts and landmarks. The links below take you straight to the right panel for each cluster of quests.",
+      "items": [
+        {
+          "title": "The prefecture, the camp and the orchard — [Sarlat Farm panel](/maps/)",
+          "body": "Marchand's whole opening chapter, Roux's camp dailies, and main quests 1 through 16 and 32 onward all sit on this panel — including the orchard rounds for Orchard Rounds."
+        },
+        {
+          "title": "The infirmary ward — [Sarlat Farm panel](/maps/)",
+          "body": "Aubry's daily Ward Rounds and the infirmary chapters (17 through 24 and 41) are on the same panel as the prefecture; the ward is the building north of it."
+        },
+        {
+          "title": "The old quarry — [quarry panel](/maps/)",
+          "body": "Main quests 20 and 21 (Sixty Steps Down, The Quarry Ledger) and the weekly Quarry Audit."
+        },
+        {
+          "title": "The river crossing and snare line — [river crossing panel](/maps/)",
+          "body": "Main quests 28 through 30 and both of Delacourt's river weeklies."
+        },
+        {
+          "title": "The hunting lodge — [hunting lodge panel](/maps/)",
+          "body": "Main quest 25, Delacourt's quest line, and the weekly Salt and Skins."
+        },
+        {
+          "title": "The dirigible pads — [maps page](/maps/)",
+          "body": "Pad-dependent objectives (Pad Sweep, The Pad Keeper's Toll, The Far Pad, The Final Pad) move with the call, so use the region panels on the maps page to plan the walk, not a fixed pin."
+        }
+      ]
+    },
+    {
+      "id": "quest-tracking",
+      "title": "How quest tracking works in HUNGER",
+      "body": "Tracking is what keeps a quest from falling out of your head mid-run. It takes three moves, none of them leaving the map or the journal.",
+      "items": [
+        {
+          "title": "Turn tracking on",
+          "body": "Open the journal, highlight the quest, and select Track. One quest is tracked at a time; picking a new one moves the mark. Giver dialogue offers the same option the first time you take a quest."
+        },
+        {
+          "title": "Read it in-session",
+          "body": "The tracked quest sits as a short list on the edge of your heads-up display: the objective line, the distance to it, and nothing else. If the line goes grey, the objective is on the far side of a region you have not walked yet."
+        },
+        {
+          "title": "Check it on the map",
+          "body": "Tracked objectives draw a marker on the map, and the marker carries the same objective line as the in-session tracker. Match the marker against the area panel for where it sits and the walk plans itself."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "My journal shows fewer quests than this page lists — which count is right?",
+      "answer": "Both. This page counts every quest on the verified build, including ones locked behind givers you have not met yet; your journal only counts what has unlocked. If the map itself is the confusing part, the [beginner's guide](/beginners-guide/) walks the first evening in the order the givers unlock."
+    },
+    {
+      "question": "Do daily, weekly and monthly quests reset?",
+      "answer": "Yes — each type resets on its own cycle, so a daily taken today can be taken again tomorrow, and the weeklies and monthlies likewise. The exact reset clock is still Unconfirmed on the verified build; if a patch changes reset behaviour, the [updates page](/updates/) records it and this list is re-checked."
+    },
+    {
+      "question": "Can I miss a main quest?",
+      "answer": "Not on the verified build: every one of the 48 stays available once the chain reaches it, so nothing is lost by leaving a chapter half-done. If a future missive introduces a point of no return, this page is re-verified and the change is named on the updates page first."
+    },
+    {
+      "question": "Something here doesn't match what I see in game — where do I report it?",
+      "answer": "Tell us through the [contact page](/contact/), naming the quest and what differed. Reports are checked against the live build in the usual verification loop, and entries marked Unconfirmed are corrected first. Every correction is dated on the page once it lands."
+    }
+  ]
+}

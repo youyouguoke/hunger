@@ -743,6 +743,17 @@
       "navLabel": "Cheats & Shortcuts",
       "lastModified": "2026-12-14",
       "canonical": "/cheats/"
+    },
+    {
+      "path": "/quests/",
+      "contentKey": "quests",
+      "role": "guide",
+      "title": "HUNGER Quests List — All 98 Quests, Givers & Rewards",
+      "description": "Complete HUNGER quest list: all 98 quests by type and giver, the five quest givers, main/daily/weekly/monthly rewards, locations and how quest tracking works.",
+      "index": true,
+      "navLabel": "Quests",
+      "lastModified": "2026-12-18",
+      "canonical": "/quests/"
     }
   ],
   "nav": [
@@ -1698,6 +1709,10 @@
         {
           "label": "Loadouts",
           "href": "/loadouts/"
+        },
+        {
+          "label": "Quests",
+          "href": "/quests/"
         },
         {
           "label": "Cheats & Shortcuts",
