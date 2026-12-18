@@ -43,6 +43,18 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
             ) : null}
           </header>
           <div className="article-body">
+            {route.path === "/hunger-good-funcorp/" && content.sections.length > 2 ? (
+              <nav className="on-page-index" aria-label="On this page">
+                <p className="on-page-index-title">On this page</p>
+                <ul>
+                  {content.sections.map((s) => (
+                    <li key={s.id}>
+                      <a href={`#${s.id}`}>{s.title}</a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            ) : null}
             {(() => {
               const at = content.sections.findIndex((s) => s.insertFaq);
               const split = at >= 0 && content.faq?.length;

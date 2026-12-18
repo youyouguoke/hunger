@@ -16,6 +16,106 @@
   ],
   "sections": [
     {
+      "id": "what-is-hunger",
+      "title": "What is HUNGER? The game hungry players are searching for",
+      "body": "HUNGER is a first-person multiplayer extraction RPG by Good Fun Corp. Every run, you drop into a hostile region, scavenge gear and loot, fight Dregs and other expeditions, and only keep what you walk out with — die and your carried kit stays behind. Between runs you bank everything at the Chateau, spend it on better equipment and talents, and climb levels 1–100 with no wipes ever deleting your progress.\n\nQuick facts, so you know what kind of game hungry beginners are walking into:",
+      "table": {
+        "caption": "HUNGER in one look",
+        "columns": [
+          "What",
+          "The short answer"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Genre",
+              "First-person multiplayer extraction RPG (PvPvE)"
+            ]
+          },
+          {
+            "cells": [
+              "Platform",
+              "Windows PC, on Steam"
+            ]
+          },
+          {
+            "cells": [
+              "Modes",
+              "Solo, duos and trios expeditions"
+            ]
+          },
+          {
+            "cells": [
+              "Hub",
+              "The Chateau — banking, crafting, professions"
+            ]
+          },
+          {
+            "cells": [
+              "Progression",
+              "Levels 1–100, no wipes"
+            ]
+          },
+          {
+            "cells": [
+              "Release",
+              "Steam Early Access, December 3, 2026; open beta ran November 27–29, 2026"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "where-to-play",
+      "title": "Where to play HUNGER",
+      "body": "HUNGER is played on a Windows PC through Steam. There is no console, Mac or Linux version announced, and the Steam listing is the game’s only store page — any other site offering a download is not the real game.",
+      "steps": [
+        {
+          "title": "Open the Steam store page",
+          "body": "Search Steam for HUNGER (the Good Fun Corp extraction RPG) or follow the store link from the [official site](https://goodfuncorp.com/). It is the only place the game is sold and updated."
+        },
+        {
+          "title": "Check your PC meets the requirements",
+          "body": "The store page lists the minimum and recommended Windows specs. Match them before buying — extraction shooters punish a stuttering frame rate."
+        },
+        {
+          "title": "Get Early Access",
+          "body": "The game is in Steam Early Access since December 3, 2026: buy it on the store page and it lands in your library. The free open beta (November 27–29, 2026) used Steam’s Request Access and is closed now."
+        },
+        {
+          "title": "Launch and start from the Chateau",
+          "body": "Your first session starts at the Chateau hub: claim your starter kit, pick a profession, and queue your first expedition."
+        }
+      ]
+    },
+    {
+      "id": "beginner-pointers",
+      "title": "Beginner pointers for your first sessions",
+      "body": "Five pointers that turn a chaotic first evening into steady progress. Each one links deeper into this guide when you are ready for the detail.",
+      "items": [
+        {
+          "title": "Take a cheap kit into your first run",
+          "body": "**Start cheap.** A mace, two field bandages, one lockpick and a powder horn is a working first kit — take it into Sarlat Farm, loot the troughs and cupboards, and get out. The full first ten minutes are in the [beginner’s guide](/beginners-guide/)."
+        },
+        {
+          "title": "Extract early, bank everything",
+          "body": "**Anything precious goes to the Chateau.** Loot only counts once you extract; carry less, extract sooner, and bank after every run. If a fight looks even, the safer call is to leave."
+        },
+        {
+          "title": "Learn one map before touching the others",
+          "body": "**One map at a time.** Learn Sarlat Farm’s loot spots and extraction points first; the [maps guide](/maps/) lists every region’s loot, keys and exits."
+        },
+        {
+          "title": "Listen before you move",
+          "body": "**Sound is information.** Stop at corners, listen for Dregs and other expeditions, and move between cover. Sound beats sight in a dark region."
+        },
+        {
+          "title": "Check the patch notes after each update",
+          "body": "**The game changes with every patch.** Damage numbers, loot and unlocks move — skim [the updates page](/updates/) before planning a run."
+        }
+      ]
+    },
+    {
       "id": "who-is-good-fun-corp",
       "title": "Good Fun Corp: who the hunger developer is",
       "body": "Good Fun Corp — listed on Steam as publisher GOOD FUN CORP (Good Fun Corporation Limited) — develops and publishes HUNGER, which unlocks on Steam in Early Access on December 3, 2026. The Steam listing supports Windows only, with no Mac or Linux build, and the store page is English; there is no console version listed. The developer plans continual content and feature updates through Early Access, which is why this site dates every fact it publishes. These basics come straight from the official Steam page and were checked on December 2, 2026.",
