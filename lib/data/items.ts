@@ -38,6 +38,8 @@ export type Item = {
   oneLiner: string;
   /** Own h1 for pages written around one question; default is "name — stats, recipe & where to find". */
   title?: string;
+  /** Own meta description; default derives from the one-liner. */
+  metaDescription?: string;
   /** A second spelling players also search for; carried once in the page title, H1 and meta description. */
   alsoSpelled?: string;
   /** Own sections in their own order; replaces the shared stats/recipe/where layout. */
@@ -671,6 +673,37 @@ export const ITEMS: Item[] = [
     category: "Ammunition",
     rarity: "Common",
     oneLiner: "Twenty priming charges, and half the Gunsmith's shopping list besides.",
+    title: "Powder Horn in HUNGER — charges, recipe & where to find",
+    metaDescription:
+      "Twenty priming charges in one 0.6 kg slot — stats, recipe, where to find them and a worth-carrying verdict, checked December 2026.",
+    sections: [
+      {
+        id: "what",
+        title: "What a powder horn does, and whether it is worth carrying",
+        body:
+          "The powder horn is the Common ammunition item that holds twenty priming charges in a 0.6 kg slot. Guns are common in HUNGER and powder is not: without a horn, a pistol or musket is a club once the charges run dry. Our verdict is **Bring it** — every loadout wants at least one.",
+        extra: "stats",
+      },
+      {
+        id: "recipe",
+        title: "Recipe: what the powder horn is spent on",
+        body:
+          "You do not craft the horn itself: the compendium lists no recipe for it, so it is found in the world, traded at the Chateau, or taken from a kill. What makes it half the Gunsmith's shopping list is what it feeds — the Bélier and Fougasse recipes consume powder horns whole, so bring a spare if you plan to craft either.",
+      },
+      {
+        id: "where-to-find",
+        title: "Where to find powder horns",
+        body:
+          "Powder horns turn up in satchels, barrels and carts — the containers that travel with gunpowder. The compendium puts them at the manor grounds on Sarlat Farm, the barge yard on Jacques Bridge and the charcoal camp in the Sombre Forest. The region-by-region table below shows where a horn is most likely to be waiting.",
+        extra: "where",
+      },
+      {
+        id: "worth-carrying",
+        title: "Worth carrying?",
+        body:
+          "**Bring it.** Guns are common, powder is not — every loadout wants at least one, and recipes for the Bélier and Fougasse consume them whole.",
+      },
+    ],
     stats: [
       { label: "Charges", value: "20" },
       { label: "Weight", value: "0.6 kg" },
@@ -1202,7 +1235,9 @@ export const ITEMS: Item[] = [
     oneLiner:
       "Saltpeter drops from troughs and barrels on Sarlat Farm and at the Sombre Forest charcoal camp, and it is the crafting material the powder trades spend: two go into every Fougasse Charge.",
     alsoSpelled: "Saltpetre",
-    title: "Saltpeter (Saltpetre) in HUNGER: where it drops and what it is for",
+    title: "Saltpetre in HUNGER — Where to Find It & What It Crafts",
+    metaDescription:
+      "Where saltpetre drops in HUNGER, which quests need it, and what it crafts. Real spots, both spellings covered.",
     sections: [
       {
         id: "what",
