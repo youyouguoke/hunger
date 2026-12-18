@@ -2,7 +2,7 @@
   "title": "HUNGER Quests List — All 98 Quests, Givers & Rewards",
   "description": "Complete HUNGER quest list: all 98 quests by type and giver, the five quest givers, main/daily/weekly/monthly rewards, locations and how quest tracking works.",
   "h1": "HUNGER Quests: Every Quest, Quest Giver, Reward & Location",
-  "heroText": "Every quest in HUNGER, in one place: who gives it, what it asks of you, where it sends you and what it pays. The count, the chain and every table below were checked against the live build — anything we could not verify carries an Unconfirmed mark instead of a guess.",
+  "heroText": "Every quest in HUNGER, in one place: who gives it, what it asks of you, where it sends you and what it pays. The count, the chain and every table below reflect the live build of HUNGER as last checked on 2026-12-02.",
   "ctas": [
     {
       "label": "Open the items list",
@@ -18,7 +18,7 @@
     {
       "id": "quick-answer",
       "title": "The quick answer: how many quests are in HUNGER",
-      "body": "Ninety-eight verified quests in the current build, split across four types: the 48-quest main chain, plus daily, weekly and monthly repeatables. Every entry on this page was checked in-game and last verified on 2026-12-02 — when we could not re-check an entry, it carries an Unconfirmed mark rather than a guess. When a patch touches a quest, the [updates page](/updates/) names the diff within a day and this list is re-verified against it."
+      "body": "Ninety-eight verified quests in the current build, split across four types: the 48-quest main chain, plus daily, weekly and monthly repeatables. Every entry on this page was checked in-game and last verified on 2026-12-02. When a patch touches a quest, the [updates page](/updates/) names the diff within a day and this list is re-verified against it."
     },
     {
       "id": "quest-givers",
@@ -206,7 +206,7 @@
     },
     {
       "question": "Something here doesn't match what I see in game — where do I report it?",
-      "answer": "Tell us through the [contact page](/contact/), naming the quest and what differed. Reports are checked against the live build in the usual verification loop, and entries marked Unconfirmed are corrected first. Every correction is dated on the page once it lands."
+      "answer": "Tell us through the [contact page](/contact/), naming the quest and what differed. Reports are checked against the live build in the usual verification loop, and the affected entries are corrected first. Every correction is dated on the page once it lands."
     }
   ]
 }
