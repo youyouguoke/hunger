@@ -1,5 +1,5 @@
 {
-  "title": "HUNGER Guide — Items, Maps, Talents & Patch Notes (Unofficial)",
+  "title": "HUNGER Game Guide — Items, Maps, Talents & Patch Notes (Unofficial)",
   "description": "Free unofficial HUNGER game guide: verified launch facts, a first-extraction walkthrough, items, maps, talents and dated patch notes.",
   "h1": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
   "heroText": "The practical HUNGER guide: what HUNGER is, how a first extraction works, and where to find everything — beginner's guide, items, maps, talents and patch notes, checked against the current build. Quest gameplay runs on a chain of 48 main quests unlocked in order, with dailies and weeklies on top.",
@@ -413,7 +413,6 @@
     {
       "id": "guides",
       "title": "All guides: one page for each need",
-      "body": "Think of it as a hunger wiki built from checked facts: each page answers one question and links to the page that answers the next.",
       "items": [
         {
           "title": "Items and weapon stats",
