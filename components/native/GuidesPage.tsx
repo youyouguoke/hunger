@@ -43,6 +43,41 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
             ) : null}
           </header>
           <div className="article-body">
+            {route.path === "/hunger-good-funcorp/" ? (
+              <section className="article-section" aria-label="Quick answers">
+                <h2>Quick answers</h2>
+                <dl className="faq-list">
+                  <div className="faq-entry">
+                    <dt>What is HUNGER?</dt>
+                    <dd>
+                      A first-person multiplayer extraction RPG (PvPvE): every run you drop in, scavenge and fight,
+                      and only keep what you extract with. <a href="#what-is-hunger">The full answer</a>
+                    </dd>
+                  </div>
+                  <div className="faq-entry">
+                    <dt>Who makes it?</dt>
+                    <dd>
+                      Good Fun Corp, the independent studio behind HUNGER.
+                      <a href="#who-is-good-fun-corp"> Who the studio is</a>
+                    </dd>
+                  </div>
+                  <div className="faq-entry">
+                    <dt>Where to play it?</dt>
+                    <dd>
+                      On a Windows PC through Steam — the Steam listing is the game's only store page.
+                      <a href="#where-to-play"> How to get it</a>
+                    </dd>
+                  </div>
+                  <div className="faq-entry">
+                    <dt>How do you start as a new player?</dt>
+                    <dd>
+                      Take a cheap kit into your first run, extract early and bank everything, learn one map first.
+                      <a href="#beginner-pointers"> The beginner pointers</a>
+                    </dd>
+                  </div>
+                </dl>
+              </section>
+            ) : null}
             {route.path === "/hunger-good-funcorp/" && content.sections.length > 2 ? (
               <nav className="on-page-index" aria-label="On this page">
                 <p className="on-page-index-title">On this page</p>
