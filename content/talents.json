@@ -23,6 +23,26 @@
       "items": []
     },
     {
+      "id": "skill-tree",
+      "title": "How the HUNGER skill tree is laid out",
+      "body": "\"Skill tree\" and \"talent tree\" are the same screen in HUNGER: a grid of five mastery families running down through seven tiers. Read it as family × tier — each tier is a row of 15 nodes, 3 per family, and opens to every family at once at its level gate (1, 8, 16, 24, 32, 45 and 60). To climb it, pick the family your playstyle lives in, take one of its three nodes from the highest open tier, and keep climbing inside that family; nothing in the verified data lets a node skip its tier or move between families. The [full skills list](#talent-table) below is this tree flattened into searchable rows, so any node on the tree is a row you can find by name.\n\nWhich family is yours: Martial holds the weapon-technique nodes (the sabre's [Fencing Drill](#talent-table) at tier 3 is the example), Arms the firearm handling (Powder Discipline at tier 2), Survival the crafting and field nodes (Powder Press at tier 4, Field Chemist at tier 3). Cunning and Physiology cover their own kits the same way — every family holds 21 nodes across the 7 tiers, 105 in all. Search the table below for a weapon or a craft word and the tree's nodes around it come back as rows.",
+      "table": {
+        "columns": [
+          "Mastery family",
+          "Nodes in the tree",
+          "Example node"
+        ],
+        "rows": [
+          { "cells": ["Cunning", "21 (3 per tier × 7)", "Search the [table](#talent-table) by name"] },
+          { "cells": ["Martial", "21", "[Fencing Drill](#talent-table), tier 3, level 16"] },
+          { "cells": ["Arms", "21", "Powder Discipline, tier 2, level 8"] },
+          { "cells": ["Physiology", "21", "Search the [table](#talent-table) by name"] },
+          { "cells": ["Survival", "21", "[Powder Press](#talent-table), tier 4, level 32"] }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    },
+    {
       "id": "talent-list-by-tier",
       "title": "Skills/talent list by tier (fencing etc. searchable)",
       "body": "The [full talent table](#talent-table) below lists every node with its family, tier, level gate and effect, and its search box filters by name — type a weapon or a word, for example **fencing**, to see the nodes around sabre play.",
