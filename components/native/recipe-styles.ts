@@ -48,7 +48,7 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
    from .hero::after, appended below.) */
 .hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--space-7);align-items:start;padding-block:var(--space-5)}
 .hero-copy h1{font-size:clamp(2.1rem,1.3rem + 2.2vw,3rem);margin:0 0 var(--space-4)}
-.lede{font-size:1.15rem;color:var(--text-quiet);max-width:60ch;margin:0 0 var(--space-5)}
+.lede{font-size:1.15rem;color:var(--text-quiet);max-width:880px;margin:0 0 var(--space-5)}
 .cta-row{display:flex;flex-wrap:wrap;gap:var(--space-3)}
 .plate{margin:0;border:1.5px solid var(--secondary);border-radius:6px;overflow:hidden;background:var(--surface)}
 .plate img{display:block;width:100%;height:auto}
@@ -57,7 +57,7 @@ nav.main a[aria-current='page']{color:var(--secondary);border-bottom-color:var(-
 /* Sections: separated by space and tone steps, never by drawn divider lines. */
 .section{padding-block:var(--space-7) var(--space-6)}
 .section h2{font-size:clamp(1.45rem,1.15rem + .9vw,1.8rem);margin:0 0 var(--space-3)}
-.section-lede p{margin:0}.section-lede p+p{margin-top:var(--space-3)}.section-lede{color:var(--text-quiet);max-width:var(--measure);margin:0 0 var(--space-5)}
+.section-lede p{margin:0}.section-lede p+p{margin-top:var(--space-3)}.section-lede{color:var(--text-quiet);max-width:880px;margin:0 0 var(--space-5)}
 h1,h2,h3,.lede,.section-lede{text-wrap:balance}p,li{text-wrap:pretty}
 .gallery-band{background:var(--band)}
 
