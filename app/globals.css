@@ -48,6 +48,14 @@
   --radius-control: var(--radius-control);
 }
 
+/* Reading rhythm: break titles and leads between phrases, let paragraphs and
+   list items end naturally, and keep the lead on a measure that fits its words
+   (~880px) so no last line is left as a short stub. */
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+.section-lede { max-inline-size: min(880px, 100%); }
+.section-lede p, .quick-card p, .step-body p { text-wrap: balance; }
+
 /* Language switch in the header: a quiet control, the same radius as the other buttons. */
 .lang-switch { min-height: 44px; padding: 0 var(--space-3, 12px); border: 1px solid var(--edge, #3a332c); border-radius: var(--radius, 14px); color: var(--text-quiet, #a39a8a); font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; background: transparent; }
 .lang-switch:hover { border-color: var(--secondary, #c9433a); color: var(--text, #f0e9dc); }
