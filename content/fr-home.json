@@ -2,7 +2,7 @@
   "title": "HUNGER Guide du jeu — Objets, cartes et mises à jour (non officiel)",
   "description": "Un guide de jeu de faim non officiel et gratuit pour le jeu de tir d'extraction de GOOD FUN CORP : faits de lancement, configuration PC requise, cartes, armes et talents, vérifiés manuellement et datés.",
   "h1": "HUNGER Guide du jeu — Objets, cartes et mises à jour (non officiel)",
-  "heroText": "HUNGER, le jeu de tir d'extraction multijoueur de GOOD FUN CORP, entre dans Early Access sur Steam le 3 décembre 2026. Ce guide non officiel du jeu de la faim vérifie manuellement chaque fait.",
+  "heroText": "HUNGER, le jeu de tir d'extraction multijoueur de GOOD FUN CORP, entre dans Early Access sur Steam le 3 décembre 2026. Ce guide non officiel du jeu de la faim vérifie manuellement chaque fait. Le gameplay des quêtes repose sur une chaîne de 48 quêtes principales débloquées dans l'ordre, avec des quêtes quotidiennes et hebdomadaires en plus.",
   "ctas": [
     {
       "label": "Voir les faits vérifiés",
@@ -52,6 +52,37 @@
         "credit": "Good Fun Corporation via le magasin Steam",
         "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
       }
+    },
+    {
+      "id": "each-system-one-line",
+      "title": "Wiki HUNGER : chaque système en une ligne",
+      "body": "",
+      "items": [
+        {
+          "title": "Objets",
+          "body": "[Chaque objet, ses chiffres et où il tombe](/items/)."
+        },
+        {
+          "title": "Cartes",
+          "body": "[Conteneurs, repères et points d'extraction par région](/maps/)."
+        },
+        {
+          "title": "Talents",
+          "body": "[Sept paliers, 105 nœuds, le niveau de chaque déblocage](/talents/)."
+        },
+        {
+          "title": "Quêtes",
+          "body": "[98 quêtes de cinq donneurs de quêtes, avec récompenses et lieux](/quests/)."
+        },
+        {
+          "title": "Chargements",
+          "body": "[Builds mêlée, distance et butin prêts à copier](/loadouts/)."
+        },
+        {
+          "title": "Notes de mise à jour",
+          "body": "[Chaque changement vérifié, daté](/updates/)."
+        }
+      ]
     },
     {
       "id": "live-data",
@@ -379,6 +410,33 @@
           "title": "Mises à jour",
           "href": "/updates/",
           "body": "Chaque missive et patch, par date."
+        },
+        {
+          "title": "Quêtes",
+          "href": "/quests/",
+          "body": "Les 98 quêtes, cinq donneurs de quêtes et ce que donne chacun."
+        }
+      ]
+    },
+    {
+      "id": "quests-quick-reference",
+      "title": "Quêtes HUNGER en un coup d'œil : 98 quêtes, cinq donneurs de quêtes",
+      "body": "Cette page wiki garde chaque quête au même endroit : la [liste complète des quêtes](/quests/) avec le donneur, l'objectif et la récompense de chaque quête, vérifiés sur la version actuelle.",
+      "items": [
+        {
+          "title": "Arbre des quêtes principales",
+          "href": "/quests/#main-quest-tree",
+          "body": "Les 48 quêtes principales, débloquées dans l'ordre, avec la chaîne que chacune ouvre."
+        },
+        {
+          "title": "Quêtes quotidiennes et hebdomadaires",
+          "href": "/quests/#daily-quests",
+          "body": "Ce qui se répète, quand cela se réinitialise et ce que donne chaque quête répétable."
+        },
+        {
+          "title": "Donneurs de quêtes",
+          "href": "/quests/#quest-givers",
+          "body": "Les cinq donneurs, où chacun se tient et quelle ligne de quêtes il anime."
         }
       ]
     },

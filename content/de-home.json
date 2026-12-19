@@ -2,7 +2,7 @@
   "title": "HUNGER Game Guide – Gegenstände, Karten und Updates (inoffiziell)",
   "description": "Eine kostenlose inoffizielle Hungerspielanleitung für den Extraktions-Shooter von GOOD FUN CORP: Fakten zum Start, PC-Anforderungen, Karten, Waffen und Talente, handgeprüft und datiert.",
   "h1": "HUNGER Game Guide – Gegenstände, Karten und Updates (inoffiziell)",
-  "heroText": "HUNGER, der Multiplayer-Extraktions-Shooter von GOOD FUN CORP, erscheint am 3. Dezember 2026 bei Early Access auf Steam. Dieser inoffizielle Leitfaden für Hungerspiele prüft alle Fakten von Hand.",
+  "heroText": "HUNGER, der Multiplayer-Extraktions-Shooter von GOOD FUN CORP, erscheint am 3. Dezember 2026 bei Early Access auf Steam. Dieser inoffizielle Leitfaden für Hungerspiele prüft alle Fakten von Hand. Das Quest-Gameplay läuft über eine Kette von 48 Hauptquests, die der Reihe nach freigeschaltet werden, dazu kommen Tages- und Wochenquests.",
   "ctas": [
     {
       "label": "Sehen Sie sich die überprüften Fakten an",
@@ -52,6 +52,37 @@
         "credit": "Good Fun Corporation über Steam Store",
         "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
       }
+    },
+    {
+      "id": "each-system-one-line",
+      "title": "Hunger-Wiki: jedes System in einer Zeile",
+      "body": "",
+      "items": [
+        {
+          "title": "Gegenstände",
+          "body": "[Jeder Gegenstand, seine Zahlen und wo er fällt](/items/)."
+        },
+        {
+          "title": "Karten",
+          "body": "[Container, Wahrzeichen und Extraktionspunkte je Region](/maps/)."
+        },
+        {
+          "title": "Talente",
+          "body": "[Sieben Stufen, 105 Knoten, das Level jedes Freischalters](/talents/)."
+        },
+        {
+          "title": "Quests",
+          "body": "[98 Quests von fünf Quest-Gebern, mit Belohnungen und Orten](/quests/)."
+        },
+        {
+          "title": "Ladungen",
+          "body": "[Nahkampf-, Fernkampf- und Plünder-Builds zum Kopieren](/loadouts/)."
+        },
+        {
+          "title": "Patchnotizen",
+          "body": "[Jede überprüfte Änderung, datiert](/updates/)."
+        }
+      ]
     },
     {
       "id": "live-data",
@@ -379,6 +410,33 @@
           "title": "Aktualisierungen",
           "href": "/updates/",
           "body": "Jedes Schreiben und jeder Patch, nach Datum sortiert."
+        },
+        {
+          "title": "Quests",
+          "href": "/quests/",
+          "body": "Alle 98 Quests, fünf Quest-Geber und was jeder gibt."
+        }
+      ]
+    },
+    {
+      "id": "quests-quick-reference",
+      "title": "HUNGER-Quests auf einen Blick: 98 Quests, fünf Quest-Geber",
+      "body": "Diese Hunger-Wiki-Seite hält jede Quest an einem Ort fest: die [komplette Questliste](/quests/) mit Geber, Ziel und Belohnung jeder Quest, geprüft gegen den aktuellen Build.",
+      "items": [
+        {
+          "title": "Hauptquest-Baum",
+          "href": "/quests/#main-quest-tree",
+          "body": "Alle 48 Hauptquests, der Reihe nach freigeschaltet, mit der Kette, die jede öffnet."
+        },
+        {
+          "title": "Tages- und Wochenquests",
+          "href": "/quests/#daily-quests",
+          "body": "Was sich wiederholt, wann es zurückgesetzt wird und was jede wiederholbare Quest gibt."
+        },
+        {
+          "title": "Quest-Geber",
+          "href": "/quests/#quest-givers",
+          "body": "Die fünf Geber, wo jeder steht und welche Questlinie er betreibt."
         }
       ]
     },

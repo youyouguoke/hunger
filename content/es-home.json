@@ -14,7 +14,7 @@
     {
       "id": "hunger-guide-direct-answer",
       "title": "Qué es HUNGER: la respuesta directa",
-      "body": "HUNGER es el RPG de disparos de extracción multijugador en primera persona de GOOD FUN CORP.\n\nEntra en acceso anticipado en Steam el 3 de diciembre de 2026, y la página de Steam solo admite Windows. El progreso va del nivel 1 al 100, y puedes jugar solo, en dúo o en trío.\n\nFuente: la página de Steam, comprobada el 2 de diciembre de 2026.\n\nEjemplo de primera expedición (una ilustración, no una partida grabada): lleva una maza, dos vendajes de campaña, una ganzúa y un cuerno de pólvora, despliégate en Sarlat Farm, saquea los comederos y los armarios junto a la carretera principal y llama a un dirigible para extraer antes de que tu mochila esté medio llena. La [guía para principiantes](/beginners-guide/) explica los diez primeros minutos paso a paso, y la [lista de objetos](/items/) indica el peso de cada objeto y dónde aparece."
+      "body": "HUNGER es el RPG de disparos de extracción multijugador en primera persona de GOOD FUN CORP.\n\nEntra en acceso anticipado en Steam el 3 de diciembre de 2026, y la página de Steam solo admite Windows. El progreso va del nivel 1 al 100, y puedes jugar solo, en dúo o en trío.\n\nFuente: la página de Steam, comprobada el 2 de diciembre de 2026.\n\nEjemplo de primera expedición (una ilustración, no una partida grabada): lleva una maza, dos vendajes de campaña, una ganzúa y un cuerno de pólvora, despliégate en Sarlat Farm, saquea los comederos y los armarios junto a la carretera principal y llama a un dirigible para extraer antes de que tu mochila esté medio llena. El sistema de misiones funciona con una cadena de 48 misiones principales desbloqueadas en orden, más misiones diarias y semanales. La [guía para principiantes](/beginners-guide/) explica los diez primeros minutos paso a paso, y la [lista de objetos](/items/) indica el peso de cada objeto y dónde aparece."
     },
     {
       "id": "what-this-guide-covers",
@@ -57,6 +57,10 @@
         {
           "title": "Talentos",
           "body": "[Seven tiers, 105 nodes, the level each opens at](/talents/)."
+        },
+        {
+          "title": "Misiones",
+          "body": "[98 misiones de cinco otorgantes, con recompensas y lugares](/quests/)."
         },
         {
           "title": "Equipamientos",
@@ -435,6 +439,33 @@
           "title": "Actualizaciones",
           "href": "/updates/",
           "body": "Cada misiva y parche, por fecha."
+        },
+        {
+          "title": "Misiones",
+          "href": "/quests/",
+          "body": "Las 98 misiones, cinco otorgantes y qué da cada una."
+        }
+      ]
+    },
+    {
+      "id": "quests-quick-reference",
+      "title": "Misiones de HUNGER de un vistazo: 98 misiones, cinco otorgantes",
+      "body": "Esta página wiki guarda cada misión en un solo lugar: la [lista completa de misiones](/quests/) con el otorgante, el objetivo y la recompensa de cada una, verificados en la versión actual.",
+      "items": [
+        {
+          "title": "Árbol de misiones principales",
+          "href": "/quests/#main-quest-tree",
+          "body": "Las 48 misiones principales, desbloqueadas en orden, con la cadena que abre cada una."
+        },
+        {
+          "title": "Misiones diarias y semanales",
+          "href": "/quests/#daily-quests",
+          "body": "Qué se repite, cuándo se restablece y qué da cada misión repetible."
+        },
+        {
+          "title": "Otorgantes de misiones",
+          "href": "/quests/#quest-givers",
+          "body": "Los cinco otorgantes, dónde está cada uno y qué línea de misiones dirige."
         }
       ]
     },
