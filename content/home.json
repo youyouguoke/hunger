@@ -2,7 +2,7 @@
   "title": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
   "description": "A free unofficial hunger game guide for GOOD FUN CORP's extraction shooter: launch facts, PC requirements, maps, weapons and talents, hand-checked and dated.",
   "h1": "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
-  "heroText": "The practical HUNGER guide: what HUNGER is, how a first extraction works, and where to find everything — beginner's guide, items, maps, talents and patch notes, checked against the current build.",
+  "heroText": "The practical HUNGER guide: what HUNGER is, how a first extraction works, and where to find everything — beginner's guide, items, maps, talents and patch notes, checked against the current build. Quest gameplay runs on a chain of 48 main quests unlocked in order, with dailies and weeklies on top.",
   "ctas": [
     {
       "label": "See the verified facts",
@@ -24,7 +24,7 @@
     {
       "id": "what-this-guide-covers",
       "title": "Guide map: where to find everything",
-      "body": "**Guide map:** everything on this site is reachable from here — the [beginner's guide](/beginners-guide) for first runs, the [items table](/items) with stats and verdicts, [maps](/maps) with loot regions and routes, [talents](/talents) with every node and its level gate, [loadouts](/loadouts) with kits you can copy as they are, and [patch notes](/updates) with every verified change — each linked above and checked against the current build.",
+      "body": "**Guide map:** everything on this site is reachable from here — the [beginner's guide](/beginners-guide) for first runs, the [items table](/items) with stats and verdicts, [maps](/maps) with loot regions and routes, [talents](/talents) with every node and its level gate, [quests](/quests) with all 98 quests and their five givers, [loadouts](/loadouts) with kits you can copy as they are, and [patch notes](/updates) with every verified change — each linked above and checked against the current build.",
       "items": []
     },
     {
@@ -62,6 +62,10 @@
         {
           "title": "Talents",
           "body": "[Seven tiers, 105 nodes, the level each opens at](/talents/)."
+        },
+        {
+          "title": "Quests",
+          "body": "[98 quests from five quest givers, with rewards and locations](/quests/)."
         },
         {
           "title": "Loadouts",
@@ -427,6 +431,11 @@
           "body": "Kits for each playstyle, with what to bring and why."
         },
         {
+          "title": "Quests",
+          "href": "/quests/",
+          "body": "All 98 quests, five quest givers, and what each one gives."
+        },
+        {
           "title": "Maps",
           "href": "/maps/",
           "body": "Loot, keys and extraction points for all three regions."
@@ -440,6 +449,28 @@
           "title": "Updates",
           "href": "/updates/",
           "body": "Every missive and patch, by date."
+        }
+      ]
+    },
+    {
+      "id": "quests-quick-reference",
+      "title": "HUNGER quests at a glance: 98 quests, five quest givers",
+      "body": "This hunger game wiki page keeps every quest in one place: the [full quest list](/quests/) with each quest's giver, objective and reward, checked against the current build.",
+      "items": [
+        {
+          "title": "Main quest tree",
+          "href": "/quests/#main-quest-tree",
+          "body": "All 48 main quests, unlocked in order, with the chain each one opens."
+        },
+        {
+          "title": "Daily and weekly quests",
+          "href": "/quests/#daily-quests",
+          "body": "What repeats, when it resets and what each repeatable quest gives."
+        },
+        {
+          "title": "Quest givers",
+          "href": "/quests/#quest-givers",
+          "body": "The five givers, where each stands and which quest line they run."
         }
       ]
     },
