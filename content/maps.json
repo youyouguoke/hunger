@@ -65,6 +65,32 @@
       "body": "Three questions cover it, and each has its own section below. How maps are obtained: [every expedition starts with one](#start-with-map), and a [second one is unconfirmed](#where-maps-come-from). How to read them: [the dirigible pads are the marks that matter](#read-the-map). What to bring: [a kit that matches the region](#what-to-bring). The [beginner guide](/beginners-guide/) walks the first expedition that uses all three, and the [items list](/items/) gives every tool named here its stats. When a [quest](/quests/) sends you to a named area, the region board below is where its pads, keys and container counts live."
     },
     {
+      "id": "maps-step-by-step",
+      "title": "Maps step by step: from landing to extraction",
+      "steps": [
+        {
+          "title": "Minute 0: open the map you land with",
+          "body": "Every expedition starts with the [map of its region](#start-with-map) already in hand. Open it before you move: it shows the ground you can see, and nothing else — no loot marks, no extraction list."
+        },
+        {
+          "title": "Plan a route around the dirigible pads",
+          "body": "The marks that matter are the [extraction pads](#read-the-map): eleven on Sarlat Farm and Jacques Bridge, twelve on Sombre Forest. Pick two or three near the containers you want, and note that a pad you call is visible to every player on the region."
+        },
+        {
+          "title": "Walk the container clusters, not the open field",
+          "body": "Use the [region board](/maps/#explorer) to see where the containers sit — troughs and racks on the farm, the barge yard on the bridge, the Star Fort in the forest — and route pad to pad through them. The [beginner guide](/beginners-guide/) walks one full first expedition this way."
+        },
+        {
+          "title": "Call the dirigible from cover, step on late",
+          "body": "When the pack is full, call at the pad you flagged in step 2 and stand off while the countdown runs, because every player on the region sees it too. If a [quest](/quests/) named the area, its pads, keys and container counts are on the board."
+        },
+        {
+          "title": "Know what the next map would be (and that it is unconfirmed)",
+          "body": "No second map was verified in the [world loot](#where-maps-come-from), and no separate [treasure map](#scrolled-charts) item either — the Scrolled Charts talent only marks one Silver chest on the map you already have. This page carries the check date when that changes."
+        }
+      ]
+    },
+    {
       "id": "start-with-map",
       "title": "Do you start with a map?",
       "body": "Yes. Every expedition in HUNGER starts with a map of the region you dropped into; the talent Scrolled Charts refers to it as \"your starting map\", and that is the site's confirmation. If you are searching for how to get maps in hunger, the short answer is that you already have one the moment you land — the open question is only whether more can be picked up, and that is unconfirmed.\n\nThe starting map is what marks the ground you can see, and nothing else. It does not list extraction points by itself; the [beginner guide](/beginners-guide/) walks through calling your first dirigible."

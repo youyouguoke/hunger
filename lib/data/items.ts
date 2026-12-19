@@ -1235,7 +1235,7 @@ export const ITEMS: Item[] = [
     oneLiner:
       "Saltpeter drops from troughs and barrels on Sarlat Farm and at the Sombre Forest charcoal camp, and it is the crafting material the powder trades spend: two go into every Fougasse Charge.",
     alsoSpelled: "Saltpetre",
-    title: "Saltpetre in HUNGER — Where to Find It & What It Crafts",
+    title: "Saltpeter (Saltpetre) in HUNGER — Where to Find It & What It Crafts",
     metaDescription:
       "Where saltpetre drops in HUNGER, which quests need it, and what it crafts. Real spots, both spellings covered.",
     sections: [
@@ -1250,7 +1250,7 @@ export const ITEMS: Item[] = [
         id: "where-to-get-saltpeter",
         title: "Where to find saltpetre: maps and drop sources",
         body:
-          "If you are asking where to get saltpeter in HUNGER, the short answer is the world's containers, by rarity. As a Common material it is eligible in troughs and barrels, which are among the most plentiful container kinds on the farm. Each line below is marked as the site's own records support it. The table shows counts of containers that can hold it, never drop chances.",
+          "If you are asking where to get saltpeter in HUNGER, the short answer is the world's containers, by rarity. As a Common material it is eligible in troughs and barrels, which are among the most plentiful container kinds on the farm. Each line below is marked as the site's own records support it. The table shows counts of containers that can hold it, never drop chances, and the [region board on the maps guide](/maps/) shows where those container kinds concentrate.",
         extra: "where",
         items: [
           { title: "Sarlat Farm, the orchard terraces: troughs and barrels — verified", body: "The survey ties saltpeter to the orchard terraces; troughs on the farm's field edges hold most of the map's supply." },
