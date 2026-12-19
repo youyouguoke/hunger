@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
-import { ITEMS, itemBySlug, type Item } from "@/lib/data/items";
+import { ITEMS, itemBySlug, itemLinkSetFor, type Item } from "@/lib/data/items";
 import { REGIONS, containerShare, STEAM_PAGE } from "@/lib/data/game";
 import { normalizeRoutePath } from "@/lib/site-config";
 import type { NativeRouteProps } from "./registry";
@@ -142,6 +142,11 @@ export function ItemDetailPage({ route, config }: NativeRouteProps) {
     .map((relatedSlug) => itemBySlug(relatedSlug))
     .filter((relatedItem): relatedItem is NonNullable<typeof relatedItem> => Boolean(relatedItem));
   const relatedNames = related.map((rel) => rel.name);
+  const relatedSlugs = new Set(related.map((rel) => rel.slug));
+  // Exclude the "Goes well with" slugs only when that section actually renders
+  // (the fallback layout); section-based pages never render it, so their full
+  // link set must come from #related-gear.
+  const crossLinks = itemLinkSetFor(item.slug).filter((rel) => (item.sections ? true : !relatedSlugs.has(rel.slug)));
   return (
     <>
       <SiteHeader config={config} />
@@ -169,8 +174,7 @@ export function ItemDetailPage({ route, config }: NativeRouteProps) {
                 />
               ))}
             </div>
-          ) : (
-            <div className="article-body detail-grid">
+          ) : (            <div className="article-body detail-grid">
               <section className="article-section" id="stats">
                 <h2>Stats</h2>
                 {itemBlock(item, "stats")}
@@ -201,6 +205,17 @@ export function ItemDetailPage({ route, config }: NativeRouteProps) {
               ) : null}
             </div>
           )}
+          <section className="article-section" id="related-gear" aria-labelledby="related-gear-h">
+            <h2 id="related-gear-h">Related gear pages</h2>
+            <ul className="related-list">
+              {crossLinks.map((rel) => (
+                <li key={rel.slug}>
+                  <a href={`/items/${rel.slug}/`}>{rel.name}</a>
+                  <span className="related-cat"> — {rel.category}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
         </div>
       </main>
       <SiteFooter config={config} />

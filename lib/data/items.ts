@@ -1381,6 +1381,35 @@ export const ITEMS: Item[] = [
   },
 ];
 
+/**
+ * The thirteen item pages the owner asked to cross-link (orq_rci97kv17v),
+ * in the owner's own order. Every page in this set renders a related-gear
+ * section linking to the other twelve, so each target of the array is live
+ * and linked from each sibling page.
+ */
+export const ITEM_LINK_SET = [
+  "armour-plate",
+  "mace",
+  "spyglass",
+  "fougasse",
+  "lockpick",
+  "marksman-spine",
+  "comfrey-salve",
+  "field-bandage",
+  "iron-ingot",
+  "provision-backpack",
+  "round-shot",
+  "storm-lantern",
+  "tourniquet",
+] as const;
+
+/** The cross-link set in the owner's order, minus the page itself. */
+export function itemLinkSetFor(slug: string): Item[] {
+  return ITEM_LINK_SET.filter((setSlug) => setSlug !== slug)
+    .map((setSlug) => itemBySlug(setSlug))
+    .filter((item): item is Item => Boolean(item));
+}
+
 export function itemBySlug(slug: string): Item | undefined {
   return ITEMS.find((item) => item.slug === slug);
 }
