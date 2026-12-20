@@ -163,14 +163,14 @@ export function UpdatesLog({ updates, eacFallback }: { updates: UpdateEntry[]; e
         </div>
       ) : null}
       <EacStatus fallback={eacFallback} />
-      {shippedLoops.map((entry) => {
+      {shippedLoops.map((entry, loopIndex) => {
         const first = entry.reverified.reduce(
           (min, row) => (row.observedAt < min ? row.observedAt : min),
           entry.reverified[0].observedAt,
         );
         return (
           <div className="verify-loop" key={`loop-${entry.id}`} data-testid="verify-loop">
-            <p className="verify-loop-title">The 24-hour verify loop, stamped</p>
+            <p className="verify-loop-title">{loopIndex === 0 ? "The 24-hour verify loop, stamped" : `The same 24-hour verify loop, stamped for ${entry.name}`}</p>
             <ol className="verify-loop-steps">
               <li>
                 Official change lands on Steam news:{" "}

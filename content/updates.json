@@ -2,8 +2,8 @@
   "title": "HUNGER Patch Notes & Updates (December 2026)",
   "description": "Every HUNGER update and patch note in one place: balance changes, new items, map changes and what they mean for your runs.",
   "h1": "HUNGER Updates & Patch Notes",
-  "eyebrow": "Latest hunger update: Early Access live · December 3, 2026",
-  "heroText": "The latest HUNGER update is **Early Access itself — MISSIVE XXIV, posted December 3, 2026**, which took the game live on Steam with a **-10% launch discount** and the **First Helpings DLC free for the first 14 days**. Three hotfixes have followed it (December 5, 10 and 16) balancing weapons, loot and the economy. Earlier, MISSIVE XXIII (November 27, 2026) ran the free open beta through November 29 with all three launch regions playable and Easy Anti-Cheat active. This page is the hunger patch history: every dated change, who it affects, and what we re-checked afterwards. Every hunger update is listed by date with the hunger patch notes it came from, and each hunger news item lands here the day we can verify it.",
+  "eyebrow": "Patch history · MISSIVE XXIV and the hotfixes after it · December 2026",
+  "heroText": "**MISSIVE XXIV, posted December 3, 2026, opened Early Access on Steam**; its release terms sit once in the dated launch entry below, and the missive changed no weapon, loot or talent numbers. Three hotfixes have followed it (December 5, 10 and 16) balancing weapons, loot and the economy. Earlier, MISSIVE XXIII (November 27, 2026) ran the free open beta through November 29 with all three launch regions playable and Easy Anti-Cheat active. This page is the hunger patch history: every dated change, who it affects, and what we re-checked afterwards. Every hunger update is listed by date with the hunger patch notes it came from, and each hunger news item lands here the day we can verify it.",
   "ctas": [
     {
       "label": "See the current ledger",
@@ -24,19 +24,11 @@
     {
       "id": "early-access-launch",
       "title": "Early Access, December 3: the launch entry, verified and dated",
-      "body": "**Official stamp:** MISSIVE XXIV — \"Early Access is now LIVE!\" — posted December 3, 2026 on Steam's news hub for HUNGER (app 1752080). **Checked stamp:** this entry was re-read against that feed on December 20, 2026, and its verified diff sits in the dated log above.\n\nWhat the launch entry records, verified and dated: the game unlocked on Steam in Early Access on December 3; the launch window carried a -10% discount; and the First Helpings DLC was made free for the first 14 days of Early Access. Balance and economy changes beyond the release state came with the hotfixes that follow (December 5, 10 and 16), not with the launch missive itself.",
+      "body": "**Official stamp:** MISSIVE XXIV — \"Early Access is now LIVE!\" — posted December 3, 2026 on Steam's news hub for HUNGER (app 1752080). **Checked stamp:** this entry was re-read against that feed on December 20, 2026, and its verified diff sits in the dated log above.\n\nWhat the launch entry records, verified and dated: the game unlocked on Steam in Early Access on December 3, 2026, and its release terms — the launch price and the First Helpings DLC window — are the launch entry's verified diff rows above. Balance and economy changes beyond the release state came with the hotfixes that follow (December 5, 10 and 16), not with the launch missive itself.",
       "items": [
         {
           "title": "Release state",
           "body": "**Before:** the open beta closed on November 29, 2026, and no live build was purchasable. **After:** Early Access went live on Steam on December 3, 2026 (official: MISSIVE XXIV)."
-        },
-        {
-          "title": "Price at launch",
-          "body": "**Before:** no release price stood on the store page for the pre-release build. **After:** a -10% launch discount marked the Early Access release, on the store page from December 3."
-        },
-        {
-          "title": "First Helpings DLC",
-          "body": "**Before:** no DLC existed alongside the beta build. **After:** First Helpings was made free for the first 14 days of Early Access, per the launch missive."
         }
       ]
     },
@@ -81,7 +73,7 @@
       "items": [
         {
           "title": "Watch the official channels",
-          "body": "Missives and hotfix notes land on Steam's news hub first. The table below is the full list of channels this page watches; there is no third-party leak source in it, on purpose."
+          "body": "The table below is the full list of channels this page watches; there is no third-party leak source in it, on purpose."
         },
         {
           "title": "Hotfixes vs missives",
@@ -168,7 +160,7 @@
     {
       "id": "how-missives-work",
       "title": "How to read a version entry, and how this site re-checks it",
-      "body": "Each entry in the hunger patch notes log says what changed, who it affects, and when we re-verified it. Good Fun Corp publishes progress as numbered missives; MISSIVE XXIII ran the open beta (November 27–29, 2026) and MISSIVE XXIV launched Early Access (December 3, 2026). A missive or hotfix that touches loot, regions or anti-cheat re-opens facts on this site: the row changes, the check date moves, and the diff lands in the log above the same day we can verify it. When a so-called shortcut would touch loot or anti-cheat, our [cheats & shortcuts page](/cheats/) sorts what actually works from what gets you banned. For everything else players try — the settings, routes and console questions — our [hunger cheats](/cheats/) page keeps the working ones apart from the bannable ones."
+      "body": "Each entry in the hunger patch notes log says what changed, who it affects, and when we re-verified it. Good Fun Corp publishes progress as numbered missives; the two posted so far are dated in the log above. A missive or hotfix that touches loot, regions or anti-cheat re-opens facts on this site: the row changes, the check date moves, and the diff lands in the log above the same day we can verify it. When a so-called shortcut would touch loot or anti-cheat, our [cheats & shortcuts page](/cheats/) sorts what actually works from what gets you banned. For everything else players try — the settings, routes and console questions — our [hunger cheats](/cheats/) page keeps the working ones apart from the bannable ones."
     },
     {
       "id": "other-names-for-this-page",
@@ -179,7 +171,7 @@
   "faq": [
     {
       "question": "What did the latest HUNGER update change?",
-      "answer": "Early Access launched on December 3, 2026 (MISSIVE XXIV): the game went live on Steam with a -10% launch discount and the First Helpings DLC free for the first 14 days. The launch missive changed no weapon, loot or talent numbers — the December hotfixes did: Hotfix 2 (December 10) reduced spear lunge distance and Auster damage, increased weapon swap times and cut the swap-time benefits of Pistol Quickdraw and Open Scabbard Mastery, and Hotfix 1 (December 5) tuned Artifact-tier recipe loot pools and added a reconnect system. The full diffs are in the dated log above."
+      "answer": "Early Access launched on December 3, 2026 (MISSIVE XXIV); the launch missive changed no weapon, loot or talent numbers — the December hotfixes did: Hotfix 2 (December 10) reduced spear lunge distance and Auster damage, increased weapon swap times and cut the swap-time benefits of Pistol Quickdraw and Open Scabbard Mastery, and Hotfix 1 (December 5) tuned Artifact-tier recipe loot pools and added a reconnect system. The full diffs are in the dated log above."
     },
     {
       "question": "When is the next HUNGER update?",

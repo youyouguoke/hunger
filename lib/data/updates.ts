@@ -34,14 +34,14 @@ export type UpdateEntry = {
 
 export const CURRENT_MISSIVE = {
   name: "MISSIVE XXIV — EARLY ACCESS IS LIVE",
-  line: "LAUNCHED ON STEAM · -10% LAUNCH DISCOUNT · FIRST HELPINGS DLC FREE FOR 14 DAYS",
+  line: "LAUNCHED ON STEAM IN EARLY ACCESS · DECEMBER 3, 2026 · RELEASE TERMS IN THE LAUNCH ENTRY BELOW",
   date: "December 3, 2026",
   iso: "2026-12-03",
 };
 
 export const UPCOMING = {
   name: "Next patch",
-  date: "unannounced — missives and hotfix notes land on Steam's news hub first",
+  date: "unannounced",
   note: "No cadence has been published; three hotfixes shipped in the first 13 days of Early Access (December 5, 10 and 16, 2026).",
   sourceUrl: STEAM_NEWS,
 };
@@ -93,7 +93,7 @@ export const UPDATES: UpdateEntry[] = [
     date: "2026-12-03",
     state: "shipped",
     summary:
-      "HUNGER unlocked on Steam in Early Access on December 3, 2026 (MISSIVE XXIV, \"Early Access is now LIVE!\"). The launch carried a -10% launch discount and made the First Helpings DLC free for the first 14 days. The launch missive changed no weapon, loot or talent numbers; the balance and economy changes came with the hotfixes of December 5, 10 and 16. This entry was re-read against the official Steam news feed on December 20, 2026.",
+      "HUNGER unlocked on Steam in Early Access on December 3, 2026 (MISSIVE XXIV, \"Early Access is now LIVE!\"). The launch carried the release terms the diff rows below record — the launch price and the First Helpings DLC window. The launch missive changed no weapon, loot or talent numbers; the balance and economy changes came with the hotfixes of December 5, 10 and 16. This entry was re-read against the official Steam news feed on December 20, 2026.",
     changes: [
       {
         subject: "Release state",
