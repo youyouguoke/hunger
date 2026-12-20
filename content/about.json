@@ -45,7 +45,7 @@
     {
       "id": "funding",
       "title": "How this site is funded",
-      "body": "Display advertising, and nothing else. There is no paid tier, no subscription, no account wall in front of a single table, and no “supporter early access”. Ads run through the ad network Adsterra in fixed placements only — a popunder in the page head and a social bar at the end of the body, once each per page — never inside a table row or the data itself, and they load only after the visitor allows ad scripts.",
+      "body": "Display advertising, and nothing else. There is no paid tier, no subscription, no account wall in front of a single table, and no “supporter early access”. Ads run through the ad network Adsterra in fixed placements only — a social bar at the end of the body, once per page — never inside a table row or the data itself, and they load only after the visitor allows ad scripts.",
       "items": [
         {
           "title": "Nothing is load-bearing on an ad script",
