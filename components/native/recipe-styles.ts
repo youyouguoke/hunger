@@ -399,7 +399,7 @@ button.chip-off:hover{border-color:var(--secondary);color:var(--text)}
   .legend-panel.open{display:grid}
 }
 /* --- Updates page (B1): the missive banner, the diff ledger, the EAC line. --- */
-.update-banner{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;background:var(--closing-bg);border:1px solid var(--secondary);border-radius:var(--radius);padding:12px 16px;margin:var(--space-5) 0 0}
+.update-banner{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;line-height:1.45;background:var(--closing-bg);border:1px solid var(--secondary);border-radius:var(--radius);padding:12px 16px;margin:var(--space-5) 0 0}
 .update-banner strong{font-family:'Cinzel',serif;letter-spacing:.06em}
 .banner-line{color:var(--secondary);font-weight:700;font-size:.85rem;letter-spacing:.08em}
 .update-banner time{color:var(--text-quiet);font-size:.9rem}
