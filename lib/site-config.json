@@ -755,6 +755,17 @@
       "navLabel": "Quests",
       "lastModified": "2026-12-18",
       "canonical": "/quests/"
+    },
+    {
+      "path": "/hunger-ps5/",
+      "contentKey": "hunger-ps5",
+      "role": "article",
+      "title": "Will HUNGER Be on PS5? Platform Status (December 2026)",
+      "description": "HUNGER is in Early Access on Steam (Windows) from Dec 3 2026. Here is what is confirmed about a PS5 version, what is rumour, and where we'll post news first.",
+      "index": true,
+      "navLabel": "PS5?",
+      "lastModified": "2026-12-20",
+      "canonical": "/hunger-ps5/"
     }
   ],
   "nav": [
@@ -1730,6 +1741,10 @@
         {
           "label": "HUNGER Overview",
           "href": "/hunger-good-funcorp/"
+        },
+        {
+          "label": "Will HUNGER be on PS5?",
+          "href": "/hunger-ps5/"
         }
       ]
     },

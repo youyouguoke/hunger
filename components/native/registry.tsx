@@ -46,6 +46,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/talents/": TalentsPage,
   "/glossary/": GlossaryPage,
   "/hunger-good-funcorp/": GuidesPage,
+  "/hunger-ps5/": GuidesPage,
 };
 
 // Dynamic detail routes (/items/{slug}/) are not config routes, so the

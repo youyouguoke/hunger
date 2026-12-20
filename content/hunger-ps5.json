@@ -1,0 +1,74 @@
+{
+  "title": "Will HUNGER Be on PS5? Platform Status (December 2026)",
+  "description": "HUNGER is in Early Access on Steam (Windows) from Dec 3 2026. Here is what is confirmed about a PS5 version, what is rumour, and where we'll post news first.",
+  "h1": "Will HUNGER Be on PS5?",
+  "heroText": "Short answer, checked as of December 2026: HUNGER launched in Early Access on Steam for Windows PC on Dec 3, 2026, and no PS5 version has been confirmed by Good Fun Corporation. This page keeps the confirmed facts and the rumours apart, lists the signals that would make a console port likely, and tells you where the news will land first — here and on the updates page.",
+  "ctas": [
+    {
+      "label": "Check the latest verified changes",
+      "href": "/updates/",
+      "primary": true
+    },
+    {
+      "label": "Start playing on PC today",
+      "href": "/beginners-guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quick-answer",
+      "title": "The quick answer",
+      "body": "As of December 2026, HUNGER is playable in Early Access on Steam, for Windows PC only, from its Dec 3, 2026 launch. No PS5 version is confirmed. Good Fun Corporation has not announced a PlayStation release, a console roadmap slot, or a port in development — and since HUNGER currently targets Windows players, a console version remains an open question rather than an assumption on anyone's part. If and when that changes, this claim gets re-checked and this page re-dated."
+    },
+    {
+      "id": "confirmed-vs-rumour",
+      "title": "Confirmed vs rumour",
+      "body": "Per the site's sourcing rules, everything in the confirmed list traces to an official Good Fun Corporation channel; everything else is unverified and labelled as such — and we do not dress rumour up as news.",
+      "items": [
+        {
+          "title": "Confirmed",
+          "body": "HUNGER is in Early Access on Steam. The platform is Windows PC. Good Fun Corporation is the developer. These come from the official Steam store page and official missives, and they are the only platform facts this site will state."
+        },
+        {
+          "title": "Unconfirmed",
+          "body": "Any claim of a PS5 port, a console announcement at a showcase, or an unattributed \"insider\" post. No such claim has an official source behind it, so treat every one — wherever you read it — as speculation until it appears on an official channel this page can link."
+        }
+      ]
+    },
+    {
+      "id": "what-to-watch",
+      "title": "What would make a PS5 port likely",
+      "body": "A console port, if it comes, will most likely be signalled in one of the places below. Each signal is only worth trusting when it carries a source link, exactly as the methodology page lays out — which is how every claim on this site is checked.",
+      "items": [
+        {
+          "title": "Early Access roadmap statements",
+          "body": "If Good Fun Corporation publishes or updates an Early Access roadmap and it names a console version or a 1.0 platform plan, that is the strongest signal available. Watch the official store page and developer posts for it."
+        },
+        {
+          "title": "Official missives",
+          "body": "Developer missives — patch notes, blog posts, official social accounts — are where platform news has historically surfaced first for Early Access games. A port would appear there before it appears anywhere else."
+        }
+      ]
+    },
+    {
+      "id": "where-news-lands",
+      "title": "Where the news will land first",
+      "body": "When anything official drops, this page and the [updates page](/updates/) are checked against Good Fun Corporation's official channels within 24 hours of the announcement, and the last-updated date at the top of this page changes the moment a claim is re-verified. So if the answer to \"will HUNGER be on PS5?\" flips to yes, you will read it here first, with the source attached — not second-hand in a forum thread."
+    },
+    {
+      "id": "meanwhile",
+      "title": "Meanwhile: play it today on PC",
+      "body": "If you are PS5-curious and own any Windows machine, the game runs today. The [Beginner's Guide](/beginners-guide/) walks your first extraction step by step — kit, talents, and the walk to a dirigible pad — so you can judge the game for yourself instead of waiting on a port that has not been announced."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is HUNGER coming to Xbox or Switch?",
+      "answer": "No console version of any kind is confirmed as of December 2026 — the same status as PS5. Any Xbox or Switch claim is unverified until it appears on an official Good Fun Corporation channel."
+    },
+    {
+      "question": "Can I play HUNGER on PS5 via remote play or streaming?",
+      "answer": "There is no supported path to play HUNGER on a PS5. The game runs on Windows PC through Steam, and this site does not verify unofficial workarounds."
+    }
+  ]
+}
