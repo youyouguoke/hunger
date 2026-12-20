@@ -33,17 +33,17 @@ export type UpdateEntry = {
 };
 
 export const CURRENT_MISSIVE = {
-  name: "MISSIVE XXIII",
-  line: "OPEN BETA RAN NOVEMBER 27–29",
-  date: "November 27, 2026",
-  iso: "2026-11-27",
+  name: "MISSIVE XXIV — EARLY ACCESS IS LIVE",
+  line: "LAUNCHED ON STEAM · -10% LAUNCH DISCOUNT · FIRST HELPINGS DLC FREE FOR 14 DAYS",
+  date: "December 3, 2026",
+  iso: "2026-12-03",
 };
 
 export const UPCOMING = {
-  name: "Early Access launch",
-  date: "December 3, 2026",
-  note: "The developer has said the price rises gradually as content ships through Early Access.",
-  sourceUrl: STEAM_PAGE,
+  name: "Next patch",
+  date: "unannounced — missives and hotfix notes land on Steam's news hub first",
+  note: "No cadence has been published; three hotfixes shipped in the first 13 days of Early Access (December 5, 10 and 16, 2026).",
+  sourceUrl: STEAM_NEWS,
 };
 
 export const UPDATES: UpdateEntry[] = [
@@ -89,22 +89,38 @@ export const UPDATES: UpdateEntry[] = [
   },
   {
     id: "early-access-launch",
-    name: "Early Access launch",
+    name: "MISSIVE XXIV — Early Access launches",
     date: "2026-12-03",
-    state: "upcoming",
+    state: "shipped",
     summary:
-      "The game unlocks on Steam in Early Access on December 3, 2026. The developer plans continual content and feature updates through Early Access, and has said the price will rise gradually as new content ships.",
+      "HUNGER unlocked on Steam in Early Access on December 3, 2026 (MISSIVE XXIV, \"Early Access is now LIVE!\"). The launch carried a -10% launch discount and made the First Helpings DLC free for the first 14 days. The launch missive changed no weapon, loot or talent numbers; the balance and economy changes came with the hotfixes of December 5, 10 and 16. This entry was re-read against the official Steam news feed on December 20, 2026.",
     changes: [
       {
         subject: "Release state",
-        before: "Open beta (ran November 27–29, 2026)",
-        after: "Early Access release on Steam",
+        before: "Open beta (ran November 27–29, 2026); no live build purchasable",
+        after: "Early Access release live on Steam, December 3, 2026",
+      },
+      {
+        subject: "Price at launch",
+        before: "No release price on the store page for the pre-release build",
+        after: "-10% launch discount marking the Early Access release",
+      },
+      {
+        subject: "First Helpings DLC",
+        before: "No DLC alongside the beta build",
+        after: "First Helpings free for the first 14 days of Early Access",
       },
     ],
-    reverified: [],
+    reverified: [
+      {
+        route: "/updates/",
+        what: "MISSIVE XXIV dated December 3, 2026 re-read on the official Steam news feed; launch entry verified",
+        observedAt: "2026-12-20",
+      },
+    ],
     sources: [
+      { label: "Steam news · HUNGER", url: STEAM_NEWS },
       { label: "Steam store page", url: STEAM_PAGE },
-      { label: "Official site", url: "https://playhunger.com/" },
     ],
   },
 ];
@@ -112,7 +128,7 @@ export const UPDATES: UpdateEntry[] = [
 /** Build-time fallback for the anti-cheat status line the page keeps current. */
 export const EAC_FALLBACK = {
   state: "enabled" as const,
-  detail: "Easy Anti-Cheat runs at kernel level; it was active throughout the open beta's November 27–29 run and ships with Early Access on December 3.",
+  detail: "Easy Anti-Cheat runs at kernel level; it was active throughout the open beta's November 27–29 run and ships with Early Access, live on Steam since December 3, 2026.",
   checkedAt: FACTS_DATE,
   sourceUrl: STEAM_PAGE,
 };

@@ -2,8 +2,8 @@
   "title": "HUNGER Patch Notes & Updates (December 2026)",
   "description": "Every HUNGER update and patch note in one place: balance changes, new items, map changes and what they mean for your runs.",
   "h1": "HUNGER Updates & Patch Notes",
-  "eyebrow": "Latest hunger update: MISSIVE XXIII · November 27, 2026",
-  "heroText": "The latest HUNGER update is **MISSIVE XXIII, posted November 27, 2026**, which ran the open beta through November 29. Its three biggest changes: **free open-beta access on Steam** (request access, no key), **all three launch regions playable** (Sarlat Farm, Jacques Bridge, Sombre Forest), and **Easy Anti-Cheat active** in the build. Early Access unlocks December 3, 2026. This page is the hunger patch history: every dated change, who it affects, and what we re-checked afterwards. Every hunger update is listed by date with the hunger patch notes it came from.",
+  "eyebrow": "Latest hunger update: Early Access live · December 3, 2026",
+  "heroText": "The latest HUNGER update is **Early Access itself — MISSIVE XXIV, posted December 3, 2026**, which took the game live on Steam with a **-10% launch discount** and the **First Helpings DLC free for the first 14 days**. Three hotfixes have followed it (December 5, 10 and 16) balancing weapons, loot and the economy. Earlier, MISSIVE XXIII (November 27, 2026) ran the free open beta through November 29 with all three launch regions playable and Easy Anti-Cheat active. This page is the hunger patch history: every dated change, who it affects, and what we re-checked afterwards. Every hunger update is listed by date with the hunger patch notes it came from, and each hunger news item lands here the day we can verify it.",
   "ctas": [
     {
       "label": "See the current ledger",
@@ -17,9 +17,113 @@
   ],
   "sections": [
     {
+      "id": "latest-update",
+      "title": "What is the latest HUNGER update?",
+      "body": "The latest HUNGER update is **Early Access, launched on Steam on December 3, 2026** — announced as MISSIVE XXIV — and the newest hunger patch entries are the hotfixes deployed since, on December 5, December 10 and December 16, 2026."
+    },
+    {
+      "id": "early-access-launch",
+      "title": "Early Access, December 3: the launch entry, verified and dated",
+      "body": "**Official stamp:** MISSIVE XXIV — \"Early Access is now LIVE!\" — posted December 3, 2026 on Steam's news hub for HUNGER (app 1752080). **Checked stamp:** this entry was re-read against that feed on December 20, 2026, and its verified diff sits in the dated log above.\n\nWhat the launch entry records, verified and dated: the game unlocked on Steam in Early Access on December 3; the launch window carried a -10% discount; and the First Helpings DLC was made free for the first 14 days of Early Access. Balance and economy changes beyond the release state came with the hotfixes that follow (December 5, 10 and 16), not with the launch missive itself.",
+      "items": [
+        {
+          "title": "Release state",
+          "body": "**Before:** the open beta closed on November 29, 2026, and no live build was purchasable. **After:** Early Access went live on Steam on December 3, 2026 (official: MISSIVE XXIV)."
+        },
+        {
+          "title": "Price at launch",
+          "body": "**Before:** no release price stood on the store page for the pre-release build. **After:** a -10% launch discount marked the Early Access release, on the store page from December 3."
+        },
+        {
+          "title": "First Helpings DLC",
+          "body": "**Before:** no DLC existed alongside the beta build. **After:** First Helpings was made free for the first 14 days of Early Access, per the launch missive."
+        }
+      ]
+    },
+    {
+      "id": "missive-xxiii-diffs",
+      "title": "MISSIVE XXIII: three changes that matter, before → after",
+      "body": "MISSIVE XXIII (November 27, 2026) ran the free open beta on Steam through November 29. Its three changes that matter, each as a before → after pair taken from the official post:",
+      "items": [
+        {
+          "title": "Build access",
+          "body": "**Before:** closed playtests, opt-in only. **After:** a free open beta on Steam, November 27–29 — request access, no key or invitation."
+        },
+        {
+          "title": "Playable regions",
+          "body": "**Before:** three launch regions announced, none of them playable. **After:** Sarlat Farm, Jacques Bridge and Sombre Forest playable in the beta build."
+        },
+        {
+          "title": "Easy Anti-Cheat",
+          "body": "**Before:** listed on the Steam page as kernel-level, not seen running in a build. **After:** active in beta sessions — the beta client installed EAC with the game."
+        }
+      ]
+    },
+    {
+      "id": "worked-diff",
+      "title": "One worked diff: what changed, the official date, our re-check stamp",
+      "body": "One diff worked end to end. **What changed:** Easy Anti-Cheat moved from a Steam-page listing to code running in players' sessions. **The official date:** MISSIVE XXIII, November 27, 2026 — the day the beta build carrying EAC went live. **Our re-check stamp:** the home page fact ledger's anti-cheat row was re-checked on November 28, 2026, inside the 24-hour loop the log above prints on every row (official date → checked date, nothing hidden).",
+      "items": [
+        {
+          "title": "Only verified diffs land here",
+          "body": "Rumoured changes wait until they are true in the build. A row that cannot be re-verified yet keeps its old date and says plainly that it is unconfirmed."
+        },
+        {
+          "title": "The ledger on the home page moves too",
+          "body": "The home page's fact ledger is the same data with the same dates. When a missive or hotfix changes a fact, both the ledger row and this log move together."
+        }
+      ]
+    },
+    {
+      "id": "next-patch",
+      "title": "When the next patch lands and how we know",
+      "body": "Good Fun Corp has published no cadence for the hunger next update, so this page does not guess a date. What we can measure: three hotfixes shipped in the first 13 days of Early Access (December 5, 10 and 16, 2026), so urgent fixes have landed within days of an issue, while larger content and balance changes have so far been announced by numbered missives. How we know when anything lands: this page watches Steam's news hub, the store page and playhunger.com and nothing else — the newest post there is the next hunger update we log, and the channels table below is stamped with the date each was last checked.",
+      "items": [
+        {
+          "title": "Watch the official channels",
+          "body": "Missives and hotfix notes land on Steam's news hub first. The table below is the full list of channels this page watches; there is no third-party leak source in it, on purpose."
+        },
+        {
+          "title": "Hotfixes vs missives",
+          "body": "Hotfixes arrive as short deploy notes (for example \"Hotfix 3 Deployed – Servers Back Online!\") days after launch; missives carry the larger announcements. Both get an entry here with the official date and a re-check stamp."
+        },
+        {
+          "title": "When a patch lands, what happens here",
+          "body": "The affected row changes, its check date moves, and the before-and-after lands in the log above the same day we can verify it. Announced facts only — nothing appears before the official post does."
+        }
+      ]
+    },
+    {
+      "id": "what-it-touches",
+      "title": "Which items, talents and maps each change touches",
+      "body": "A line in the hunger updates list only helps once you can see what it touched. The December hotfixes name real rows on this site, and each change below links the page that carries the value; look the changed thing up in the [item table](/items/#explorer), then read its page next to the region it drops in.",
+      "items": [
+        {
+          "title": "Items and weapons — Hotfix 2, December 10",
+          "body": "Spear lunge distance slightly reduced, Auster damage slightly reduced, and weapon swap times increased. The [items list](/items/) carries each weapon's dated stat rows; values read from the beta build keep their check dates until a re-read updates them."
+        },
+        {
+          "title": "Talents — Hotfix 2, December 10",
+          "body": "The swap-time benefits of **Pistol Quickdraw** and **Open Scabbard Mastery** were reduced. Node-level values live on the [talents page](/talents/) (105 nodes across 7 tiers)."
+        },
+        {
+          "title": "Loot and economy — Hotfixes 1 and 2",
+          "body": "Hotfix 1 (December 5) tuned loot pools for Artifact-tier crafting recipes; Hotfix 2 (December 10) reduced the sell value of quest Missives and lowered spawn rates for crafting recipes, Schemas and weapons. Container counts (1,782 across the ten types) and item values are walked on the [maps guide](/maps/) and the [items list](/items/)."
+        },
+        {
+          "title": "Maps — Hotfix 2, December 10",
+          "body": "Fixed an exploit area at the Undercroft exit in Sarlat Farm and issues with lifts. Region-by-region container and extraction data: the [maps guide](/maps/)."
+        },
+        {
+          "title": "Stability and matchmaking — Hotfix 1, December 5",
+          "body": "A reconnect system with a five-minute window after a disconnect, and matchmaking clarifications for solo, duo and trio queues with MMR set by the highest level in the party."
+        }
+      ]
+    },
+    {
       "id": "official-notes",
       "title": "Where the official HUNGER patch notes are posted",
-      "body": "The official hunger early access patch notes will appear on Steam's news hub for the game first — that is where every missive so far has landed. The store page carries launch announcements, and the developer's own site carries release framing. This page watches exactly those three channels and nothing else: no third-party leak source is on the list, on purpose. Every update fact on this site comes from one of these, and the anti-cheat status is re-checked against them after each missive. This page keeps the hunger updates in one dated list.",
+      "body": "The official hunger early access patch notes appear on Steam's news hub for the game first — that is where every missive and hotfix note so far has landed. The store page carries launch announcements, and the developer's own site carries release framing. This page watches exactly those three channels and nothing else: no third-party leak source is on the list, on purpose. Every update fact on this site comes from one of these, and the anti-cheat status is re-checked against them after each missive. This page keeps the hunger updates in one dated list.",
       "table": {
         "columns": [
           "Channel",
@@ -30,17 +134,17 @@
           {
             "cells": [
               "Steam news hub — app 1752080",
-              "Missive posts and patch contents",
-              "December 2, 2026"
+              "Missive posts, hotfix notes and patch contents",
+              "December 20, 2026"
             ],
             "status": "working",
-            "observedAt": "2026-12-02",
+            "observedAt": "2026-12-20",
             "sourceUrl": "https://store.steampowered.com/news/app/1752080"
           },
           {
             "cells": [
               "Steam store page — Good Fun Corp",
-              "Anti-cheat listing, Early Access date",
+              "Anti-cheat listing, Early Access release state and price",
               "December 2, 2026"
             ],
             "status": "working",
@@ -58,84 +162,36 @@
             "sourceUrl": "https://playhunger.com/"
           }
         ],
-        "lastCheckedAt": "2026-12-02"
+        "lastCheckedAt": "2026-12-20"
       }
-    },
-    {
-      "id": "three-changes",
-      "title": "Three changes to read first in every hunger update",
-      "body": "Each hunger update moves the same three things, so those are the three places this site re-checks first: weapons and ammunition, loot and the economy, talents and skills. For MISSIVE XXIII none of the three carries a confirmed change, and the hunger patch notes on this page say so rather than guess.",
-      "items": [
-        {
-          "title": "Weapon and ammunition changes",
-          "body": "**Unconfirmed — no hunger patch notes to date list a weapon or ammunition change.** MISSIVE XXIII changed who can play and where, not how guns behave. Every weapon and ammo figure on this site was read from the open-beta build on December 1, 2026, and stands until a missive says otherwise.\n\nWhen a balance pass lands, the per-weapon damage, reload and rate-of-fire rows on the [hunger game weapons list](/items/) move with it, and the diff is added here. For now the [flintlock pistol](/items/flintlock-pistol/), the Charleville musket and the powder horn carry their beta values."
-        },
-        {
-          "title": "Loot and economy changes",
-          "body": "**Unconfirmed — no missive to date lists a loot table or economy change.** The one economy fact that did move is a place, not a number: the Chateau's player-driven marketplace opened with the beta build. Container counts (1,782 across the ten types), item rarities and container shares were walked region by region on December 1, 2026, and the [maps guide](/maps/) and [items list](/items/) carry those values. For firearms and ammunition specifically, the [hunger weapons](/items/) comparison is the page that lists each stat and its check date.\n\nIf a missive changes drop rates, item stats or vendor values, the affected rows change, their check dates move, and the before-and-after lands in this section."
-        },
-        {
-          "title": "Talent and skill changes",
-          "body": "**Unconfirmed — no missive to date lists a talent change.** The tree stands at 105 nodes in 7 tiers, opening at level 1, 8, 16, 24, 32, 45 and 60, as read node by node in the beta build on December 1, 2026. Tier-7 rows have not been reached by testing and are marked unconfirmed on the [hunger talents page](/talents/).\n\nA talent rebalance would show up here first as a list of nodes whose numbers moved, with the old and new values side by side."
-        }
-      ]
     },
     {
       "id": "how-missives-work",
       "title": "How to read a version entry, and how this site re-checks it",
-      "body": "Each entry in the hunger patch notes below says what changed, who it affects, and when we re-verified it. Good Fun Corp publishes progress as numbered missives; a missive that touches loot, regions or anti-cheat re-opens facts on this site: the row changes, the check date moves, and the diff lands in this log the same day we can verify it. Rumoured changes wait until they are true in the build, and the home page's fact ledger moves with it, because both read the same data.\n\nThe Early Access hunger update on December 3, 2026 is the next dated entry. What it changes beyond the release state is **unconfirmed** until the developer posts it.\n\nGood Fun Corp publishes progress as numbered missives; MISSIVE XXIII ran the open beta from November 27 to 29, 2026 — free on Steam through request access — and Early Access follows on December 3, 2026. A missive that touches loot, regions or anti-cheat re-opens facts on this site: the row changes, the check date moves, and the diff lands in the log above the same day we can verify it. When a so-called shortcut would touch loot or anti-cheat, our [cheats & shortcuts page](/cheats/) sorts what actually works from what gets you banned. For everything else players try — the settings, routes and console questions — our [hunger cheats](/cheats/) page keeps the working ones apart from the bannable ones.",
-      "items": [
-        {
-          "title": "Only verified diffs land here",
-          "body": "Rumoured changes wait until they are true in the build. A row that cannot be re-verified yet keeps its old date and its unconfirmed status is stated plainly."
-        },
-        {
-          "title": "The ledger on the home page moves too",
-          "body": "The home page's fact ledger is the same data with the same dates. When a missive changes a fact, both the ledger row and this log move together."
-        },
-        {
-          "title": "Watch the official channels",
-          "body": "Missives land on Steam's news hub first. The links below are the channels this page watches; there is no third-party leak source in the list, on purpose."
-        }
-      ]
-    },
-    {
-      "id": "related",
-      "title": "Match each change to the items, talents and maps pages",
-      "body": "A line in the hunger updates list only helps once you can see what it touched. Look the changed thing up in the [item table](/items/#explorer), then read its page next to the region it drops in.",
-      "items": [
-        {
-          "title": "[Items and weapons](/items/)",
-          "body": "Current damage, reload, weight and recipe for every item, each row dated."
-        },
-        {
-          "title": "[Talents](/talents/)",
-          "body": "All 105 nodes with tier gates, so a rebalance is easy to spot."
-        },
-        {
-          "title": "[Maps](/maps/)",
-          "body": "Containers and extraction points per region, as walked in the beta build."
-        }
-      ]
+      "body": "Each entry in the hunger patch notes log says what changed, who it affects, and when we re-verified it. Good Fun Corp publishes progress as numbered missives; MISSIVE XXIII ran the open beta (November 27–29, 2026) and MISSIVE XXIV launched Early Access (December 3, 2026). A missive or hotfix that touches loot, regions or anti-cheat re-opens facts on this site: the row changes, the check date moves, and the diff lands in the log above the same day we can verify it. When a so-called shortcut would touch loot or anti-cheat, our [cheats & shortcuts page](/cheats/) sorts what actually works from what gets you banned. For everything else players try — the settings, routes and console questions — our [hunger cheats](/cheats/) page keeps the working ones apart from the bannable ones."
     },
     {
       "id": "other-names-for-this-page",
       "title": "Other names for this page",
-      "body": "Players also search for \"hunger update\", \"hunger patch notes\" and \"hunger changelog\": this page is the version-by-version patch-notes index, newest missive first. For cheat questions, see the [HUNGER cheats page](/cheats/)."
+      "body": "Players also search for \"hunger update\", \"hunger patch notes\" and \"hunger changelog\": this page is the version-by-version patch-notes index, newest entry first. For cheat questions, see the [HUNGER cheats page](/cheats/)."
     }
   ],
   "faq": [
     {
       "question": "What did the latest HUNGER update change?",
-      "answer": "MISSIVE XXIII (November 27, 2026) opened a free open beta on Steam, made all three launch regions playable, switched on Easy Anti-Cheat in beta sessions and opened the Chateau marketplace. No weapon, loot or talent numbers changed in it."
+      "answer": "Early Access launched on December 3, 2026 (MISSIVE XXIV): the game went live on Steam with a -10% launch discount and the First Helpings DLC free for the first 14 days. The launch missive changed no weapon, loot or talent numbers — the December hotfixes did: Hotfix 2 (December 10) reduced spear lunge distance and Auster damage, increased weapon swap times and cut the swap-time benefits of Pistol Quickdraw and Open Scabbard Mastery, and Hotfix 1 (December 5) tuned Artifact-tier recipe loot pools and added a reconnect system. The full diffs are in the dated log above."
     },
     {
       "question": "When is the next HUNGER update?",
-      "answer": "Early Access lands on December 3, 2026. Missive XXIV and its contents are not announced yet, so nothing about it appears in this log — announced facts only."
+      "answer": "No date is announced, and no cadence has been published, so this page does not guess one. The pattern so far: three hotfixes landed within the first 13 days of Early Access (December 5, 10 and 16, 2026), while larger changes are announced by numbered missives. Watch Steam's news hub — the newest post there becomes the next hunger update this page logs."
+    },
+    {
+      "question": "Does the site cover hotfixes, or only missives?",
+      "answer": "Both. A hotfix deploy note gets the same treatment as a missive: its diff is copied only once it is verifiable against an official post, stamped with the official date and the date we re-checked the affected rows."
     },
     {
       "question": "Where are the official HUNGER patch notes?",
-      "answer": "On the Steam news hub for HUNGER (app 1752080), where each missive is posted. This page copies every verified change into the dated log above within the same day."
+      "answer": "On the Steam news hub for HUNGER (app 1752080), where each missive and hotfix note is posted. This page copies every verified change into the dated log above within the same day."
     },
     {
       "question": "Do old patch notes stay here?",
@@ -145,6 +201,6 @@
   "schema": {
     "type": "Article",
     "headline": "HUNGER Updates & Patch Notes",
-    "about": "HUNGER missive log: patch changes, re-verified facts, Easy Anti-Cheat status"
+    "about": "HUNGER missive and hotfix log: patch changes, re-verified facts, Easy Anti-Cheat status"
   }
 }
