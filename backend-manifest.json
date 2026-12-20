@@ -320,7 +320,7 @@
   "new_services": [],
   "external_hosts": [
     "www.googletagmanager.com (page-loaded GTM tag, not a Worker call)",
-    "abscloud.org, bauval.org (page-loaded Adsterra scripts)",
+    "abscloud.org removed (Adsterra Popunder taken down at the owner's request), bauval.org (page-loaded Adsterra Social Bar script)",
     "api.steampowered.com (public Steam news feed read by GET /api/updates/eac, no key)"
   ],
   "acceptance_tests": [
@@ -336,7 +336,7 @@
   ],
   "deferred_acceptance_items": [
     "custom domain, domain mailbox and email sender are purchased at launch (production only, not a build or preview requirement)",
-    "Adsterra Popunder and Social Bar scripts are live in fixed placements (</head> and </body>) from lib/site-config.json ads.popunderUrl / ads.socialBarUrl, injected once per page only after the visitor allows ad scripts (consent banner, localStorage key hgg.ad-consent) per monetization contract mon-impl-2"
+    "Adsterra Social Bar script is live in its fixed placement (</body>) from lib/site-config.json ads.socialBarUrl, injected once per page only after the visitor allows ad scripts (consent banner, localStorage key hgg.ad-consent) per monetization contract mon-impl-2. The Adsterra Popunder (ads.popunderUrl, abscloud.org) was removed at the owner's request: the config value is now \"\" and no popunder is injected."
   ],
   "blockers": []
 }

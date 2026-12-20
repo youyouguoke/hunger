@@ -13,7 +13,7 @@
     {
       "id": "advertising",
       "title": "Advertising",
-      "body": "Display advertising is switched on: ads run through the ad network Adsterra in fixed placements (a popunder in the page head and a social bar at the end of the body, once each per page). The ad scripts load only after you click “Allow ads” on this site's consent banner; that choice is remembered in your browser under the key hgg.ad-consent, and you can withdraw it here: withdrawing removes that stored choice and stops the ad scripts from loading on the next page you open. Browsing with “Browse without”, scripts blocked, or the opt-out described on the privacy page keeps every ad script from running."
+      "body": "Display advertising is switched on: ads run through the ad network Adsterra in fixed placements (a social bar at the end of the body, once per page). The ad scripts load only after you click “Allow ads” on this site's consent banner; that choice is remembered in your browser under the key hgg.ad-consent, and you can withdraw it here: withdrawing removes that stored choice and stops the ad scripts from loading on the next page you open. Browsing with “Browse without”, scripts blocked, or the opt-out described on the privacy page keeps every ad script from running."
     },
     {
       "id": "non-affiliation",
