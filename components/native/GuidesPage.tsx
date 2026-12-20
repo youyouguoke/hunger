@@ -17,7 +17,7 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
           <header className="article-hero">
             {content.eyebrow ? <p className="eyebrow">{content.eyebrow}</p> : null}
             <h1>{content.h1}</h1>
-            {(route.path === "/hunger-good-funcorp/" || route.path === "/cheats/") && route.lastModified ? (
+            {(route.path === "/hunger-good-funcorp/" || route.path === "/cheats/" || route.path === "/hunger-ps5/") && route.lastModified ? (
               <p className="table-note">
                 Last updated <time dateTime={route.lastModified}>{formatDate(route.lastModified)}</time>
               </p>
@@ -117,6 +117,7 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
                   { href: "/maps/", label: "Maps: loot, keys and extraction points" },
                   { href: "/glossary/", label: "Glossary: every term in plain words" },
                   { href: "/hunger-good-funcorp/", label: "Good Fun Corp: the HUNGER developer and its official channels" },
+                  { href: "/hunger-ps5/", label: "Will HUNGER be on PS5? Platform status" },
                 ]}
               />
             ) : null}
@@ -148,6 +149,14 @@ export function GuidesPage({ content, config, route }: NativeRouteProps) {
                   { href: "/items/", label: "Items & weapons compendium" },
                   { href: "/loadouts/", label: "Loadouts: kits for every playstyle" },
                   { href: "/beginners-guide/", label: "Beginner's guide: first login to first extraction" },
+                ]}
+              />
+            ) : null}
+            {route.path === "/hunger-ps5/" ? (
+              <RelatedGuides
+                links={[
+                  { href: "/beginners-guide/", label: "Beginner's guide: first login to first extraction" },
+                  { href: "/updates/", label: "Updates & patch notes: every verified change, dated" },
                 ]}
               />
             ) : null}

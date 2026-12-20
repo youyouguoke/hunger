@@ -4,6 +4,7 @@ import type { NativeRouteProps } from "./registry";
 import { CURRENT_MISSIVE, EAC_FALLBACK, UPDATES, UPCOMING } from "@/lib/data/updates";
 import { UpdatesLog } from "./UpdatesLog";
 import { FaqList, SectionList } from "./SectionList";
+import { RelatedGuides } from "./RelatedGuides";
 
 // /updates/ — the update log the home card promises (blocking finding B1):
 // what each shipped missive changed, what we re-verified afterwards and when,
@@ -69,6 +70,11 @@ export function UpdatesPage({ content, config }: NativeRouteProps) {
                 <FaqList faq={content.faq} />
               </section>
             ) : null}
+            <RelatedGuides
+              links={[
+                { href: "/hunger-ps5/", label: "Will HUNGER be on PS5? Platform status" },
+              ]}
+            />
           </div>
         </div>
       </main>
