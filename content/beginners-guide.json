@@ -17,6 +17,175 @@
   ],
   "sections": [
     {
+      "id": "how-your-first-game-starts",
+      "title": "How your first game starts",
+      "body": "This hunger game beginners guide answers the first question straight: a game of HUNGER starts the same way every time, and the four steps below take you from the menu to the moment your boots hit Sarlat Farm. Follow them in order; every step links to the page of this site that goes deeper.",
+      "steps": [
+        {
+          "title": "Launch and pick a Living (minute 0–1)",
+          "body": "Start HUNGER from your Steam library. The six Livings — Gabriel, Eva, Hugo, Marie, Otto and Serine — change your starting profession and voice, not your odds; pick the one you like and move on. The [professions guide](/professions/) compares them for later."
+        },
+        {
+          "title": "Choose your map (minute 1–2)",
+          "body": "Pick Sarlat Farm. It is the beginner map of the three regions: the most loot per step and enemies you can out-walk. The [maps guide](/maps/) shows every region side by side."
+        },
+        {
+          "title": "Deploy and look up, not down (minute 2–3)",
+          "body": "Deploy from the Chateau and, once on the ground, your first job is orientation: find a dirigible pad, pick the direction you will loot, and start walking. Menus can wait until you are back in the Chateau."
+        },
+        {
+          "title": "Loot something within the first minute on the ground",
+          "body": "Troughs, sacks and cupboards open without keys. Open the first ones you pass; iron, [hunger saltpetre](/items/saltpeter/) and comfrey are the beginner haul. What each item is worth sits on the [items list](/items/)."
+        }
+      ]
+    },
+    {
+      "id": "what-to-bring-first-run",
+      "title": "What to bring on your first run",
+      "body": "What to bring is the question every new player asks, and the answer is deliberately cheap: five slots of common or uncommon gear, nothing you would cry over. The full breakdown — weights, restore values and why armour is left out — is in the kit section below; the short list for expedition one is:",
+      "items": [
+        {
+          "title": "One weapon",
+          "body": "A [mace](/items/mace/) (never runs out of powder) or a [flintlock pistol](/items/flintlock-pistol/); both pages carry full stats and a worth-carrying verdict."
+        },
+        {
+          "title": "Two [field bandages](/items/field-bandage/)",
+          "body": "35 health over 4 seconds each, and they stop the light bleeds Dregs deal."
+        },
+        {
+          "title": "One lockpick",
+          "body": "Bronze locks are most of what a beginner meets; one pick handles roughly ten before it snaps."
+        },
+        {
+          "title": "A [powder horn](/items/powder-horn/)",
+          "body": "Twenty charges, and a crafting reagent once you open a Gunsmith line."
+        },
+        {
+          "title": "Food",
+          "body": "Anything edible; hunger drains stamina before health, and eating beats sprinting on empty."
+        }
+      ]
+    },
+    {
+      "id": "first-extraction-steps",
+      "title": "How to do your first extraction",
+      "body": "A first extraction is the only thing that banks loot, so this is the skill the whole hunger game beginners guide builds toward. Five steps, in order, all on Sarlat Farm:",
+      "steps": [
+        {
+          "title": "Pick your pad on landing",
+          "body": "Before opening anything, choose the dirigible pad you will leave from — one away from the main road. All 11 of Sarlat's pads are counted on the [maps guide](/maps/)."
+        },
+        {
+          "title": "Loot a loop toward it",
+          "body": "Walk a small circle that bends back toward your pad, not a beeline into the manor. Every step away is a step you fight back through."
+        },
+        {
+          "title": "Call at a third full",
+          "body": "A called pad shows a countdown to every player on the map, so call early: forty percent banked beats a full pack you never extract."
+        },
+        {
+          "title": "Watch the countdown from cover",
+          "body": "Call from beside the pad, then wait thirty or forty metres out. Step on in the last seconds — anyone waiting has already committed to a position."
+        },
+        {
+          "title": "Board and bank",
+          "body": "Once the run is banked, spend it: the [items list](/items/) is where the haul turns into next run's kit, and the [quests list](/quests/) is where the Chateau's quest givers point your second run."
+        }
+      ]
+    },
+    {
+      "id": "how-the-dirigible-works",
+      "title": "How the dirigible works",
+      "body": "The dirigible is HUNGER's extraction — the only way out of a raid with your pack. The mechanics are simple once you have seen them once:",
+      "items": [
+        {
+          "title": "Pads are fixed",
+          "body": "Every region has fixed dirigible pads — 11 on Sarlat Farm, circling the manor courtyard and the mill pond. The full per-region counts sit on the [maps guide](/maps/)."
+        },
+        {
+          "title": "Calling starts a public countdown",
+          "body": "Call a pad and every player on the map sees a countdown. For about a minute it is the most dangerous spot in the raid, which is why you wait out of sight."
+        },
+        {
+          "title": "Boarding is the vulnerable moment",
+          "body": "Waifs drift at head height and signal before they dive; break line of sight, then run for the ladder. Keep moving to the dirigible instead of duelling at the pad."
+        },
+        {
+          "title": "Missing one is not the end",
+          "body": "If your pad is watched or the window closes, walk to another pad. Multiple pads per region is exactly why the [maps guide](/maps/) counts them — and why a first run banks early rather than gambling on one exit."
+        }
+      ]
+    },
+    {
+      "id": "sarlat-farm-beginner-route",
+      "title": "Sarlat Farm: a beginner route",
+      "body": "One route, walked many times, beats improvising. This is the loop the numbers on this page come from, and it never enters the manor or the barn:",
+      "steps": [
+        {
+          "title": "Start at a road-side pad",
+          "body": "Deploy near the main road, but pick the pad you will leave from first. Sarlat's 1,782 containers and 11 pads are itemised on the [maps guide](/maps/)."
+        },
+        {
+          "title": "Walk the main road's edges",
+          "body": "Troughs (76), cupboards (121) and sacks (304) line the farmland along the road — bronze-lock free, no keys needed. Fill on iron, [saltpetre](/items/saltpeter/) and comfrey."
+        },
+        {
+          "title": "Turn back at the mill pond",
+          "body": "The pond marks the far edge of a beginner loop. Do not cross toward the manor: four Brutes patrol it and the barn, and none of that loot is expedition-one gear."
+        },
+        {
+          "title": "Loop home and call",
+          "body": "Bend the walk back to your pad, and call the dirigible when the pack is a third full. Your second run can push to the [Undercroft](/maps/) with the lockpick."
+        }
+      ]
+    },
+    {
+      "id": "common-newbie-deaths",
+      "title": "The ways new players die most",
+      "body": "Almost every beginner death on Sarlat Farm is one of five, and all five have a fix that costs nothing:",
+      "items": [
+        {
+          "title": "Sprinting on an empty stomach",
+          "body": "Hunger drains stamina before health, and the sprint dies mid-field. Eat before you run; food is the cheapest slot in what to bring."
+        },
+        {
+          "title": "A Waif at the ladder",
+          "body": "Waifs catch you boarding. Break line of sight first, then run in — the extraction section above walks the timing."
+        },
+        {
+          "title": "Walking into the manor",
+          "body": "Four Brutes patrol the manor and the barn. Beginners do not need their loot; the road edges have 1,782 containers' worth of the easy share."
+        },
+        {
+          "title": "Standing on a called pad",
+          "body": "Everyone sees the countdown. Wait behind cover thirty or forty metres out."
+        },
+        {
+          "title": "Bleeding out without a bandage",
+          "body": "Dregs deal light bleeds; two [field bandages](/items/field-bandage/) plus a [comfrey salve](/items/comfrey-salve/) close what they open. Both sit on the [items list](/items/), and the Chateau's [quest givers](/quests/) reward exactly this early gear."
+        }
+      ]
+    },
+    {
+      "id": "next-steps-items-maps-quests",
+      "title": "Next steps: items, maps and quests",
+      "body": "Your first extraction is banked — here is where the hunger game beginners guide hands you to the rest of the site, one page per next step:",
+      "items": [
+        {
+          "title": "Items: spend and upgrade the kit",
+          "body": "The [items list](/items/) gives every weapon, ammunition load and crafting reagent its stats, recipe and worth-carrying verdict — start with the [mace](/items/mace/) you just banked around."
+        },
+        {
+          "title": "Maps: push further out safely",
+          "body": "The [maps guide](/maps/) counts every container kind, dirigible pad and enemy on all three regions, so your second run can plan a bigger loop instead of guessing."
+        },
+        {
+          "title": "Quests: let the Chateau steer you",
+          "body": "The [hunger quests list](/quests/) names every quest giver, each reward and the map area of every objective — the fastest way to turn banked loot into permanent progress."
+        }
+      ]
+    },
+    {
       "id": "first-ten-minutes",
       "title": "First ten minutes, step by step",
       "body": "The beta drops you into the Chateau with no tutorial rail, so here is the opening in order. Each step uses only what the site's survey of the open-beta build (November 27–29, 2026) recorded.",
