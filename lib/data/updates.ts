@@ -93,7 +93,7 @@ export const UPDATES: UpdateEntry[] = [
     date: "2026-12-03",
     state: "shipped",
     summary:
-      "HUNGER unlocked on Steam in Early Access on December 3, 2026 (MISSIVE XXIV, \"Early Access is now LIVE!\"). The launch carried the release terms the diff rows below record — the launch price and the First Helpings DLC window. The launch missive changed no weapon, loot or talent numbers; the balance and economy changes came with the hotfixes of December 5, 10 and 16. This entry was re-read against the official Steam news feed on December 20, 2026.",
+      "The launch carried the release terms the diff rows below record — the launch price and the First Helpings DLC window. The launch missive changed no weapon, loot or talent numbers; the balance and economy changes came with the hotfixes of December 5, 10 and 16. This entry was re-read against the official Steam news feed on December 20, 2026.",
     changes: [
       {
         subject: "Release state",
