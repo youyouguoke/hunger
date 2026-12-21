@@ -176,20 +176,31 @@ export function UpdatesLog({ updates, eacFallback }: { updates: UpdateEntry[]; e
                 Official change lands on Steam news:{" "}
                 <time dateTime={entry.date}>{formatDay(entry.date)}</time>.
               </li>
-              <li>
-                The diff below goes up the same day the official post is verifiable — a workflow, not a speed
-                promise.
-              </li>
-              <li>
-                First affected row re-verified{" "}
-                <time dateTime={first}>{formatDay(first)}</time> —{" "}
-                <strong>{hoursBetween(entry.date, first)} hours after the official change</strong>, inside the loop&apos;s
-                24-hour stamp.
-              </li>
-              <li>
-                Rows that need a fresh field count wait for the walk and carry their own later stamp — the
-                official→checked pair is printed on every row, nothing hidden.
-              </li>
+              {loopIndex === 0 ? (
+                <>
+                  <li>
+                    The diff below goes up the same day the official post is verifiable — a workflow, not a speed
+                    promise.
+                  </li>
+                  <li>
+                    First affected row re-verified{" "}
+                    <time dateTime={first}>{formatDay(first)}</time> —{" "}
+                    <strong>{hoursBetween(entry.date, first)} hours after the official change</strong>, inside the
+                    loop&apos;s 24-hour stamp.
+                  </li>
+                  <li>
+                    Rows that need a fresh field count wait for the walk and carry their own later stamp — the
+                    official→checked pair is printed on every row, nothing hidden.
+                  </li>
+                </>
+              ) : (
+                <li>
+                  First affected row re-verified{" "}
+                  <time dateTime={first}>{formatDay(first)}</time> —{" "}
+                  <strong>{hoursBetween(entry.date, first)} hours after the official change</strong>, inside the
+                  loop&apos;s 24-hour stamp.
+                </li>
+              )}
             </ol>
           </div>
         );
