@@ -51,6 +51,25 @@
       ]
     },
     {
+      "id": "decide-and-troubleshoot",
+      "title": "How to decide, with a worked example and the usual traps",
+      "body": "The decision most readers face is simple once the facts are separated: play on PC now, or wait for a console port that nobody has announced. Work through it the same way every time. First, ask whether the claim you are reacting to carries an official source link. Second, check what platform the game actually supports today — Windows PC, per the store page. Third, weigh what waiting costs you against what a rumour promises.",
+      "items": [
+        {
+          "title": "Worked example",
+          "body": "A reader owns a PS5 and an older Windows laptop. A friend sends a clip titled \"console reveal!\". Applying the method: the clip names no official channel, the store page lists Windows only, and no missive mentions PlayStation — so the claim fails the source test. The realistic options: try the game on the laptop with lowered settings, or keep an eye on this page and the updates feed, both re-checked against official channels within 24 hours of anything official."
+        },
+        {
+          "title": "Decision criteria",
+          "body": "Play on PC now if you own a Windows machine that meets the store page's minimum requirements and you want to judge the game yourself. Wait if your only machine is a console and buying PC hardware for one Early Access title is not worth it to you — a version 1.0 or a port may change that calculation later, and nothing announced today obliges you to decide early."
+        },
+        {
+          "title": "Troubleshooting the rumours you will meet",
+          "body": "An aggregator headline is not an announcement — open the article and look for the official link it almost never carries. A publisher wishlist entry or a trademark filing is not a port confirmation. And a date attached to a rumour does not make it news: this page's own date only moves when a claim is re-verified against an official channel, which is the standard any PS5 report should meet before you believe it."
+        }
+      ]
+    },
+    {
       "id": "where-news-lands",
       "title": "Where the news will land first",
       "body": "When anything official drops, this page and the [updates page](/updates/) are checked against Good Fun Corporation's official channels within 24 hours of the announcement, and the last-updated date at the top of this page changes the moment a claim is re-verified. So if the answer to \"will HUNGER be on PS5?\" flips to yes, you will read it here first, with the source attached — not second-hand in a forum thread."

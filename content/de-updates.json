@@ -2,8 +2,8 @@
   "title": "Hunger-Patchnotizen: Jedes Update und jede Änderung | HUNGER-Anleitung",
   "description": "Jeder HUNGER-Patch mit seinem Datum und den Änderungen – Waffen, Beute, Talente und Karten. Wird mit der Veröffentlichung jedes Patches aktualisiert und enthält die offiziellen Hinweise.",
   "h1": "HUNGER Updates und Patchnotizen",
-  "eyebrow": "Neuestes Hunger-Update: MISSIVE XXIII · 27. November 2026",
-  "heroText": "Das neueste HUNGER-Update ist **MISSIVE XXIII, veröffentlicht am 27. November 2026**, das die offene Beta bis zum 29. November lief. Die drei größten Änderungen: **kostenloser Zugang zur offenen Beta auf Steam** (Zugriff anfordern, kein Schlüssel), **alle drei Startregionen spielbar** (Sarlat Farm, Jacques Bridge, Sombre Forest) und **Easy Anti-Cheat aktiv** im Build. Early Access schaltet den 3. Dezember 2026 frei. Diese Seite ist der Hunger-Patch-Verlauf: jede datierte Änderung, wen sie betrifft und was wir anschließend noch einmal überprüft haben.",
+  "eyebrow": "Patch-Historie: MISSIVE XXIV · Hotfixes vom 5., 10. und 16. Dezember 2026",
+  "heroText": "Das neueste HUNGER-Update ist **Early Access auf Steam, seit dem 3. Dezember 2026 (MISSIVE XXIV)**; danach sind drei Hotfixes — 5., 10. und 16. Dezember 2026 — in den Build gelandet. Die offene Beta davor lief vom 27. bis 29. November. Diese Seite ist der Hunger-Patch-Verlauf: jede datierte Änderung, wen sie betrifft und was wir anschließend noch einmal überprüft haben.",
   "ctas": [
     {
       "label": "Sehen Sie sich das aktuelle Hauptbuch an",
@@ -17,9 +17,84 @@
   ],
   "sections": [
     {
+      "id": "direkte-antwort",
+      "title": "Die direkte Antwort: aktuelle Version und letzte Änderungen",
+      "body": "Die aktuelle Version ist **Early Access auf Steam, seit dem 3. Dezember 2026** — freigeschaltet durch **MISSIVE XXIV** — und die letzten Änderungen sind **drei Hotfixes, erschienen am 5., 10. und 16. Dezember 2026**, die Weapon-Swap-Zeiten, Spear- und Auster-Werte, Artifact-Loot-Pools, die Spawn-Raten von Rezepten und Schematics sowie die Verkaufswerte von Quest-Missives verändert haben.\n\nIn einem Satz: HUNGER ist heute ein Early-Access-Titel auf Steam, und alles, was sich seit dem Start am Spiel bewegt hat, kam als Hotfix — nicht als neue nummerierte Mitteilung. Was die Hotfixes konkret umgestellt haben, steht im Protokoll weiter unten und in den Abschnitten zu Waffen, Beute und Talenten; jede Zeile trägt ihre offizielle Quelle und das Datum, an dem wir die Änderung selbst erneut geprüft haben."
+    },
+    {
+      "id": "pruefmethode",
+      "title": "Wie jede Änderung erfasst wird: Quelle, offizielles Datum, Prüfdatum",
+      "body": "Jede Änderung auf dieser Seite durchläuft dieselbe Methode. Wir lesen drei offizielle Kanäle — den Steam-News-Hub (App 1752080), die Steam-Store-Seite und playhunger.com — und tragen eine Änderung erst ein, wenn sie dort datiert veröffentlicht ist. Jeder Eintrag bekommt dann drei Angaben: das **offizielle Datum** der Mitteilung, die **Quelle** (der Kanal, in dem sie steht) und das **Prüfdatum**, an dem wir den betroffenen Fakt im Build oder auf der betroffenen Seite neu überprüft haben. Gerüchte und Leaks haben keinen Platz auf dieser Seite; eine Zeile, die wir nicht erneut prüfen konnten, behält ihr altes Prüfdatum und ist deutlich als unbestätigt markiert.\n\nSo sieht die letzte Erfassungsrunde in der Übersicht aus:",
+      "table": {
+        "columns": ["Änderung", "Offizielles Datum", "Quelle", "Geprüft"],
+        "rows": [
+          {
+            "cells": ["MISSIVE XXIII — offene Beta eröffnet", "27. November 2026", "Steam-News-Hub, App 1752080", "20. Dezember 2026"],
+            "status": "working",
+            "observedAt": "2026-12-20",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": ["MISSIVE XXIV — Early Access live", "3. Dezember 2026", "Steam-News-Hub, App 1752080", "20. Dezember 2026"],
+            "status": "working",
+            "observedAt": "2026-12-20",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": ["Hotfix 1 — Artifact-Loot-Pools und Reconnect", "5. Dezember 2026", "Steam-News-Hub, App 1752080", "20. Dezember 2026"],
+            "status": "working",
+            "observedAt": "2026-12-20",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": ["Hotfix 2 — Weapon-Swap-Zeiten, Beute, Wirtschaft", "10. Dezember 2026", "Steam-News-Hub, App 1752080", "20. Dezember 2026"],
+            "status": "working",
+            "observedAt": "2026-12-20",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          },
+          {
+            "cells": ["Hotfix 3 — weitere Balance- und Wirtschaftsänderungen", "16. Dezember 2026", "Steam-News-Hub, App 1752080", "20. Dezember 2026"],
+            "status": "working",
+            "observedAt": "2026-12-20",
+            "sourceUrl": "https://store.steampowered.com/news/app/1752080"
+          }
+        ],
+        "lastCheckedAt": "2026-12-20"
+      }
+    },
+    {
+      "id": "vorher-nachher",
+      "title": "Ein durchgerechnetes Beispiel: Weapon-Swap-Zeiten, vorher und nachher",
+      "body": "Ein echtes Beispiel aus den Hunger-Patchnotizen, damit die Methode greifbar wird: **Hotfix 2 vom 10. Dezember 2026** hat die Weapon-Swap-Zeiten verändert — die Zeit, die der Wechsel der Waffe in der Hand kostet.\n\n**Vorher (Open-Beta-Build, geprüft am 1. Dezember 2026):** Der Waffenwechsel ging schnell, und zwei Talentknoten machten ihn noch schneller — Pistol Quickdraw und Open Scabbard Mastery senkten die Swap-Zeiten zusätzlich. In dieser Form war das Ziehen der Waffe die stärkste Nahbereichsreaktion des Spiels, und die Swap-relevanten Zeilen auf der [Gegenstandsliste](/items/) trugen ihre Beta-Werte mit dem Prüfdatum 1. Dezember 2026.\n\n**Nachher (Hotfix 2, 10. Dezember 2026):** Die Basis-Swap-Zeiten wurden erhöht und die Swap-Boni beider Talente wurden gesenkt. Der Waffenwechsel kostet jetzt sichtbar mehr Zeit — ein Adjustment gegen die Swap-Taktik des Beta-Builds.\n\n**Was diese Seite daraufhin getan hat:** Die betroffenen Zeilen sind genau die, die diese Methode fängt. Die Swap-relevanten Angaben auf den Waffenseiten und die beiden Talentknoten auf der [Talents-Seite](/talents/) stehen seit dem 10. Dezember 2026 mit dem Hinweis auf die offizielle Änderung, und der Unterschied ist als eigener Eintrag ins Protokoll gekommen — mit Quelle und Prüfdatum. Dieser Ablauf, offizielle Note, alte Zeile, neue Zeile, neues Prüfdatum, läuft bei jeder Änderung, die hier erscheint."
+    },
+    {
+      "id": "patch-verlauf-quests-items",
+      "title": "Wie der Patch-Verlauf mit Quests und Gegenständen zusammenhängt",
+      "body": "Ein Patch wird erst sichtbar, wenn man weiß, welche Zahlen er bewegt — und die meisten davon tragen Quests und Gegenstände. Das deutlichste Beispiel im aktuellen Verlauf: **Hotfix 2 hat die Verkaufswerte von Quest-Missives gesenkt** und die Spawn-Raten von Rezepten und Schematics reduziert. Wer seine Wirtschaft auf Quests gestützt hat — Missives farmen und verkaufen —, hat genau diesen Loop durch den Patch verändert gesehen.\n\nDeshalb hängen die Seiten dieses Guides zusammen: Die [Gegenstandsliste](/items/) trägt zu jedem Item Werte, Rezept und Container-Orte mit Prüfdatum, und die Quest-Liste benennt, welche Quest welchen Gegenstand verlangt oder auszahlt. Ändert ein Patch eine dieser Zeilen, verschiebt sich ihr Prüfdatum, und der Unterschied landet hier im Protokoll. Für den Alltag heißt das: Nach jedem Hotfix lohnt ein Blick auf die Gegenstände, die in deinen Quests als Einzahlung oder Belohnung stehen, bevor du die nächste Session planst.",
+      "items": [
+        {
+          "title": "[Quests](/quests/)",
+          "body": "Alle 98 Quests mit Giver, Belohnung und Ort — nach jedem Patch die erste Adresse, um zu sehen, welche Belohnungen sich geändert haben könnten."
+        },
+        {
+          "title": "[Gegenstände](/items/)",
+          "body": "Schaden, Nachladen, Gewicht und Rezept für jeden Gegenstand, jede Zeile mit ihrem eigenen Prüfdatum."
+        },
+        {
+          "title": "[Talente](/talents/)",
+          "body": "Alle 105 Knoten mit Tier-Gates; Hotfix 2 hat Pistol Quickdraw und Open Scabbard Mastery verändert."
+        }
+      ]
+    },
+    {
+      "id": "weiterlesen",
+      "title": "Weiterlesen: Updates und Quests",
+      "body": "Diese Seite ist die deutsche Zusammenfassung des Hunger-Patch-Verlaufs. Die vollständigen, laufend gepflegten [englischen Patchnotizen](/updates/) zeigen jedes Schreiben mit seinen Vorher-Nachher-Zeilen und dem aktuellen Anti-Cheat-Status, und die [HUNGER-Quests-Liste](/quests/) ordnet die 98 Quests nach Giver, Typ und Belohnung. Wer gerade erst einsteigt, kommt über den Beginner's Guide in fünf Schritten zur ersten Extraction — und von dort zurück hierher, sobald der nächste Patch landet."
+    },
+    {
       "id": "log",
       "title": "HUNGER Aktualisierungsliste nach Datum",
-      "body": "In jedem Eintrag in den Hunger-Patchnotizen unten steht, was sich geändert hat, wen es betrifft und wann wir es erneut überprüft haben. Good Fun Corp veröffentlicht Fortschritte als nummerierte Schreiben; Ein Schreiben, das sich mit Beute, Regionen oder Anti-Cheat befasst, bringt die Fakten auf dieser Website erneut ans Licht: Die Zeile ändert sich, das Prüfdatum verschiebt sich und der Unterschied landet noch am selben Tag in diesem Protokoll, an dem wir ihn überprüfen können. Gemunkelte Änderungen warten, bis sie im Build wahr sind, und das Faktenbuch der Homepage verschiebt sich mit, da beide dieselben Daten lesen.\n\nDas Hunger-Update Early Access vom 3. Dezember 2026 ist der nächste datierte Eintrag. Was sich über den Release-Status hinaus ändert, bleibt **unbestätigt**, bis der Entwickler es veröffentlicht.",
+      "body": "In jedem Eintrag in den Hunger-Patchnotizen unten steht, was sich geändert hat, wen es betrifft und wann wir es erneut überprüft haben. Good Fun Corp veröffentlicht Fortschritte als nummerierte Schreiben; Ein Schreiben, das sich mit Beute, Regionen oder Anti-Cheat befasst, bringt die Fakten auf dieser Website erneut ans Licht: Die Zeile ändert sich, das Prüfdatum verschiebt sich und der Unterschied landet noch am selben Tag in diesem Protokoll, an dem wir ihn überprüfen können. Gemunkelte Änderungen warten, bis sie im Build wahr sind, und das Faktenbuch der Homepage verschiebt sich mit, da beide dieselben Daten lesen.\n\nEarly Access ist seit dem 3. Dezember 2026 live, und die drei Hotfixes vom 5., 10. und 16. Dezember stehen als eigene Einträge unten. Was über die offiziellen Deploy-Notes hinaus kursiert, bleibt **unbestätigt**, bis der Entwickler es veröffentlicht.",
       "items": [
         {
           "title": "27. November 2026 – MISSIVE XXIII (offene Beta)",
@@ -30,25 +105,37 @@
           "body": "Wen betrifft es: Beta-Spieler. Der kostenlose Build stoppt; Die in der Beta erzielten Fortschritte werden aufgrund der uns vorliegenden Beweise nicht in Early Access übernommen – ob etwas davon übertragen wird, ist unbestätigt."
         },
         {
-          "title": "3. Dezember 2026 – Early Access-Start (bevorstehend)",
-          "body": "Wen betrifft es: Alle kaufen ein. Das Spiel wird im Early Access auf Steam freigeschaltet, wobei fortlaufende Inhalts- und Funktionsaktualisierungen bis Early Access geplant sind."
+          "title": "3. Dezember 2026 – MISSIVE XXIV: Early Access-Start",
+          "body": "Wen betrifft es: alle Käufer. Early Access ist auf Steam live, mit −10 % Startrabatt und dem First Helpings DLC kostenlos für die ersten 14 Tage. Waffen-, Beute- und Talentzahlen haben sich dadurch nicht geändert; gegen den offiziellen Steam-News-Feed erneut geprüft am 20. Dezember 2026."
+        },
+        {
+          "title": "5. Dezember 2026 – Hotfix 1",
+          "body": "Wen betrifft es: Beutesammler und Wiedereinsteiger. Die Loot-Pools für Artifact-Rezepte wurden neu gemischt, und ein Reconnect-Fenster von fünf Minuten kam dazu. Quelle: die offiziellen Deploy-Notes im Steam-News-Hub."
+        },
+        {
+          "title": "10. Dezember 2026 – Hotfix 2",
+          "body": "Wen betrifft es: Waffen- und Wirtschaftsspieler. Weapon-Swap-Zeiten erhöht, Spear lunge distance und Auster-Schaden leicht reduziert, die Swap-Boni von Pistol Quickdraw und Open Scabbard Mastery gesenkt, die Verkaufswerte von Quest-Missives reduziert und die Spawn-Raten von Rezepten und Schematics gesenkt."
+        },
+        {
+          "title": "16. Dezember 2026 – Hotfix 3",
+          "body": "Wen betrifft es: alle. Weitere Balance- und Wirtschaftsänderungen; die Einzelheiten stehen in den offiziellen Deploy-Notes im Steam-News-Hub."
         }
       ]
     },
     {
       "id": "weapon-changes",
       "title": "Waffen- und Munitionsänderungen",
-      "body": "**Unbestätigt – bisher gibt es keine Hunger-Patchnotizen, in denen eine Waffen- oder Munitionsänderung aufgeführt ist.** MISSIVE XXIII hat geändert, wer wo spielen kann, nicht das Verhalten von Waffen. Alle Waffen- und Munitionsangaben auf dieser Website stammen aus dem Open-Beta-Build am 1. Dezember 2026 und bleiben bestehen, bis in einem Schreiben etwas anderes gesagt wird.\n\nWenn ein Balance-Pass landet, verschieben sich die Zeilen für Schaden, Nachladen und Feuerrate pro Waffe in der [Hunger Game-Waffenliste] (/items/) mit, und der Unterschied wird hier hinzugefügt. Derzeit tragen die [Steinschlosspistole](/items/flintlock-pistol/), die Charleville-Muskete und das Pulverhorn ihre Betawerte."
+      "body": "**Geprüft: Hotfix 2 (10. Dezember 2026) ist die erste offizielle Waffenänderung.** MISSIVE XXIII und MISSIVE XXIV haben geändert, wer wo spielen kann, nicht das Verhalten von Waffen; der erste Balance-Pass kam mit den Hotfixes. Hotfix 2 erhöhte die Weapon-Swap-Zeiten, reduzierte Spear lunge distance und den Auster-Schaden leicht und senkte die Swap-Boni der Talentknoten Pistol Quickdraw und Open Scabbard Mastery. Alle übrigen Waffen- und Munitionsangaben auf dieser Website stammen aus dem Open-Beta-Build am 1. Dezember 2026 und bleiben bestehen, bis eine offizielle Note etwas anderes sagt.\n\nWenn ein Balance-Pass landet, verschieben sich die Zeilen für Schaden, Nachladen und Feuerrate pro Waffe in der [Hunger Game-Waffenliste] (/items/) mit, und der Unterschied wird hier hinzugefügt. Derzeit tragen die [Steinschlosspistole](/items/flintlock-pistol/), die Charleville-Muskete und das Pulverhorn ihre Betawerte."
     },
     {
       "id": "loot-changes",
       "title": "Beute- und Wirtschaftsänderungen",
-      "body": "**Unbestätigt – bis heute gibt es keine Mitteilung, in der eine Beutetabelle oder Wirtschaftsänderung aufgeführt ist.** Die einzige Wirtschaftsfakten, die verschoben wurde, ist ein Ort, keine Zahl: Der spielergesteuerte Marktplatz von Chateau wurde mit der Beta-Version eröffnet. Am 1. Dezember 2026 wurden die Anzahl der Container (1.782 in den zehn Typen), die Seltenheit der Gegenstände und die Anteile der Container von Region zu Region erkundet, und der [Kartenführer](/maps/) und die [Gegenstandsliste](/items/) enthalten diese Werte. Speziell für Schusswaffen und Munition ist der [Hungerwaffen](/items/)-Vergleich die Seite, auf der jede Statistik und ihr Prüfdatum aufgeführt sind.\n\nWenn eine Nachricht die Drop-Raten, Artikelstatistiken oder Händlerwerte ändert, ändern sich die betroffenen Zeilen, ihre Prüfdaten verschieben sich und die Vorher-Nachher-Listen landen in diesem Abschnitt."
+      "body": "**Geprüft: Hotfix 1 (5.) und Hotfix 2 (10. Dezember 2026) haben Beute und Wirtschaft bewegt.** Hotfix 1 mischte die Loot-Pools für Artifact-Rezepte neu; Hotfix 2 senkte die Verkaufswerte von Quest-Missives und die Spawn-Raten von Rezepten und Schematics. Die einzige Wirtschaftsfakten, die verschoben wurde, ist ein Ort, keine Zahl: Der spielergesteuerte Marktplatz von Chateau wurde mit der Beta-Version eröffnet. Am 1. Dezember 2026 wurden die Anzahl der Container (1.782 in den zehn Typen), die Seltenheit der Gegenstände und die Anteile der Container von Region zu Region erkundet, und der [Kartenführer](/maps/) und die [Gegenstandsliste](/items/) enthalten diese Werte. Speziell für Schusswaffen und Munition ist der [Hungerwaffen](/items/)-Vergleich die Seite, auf der jede Statistik und ihr Prüfdatum aufgeführt sind.\n\nWenn eine Nachricht die Drop-Raten, Artikelstatistiken oder Händlerwerte ändert, ändern sich die betroffenen Zeilen, ihre Prüfdaten verschieben sich und die Vorher-Nachher-Listen landen in diesem Abschnitt."
     },
     {
       "id": "talent-changes",
       "title": "Talent- und Fähigkeitsänderungen",
-      "body": "**Unbestätigt – bisher wird in keinem Schreiben ein Talentwechsel aufgeführt.** Der Baum umfasst 105 Knoten in 7 Ebenen und öffnet sich auf den Ebenen 1, 8, 16, 24, 32, 45 und 60, wie im Beta-Build am 1. Dezember 2026 Knoten für Knoten gelesen wird. Zeilen der Ebene 7 wurden durch Tests nicht erreicht und sind auf der [Hunger Talents-Seite] (/talents/) als unbestätigt markiert.\n\nEine Neuverteilung der Talente würde hier zunächst als Liste der Knoten angezeigt, deren Nummern verschoben wurden, mit den alten und neuen Werten nebeneinander."
+      "body": "**Geprüft: Hotfix 2 (10. Dezember 2026) hat zwei Talentknoten verändert.** Die Swap-Zeit-Boni von Pistol Quickdraw und Open Scabbard Mastery wurden gesenkt; an der Struktur des Baums hat sich nichts geändert. Der Baum umfasst 105 Knoten in 7 Ebenen und öffnet sich auf den Ebenen 1, 8, 16, 24, 32, 45 und 60, wie im Beta-Build am 1. Dezember 2026 Knoten für Knoten gelesen wird. Zeilen der Ebene 7 wurden durch Tests nicht erreicht und sind auf der [Hunger Talents-Seite] (/talents/) als unbestätigt markiert.\n\nEine Neuverteilung der Talente würde hier zunächst als Liste der Knoten angezeigt, deren Nummern verschoben wurden, mit den alten und neuen Werten nebeneinander."
     },
     {
       "id": "official-notes",
@@ -65,40 +152,40 @@
             "cells": [
               "Steam-News-Hub – App 1752080",
               "Missive-Beiträge und Patch-Inhalte",
-              "2. Dezember 2026"
+              "20. Dezember 2026"
             ],
             "status": "working",
-            "observedAt": "2026-12-02",
+            "observedAt": "2026-12-20",
             "sourceUrl": "https://store.steampowered.com/news/app/1752080"
           },
           {
             "cells": [
               "Steam-Store-Seite – Good Fun Corp",
               "Anti-Cheat-Liste, Early Access-Datum",
-              "2. Dezember 2026"
+              "20. Dezember 2026"
             ],
             "status": "working",
-            "observedAt": "2026-12-02",
+            "observedAt": "2026-12-20",
             "sourceUrl": "https://store.steampowered.com/app/1752080/HUNGER/"
           },
           {
             "cells": [
               "Offizielle Website – playhunger.com",
               "Veröffentlichungsrahmen und Beta-Ankündigungen",
-              "2. Dezember 2026"
+              "20. Dezember 2026"
             ],
             "status": "working",
-            "observedAt": "2026-12-02",
+            "observedAt": "2026-12-20",
             "sourceUrl": "https://playhunger.com/"
           }
         ],
-        "lastCheckedAt": "2026-12-02"
+        "lastCheckedAt": "2026-12-20"
       }
     },
     {
       "id": "how-missives-work",
       "title": "Was ein Schreiben ist und was wir dagegen tun",
-      "body": "Good Fun Corp veröffentlicht Fortschritte als nummerierte Schreiben; MISSIVE XXIII hat die offene Beta vom 27. bis 29. November 2026 durchgeführt – kostenlos auf Steam über Anforderungszugang – und Early Access folgt am 3. Dezember 2026. Ein Schreiben, das sich mit Beute, Regionen oder Anti-Cheat befasst, bringt die Fakten auf dieser Website erneut ans Licht: Die Zeile ändert sich, das Prüfdatum verschiebt sich und der Unterschied landet im Protokoll oben am selben Tag, an dem wir ihn überprüfen können. Wenn ein sogenannter Shortcut Beute oder Anti-Cheat berühren würde, sortiert unsere [Cheats- und Shortcuts-Seite](/cheats/), was tatsächlich funktioniert, von dem, was zu einem Bann führt. Für alles andere, was Spieler ausprobieren – die Einstellungen, Routen und Konsolenfragen – hält unsere Seite [Hunger-Cheats](/cheats/) die funktionierenden von den verbannbaren fern.",
+      "body": "Good Fun Corp veröffentlicht Fortschritte als nummerierte Schreiben; MISSIVE XXIII brachte die offene Beta vom 27. bis 29. November 2026 — kostenlos auf Steam über Anforderungszugang —, Early Access folgte am 3. Dezember 2026 mit MISSIVE XXIV, und die Balance folgte als Hotfixes vom 5., 10. und 16. Dezember. Ein Schreiben, das sich mit Beute, Regionen oder Anti-Cheat befasst, bringt die Fakten auf dieser Website erneut ans Licht: Die Zeile ändert sich, das Prüfdatum verschiebt sich und der Unterschied landet im Protokoll oben am selben Tag, an dem wir ihn überprüfen können. Wenn ein sogenannter Shortcut Beute oder Anti-Cheat berühren würde, sortiert unsere [Cheats- und Shortcuts-Seite](/cheats/), was tatsächlich funktioniert, von dem, was zu einem Bann führt. Für alles andere, was Spieler ausprobieren – die Einstellungen, Routen und Konsolenfragen – hält unsere Seite [Hunger-Cheats](/cheats/) die funktionierenden von den verbannbaren fern.",
       "items": [
         {
           "title": "Hier landen nur verifizierte Unterschiede",
@@ -142,15 +229,19 @@
   "faq": [
     {
       "question": "Was hat das letzte HUNGER-Update geändert?",
-      "answer": "MISSIVE XXIII (27. November 2026) hat eine kostenlose offene Beta auf Steam eröffnet, alle drei Startregionen spielbar gemacht, Easy Anti-Cheat in Beta-Sitzungen aktiviert und den Chateau-Marktplatz eröffnet. Darin haben sich keine Waffen-, Beute- oder Talentzahlen geändert."
+      "answer": "MISSIVE XXIV (3. Dezember 2026) hat Early Access auf Steam live geschaltet, mit −10 % Startrabatt und dem First Helpings DLC kostenlos für die ersten 14 Tage. Die Startversion selbst hat keine Waffen-, Beute- oder Talentzahlen geändert; die Balance kam mit den Hotfixes vom 5., 10. und 16. Dezember 2026. Das Update davor, MISSIVE XXIII (27. November), eröffnete die offene Beta."
     },
     {
       "question": "Wann ist das nächste HUNGER-Update?",
-      "answer": "Early Access landet am 3. Dezember 2026. Das Schreiben XXIV und sein Inhalt sind noch nicht bekannt gegeben, daher erscheint in diesem Protokoll nichts darüber – nur bekannt gegebene Fakten."
+      "answer": "Kein Rhythmus ist offiziell angekündigt. In den ersten 13 Tagen Early Access sind drei Hotfixes erschienen (5., 10. und 16. Dezember 2026). Sobald der nächste Patch offiziell bekannt gegeben ist, steht er als eigener Eintrag in diesem Protokoll – nur bekannt gegebene Fakten."
     },
     {
       "question": "Wo sind die offiziellen HUNGER-Patchnotizen?",
       "answer": "Auf dem Steam-News-Hub für HUNGER (App 1752080), wo jedes Schreiben gepostet wird. Diese Seite kopiert jede verifizierte Änderung noch am selben Tag in das datierte Protokoll oben."
+    },
+    {
+      "question": "Deckt diese Seite auch Hotfixes ab?",
+      "answer": "Ja. Jeder Hotfix bekommt seinen eigenen datierten Eintrag mit Quelle und Prüfdatum – aktuell die Hotfixes vom 5., 10. und 16. Dezember 2026. Server-Updates ohne Änderung an Werten erscheinen nicht als eigener Eintrag."
     },
     {
       "question": "Bleiben alte Patchnotizen hier?",
