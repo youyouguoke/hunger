@@ -44,6 +44,8 @@ export type Item = {
   alsoSpelled?: string;
   /** Own sections in their own order; replaces the shared stats/recipe/where layout. */
   sections?: PageSection[];
+  /** One contextual sentence for the shared layout, ending in a link to the items overview. */
+  overviewNote?: string;
   stats: ItemStat[];
   recipe: { station: string; skill: string; inputs: RecipeInput[] } | null;
   /** Container kinds (from CONTAINER_KINDS) that can hold this item. */
@@ -91,6 +93,7 @@ export const ITEMS: Item[] = [
       verdict: "Bring it",
       why: "At 22 damage for common powder it is the cheapest answer to a lone Dreg, and every expedition should carry one even when a musket rides the back slot.",
     },
+    overviewNote: "See all guns and melee options in our [hunger weapons](/items/) overview.",
     related: ["powder-horn", "round-shot", "charleville-musket"],
     status: "working",
     observedAt: "2026-12-01",
@@ -217,6 +220,7 @@ export const ITEMS: Item[] = [
       verdict: "Situational",
       why: "Bring it into The Undercroft or Jacques Folly where fights are door-width; on the bridge deck or the orchard it is a noisemaker.",
     },
+    overviewNote: "It sits beside every other gun and blade in our [hunger weapons](/items/) overview.",
     related: ["buck-and-ball", "powder-horn", "cuirass"],
     status: "working",
     observedAt: "2026-12-01",
@@ -407,6 +411,7 @@ export const ITEMS: Item[] = [
       verdict: "Bring it",
       why: "No recipe, no powder, and enough stagger to interrupt a Dreg lunge — the default melee until a sabre turns up.",
     },
+    overviewNote: "See how it compares with every other melee and gun in our [hunger weapons](/items/) overview.",
     related: ["cavalry-sabre", "boarding-axe"],
     status: "working",
     observedAt: "2026-12-01",
