@@ -5,6 +5,7 @@ import { REGIONS, containerShare, STEAM_PAGE } from "@/lib/data/game";
 import { normalizeRoutePath } from "@/lib/site-config";
 import type { NativeRouteProps } from "./registry";
 import { SectionList, StatusChip, formatDate } from "./SectionList";
+import { renderCopy } from "@/components/site/CopyText";
 
 /** Blocks the item's own sections can pull in from the compendium. */
 function itemBlock(item: Item, kind: "stats" | "recipe" | "where" | "sources"): ReactNode {
@@ -192,6 +193,7 @@ export function ItemDetailPage({ route, config }: NativeRouteProps) {
                 <p className="worth-verdict" data-verdict={item.worthIt.verdict}>
                   <strong>{item.worthIt.verdict}.</strong> {item.worthIt.why}
                 </p>
+                {item.overviewNote ? <p className="worth-note">{renderCopy(item.overviewNote)}</p> : null}
               </section>
               {related.length > 0 ? (
                 <section className="article-section" id="related">
