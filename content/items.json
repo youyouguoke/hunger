@@ -38,7 +38,7 @@
     {
       "id": "container-share",
       "title": "What the per-region share means",
-      "body": "Each item page lists the container kinds it can appear in and counts how many stand in each region: a flintlock pistol eligible in chests, racks and desks is eligible in 631 of Sarlat Farm's 1,782 containers — where loot volume lives, never a drop chance. Racks and chests lean hardware such as an [armour plate](/items/armour-plate/), cupboards and desks lean medicine such as [comfrey salve](/items/comfrey-salve/), troughs and crates lean materials such as the [iron ingot](/items/iron-ingot/); the ten-kind counts per region are on the [maps page](/maps/), and [the methodology](/methodology/) holds the no-percentages rule."
+      "body": "Each item page lists the container kinds it can appear in and counts how many stand in each region: a flintlock pistol eligible in chests, racks and desks is eligible in 631 of Sarlat Farm's 1,782 containers — where loot volume lives, never a drop chance. Racks and carts lean the first melee such as a [mace](/items/mace/), chests lean hardware such as an [armour plate](/items/armour-plate/), cupboards and desks lean medicine such as [comfrey salve](/items/comfrey-salve/), troughs and crates lean materials such as the [iron ingot](/items/iron-ingot/); the ten-kind counts per region are on the [maps page](/maps/), and [the methodology](/methodology/) holds the no-percentages rule."
     },
     {
       "id": "item-stats",
