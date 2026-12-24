@@ -411,7 +411,33 @@ export const ITEMS: Item[] = [
       verdict: "Bring it",
       why: "No recipe, no powder, and enough stagger to interrupt a Dreg lunge — the default melee until a sabre turns up.",
     },
-    overviewNote: "See how it compares with every other melee and gun in our [hunger weapons](/items/) overview.",
+    sections: [
+      {
+        id: "what-mace",
+        title: "What the mace is and when to swing it",
+        body:
+          "The mace is a Common melee weapon: 30 damage, 40 stagger, a 1.3-second swing and 1.2 m of reach, all held in the same compendium rows as every other weapon on the [hunger weapons overview](/items/), so the numbers compare line for line. It is not crafted — no bench touches it — and it burns no powder, which is why it is the first melee worth keeping. Its one job is to stop a lunge: the 40 stagger interrupts a Dreg mid-attack, and against anything slower it simply out-tempo them until they fall.",
+        extra: "stats",
+      },
+      {
+        id: "how-to-get-mace",
+        title: "How to get a mace: containers and named places",
+        body:
+          "Because there is no recipe, the shortest answer to how to get a mace is the world's racks and carts. The site's open-beta survey ties it to three named places, listed below as the records support them; the container table underneath counts how many racks and carts stand in each region, which is loot volume, never a drop chance. The [hunger maps guide](/maps/) shows where those container kinds concentrate per region.",
+        extra: "where",
+        items: [
+          { title: "Sarlat Farm, the mill pond: racks and carts — verified", body: "The mill pond is the farm's named place for the mace; the racks by the outbuildings are the fastest first-game pick-up." },
+          { title: "Jacques Bridge, the barge yard: racks and carts — verified", body: "The barge yard is the second named place in the landmark records." },
+          { title: "Sombre Forest, Fern hollow: racks and carts — verified", body: "Fern hollow is the forest's named place; treat it as the third stop on a mace loop, not the first." },
+        ],
+      },
+      {
+        id: "worth-carrying",
+        title: "Is the mace worth carrying?",
+        body:
+          "**Bring it.** No recipe to buy, no powder to spend, and enough stagger to interrupt a Dreg lunge — the default melee until a cavalry sabre turns up. The [beginner's guide](/beginners-guide/) puts it in the minute-one kit for exactly that reason, and the [first-raid section of the items overview](/items/#first-raid-weapons) pairs it with the flintlock pistol. When a sabre or boarding axe replaces it, the mace still banks well as a trade item at the Chateau.",
+      },
+    ],
     related: ["cavalry-sabre", "boarding-axe"],
     status: "working",
     observedAt: "2026-12-01",
@@ -1196,6 +1222,33 @@ export const ITEMS: Item[] = [
       verdict: "Situational",
       why: "Only meaningful once a Cuirass is on the body; a plate carried alone is 1.1 kg of optimism.",
     },
+    sections: [
+      {
+        id: "what-armour-plate",
+        title: "What the armour plate does",
+        body:
+          "The armour plate is a Rare crafting material: riveted onto a Cuirass with a rivet kit it adds twelve armour, stacking to five in the pack at 1.1 kg each — which is why some players still call it kevlar. It is a material, not worn gear: the plate itself sits in the backpack until a bench work takes it, so its value is always measured against the cuirass page and the other armour on the [hunger items overview](/items/).",
+        extra: "stats",
+      },
+      {
+        id: "how-to-get-armour-plate",
+        title: "How to get an armour plate: containers and named places",
+        body:
+          "No recipe produces one, so the armour plate comes from the world's chests. It is a Rare, so it turns up far less often than Common materials: the survey ties it to two named places, and the container table underneath counts the chests it can sit in per region — loot volume, never a drop chance. The [hunger maps guide](/maps/) marks where chests cluster, and both named places below are landmark sites, not roadside loot.",
+        extra: "where",
+        items: [
+          { title: "Sombre Forest, the Star Fort: chests — verified", body: "The Star Fort is the forest's named place for the plate; it is a landmark chest site, so expect company." },
+          { title: "Jacques Bridge, the bridgehead batteries: chests — verified", body: "The bridgehead batteries are the second named place in the records, on the far side of the bridge from the barge yard." },
+          { title: "Enemy drops (Dregs, Waifs, Brutes) — unverified", body: "The compendium holds no enemy drop entry for the armour plate, so plan a chest route and treat kill loot as a bonus." },
+        ],
+      },
+      {
+        id: "worth-carrying",
+        title: "Is the armour plate worth carrying?",
+        body:
+          "**Situational.** Only meaningful once a Cuirass is on the body; a plate carried alone is 1.1 kg of optimism. The decision rule the records support: pick the plate up only when you are already wearing or carrying a cuirass, or when the chest route to it costs nothing extra — the [beginner's guide](/beginners-guide/) says to leave landmark chest sites for a later run for exactly this reason, and the [item table](/items/#explorer) shows how few chests stand in each region before you commit. Once riveted, +12 armour is the cheapest protection upgrade in the beta.",
+      },
+    ],
     related: ["cuirass", "lockpick"],
     status: "working",
     observedAt: "2026-12-01",
