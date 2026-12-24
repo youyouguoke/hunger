@@ -1,6 +1,6 @@
 {
-  "title": "HUNGER by Good Fun Corp — What the Game Is, Who Makes It, Where to Play and How to Start",
-  "description": "What HUNGER is, who makes it (Good Fun Corp, the hunger developer), where to play it, and how to start as a new player — plus the studio's official channels and where to read the patch notes.",
+  "title": "Game hungry? HUNGER by Good Fun Corp — what the game is, who makes it, where to play and how to start",
+  "description": "Game hungry? What HUNGER is, who makes it (Good Fun Corp, the hunger developer), where to play it, and how to start as a new player — plus the studio's official channels and where to read the patch notes.",
   "h1": "HUNGER by Good Fun Corp: what the game is, who makes it, where to play it and how to start",
   "heroText": "HUNGER is a first-person multiplayer extraction RPG in Steam Early Access on Windows since December 3, 2026, made by Good Fun Corp. This page answers the four questions every new player asks first — what HUNGER is, who makes it, where to play it and how to start — then follows with who Good Fun Corp is, where its official channels publish announcements, what the official site does that this guide does not, and where to read every update. It is a free unofficial fan guide, written in English, and it never asks for an account.",
   "ctas": [
@@ -15,6 +15,11 @@
     }
   ],
   "sections": [
+    {
+      "id": "game-hungry",
+      "title": "Game hungry? What the game HUNGER is — and how to start",
+      "body": "Game hungry? HUNGER is a first-person multiplayer extraction RPG by Good Fun Corp, playable on Steam. The fastest way in: follow our [beginner's guide](/beginners-guide/) — pick a Living, deploy into a region, loot gear and extract alive to keep it — and check the [items compendium](/items/) to see what every weapon and tool is worth carrying before your first run."
+    },
     {
       "id": "what-is-hunger",
       "title": "What is HUNGER? The game hungry players are searching for",
