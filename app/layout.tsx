@@ -4,12 +4,14 @@
 // rendered head via React's stylesheet precedence, so the link lands beside
 // the site's recipe sheet.
 import "./globals.css";
+import type { Metadata } from "next";
 import { AnalyticsTags } from "@/components/site/AnalyticsTags";
-import { siteConfig } from "@/lib/site-config";
+import { siteConfig, siteOrigin } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { AdChrome, readAdsConfig } from "@/components/site/AdSlots";
 
-export const metadata = {
+export const metadata: Metadata = {
+  metadataBase: new URL(siteOrigin()),
   title: "HUNGER Game Guide — Items, Maps & Updates (Unofficial)",
   description:
     "A free, unofficial HUNGER game guide: every launch fact hand-checked against official sources and stamped with the date it was last verified.",

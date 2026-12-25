@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { siteConfig, resolveRoute, normalizeRoutePath, localePublicPath, isPreviewDeployment } from "@/lib/site-config";
+import { siteConfig, resolveRoute, normalizeRoutePath, localePublicPath, isPreviewDeployment, absoluteSiteUrl } from "@/lib/site-config";
 import { loadPageContent } from "@/lib/content-loader";
 import { PageRenderer } from "@/components/PageRenderer";
 import { ITEMS, itemBySlug } from "@/lib/data/items";
@@ -54,7 +54,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { path } = await params;
   const item = itemDetailPath(path);
   if (item) {
-    const canonical = `/items/${item.slug}/`;
+    const canonical = absoluteSiteUrl(`/items/${item.slug}/`);
     return {
       title: itemSeoName(item),
       description: itemSeoDescription(item),
@@ -71,7 +71,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     // The same chain PageRenderer uses for pageTitle/pageDescription.
     title: content?.title || route?.title || content?.h1 || siteConfig.title,
     description: (content?.description || route?.description || content?.heroText || content?.h1 || siteConfig.description || "").slice(0, 300),
-    alternates: { canonical: route?.canonical ?? "/" + (path?.join("/") ?? "") + "/" },
+    alternates: { canonical: absoluteSiteUrl(route?.canonical ?? "/" + (path?.join("/") ?? "") + "/") },
     // Next injects this as the single <meta name="robots">; PageRenderer emits
     // none. A preview must lead with noindex,follow so it never enters the index.
     robots: isPreviewDeployment()
