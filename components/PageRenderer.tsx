@@ -396,9 +396,9 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
             (generateMetadata, same fallback chain as pageTitle/pageDescription);
             emitting them here too doubled every one of them (2026-10-10). */}
         <meta name="shipsite-version" content={deployedVersionId} />
-        <link rel="canonical" href={canonical} />
         {alternates.map((alt) => <link key={alt.hrefLang} rel="alternate" hrefLang={alt.hrefLang} href={alt.href} />)}
-        <meta name="robots" content={preview ? "noindex, nofollow" : route.index ? "index, follow" : "noindex, follow"} />
+        {/* canonical + robots come from generateMetadata (route metadata): emitting
+            them here too produced duplicate, conflicting head signals. */}
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/site.webmanifest" />

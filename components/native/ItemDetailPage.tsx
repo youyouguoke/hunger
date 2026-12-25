@@ -143,11 +143,10 @@ export function ItemDetailPage({ route, config }: NativeRouteProps) {
     .map((relatedSlug) => itemBySlug(relatedSlug))
     .filter((relatedItem): relatedItem is NonNullable<typeof relatedItem> => Boolean(relatedItem));
   const relatedNames = related.map((rel) => rel.name);
-  const relatedSlugs = new Set(related.map((rel) => rel.slug));
-  // Exclude the "Goes well with" slugs only when that section actually renders
-  // (the fallback layout); section-based pages never render it, so their full
-  // link set must come from #related-gear.
-  const crossLinks = itemLinkSetFor(item.slug).filter((rel) => (item.sections ? true : !relatedSlugs.has(rel.slug)));
+  // The Related gear list is always the owner's full cross-link set (orq_rci97kv17v):
+  // the other twelve items, in the array's order. The fallback layout's
+  // "Goes well with" section is separate and keeps its own slugs.
+  const crossLinks = itemLinkSetFor(item.slug);
   return (
     <>
       <SiteHeader config={config} />
