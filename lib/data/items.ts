@@ -779,6 +779,8 @@ export const ITEMS: Item[] = [
       verdict: "Bring it",
       why: "Five per expedition is the honest minimum; Waif hits and Brute scrapes both leave light bleed that this handles for almost no weight.",
     },
+    overviewNote:
+      "It is the light-bleed half of your kit: pair it with the heavier [Comfrey Salve](/items/comfrey-salve/) for Waif wounds, and the two together weigh less than a single lockpick set.",
     related: ["comfrey-salve", "tourniquet", "armour-plate"],
     status: "working",
     observedAt: "2026-12-01",
@@ -811,7 +813,7 @@ export const ITEMS: Item[] = [
         id: "vs-bandage",
         title: "Healing compared: salve, bandage and field bandage",
         body:
-          "A salve is not a bigger bandage; it treats a different wound. The Field Bandage is the site's plain bandage and its field bandage in one item: cheaper, faster, and it only stops light bleed. Next to them the Tourniquet stops heavy bleed instantly but leaves you limping.",
+          "A salve is not a bigger bandage; it treats a different wound. The [Field Bandage](/items/field-bandage/) is the site's plain bandage and its field bandage in one item: cheaper, faster, and it only stops light bleed. Next to them the Tourniquet stops heavy bleed instantly but leaves you limping.",
         table: {
           columns: ["", "Comfrey Salve", "Field Bandage", "Tourniquet"],
           rows: [
@@ -828,7 +830,7 @@ export const ITEMS: Item[] = [
         id: "how-many",
         title: "How many to bring",
         body:
-          "Two salves carry a whole forest loop, and at 0.2 kg that costs less than one Powder Horn. Pair them with five Field Bandages for the light bleeds so the salves stay free for Waif wounds. With Field Chemist (Survival, tier 3, level 16) every craft yields one extra salve, so one craft then covers a loop on its own.",
+          "Two salves carry a whole forest loop, and at 0.2 kg that costs less than one Powder Horn. Pair them with five Field Bandages for the light bleeds so the salves stay free for Waif wounds. With Field Chemist (Survival, tier 3, level 16) every craft yields one extra salve, so one craft then covers a loop on its own. Keep the weight budget honest in the same trip: metal tools and gun parts all need [iron ingots](/items/iron-ingot/) at 2.0 kg each, so every ingot you grab crowds out another 0.2 kg salve.",
       },
       {
         id: "faq",
@@ -1280,6 +1282,8 @@ export const ITEMS: Item[] = [
       verdict: "Bring it",
       why: "The musket wants two, the pistol one, the Bélier two — carry every ingot the map shows and the Gunsmith never stalls.",
     },
+    overviewNote:
+      "At 2.0 kg each, budget your carry the same way as medicine: a [comfrey salve](/items/comfrey-salve/) and a [field bandage](/items/field-bandage/) weigh half an ingot together and keep a Gunsmith trip from ending in a bleed-out.",
     related: ["charleville-musket", "saltpeter", "marksman-spine"],
     status: "working",
     observedAt: "2026-12-01",
