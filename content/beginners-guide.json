@@ -204,7 +204,7 @@
         },
         {
           "title": "Loot the edges first (minute 3–6)",
-          "body": "Troughs, sacks and cupboards along the main road hold iron, [hunger saltpetre](/items/saltpeter/) and comfrey — and landmark chests such as the Star Fort's racks carry an [armour plate](/items/armour-plate/) once you can reach them. Loot the edges and leave the manor and the barn for a later run."
+          "body": "Troughs, sacks and cupboards along the main road hold [iron ingots](/items/iron-ingot/), [hunger saltpetre](/items/saltpeter/) and comfrey — and landmark chests such as the Star Fort's racks carry an [armour plate](/items/armour-plate/) once you can reach them. Loot the edges and leave the manor and the barn for a later run."
         },
         {
           "title": "Eat, then move (minute 6–8)",
@@ -246,7 +246,7 @@
     {
       "id": "cheap-kit",
       "title": "What to bring: a cheap kit that is enough",
-      "body": "What to bring on expedition one is five slots of common or uncommon gear. A kit you can afford twice is a kit you can actually learn from. Every figure below is from the item pages, checked December 1, 2026. Armour is the deliberate leave-out: an [Armour Plate](/items/armour-plate/) only pays once a Cuirass carries it, and a rare chest find is not expedition-one gear.",
+      "body": "What to bring on expedition one is five slots of common or uncommon gear. A kit you can afford twice is a kit you can actually learn from. Every figure below is from the item pages, checked December 1, 2026. Armour is the deliberate leave-out: an [Armour Plate](/items/armour-plate/) only pays once a Cuirass carries it, and a rare chest find is not expedition-one gear. Iron runs the other way: an [iron ingot](/items/iron-ingot/) weighs 2.0 kg and the Gunsmith recipes eat two at a time, so lift only what a craft you have already planned will spend.",
       "items": [
         {
           "title": "A mace or a flintlock pistol",
