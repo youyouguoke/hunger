@@ -43,7 +43,7 @@
     {
       "id": "item-stats",
       "title": "Reading the item stats",
-      "body": "Every weapon page shows the same stat rows so the numbers compare across the table. Damage is the base hit of one shot. Effective range is the distance at which the ball still lands as written — measured on our test runs, not copied from a tooltip. Reload is the full reload from empty. All three come from the open-beta test sessions of November 27–29, 2026; a number we could only confirm second-hand stays marked unconfirmed in the table. A [fougasse charge](/items/fougasse/) is read by its blast radius, an [armour plate](/items/armour-plate/) by its protection rows — the same rows that decide whether a [buff coat](/items/buff-coat/) is the lighter pick. We never use trainers or memory editors to fill in a stat: the [cheats & shortcuts page](/cheats/) explains why, and what EAC actually watches for."
+      "body": "Every weapon page shows the same stat rows so the numbers compare across the table. Damage is the base hit of one shot. Effective range is the distance at which the ball still lands as written — measured on our test runs, not copied from a tooltip. Reload is the full reload from empty. All three come from the open-beta test sessions of November 27–29, 2026; a number we could only confirm second-hand stays marked unconfirmed in the table. A [fougasse charge](/items/fougasse/) is read by its blast radius, an [armour plate](/items/armour-plate/) by its protection rows — the same rows that decide whether a [buff coat](/items/buff-coat/) is the lighter pick. We never use trainers or memory editors to fill in a stat: the [hunger cheats page](/cheats/) explains why, and what EAC actually watches for."
     },
     {
       "id": "weapon-families",
