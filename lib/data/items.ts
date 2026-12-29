@@ -701,12 +701,11 @@ export const ITEMS: Item[] = [
   {
     slug: "powder-horn",
     name: "Powder Horn",
+    title: "Powder Horn — HUNGER game item, charges & recipe",
+    metaDescription: "Powder horn in the HUNGER game: 20 priming charges in a 0.6 kg slot, the Gunsmith recipes that spend it, and where it turns up. Checked December 2026.",
     category: "Ammunition",
     rarity: "Common",
     oneLiner: "Twenty priming charges, and half the Gunsmith's shopping list besides.",
-    title: "Powder Horn in HUNGER — charges, recipe & where to find",
-    metaDescription:
-      "Twenty priming charges in one 0.6 kg slot — stats, recipe, where to find them and a worth-carrying verdict, checked December 2026.",
     sections: [
       {
         id: "what",
