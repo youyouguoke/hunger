@@ -32,7 +32,11 @@ export async function generateStaticParams() {
   const locales = (siteConfig.locales ?? []).flatMap((locale) =>
     locale.routes.map((r) => ({ path: localePublicPath(locale.code, r.path).split("/").filter(Boolean) })));
   const items = ITEMS.map((item) => ({ path: ["items", item.slug] }));
-  return [...primary, ...items, ...locales];
+  // Item pages are generated from ITEMS. A growth route that names one of those
+  // slugs would otherwise emit a second static page at the same path.
+  const itemPaths = new Set(items.map((item) => item.path.join("/")));
+  const uniquePrimary = primary.filter((entry) => !itemPaths.has(entry.path.join("/")));
+  return [...uniquePrimary, ...items, ...locales];
 }
 
 /** The name as searchers type it: the item's own name, with a second spelling in brackets when it has one. */

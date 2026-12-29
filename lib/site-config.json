@@ -485,6 +485,15 @@
       "lastModified": "2026-12-02"
     },
     {
+      "path": "/items/powder-horn",
+      "contentKey": "items",
+      "title": "Powder Horn — HUNGER game item, charges & recipe",
+      "description": "Powder horn in the HUNGER game: 20 priming charges in a 0.6 kg slot, the Gunsmith recipes that spend it, and where it turns up. Checked December 2026.",
+      "index": false,
+      "canonical": "/items/powder-horn/",
+      "navLabel": "Powder Horn"
+    },
+    {
       "path": "/beginners-guide/",
       "contentKey": "beginners-guide",
       "title": "HUNGER Beginner's Guide — Start, Loot & Extract",
