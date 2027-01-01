@@ -58,7 +58,7 @@
     {
       "id": "ammo-reloading",
       "title": "Ammo and reloading",
-      "body": "Every firearm here is a muzzle-loader apart from the Bélier, so reloading is the stat that decides fights: the flintlock pistol reloads in 6.5 seconds, the Charleville Musket in 8.2. A [Round Shot Pouch](/items/round-shot/) holds twelve balls for any smoothbore at 0.4 kg; [Buck & Ball](/items/buck-and-ball/) loads one ball plus three pellets and pays off within six metres. A [Powder Horn](/items/powder-horn/) is both the charge and a crafting reagent, which is why it appears in nearly every gun recipe. The hunger game weapons list marks the Bélier's figures unconfirmed; its 60-round magazine and 706 shots per minute come from beta endgame reports, not our own test runs."
+      "body": "Every firearm here is a muzzle-loader apart from the Bélier, so reloading is the stat that decides fights: the flintlock pistol reloads in 6.5 seconds, the Charleville Musket in 8.2. A [round shot](/items/round-shot/) pouch holds twelve balls for any smoothbore at 0.4 kg; [Buck & Ball](/items/buck-and-ball/) loads one ball plus three pellets and pays off within six metres. A [Powder Horn](/items/powder-horn/) is both the charge and a crafting reagent, which is why it appears in nearly every gun recipe. The hunger game weapons list marks the Bélier's figures unconfirmed; its 60-round magazine and 706 shots per minute come from beta endgame reports, not our own test runs."
     },
     {
       "id": "first-raid-weapons",

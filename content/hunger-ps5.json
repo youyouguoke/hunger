@@ -18,7 +18,7 @@
     {
       "id": "quick-answer",
       "title": "The quick answer",
-      "body": "As of December 2026, HUNGER is playable in Early Access on Steam, for Windows PC only, from its Dec 3, 2026 launch. No PS5 version is confirmed. Good Fun Corporation has not announced a PlayStation release, a console roadmap slot, or a port in development — and since HUNGER currently targets Windows players, a console version remains an open question rather than an assumption on anyone's part. If and when that changes, this claim gets re-checked and this page re-dated."
+      "body": "As of December 2026, HUNGER is playable in Early Access on Steam, for Windows PC only, from its Dec 3, 2026 launch. No PS5 version is confirmed. Good Fun Corporation has not announced a PlayStation release, a console roadmap slot, or a port in development — and since HUNGER currently targets Windows players, a console version remains an open question rather than an assumption on anyone's part. So the plain answer to \"will HUNGER be on PS5\" is: not yet, and nothing official says it will. If and when that changes, this claim gets re-checked and this page re-dated."
     },
     {
       "id": "confirmed-vs-rumour",
@@ -36,6 +36,36 @@
       ]
     },
     {
+      "id": "what-early-access-means",
+      "title": "What Early Access means for the platform question",
+      "body": "Early Access is a Steam programme where a game is sold while still in development, and the store page carries the developer's own statement of what is finished and what is planned. It shapes how \"will HUNGER be on PS5\" should be read — as a question only the developer can answer. It matters in two directions at once.",
+      "items": [
+        {
+          "title": "It keeps the door open",
+          "body": "An Early Access launch is a plan in motion, not a final platform commitment. Many Early Access games add platforms later, and a 1.0 release is a common moment for a studio to widen where the game runs. So the absence of a PS5 version today is not evidence that one will never exist — it is evidence only that none has been announced."
+        },
+        {
+          "title": "It also raises the cost of a port",
+          "body": "HUNGER is a PvPvE extraction RPG: drop in, scavenge, fight other players and the map, extract with what you carry. Cross-platform play between PC and console players in that genre is a design decision, not a checkbox, and a studio running an Early Access season usually settles balance and progression on one platform first. That is a reason ports often wait for 1.0 — and a reason to read silence as silence, not as a secret."
+        }
+      ]
+    },
+    {
+      "id": "platform-history",
+      "title": "The platform history so far, in one place",
+      "body": "Everything HUNGER has shipped on so far has been Windows PC through Steam, and the sequence is worth knowing because it shows where announcements have actually appeared.",
+      "items": [
+        {
+          "title": "The free open beta (Nov 27–29, 2026)",
+          "body": "Good Fun Corporation ran an open beta from Nov 27 to Nov 29, 2026, free on Steam through Request Access, announced in an official missive posted Nov 27 (with MISSIVE XXII the day before announcing it). That beta was PC-only too — no PlayStation build was offered, which is itself a data point about where the studio's current development focus sits."
+        },
+        {
+          "title": "Early Access launch (Dec 3, 2026)",
+          "body": "Early Access unlocked on Dec 3, 2026, on the same Steam listing, for Windows. The store page and the launch missive name no console platforms, no PlayStation store page exists, and no roadmap entry names one. Every platform change since launch has been visible in patch notes on the updates page, and a platform addition would be the loudest note of all."
+        }
+      ]
+    },
+    {
       "id": "what-to-watch",
       "title": "What would make a PS5 port likely",
       "body": "A console port, if it comes, will most likely be signalled in one of the places below. Each signal is only worth trusting when it carries a source link, exactly as the methodology page lays out — which is how every claim on this site is checked.",
@@ -47,6 +77,52 @@
         {
           "title": "Official missives",
           "body": "Developer missives — patch notes, blog posts, official social accounts — are where platform news has historically surfaced first for Early Access games. A port would appear there before it appears anywhere else."
+        },
+        {
+          "title": "A rating or store listing appearing",
+          "body": "Console releases need store listings and regional age ratings before launch day, so a PlayStation Store page appearing without a matching official announcement would still be a strong signal — but the announcement is what confirms it, and this page would wait for that before changing its answer."
+        }
+      ]
+    },
+    {
+      "id": "pc-today",
+      "title": "How to play it today if you have any Windows machine",
+      "body": "The \"will HUNGER be on PS5\" question only matters if PC is not an option for you. If it is, playing today takes a few minutes, and it is the fastest way to judge the game for yourself instead of waiting on an unannounced version.",
+      "items": [
+        {
+          "title": "Check your machine against the store page",
+          "body": "The official Steam store page lists the minimum and recommended specifications for Windows, kept current by the developer. Read those first — they are the only requirements this site repeats, because repeating a second-hand number is how spec myths spread."
+        },
+        {
+          "title": "Buy or access through Steam, and nowhere else",
+          "body": "Steam is the game's only store page. There is no console store listing, no Epic or GOG version, and no official free key distribution outside the events the developer itself announces. If a site offers you a \"PS5 version download\" or a cheap console key, it is not selling HUNGER."
+        },
+        {
+          "title": "Install, then learn one map before you risk anything",
+          "body": "After install, the [Beginner's Guide](/beginners-guide/) walks your first run step by step: the cheap starting kit, the walk to a dirigible pad, extracting early and banking everything before you push deeper. Learning one map's landmarks and troughs first is the advice that pays off fastest."
+        }
+      ]
+    },
+    {
+      "id": "rumour-traps",
+      "title": "The rumour traps PS5 players keep falling into",
+      "body": "A page like this one gets read by people who really want the answer to be yes, and the rumours that spread fastest are built for exactly that reader. These are the forms we see most when \"will HUNGER be on PS5\" meets the internet, and how each one fails.",
+      "items": [
+        {
+          "title": "The clipped \"reveal\" video",
+          "body": "A short clip captioned as a console reveal, with no link to the official channel it supposedly came from. Open the poster's profile and the store page: if the developer's own accounts do not carry it, it is an edit, a different game, or a wish — all three travel well on short-video platforms."
+        },
+        {
+          "title": "The survey, wishlist number or trademark filing",
+          "body": "A publisher wishlist entry, a platform-holder survey, or a trademark filing in a database is paper trail, not an announcement. Studios file and appear in these for titles that never ship, and none of them commits a developer to anything. Only the developer's own words do."
+        },
+        {
+          "title": "The fake key, installer or \"beta test\"",
+          "body": "Any offer of a PS5 build, a console beta invite, or a free key from a non-official page is an account-theft pattern. There is no PS5 build to invite anyone to, so by definition every such offer is false, and the download attached to it is the reason it exists."
+        },
+        {
+          "title": "The date that keeps moving",
+          "body": "Rumours arrive with dates attached because dates read as news. This page's own date only moves when a claim is re-verified against an official channel — hold any other date to that standard before you plan a purchase around it."
         }
       ]
     },
@@ -72,22 +148,35 @@
     {
       "id": "where-news-lands",
       "title": "Where the news will land first",
-      "body": "When anything official drops, this page and the [updates page](/updates/) are checked against Good Fun Corporation's official channels within 24 hours of the announcement, and the last-updated date at the top of this page changes the moment a claim is re-verified. So if the answer to \"will HUNGER be on PS5?\" flips to yes, you will read it here first, with the source attached — not second-hand in a forum thread."
+      "body": "When anything official drops, this page and the [updates page](/updates/) are checked against Good Fun Corporation's official channels within 24 hours of the announcement, and the last-updated date at the top of this page changes the moment a claim is re-verified. So if the answer to \"will HUNGER be on PS5?\" flips to yes, you will read it here first, with the source attached — not second-hand in a forum thread. The [developer page](/hunger-good-funcorp/) lists those official channels in one place, so you can check the primary source yourself in the time a rumour takes to forward."
+    },
+    {
+      "id": "what-a-port-would-take",
+      "title": "What a port would actually take, and why that shapes the timeline",
+      "body": "Bringing a Windows extraction game to PlayStation hardware is a concrete engineering project, not a switch the studio flips. Input has to be rebuilt around a controller instead of mouse and keyboard — aiming, inventory management and the map screen each need their own scheme. Netcode that pairs PC lobbies has to decide whether console players share servers or sit apart. Performance targets get measured against fixed hardware rather than a spread of graphics cards. Then come the certification steps, age ratings by region, and a storefront build. Studios doing their first console release routinely spend months on that list, which is one more reason nothing announced today means nothing shipping tomorrow: the absence of any of these steps in public is itself a signal to read, and this page watches for the first one."
     },
     {
       "id": "meanwhile",
       "title": "Meanwhile: play it today on PC",
-      "body": "If you are PS5-curious and own any Windows machine, the game runs today. The [Beginner's Guide](/beginners-guide/) walks your first extraction step by step — kit, talents, and the walk to a dirigible pad — so you can judge the game for yourself instead of waiting on a port that has not been announced."
+      "body": "If you are PS5-curious and own any Windows machine, the game runs today. The [Beginner's Guide](/beginners-guide/) walks your first extraction step by step — kit, talents, and the walk to a dirigible pad — so you can judge the game for yourself instead of waiting on a port that has not been announced. And if the PC-versus-console question is really a kit question, the [loadouts page](/loadouts/) shows what experienced runs actually carry."
     }
   ],
   "faq": [
     {
       "question": "Is HUNGER coming to Xbox or Switch?",
-      "answer": "No console version of any kind is confirmed as of December 2026 — the same status as PS5. Any Xbox or Switch claim is unverified until it appears on an official Good Fun Corporation channel."
+      "answer": "No console version of any kind is confirmed as of December 2026 — the same status as PS5, and the same standard answers \"will HUNGER be on PS5\": no official source, no confirmed version. Any Xbox or Switch claim is unverified until it appears on an official Good Fun Corporation channel."
     },
     {
       "question": "Can I play HUNGER on PS5 via remote play or streaming?",
       "answer": "There is no supported path to play HUNGER on a PS5. The game runs on Windows PC through Steam, and this site does not verify unofficial workarounds."
+    },
+    {
+      "question": "Was the free open beta on PlayStation?",
+      "answer": "No. The open beta ran Nov 27–29, 2026, free on Steam via Request Access, for Windows PC. No PlayStation build was offered at any point."
+    },
+    {
+      "question": "If a PS5 version comes, when would it be announced?",
+      "answer": "History for this game says official missives and the Steam store page carry news first; a roadmap entry naming a console version would be the strongest signal. This page re-checks those channels within 24 hours of anything official and changes its date when it does."
     }
   ]
 }
