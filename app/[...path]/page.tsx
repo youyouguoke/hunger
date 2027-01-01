@@ -41,6 +41,9 @@ export async function generateStaticParams() {
 
 /** The name as searchers type it: the item's own name, with a second spelling in brackets when it has one. */
 function itemSeoName(item: Item): string {
+  // Growth titles are search titles only. item.title is also the visible h1
+  // (ItemDetailPage), so a growth-only title must not be stored there.
+  if (item.slug === "belier") return "Hunger Bélier: stats, recipe and where to find";
   return item.title ?? (item.alsoSpelled ? `${item.name} (${item.alsoSpelled})` : item.name);
 }
 

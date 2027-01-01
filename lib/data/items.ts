@@ -232,6 +232,7 @@ export const ITEMS: Item[] = [
     category: "Ranged weapon",
     rarity: "Legendary",
     oneLiner: "The beta's rarest gun: a powder-fed repeater with a machine-gun's cadence.",
+    metaDescription: "Hunger belier (belier hunger): powder-fed repeater stats, recipe and where to find it. Checked Dec 1, 2026.",
     sections: [
       {
         id: "what-it-is",
